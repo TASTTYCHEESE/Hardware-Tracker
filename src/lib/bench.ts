@@ -4,7 +4,9 @@
 //   tools/bench/combine.py (Tom's Hardware 2026 and 2022-24 game suites, Tom's 2020-21 suite for
 //   older cards, UL 3DMark Steel Nomad), each fitted to the same scale, with outliers left out.
 //   Cross-checked against TechSpot / Hardware Unboxed and Notebookcheck.
-//   CPU scores are rounded from public review averages.
+//   CPU score: games at 1080p with the fastest graphics card, Ryzen 7 9800X3D = 100. Combined by
+//   tools/bench/combine_cpu.py from Tom's Hardware's 2026 tests (RTX 5090, 17 games), TechSpot /
+//   Hardware Unboxed (RTX 5090, 14 games) and Tom's 2020-2022 tests for older CPUs.
 //   CPU score: games with a very fast GPU (CPU-limited), Ryzen 7 9800X3D = 100.
 
 export interface BenchItem {
@@ -16,6 +18,8 @@ export interface BenchItem {
   /** GPUs: 1080p and 4K scores, RTX 4090 = 100 at that resolution */
   s1080?: number;
   s4k?: number;
+  /** No test of this exact model: estimated from a close sibling (same chip, other clocks or cache) */
+  est?: boolean;
   /** USD launch price */
   msrp?: number;
   vram?: number;
@@ -105,69 +109,85 @@ export const GPUS: BenchItem[] = [
 ];
 
 export const CPUS: BenchItem[] = [
+  { name: 'Ryzen 7 9850X3D', maker: 'AMD', year: 2026, score: 104, msrp: 499, cores: 8, threads: 16 },
   { name: 'Ryzen 7 9800X3D', maker: 'AMD', year: 2024, score: 100, msrp: 479, cores: 8, threads: 16 },
   { name: 'Ryzen 9 9950X3D', maker: 'AMD', year: 2025, score: 99, msrp: 699, cores: 16, threads: 32 },
-  { name: 'Ryzen 9 9900X3D', maker: 'AMD', year: 2025, score: 94, msrp: 599, cores: 12, threads: 24 },
-  { name: 'Ryzen 7 7800X3D', maker: 'AMD', year: 2023, score: 89, msrp: 449, cores: 8, threads: 16 },
-  { name: 'Ryzen 9 7950X3D', maker: 'AMD', year: 2023, score: 88, msrp: 699, cores: 16, threads: 32 },
-  { name: 'Ryzen 9 9950X', maker: 'AMD', year: 2024, score: 85, msrp: 649, cores: 16, threads: 32 },
-  { name: 'Core i9-14900K', maker: 'Intel', year: 2023, score: 84, msrp: 589, cores: 24, threads: 32 },
-  { name: 'Ryzen 9 9900X', maker: 'AMD', year: 2024, score: 84, msrp: 499, cores: 12, threads: 24 },
-  { name: 'Ryzen 7 9700X', maker: 'AMD', year: 2024, score: 83, msrp: 359, cores: 8, threads: 16 },
-  { name: 'Core Ultra 9 285K', maker: 'Intel', year: 2024, score: 82, msrp: 589, cores: 24, threads: 24 },
-  { name: 'Core i9-13900K', maker: 'Intel', year: 2022, score: 82, msrp: 589, cores: 24, threads: 32 },
-  { name: 'Core i7-14700K', maker: 'Intel', year: 2023, score: 82, msrp: 409, cores: 20, threads: 28 },
-  { name: 'Ryzen 5 9600X', maker: 'AMD', year: 2024, score: 80, msrp: 279, cores: 6, threads: 12 },
-  { name: 'Core Ultra 7 265K', maker: 'Intel', year: 2024, score: 80, msrp: 394, cores: 20, threads: 20 },
-  { name: 'Core i5-14600K', maker: 'Intel', year: 2023, score: 80, msrp: 319, cores: 14, threads: 20 },
-  { name: 'Ryzen 9 7950X', maker: 'AMD', year: 2022, score: 80, msrp: 699, cores: 16, threads: 32 },
+  { name: 'Ryzen 9 9900X3D', maker: 'AMD', year: 2025, score: 90, msrp: 599, cores: 12, threads: 24 },
+  { name: 'Ryzen 7 7800X3D', maker: 'AMD', year: 2023, score: 90, msrp: 449, cores: 8, threads: 16 },
+  { name: 'Ryzen 9 7950X3D', maker: 'AMD', year: 2023, score: 87, msrp: 699, cores: 16, threads: 32 },
+  { name: 'Ryzen 5 7600X3D', maker: 'AMD', year: 2024, score: 84, msrp: 299, cores: 6, threads: 12 },
+  { name: 'Core i9-14900K', maker: 'Intel', year: 2023, score: 81, msrp: 589, cores: 24, threads: 32 },
+  { name: 'Ryzen 9 9950X', maker: 'AMD', year: 2024, score: 80, msrp: 649, cores: 16, threads: 32 },
+  { name: 'Core i9-13900K', maker: 'Intel', year: 2022, score: 80, msrp: 589, cores: 24, threads: 32 },
+  { name: 'Core Ultra 7 270K Plus', maker: 'Intel', year: 2026, score: 80, msrp: 299, cores: 24, threads: 24 },
+  { name: 'Core i7-14700K', maker: 'Intel', year: 2023, score: 79, msrp: 409, cores: 20, threads: 28 },
   { name: 'Core i7-13700K', maker: 'Intel', year: 2022, score: 79, msrp: 409, cores: 16, threads: 24 },
-  { name: 'Ryzen 7 7700X', maker: 'AMD', year: 2022, score: 78, msrp: 399, cores: 8, threads: 16 },
-  { name: 'Core i5-13600K', maker: 'Intel', year: 2022, score: 77, msrp: 319, cores: 14, threads: 20 },
-  { name: 'Ryzen 5 7600X', maker: 'AMD', year: 2022, score: 76, msrp: 299, cores: 6, threads: 12 },
-  { name: 'Core Ultra 5 245K', maker: 'Intel', year: 2024, score: 75, msrp: 309, cores: 14, threads: 14 },
-  { name: 'Ryzen 5 7600', maker: 'AMD', year: 2023, score: 74, msrp: 229, cores: 6, threads: 12 },
-  { name: 'Core i9-12900K', maker: 'Intel', year: 2021, score: 74, msrp: 589, cores: 16, threads: 24 },
-  { name: 'Ryzen 7 5800X3D', maker: 'AMD', year: 2022, score: 72, msrp: 449, cores: 8, threads: 16 },
-  { name: 'Core i7-12700K', maker: 'Intel', year: 2021, score: 71, msrp: 409, cores: 12, threads: 20 },
-  { name: 'Ryzen 7 5700X3D', maker: 'AMD', year: 2024, score: 70, msrp: 249, cores: 8, threads: 16 },
-  { name: 'Core i5-12600K', maker: 'Intel', year: 2021, score: 68, msrp: 289, cores: 10, threads: 16 },
-  { name: 'Core i5-14400F', maker: 'Intel', year: 2024, score: 67, msrp: 196, cores: 10, threads: 16 },
-  { name: 'Core i5-13400F', maker: 'Intel', year: 2023, score: 66, msrp: 196, cores: 10, threads: 16 },
-  { name: 'Ryzen 9 5950X', maker: 'AMD', year: 2020, score: 64, msrp: 799, cores: 16, threads: 32 },
-  { name: 'Ryzen 9 5900X', maker: 'AMD', year: 2020, score: 64, msrp: 549, cores: 12, threads: 24 },
-  { name: 'Core i5-12400F', maker: 'Intel', year: 2022, score: 63, msrp: 167, cores: 6, threads: 12 },
-  { name: 'Ryzen 7 5800X', maker: 'AMD', year: 2020, score: 62, msrp: 449, cores: 8, threads: 16 },
-  { name: 'Ryzen 7 5700X', maker: 'AMD', year: 2022, score: 61, msrp: 299, cores: 8, threads: 16 },
-  { name: 'Ryzen 5 5600X', maker: 'AMD', year: 2020, score: 60, msrp: 299, cores: 6, threads: 12 },
-  { name: 'Ryzen 5 5600', maker: 'AMD', year: 2022, score: 59, msrp: 199, cores: 6, threads: 12 },
-  { name: 'Core i9-11900K', maker: 'Intel', year: 2021, score: 58, msrp: 539, cores: 8, threads: 16 },
-  { name: 'Core i5-11600K', maker: 'Intel', year: 2021, score: 55, msrp: 262, cores: 6, threads: 12 },
-  { name: 'Core i9-10900K', maker: 'Intel', year: 2020, score: 55, msrp: 488, cores: 10, threads: 20 },
-  { name: 'Ryzen 5 5500', maker: 'AMD', year: 2022, score: 51, msrp: 159, cores: 6, threads: 12 },
-  { name: 'Core i7-10700K', maker: 'Intel', year: 2020, score: 52, msrp: 374, cores: 8, threads: 16 },
-  { name: 'Core i5-11400F', maker: 'Intel', year: 2021, score: 50, msrp: 157, cores: 6, threads: 12 },
-  { name: 'Core i9-9900K', maker: 'Intel', year: 2018, score: 50, msrp: 488, cores: 8, threads: 16 },
-  { name: 'Core i5-10600K', maker: 'Intel', year: 2020, score: 49, msrp: 262, cores: 6, threads: 12 },
-  { name: 'Core i7-9700K', maker: 'Intel', year: 2018, score: 47, msrp: 374, cores: 8, threads: 8 },
-  { name: 'Ryzen 7 3700X', maker: 'AMD', year: 2019, score: 46, msrp: 329, cores: 8, threads: 16 },
-  { name: 'Core i5-10400F', maker: 'Intel', year: 2020, score: 45, msrp: 155, cores: 6, threads: 12 },
-  { name: 'Ryzen 5 3600', maker: 'AMD', year: 2019, score: 44, msrp: 199, cores: 6, threads: 12 },
-  { name: 'Core i7-8700K', maker: 'Intel', year: 2017, score: 44, msrp: 359, cores: 6, threads: 12 },
-  { name: 'Ryzen 5 2600', maker: 'AMD', year: 2018, score: 36, msrp: 199, cores: 6, threads: 12 },
-  { name: 'Core i5-9400F', maker: 'Intel', year: 2019, score: 38, msrp: 182, cores: 6, threads: 6 },
-  { name: 'Ryzen 5 1600', maker: 'AMD', year: 2017, score: 32, msrp: 219, cores: 6, threads: 12 },
-  { name: 'Core i7-7700K', maker: 'Intel', year: 2017, score: 36, msrp: 339, cores: 4, threads: 8 },
+  { name: 'Ryzen 7 9700X', maker: 'AMD', year: 2024, score: 78, msrp: 359, cores: 8, threads: 16 },
+  { name: 'Ryzen 9 9900X', maker: 'AMD', year: 2024, score: 77, msrp: 499, cores: 12, threads: 24 },
+  { name: 'Core i5-14600K', maker: 'Intel', year: 2023, score: 76, msrp: 319, cores: 14, threads: 20 },
+  { name: 'Core Ultra 5 250K Plus', maker: 'Intel', year: 2026, score: 76, msrp: 199, cores: 18, threads: 18 },
+  { name: 'Ryzen 5 9600X', maker: 'AMD', year: 2024, score: 75, msrp: 279, cores: 6, threads: 12 },
+  { name: 'Ryzen 7 5800X3D', maker: 'AMD', year: 2022, score: 75, msrp: 449, cores: 8, threads: 16 },
+  { name: 'Core Ultra 9 285K', maker: 'Intel', year: 2024, score: 74, msrp: 589, cores: 24, threads: 24 },
+  { name: 'Core i5-13600K', maker: 'Intel', year: 2022, score: 74, msrp: 319, cores: 14, threads: 20 },
+  { name: 'Core Ultra 7 265K', maker: 'Intel', year: 2024, score: 73, msrp: 394, cores: 20, threads: 20 },
+  { name: 'Ryzen 9 7950X', maker: 'AMD', year: 2022, score: 73, msrp: 699, cores: 16, threads: 32 },
+  { name: 'Ryzen 7 7700X', maker: 'AMD', year: 2022, score: 73, msrp: 399, cores: 8, threads: 16 },
+  { name: 'Ryzen 7 5700X3D', maker: 'AMD', year: 2024, score: 73, est: true, msrp: 249, cores: 8, threads: 16 },
+  { name: 'Ryzen 5 7600X', maker: 'AMD', year: 2022, score: 70, msrp: 299, cores: 6, threads: 12 },
+  { name: 'Core Ultra 5 245K', maker: 'Intel', year: 2024, score: 70, msrp: 309, cores: 14, threads: 14 },
+  { name: 'Core i7-12700K', maker: 'Intel', year: 2021, score: 67, msrp: 409, cores: 12, threads: 20 },
+  { name: 'Ryzen 5 7600', maker: 'AMD', year: 2023, score: 66, msrp: 229, cores: 6, threads: 12 },
+  { name: 'Core i9-12900K', maker: 'Intel', year: 2021, score: 66, msrp: 589, cores: 16, threads: 24 },
+  { name: 'Core Ultra 5 225', maker: 'Intel', year: 2025, score: 65, cores: 10, threads: 10 },
+  { name: 'Core i5-12600K', maker: 'Intel', year: 2021, score: 62, msrp: 289, cores: 10, threads: 16 },
+  { name: 'Core i9-11900K', maker: 'Intel', year: 2021, score: 61, msrp: 539, cores: 8, threads: 16 },
+  { name: 'Core i5-14400F', maker: 'Intel', year: 2024, score: 60, msrp: 196, cores: 10, threads: 16 },
+  { name: 'Ryzen 9 5950X', maker: 'AMD', year: 2020, score: 60, msrp: 799, cores: 16, threads: 32 },
+  { name: 'Ryzen 9 5900X', maker: 'AMD', year: 2020, score: 60, msrp: 549, cores: 12, threads: 24 },
+  { name: 'Ryzen 7 5800X', maker: 'AMD', year: 2020, score: 58, msrp: 449, cores: 8, threads: 16 },
+  { name: 'Core i5-13400F', maker: 'Intel', year: 2023, score: 57, est: true, msrp: 196, cores: 10, threads: 16 },
+  { name: 'Ryzen 7 5700X', maker: 'AMD', year: 2022, score: 57, msrp: 299, cores: 8, threads: 16 },
+  { name: 'Ryzen 5 5600X', maker: 'AMD', year: 2020, score: 57, msrp: 299, cores: 6, threads: 12 },
+  { name: 'Ryzen 5 5600', maker: 'AMD', year: 2022, score: 56, est: true, msrp: 199, cores: 6, threads: 12 },
+  { name: 'Core i5-11600K', maker: 'Intel', year: 2021, score: 56, msrp: 262, cores: 6, threads: 12 },
+  { name: 'Core i9-10900K', maker: 'Intel', year: 2020, score: 56, msrp: 488, cores: 10, threads: 20 },
+  { name: 'Core i5-12400F', maker: 'Intel', year: 2022, score: 55, msrp: 167, cores: 6, threads: 12 },
+  { name: 'Core i7-10700K', maker: 'Intel', year: 2020, score: 54, msrp: 374, cores: 8, threads: 16 },
+  { name: 'Core i5-11400F', maker: 'Intel', year: 2021, score: 54, msrp: 157, cores: 6, threads: 12 },
+  { name: 'Core i5-10600K', maker: 'Intel', year: 2020, score: 50, msrp: 262, cores: 6, threads: 12 },
+  { name: 'Core i9-9900K', maker: 'Intel', year: 2018, score: 49, msrp: 488, cores: 8, threads: 16 },
+  { name: 'Core i7-9700K', maker: 'Intel', year: 2018, score: 49, msrp: 374, cores: 8, threads: 8 },
+  { name: 'Ryzen 5 5500', maker: 'AMD', year: 2022, score: 48, est: true, msrp: 159, cores: 6, threads: 12 },
+  { name: 'Ryzen 7 3700X', maker: 'AMD', year: 2019, score: 47, msrp: 329, cores: 8, threads: 16 },
+  { name: 'Core i5-10400F', maker: 'Intel', year: 2020, score: 46, est: true, msrp: 155, cores: 6, threads: 12 },
+  { name: 'Ryzen 5 3600', maker: 'AMD', year: 2019, score: 46, msrp: 199, cores: 6, threads: 12 },
+  { name: 'Core i7-8700K', maker: 'Intel', year: 2017, score: 45, msrp: 359, cores: 6, threads: 12 },
+  { name: 'Core i5-9400F', maker: 'Intel', year: 2019, score: 43, msrp: 182, cores: 6, threads: 6 },
+  { name: 'Core i3-10100', maker: 'Intel', year: 2020, score: 41, msrp: 122, cores: 4, threads: 8 },
+  { name: 'Ryzen 5 2600X', maker: 'AMD', year: 2018, score: 38, msrp: 229, cores: 6, threads: 12 },
+  { name: 'Core i7-7700K', maker: 'Intel', year: 2017, score: 37, est: true, msrp: 339, cores: 4, threads: 8 },
+  { name: 'Ryzen 5 2600', maker: 'AMD', year: 2018, score: 36, est: true, msrp: 199, cores: 6, threads: 12 },
+  { name: 'Ryzen 7 1800X', maker: 'AMD', year: 2017, score: 36, msrp: 499, cores: 8, threads: 16 },
+  { name: 'Ryzen 5 1600X', maker: 'AMD', year: 2017, score: 33, msrp: 249, cores: 6, threads: 12 },
+  { name: 'Ryzen 5 1600', maker: 'AMD', year: 2017, score: 32, est: true, msrp: 219, cores: 6, threads: 12 },
 ];
 
 export const BENCH_NOTE =
-  'Approximate gaming performance, not our own tests. GPU scores: RTX 4090 = 100 at each resolution, the average of several independent sources (Tom\'s Hardware game tests from 2020 to 2026 and UL 3DMark Steel Nomad), each put on the same scale, with results that disagree with the rest left out, and checked against TechSpot and Notebookcheck. Cards within about 3 points of each other perform the same in practice. CPUs in games with a very fast graphics card, Ryzen 7 9800X3D = 100. Real results depend on the game, settings and the rest of the PC.';
+  'Approximate gaming performance, not our own tests. GPU scores: RTX 4090 = 100 at each resolution, the average of several independent sources (Tom\'s Hardware game tests from 2020 to 2026 and UL 3DMark Steel Nomad), each put on the same scale, with results that disagree with the rest left out, and checked against TechSpot and Notebookcheck. Cards within about 3 points of each other perform the same in practice. CPU scores: games at 1080p with an RTX 5090, Ryzen 7 9800X3D = 100, the average of Tom\'s Hardware (2026 and older tests) and TechSpot / Hardware Unboxed. Real results depend on the game, settings and the rest of the PC.';
 
 /** How the GPU fps are measured: Tom's Hardware's 2026 test suite (the main source). */
 export const GPU_TEST = {
   games: ['Alan Wake II', 'Apex Legends', 'Arc Raiders', 'Black Myth: Wukong', 'Clair Obscur: Expedition 33', 'Counter-Strike 2', 'Cyberpunk 2077', 'Fortnite', 'Marvel Rivals', "Marvel's Spider-Man 2", 'Stalker 2'],
   pc: 'AMD Ryzen 7 9800X3D, 32 GB DDR5-6000 CL30, Asus TUF Gaming X670E-Plus',
   settings: 'a mix of High and Ultra presets depending on the game, native resolution, no upscaling or frame generation',
+};
+
+/** How the CPU scores are measured (main source: Tom's Hardware's 2026 CPU tests). */
+export const CPU_TEST = {
+  games: ['A Plague Tale: Requiem', "Baldur's Gate 3", 'Counter-Strike 2', 'Cyberpunk 2077', 'Doom: The Dark Ages', 'F1 24', 'Far Cry 6', 'Final Fantasy XIV', 'Hitman 3', 'Hogwarts Legacy', "Marvel's Spider-Man 2", 'Microsoft Flight Simulator 2024', 'Minecraft RTX', 'Monster Hunter Wilds', 'Oblivion Remastered', 'Starfield', 'The Last of Us Part One'],
+  pc: 'GeForce RTX 5090, 32 GB DDR5 (DDR5-6000 on AMD, DDR5-7200 on Intel)',
+  settings: '1080p, a mix of High and Ultra presets, so the processor is the limit, not the graphics card',
 };
 
 export type Kind = 'gpu' | 'cpu';
@@ -184,7 +204,8 @@ export const gpuScore = (b: BenchItem, res: Res) => (res === '1080p' ? b.s1080 :
 /** Average fps in the test games at a resolution. */
 export const gpuAvgFps = (b: BenchItem, res: Res) => (gpuScore(b, res) / 100) * GPU_FPS_4090[res];
 /** Average fps a Ryzen 7 9800X3D can feed in the same games, at any resolution. */
-const CPU_FPS_TOP = 230;
+// In the GPU test games at 1080p the RTX 5090 reaches 204 fps with this CPU and is partly held back by it.
+const CPU_FPS_TOP = 215;
 
 export interface Bottleneck {
   gpuFps: number;

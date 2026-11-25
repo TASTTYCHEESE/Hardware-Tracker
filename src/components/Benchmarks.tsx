@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { AppData } from '../lib/useData';
-import { BENCH_NOTE, benchList, bottleneck, GPU_TEST, gpuAvgFps, gpuScore, type Kind, type Res } from '../lib/bench';
+import { BENCH_NOTE, benchList, bottleneck, CPU_TEST, GPU_TEST, gpuAvgFps, gpuScore, type Kind, type Res } from '../lib/bench';
 
 const remember = (k: string, fallback: string) => {
   try {
@@ -112,8 +112,22 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
         <p className="muted small">
           {gpu
             ? `Average frame rate across ${GPU_TEST.games.length} games at ${res}, and the score relative to the GeForce RTX 4090 (100).`
-            : 'Average gaming performance, relative to the Ryzen 7 9800X3D (100).'}
+            : `Average gaming performance across ${CPU_TEST.games.length} games, relative to the Ryzen 7 9800X3D (100).`}
         </p>
+        {!gpu && (
+          <details className="bench-setup small">
+            <summary>What are they tested on?</summary>
+            <p>
+              <strong>Games:</strong> {CPU_TEST.games.join(', ')}.
+            </p>
+            <p>
+              <strong>PC:</strong> {CPU_TEST.pc}. <strong>Settings:</strong> {CPU_TEST.settings}.
+            </p>
+            <p className="muted">
+              The score is the average across all the games (geometric mean), from Tom's Hardware's 2026 tests, checked against TechSpot / Hardware Unboxed's 14-game tests (they agree within about 2%). Older processors come from Tom's 2020-2022 tests, done with an RTX 3090. The sources give scores, not frame rates, so there's no fps here: the bottleneck checker above shows what a processor means in fps with your graphics card. Models marked "estimate" weren't tested themselves and are placed from a close sibling (for example the F version of a tested chip).
+            </p>
+          </details>
+        )}
         {gpu && (
           <details className="bench-setup small">
             <summary>What are they tested on?</summary>
@@ -175,6 +189,7 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
                   {b.year}
                   {b.vram ? ` · ${b.vram} GB` : ''}
                   {b.cores ? ` · ${b.cores} cores${b.threads ? ` / ${b.threads} threads` : ''}` : ''}
+                  {b.est ? ' · estimate' : ''}
                 </span>
               </div>
               <div className="bench-bar">

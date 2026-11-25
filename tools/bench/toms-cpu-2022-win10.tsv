@@ -1,0 +1,29 @@
+# Tom's Hardware legacy gaming CPU hierarchy 2020-2022, Windows 10 (https://www.tomshardware.com/reviews/cpu-hierarchy,4312-2.html)
+# RTX 3090, 1080p geomean of 6 games; % of Core i9-12900K (DDR4). Alder Lake rows use the DDR4 value.
+# cpu	1080p_pct	1440p_pct
+Core i9-12900K	100	100
+Core i9-11900K	92.48	97.26
+Core i7-12700K	97.71	99.8
+Ryzen 9 5900X	90.98	93.18
+Core i5-12600K	90.89	96.94
+Ryzen 9 5950X	90.22	95.32
+Ryzen 5 5600X	88.51	91.79
+Ryzen 7 5800X	86.85	91.72
+Core i7-11700K	86.3	92.0
+Core i9-10900K	85.01	91.5
+Core i5-11600K	84.06	90.43
+Core i5-11400	80.98	87.77
+Core i7-10700K	80.66	87.88
+Core i9-9900K	73.41	84.85
+Core i5-10600K	75.42	82.57
+Core i7-9700K	73.62	81.12
+Ryzen 7 3700X	71.43	79.08
+Ryzen 5 3600	68.63	75.59
+Core i7-8700K	68.47	76.41
+Core i5-9600K	67.06	75.11
+Core i5-9400	64.85	72.08
+Core i3-10100	61.88	69.08
+Ryzen 7 2700X	59.19	66.55
+Ryzen 5 2600X	57.55	65.33
+Ryzen 7 1800X	53.86	60.83
+Ryzen 5 1600X	49.99	57.28

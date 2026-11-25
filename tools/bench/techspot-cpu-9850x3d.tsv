@@ -1,0 +1,10 @@
+# TechSpot / Hardware Unboxed, Ryzen 7 9850X3D review (https://www.techspot.com/review/3082-amd-ryzen-7-9850x3d/)
+# RTX 5090, 14 games, geomean of Medium-preset data. Stated as "9850X3D is N% faster than X"; converted to % of 9850X3D = 100/(1+N).
+# cpu	pct_of_9850x3d
+Ryzen 7 9850X3D	100
+Ryzen 7 9800X3D	95.2
+Ryzen 7 7800X3D	87.0
+Core i9-14900K	78.1
+Ryzen 7 9700X	74.6
+Core Ultra 9 285K	71.4
+Ryzen 7 5800X3D	69.9

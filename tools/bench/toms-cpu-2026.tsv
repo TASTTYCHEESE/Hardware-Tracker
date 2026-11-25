@@ -1,0 +1,33 @@
+# Tom's Hardware CPU benchmarks hierarchy 2026 (https://www.tomshardware.com/reviews/cpu-hierarchy,4312.html, updated 5 Oct 2026)
+# RTX 5090 FE, 1080p High/Ultra mix, 17 games, geometric mean; % of Ryzen 7 9850X3D
+# cpu	1080p_pct
+Ryzen 7 9850X3D	100
+Ryzen 7 9800X3D	97
+Ryzen 9 9950X3D	95.7
+Ryzen 9 9900X3D	86.9
+Ryzen 7 7800X3D	85.6
+Ryzen 9 7950X3D	83.9
+Ryzen 5 7600X3D	80.6
+Core i9-14900K	78.2
+Core Ultra 7 270K Plus	77.5
+Ryzen 9 7900X3D	77.1
+Ryzen 9 9950X	76.9
+Core i9-13900K	76.8
+Core i7-14700K	76.4
+Core i7-13700K	75.8
+Ryzen 9 9900X	73.9
+Core Ultra 5 250K Plus	73.3
+Core i5-14600K	72.8
+Ryzen 5 9600X	72.6
+Core Ultra 9 285K	71.8
+Ryzen 9 7950X	71
+Core i5-13600K	70.9
+Ryzen 7 7700X	70.6
+Core Ultra 7 265K	70.3
+Ryzen 9 7900X	69.2
+Ryzen 5 7600X	67.3
+Core Ultra 5 245K	67.1
+Core i7-12700K	65.8
+Core Ultra 5 225	62.5
+Core i5-12600K	60.8
+Core i5-14400	58
