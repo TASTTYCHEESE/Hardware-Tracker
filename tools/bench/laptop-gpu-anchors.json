@@ -1,0 +1,16 @@
+{
+ "about": "Laptop GPU game tests against desktop cards. ratio = laptop score / desktop score. build_list.py turns these into one laptop factor (median), applied to every laptop GPU's spec-based estimate. 'checks' are laptop-vs-laptop results used only to check the estimates.",
+ "anchors": [
+  {"laptop": "GeForce RTX 5090 Laptop", "desktop": "GeForce RTX 4070 Ti SUPER", "ratio": 1.0,
+   "source": "Notebookcheck, 2025-04-04: 'GeForce RTX 5090 laptops perform almost identically to a desktop RTX 4070 Ti Super' (4K games, ~150 W laptops)",
+   "url": "https://www.notebookcheck.net/GeForce-RTX-5090-laptops-perform-almost-identically-to-a-desktop-RTX-4070-Ti-Super.993212.0.html"},
+  {"laptop": "GeForce RTX 5090 Laptop", "desktop": "GeForce RTX 5070", "ratio": 1.1,
+   "source": "Notebookcheck, 2025-04-06: '8 to 16 percent lead' over the desktop RTX 5070 at 4K in BG3, Cyberpunk 2077, Black Myth (Cyberpunk 51.9 vs 47.4 fps)",
+   "url": "https://www.notebookcheck.net/Latest-GeForce-RTX-5090-laptops-are-just-barely-faster-than-a-desktop-RTX-5070-but-there-is-one-key-differentiator.994073.0.html"}
+ ],
+ "checks": [
+  {"a": "GeForce RTX 5090 Laptop", "b": "GeForce RTX 4090 Laptop", "ratio": 1.006, "source": "Jarrod's Tech 25 games, 1440p (Notebookcheck 2025-05-14; Tom's Hardware 2025-05-14: 134.10 vs 134.13 fps)"},
+  {"a": "GeForce RTX 5080 Laptop", "b": "GeForce RTX 5090 Laptop", "ratio": 0.947, "source": "Tom's Hardware 2025-04-02: 124.22 vs 131.13 fps average"},
+  {"a": "GeForce RTX 5080 Laptop", "b": "GeForce RTX 4080 Laptop", "ratio": 1.19, "source": "Tom's Hardware 2025-04-02: 124.22 vs 104.14 fps average"}
+ ]
+}

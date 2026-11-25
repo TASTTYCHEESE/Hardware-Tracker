@@ -504,6 +504,11 @@ textarea {
 .bench-row { display: grid; grid-template-columns: minmax(180px, 260px) 1fr 44px; gap: 12px; align-items: center; padding: 7px 0; border-top: 1px solid var(--line); }
 .bench-name { display: flex; flex-direction: column; min-width: 0; }
 .bench-score { text-align: right; font-variant-numeric: tabular-nums; }
+.bench-tag { color: var(--down); }
+.bench-tag.est { color: var(--muted); font-style: italic; }
+.bench-row.unrated { opacity: 0.6; }
+.bench-counts { margin: 8px 0 0; }
+.bench-list > .btn { margin: 12px auto 4px; display: block; }
 .bench-row:has(.bench-fps) { grid-template-columns: minmax(180px, 260px) 1fr 76px; }
 .bench-fps { display: flex; flex-direction: column; align-items: flex-end; line-height: 1.2; white-space: nowrap; }
 .bench-setup { margin: 4px 0 12px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; }

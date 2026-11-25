@@ -1,0 +1,18 @@
+{
+ "about": "Desktop chips the catalog is missing, with the specs build_list.py needs. Sources: AMD/Intel product pages, TechPowerUp GPU database, Tom's Hardware CPU hierarchy.",
+ "gpus": [
+  {"kind": "GPU chip", "name": "Radeon R9 290X", "maker": "AMD", "year": 2013, "architecture": "GCN 2.0", "fp32": 5632, "memory": "4 GB", "directx": "12.0"},
+  {"kind": "GPU chip", "name": "Radeon R9 290", "maker": "AMD", "year": 2013, "architecture": "GCN 2.0", "fp32": 4849, "memory": "4 GB", "directx": "12.0"},
+  {"kind": "GPU chip", "name": "Radeon R9 280X", "maker": "AMD", "year": 2013, "architecture": "GCN 1.0", "fp32": 4096, "memory": "3 GB", "directx": "11.1"},
+  {"kind": "GPU chip", "name": "Radeon R9 270X", "maker": "AMD", "year": 2013, "architecture": "GCN 1.0", "fp32": 2688, "memory": "2 GB", "directx": "11.1"},
+  {"kind": "GPU chip", "name": "Radeon R9 270", "maker": "AMD", "year": 2013, "architecture": "GCN 1.0", "fp32": 2368, "memory": "2 GB", "directx": "11.1"}
+ ],
+ "cpus": [
+  {"name": "AMD Ryzen 7 9850X3D", "year": 2026, "microarchitecture": "Zen 5", "socket": "AM5", "cores": 8, "threads": 16, "boost_clock": 5.6},
+  {"name": "Intel Core Ultra 7 270K Plus", "year": 2026, "microarchitecture": "Arrow Lake", "socket": "LGA 1851", "cores": 24, "threads": 24, "boost_clock": 5.5},
+  {"name": "Intel Core Ultra 5 250K Plus", "year": 2026, "microarchitecture": "Arrow Lake", "socket": "LGA 1851", "cores": 18, "threads": 18, "boost_clock": 5.3},
+  {"name": "AMD Ryzen 5 1600 AF", "year": 2019, "microarchitecture": "Zen+", "socket": "AM4", "cores": 6, "threads": 12, "boost_clock": 3.6},
+  {"name": "AMD Athlon 3000G", "year": 2019, "microarchitecture": "Zen", "socket": "AM4", "cores": 2, "threads": 4, "boost_clock": 3.5},
+  {"name": "AMD Athlon 200GE", "year": 2018, "microarchitecture": "Zen", "socket": "AM4", "cores": 2, "threads": 4, "boost_clock": 3.2}
+ ]
+}

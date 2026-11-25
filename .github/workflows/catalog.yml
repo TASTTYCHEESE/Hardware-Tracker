@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['catalog-extra/**', 'tools/catalog/**']
+    paths: ['catalog-extra/**', 'tools/catalog/**', 'tools/bench/**']
 
 permissions:
   contents: write
@@ -31,12 +31,16 @@ jobs:
         env:
           # Wikidata is slow and rate-limited: only refresh it on the scheduled runs.
           SKIP_WIKIDATA: ${{ github.event_name == 'push' && '1' || '' }}
+      # Every desktop and laptop CPU and GPU with its gaming score (Benchmarks tab). Also refreshes
+      # the saved copy of the official Intel/AMD processor lists, so new laptop chips appear on their own.
+      - run: python tools/bench/build_list.py catalog catalog/benchmarks.json
       - name: Commit catalog if it changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add catalog
           if [ -d catalog-cache ]; then git add catalog-cache; fi
+          git add tools/bench/official-cpus.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Update hardware catalog ($(date -u +%Y-%m-%d))"
           git pull --rebase origin main

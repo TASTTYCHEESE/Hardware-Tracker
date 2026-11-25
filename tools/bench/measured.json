@@ -1,0 +1,2077 @@
+{
+ "about": "Tested gaming scores used by tools/bench/build_list.py. GPUs: 1440p (score), 1080p (s1080), 4K (s4k), RTX 4090 = 100, from combine.py. CPUs: 1080p with the fastest GPU, Ryzen 7 9800X3D = 100, from combine_cpu.py. \"est\": placed from a tested sibling. New launches are added here by the daily recap job once reviews are out (fact checked, two sources).",
+ "gpus": [
+  {
+   "name": "GeForce RTX 5090",
+   "maker": "Nvidia",
+   "year": 2025,
+   "score": 130,
+   "s1080": 125,
+   "s4k": 142,
+   "msrp": 1999,
+   "vram": 32
+  },
+  {
+   "name": "GeForce RTX 4090",
+   "maker": "Nvidia",
+   "year": 2022,
+   "score": 100,
+   "s1080": 100,
+   "s4k": 100,
+   "msrp": 1599,
+   "vram": 24
+  },
+  {
+   "name": "GeForce RTX 5080",
+   "maker": "Nvidia",
+   "year": 2025,
+   "score": 95,
+   "s1080": 98,
+   "s4k": 94,
+   "msrp": 999,
+   "vram": 16
+  },
+  {
+   "name": "Radeon RX 7900 XTX",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 85,
+   "s1080": 89,
+   "s4k": 81,
+   "msrp": 999,
+   "vram": 24
+  },
+  {
+   "name": "Radeon RX 9070 XT",
+   "maker": "AMD",
+   "year": 2025,
+   "score": 84,
+   "s1080": 90,
+   "s4k": 79,
+   "msrp": 599,
+   "vram": 16
+  },
+  {
+   "name": "GeForce RTX 4080 SUPER",
+   "maker": "Nvidia",
+   "year": 2024,
+   "score": 83,
+   "s1080": 88,
+   "s4k": 79,
+   "msrp": 999,
+   "vram": 16
+  },
+  {
+   "name": "GeForce RTX 5070 Ti",
+   "maker": "Nvidia",
+   "year": 2025,
+   "score": 83,
+   "s1080": 88,
+   "s4k": 80,
+   "msrp": 749,
+   "vram": 16
+  },
+  {
+   "name": "GeForce RTX 4080",
+   "maker": "Nvidia",
+   "year": 2022,
+   "score": 82,
+   "s1080": 87,
+   "s4k": 77,
+   "msrp": 1199,
+   "vram": 16
+  },
+  {
+   "name": "Radeon RX 7900 XT",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 76,
+   "s1080": 81,
+   "s4k": 69,
+   "msrp": 899,
+   "vram": 20
+  },
+  {
+   "name": "Radeon RX 9070",
+   "maker": "AMD",
+   "year": 2025,
+   "score": 75,
+   "s1080": 81,
+   "s4k": 69,
+   "msrp": 549,
+   "vram": 16
+  },
+  {
+   "name": "GeForce RTX 4070 Ti SUPER",
+   "maker": "Nvidia",
+   "year": 2024,
+   "score": 73,
+   "s1080": 79,
+   "s4k": 68,
+   "msrp": 799,
+   "vram": 16
+  },
+  {
+   "name": "GeForce RTX 3090 Ti",
+   "maker": "Nvidia",
+   "year": 2022,
+   "score": 70,
+   "s1080": 75,
+   "s4k": 66,
+   "msrp": 1999,
+   "vram": 24
+  },
+  {
+   "name": "GeForce RTX 4070 Ti",
+   "maker": "Nvidia",
+   "year": 2023,
+   "score": 69,
+   "s1080": 76,
+   "s4k": 62,
+   "msrp": 799,
+   "vram": 12
+  },
+  {
+   "name": "GeForce RTX 5070",
+   "maker": "Nvidia",
+   "year": 2025,
+   "score": 68,
+   "s1080": 75,
+   "s4k": 63,
+   "msrp": 549,
+   "vram": 12
+  },
+  {
+   "name": "Radeon RX 7900 GRE",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 66,
+   "s1080": 73,
+   "s4k": 59,
+   "msrp": 549,
+   "vram": 16
+  },
+  {
+   "name": "GeForce RTX 4070 SUPER",
+   "maker": "Nvidia",
+   "year": 2024,
+   "score": 64,
+   "s1080": 72,
+   "s4k": 57,
+   "msrp": 599,
+   "vram": 12
+  },
+  {
+   "name": "GeForce RTX 3090",
+   "maker": "Nvidia",
+   "year": 2020,
+   "score": 64,
+   "s1080": 70,
+   "s4k": 58,
+   "msrp": 1499,
+   "vram": 24
+  },
+  {
+   "name": "GeForce RTX 3080 Ti",
+   "maker": "Nvidia",
+   "year": 2021,
+   "score": 63,
+   "s1080": 68,
+   "s4k": 57,
+   "msrp": 1199,
+   "vram": 12
+  },
+  {
+   "name": "Radeon RX 6950 XT",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 62,
+   "s1080": 69,
+   "s4k": 55,
+   "msrp": 1099,
+   "vram": 16
+  },
+  {
+   "name": "Radeon RX 7800 XT",
+   "maker": "AMD",
+   "year": 2023,
+   "score": 60,
+   "s1080": 67,
+   "s4k": 52,
+   "msrp": 499,
+   "vram": 16
+  },
+  {
+   "name": "Radeon RX 6900 XT",
+   "maker": "AMD",
+   "year": 2020,
+   "score": 58,
+   "s1080": 66,
+   "s4k": 51,
+   "msrp": 999,
+   "vram": 16
+  },
+  {
+   "name": "GeForce RTX 3080",
+   "maker": "Nvidia",
+   "year": 2020,
+   "score": 57,
+   "s1080": 64,
+   "s4k": 50,
+   "msrp": 699,
+   "vram": 10
+  },
+  {
+   "name": "Radeon RX 6800 XT",
+   "maker": "AMD",
+   "year": 2020,
+   "score": 56,
+   "s1080": 63,
+   "s4k": 48,
+   "msrp": 649,
+   "vram": 16
+  },
+  {
+   "name": "GeForce RTX 4070",
+   "maker": "Nvidia",
+   "year": 2023,
+   "score": 55,
+   "s1080": 63,
+   "s4k": 48,
+   "msrp": 599,
+   "vram": 12
+  },
+  {
+   "name": "GeForce RTX 5060 Ti 16 GB",
+   "maker": "Nvidia",
+   "year": 2025,
+   "score": 51,
+   "s1080": 59,
+   "s4k": 45,
+   "msrp": 429,
+   "vram": 16
+  },
+  {
+   "name": "Radeon RX 7700 XT",
+   "maker": "AMD",
+   "year": 2023,
+   "score": 51,
+   "s1080": 58,
+   "s4k": 43,
+   "msrp": 449,
+   "vram": 12
+  },
+  {
+   "name": "Radeon RX 9060 XT 16 GB",
+   "maker": "AMD",
+   "year": 2025,
+   "score": 49,
+   "s1080": 57,
+   "s4k": 42,
+   "msrp": 349,
+   "vram": 16
+  },
+  {
+   "name": "GeForce RTX 5060 Ti 8 GB",
+   "maker": "Nvidia",
+   "year": 2025,
+   "score": 49,
+   "s1080": 57,
+   "s4k": 35,
+   "msrp": 379,
+   "vram": 8
+  },
+  {
+   "name": "Radeon RX 6800",
+   "maker": "AMD",
+   "year": 2020,
+   "score": 48,
+   "s1080": 57,
+   "s4k": 40,
+   "msrp": 579,
+   "vram": 16
+  },
+  {
+   "name": "GeForce RTX 3070 Ti",
+   "maker": "Nvidia",
+   "year": 2021,
+   "score": 47,
+   "s1080": 54,
+   "s4k": 39,
+   "msrp": 599,
+   "vram": 8
+  },
+  {
+   "name": "GeForce RTX 2080 Ti",
+   "maker": "Nvidia",
+   "year": 2018,
+   "score": 44,
+   "s1080": 51,
+   "s4k": 36,
+   "msrp": 999,
+   "vram": 11
+  },
+  {
+   "name": "Radeon RX 9060 XT 8 GB",
+   "maker": "AMD",
+   "year": 2025,
+   "score": 44,
+   "s1080": 53,
+   "s4k": 35,
+   "msrp": 299,
+   "vram": 8
+  },
+  {
+   "name": "GeForce RTX 5060",
+   "maker": "Nvidia",
+   "year": 2025,
+   "score": 43,
+   "s1080": 51,
+   "s4k": 29,
+   "msrp": 299,
+   "vram": 8
+  },
+  {
+   "name": "GeForce RTX 3070",
+   "maker": "Nvidia",
+   "year": 2020,
+   "score": 42,
+   "s1080": 50,
+   "s4k": 33,
+   "msrp": 499,
+   "vram": 8
+  },
+  {
+   "name": "GeForce RTX 4060 Ti",
+   "maker": "Nvidia",
+   "year": 2023,
+   "score": 42,
+   "s1080": 50,
+   "s4k": 31,
+   "msrp": 399,
+   "vram": 8
+  },
+  {
+   "name": "GeForce RTX 4060 Ti 16 GB",
+   "maker": "Nvidia",
+   "year": 2023,
+   "score": 42,
+   "s1080": 51,
+   "s4k": 35,
+   "msrp": 499,
+   "vram": 16
+  },
+  {
+   "name": "Radeon RX 6750 XT",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 40,
+   "s1080": 48,
+   "s4k": 33,
+   "msrp": 549,
+   "vram": 12
+  },
+  {
+   "name": "Radeon RX 6700 XT",
+   "maker": "AMD",
+   "year": 2021,
+   "score": 39,
+   "s1080": 46,
+   "s4k": 32,
+   "msrp": 479,
+   "vram": 12
+  },
+  {
+   "name": "Arc B580",
+   "maker": "Intel",
+   "year": 2024,
+   "score": 38,
+   "s1080": 44,
+   "s4k": 33,
+   "msrp": 249,
+   "vram": 12
+  },
+  {
+   "name": "GeForce RTX 3060 Ti",
+   "maker": "Nvidia",
+   "year": 2020,
+   "score": 37,
+   "s1080": 44,
+   "s4k": 30,
+   "msrp": 399,
+   "vram": 8
+  },
+  {
+   "name": "GeForce RTX 2080 SUPER",
+   "maker": "Nvidia",
+   "year": 2019,
+   "score": 36,
+   "s1080": 44,
+   "s4k": 29,
+   "msrp": 699,
+   "vram": 8
+  },
+  {
+   "name": "Arc A770",
+   "maker": "Intel",
+   "year": 2022,
+   "score": 36,
+   "s1080": 42,
+   "s4k": 28,
+   "msrp": 329,
+   "vram": 16
+  },
+  {
+   "name": "Radeon RX 7600 XT",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 35,
+   "s1080": 45,
+   "s4k": 28,
+   "msrp": 329,
+   "vram": 16
+  },
+  {
+   "name": "GeForce RTX 2080",
+   "maker": "Nvidia",
+   "year": 2018,
+   "score": 34,
+   "s1080": 41,
+   "s4k": 27,
+   "msrp": 699,
+   "vram": 8
+  },
+  {
+   "name": "Arc B570",
+   "maker": "Intel",
+   "year": 2025,
+   "score": 34,
+   "s1080": 39,
+   "s4k": 25,
+   "msrp": 219,
+   "vram": 10
+  },
+  {
+   "name": "GeForce RTX 4060",
+   "maker": "Nvidia",
+   "year": 2023,
+   "score": 33,
+   "s1080": 41,
+   "s4k": 23,
+   "msrp": 299,
+   "vram": 8
+  },
+  {
+   "name": "GeForce RTX 5050",
+   "maker": "Nvidia",
+   "year": 2025,
+   "score": 33,
+   "s1080": 40,
+   "s4k": 22,
+   "msrp": 249,
+   "vram": 8
+  },
+  {
+   "name": "Radeon RX 7600",
+   "maker": "AMD",
+   "year": 2023,
+   "score": 32,
+   "s1080": 40,
+   "s4k": 23,
+   "msrp": 269,
+   "vram": 8
+  },
+  {
+   "name": "GeForce RTX 2070 SUPER",
+   "maker": "Nvidia",
+   "year": 2019,
+   "score": 32,
+   "s1080": 39,
+   "s4k": 24,
+   "msrp": 499,
+   "vram": 8
+  },
+  {
+   "name": "Radeon RX 6700",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 32,
+   "s1080": 41,
+   "s4k": 24,
+   "msrp": 369,
+   "vram": 10
+  },
+  {
+   "name": "Arc A750",
+   "maker": "Intel",
+   "year": 2022,
+   "score": 31,
+   "s1080": 38,
+   "s4k": 24,
+   "msrp": 289,
+   "vram": 8
+  },
+  {
+   "name": "Radeon VII",
+   "maker": "AMD",
+   "year": 2019,
+   "score": 30,
+   "s1080": 36,
+   "s4k": 22,
+   "msrp": 699,
+   "vram": 16
+  },
+  {
+   "name": "Radeon RX 5700 XT",
+   "maker": "AMD",
+   "year": 2019,
+   "score": 29,
+   "s1080": 36,
+   "s4k": 22,
+   "msrp": 399,
+   "vram": 8
+  },
+  {
+   "name": "GeForce RTX 3060",
+   "maker": "Nvidia",
+   "year": 2021,
+   "score": 29,
+   "s1080": 35,
+   "s4k": 21,
+   "msrp": 329,
+   "vram": 12
+  },
+  {
+   "name": "GeForce GTX 1080 Ti",
+   "maker": "Nvidia",
+   "year": 2017,
+   "score": 28,
+   "s1080": 35,
+   "s4k": 21,
+   "msrp": 699,
+   "vram": 11
+  },
+  {
+   "name": "Radeon RX 6650 XT",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 28,
+   "s1080": 37,
+   "s4k": 22,
+   "msrp": 399,
+   "vram": 8
+  },
+  {
+   "name": "Radeon RX 6600 XT",
+   "maker": "AMD",
+   "year": 2021,
+   "score": 28,
+   "s1080": 36,
+   "s4k": 20,
+   "msrp": 379,
+   "vram": 8
+  },
+  {
+   "name": "GeForce RTX 2070",
+   "maker": "Nvidia",
+   "year": 2018,
+   "score": 28,
+   "s1080": 34,
+   "s4k": 21,
+   "msrp": 499,
+   "vram": 8
+  },
+  {
+   "name": "Arc A580",
+   "maker": "Intel",
+   "year": 2023,
+   "score": 28,
+   "s1080": 34,
+   "s4k": 20,
+   "msrp": 179,
+   "vram": 8
+  },
+  {
+   "name": "GeForce RTX 2060 12 GB",
+   "maker": "Nvidia",
+   "year": 2021,
+   "score": 27,
+   "s1080": 35,
+   "s4k": 20,
+   "msrp": 299,
+   "vram": 12
+  },
+  {
+   "name": "GeForce RTX 2060 SUPER",
+   "maker": "Nvidia",
+   "year": 2019,
+   "score": 26,
+   "s1080": 30,
+   "s4k": 19,
+   "msrp": 399,
+   "vram": 8
+  },
+  {
+   "name": "Radeon RX 5700",
+   "maker": "AMD",
+   "year": 2019,
+   "score": 25,
+   "s1080": 32,
+   "s4k": 18,
+   "msrp": 349,
+   "vram": 8
+  },
+  {
+   "name": "GeForce RTX 3060 8 GB",
+   "maker": "Nvidia",
+   "year": 2022,
+   "score": 25,
+   "s1080": 32,
+   "s4k": 18,
+   "msrp": 329,
+   "vram": 8
+  },
+  {
+   "name": "Radeon RX 6600",
+   "maker": "AMD",
+   "year": 2021,
+   "score": 23,
+   "s1080": 30,
+   "s4k": 17,
+   "msrp": 329,
+   "vram": 8
+  },
+  {
+   "name": "Radeon RX 5600 XT",
+   "maker": "AMD",
+   "year": 2020,
+   "score": 22,
+   "s1080": 26,
+   "s4k": 16,
+   "msrp": 279,
+   "vram": 6
+  },
+  {
+   "name": "Radeon RX Vega 64",
+   "maker": "AMD",
+   "year": 2017,
+   "score": 22,
+   "s1080": 26,
+   "s4k": 16,
+   "msrp": 499,
+   "vram": 8
+  },
+  {
+   "name": "GeForce GTX 1080",
+   "maker": "Nvidia",
+   "year": 2016,
+   "score": 20,
+   "s1080": 24,
+   "s4k": 14,
+   "msrp": 599,
+   "vram": 8
+  },
+  {
+   "name": "GeForce RTX 2060",
+   "maker": "Nvidia",
+   "year": 2019,
+   "score": 20,
+   "s1080": 25,
+   "s4k": 14,
+   "msrp": 349,
+   "vram": 6
+  },
+  {
+   "name": "GeForce RTX 3050",
+   "maker": "Nvidia",
+   "year": 2022,
+   "score": 20,
+   "s1080": 24,
+   "s4k": 14,
+   "msrp": 249,
+   "vram": 8
+  },
+  {
+   "name": "GeForce GTX 1070 Ti",
+   "maker": "Nvidia",
+   "year": 2017,
+   "score": 18,
+   "s1080": 22,
+   "s4k": 13,
+   "msrp": 449,
+   "vram": 8
+  },
+  {
+   "name": "Radeon RX Vega 56",
+   "maker": "AMD",
+   "year": 2017,
+   "score": 18,
+   "s1080": 22,
+   "s4k": 12,
+   "msrp": 399,
+   "vram": 8
+  },
+  {
+   "name": "GeForce GTX 1070",
+   "maker": "Nvidia",
+   "year": 2016,
+   "score": 16,
+   "s1080": 20,
+   "s4k": 11,
+   "msrp": 379,
+   "vram": 8
+  },
+  {
+   "name": "GeForce GTX 1660 Ti",
+   "maker": "Nvidia",
+   "year": 2019,
+   "score": 16,
+   "s1080": 20,
+   "s4k": 11,
+   "msrp": 279,
+   "vram": 6
+  },
+  {
+   "name": "GeForce GTX 1660 SUPER",
+   "maker": "Nvidia",
+   "year": 2019,
+   "score": 16,
+   "s1080": 20,
+   "s4k": 12,
+   "msrp": 229,
+   "vram": 6
+  },
+  {
+   "name": "GeForce RTX 3050 6 GB",
+   "maker": "Nvidia",
+   "year": 2024,
+   "score": 16,
+   "s1080": 22,
+   "s4k": 11,
+   "msrp": 169,
+   "vram": 6
+  },
+  {
+   "name": "GeForce GTX 1660",
+   "maker": "Nvidia",
+   "year": 2019,
+   "score": 15,
+   "s1080": 18,
+   "s4k": 10,
+   "msrp": 219,
+   "vram": 6
+  },
+  {
+   "name": "Radeon RX 590",
+   "maker": "AMD",
+   "year": 2018,
+   "score": 14,
+   "s1080": 17,
+   "s4k": 9,
+   "msrp": 279,
+   "vram": 8
+  },
+  {
+   "name": "GeForce GTX 980 Ti",
+   "maker": "Nvidia",
+   "year": 2015,
+   "score": 13,
+   "s1080": 16,
+   "s4k": 9,
+   "msrp": 649,
+   "vram": 6
+  },
+  {
+   "name": "Radeon RX 5500 XT",
+   "maker": "AMD",
+   "year": 2019,
+   "score": 13,
+   "s1080": 17,
+   "s4k": 9,
+   "msrp": 199,
+   "vram": 8
+  },
+  {
+   "name": "Radeon RX 580",
+   "maker": "AMD",
+   "year": 2017,
+   "score": 12,
+   "s1080": 16,
+   "s4k": 8,
+   "msrp": 229,
+   "vram": 8
+  },
+  {
+   "name": "Radeon R9 Fury X",
+   "maker": "AMD",
+   "year": 2015,
+   "score": 12,
+   "s1080": 15,
+   "s4k": 8,
+   "msrp": 649,
+   "vram": 4
+  },
+  {
+   "name": "GeForce GTX 1060 6 GB",
+   "maker": "Nvidia",
+   "year": 2016,
+   "score": 11,
+   "s1080": 14,
+   "s4k": 7,
+   "msrp": 249,
+   "vram": 6
+  },
+  {
+   "name": "Arc A380",
+   "maker": "Intel",
+   "year": 2022,
+   "score": 11,
+   "s1080": 14,
+   "s4k": 7,
+   "msrp": 139,
+   "vram": 6
+  },
+  {
+   "name": "Radeon RX 5500 XT 4 GB",
+   "maker": "AMD",
+   "year": 2019,
+   "score": 11,
+   "s1080": 14,
+   "s4k": 7,
+   "msrp": 169,
+   "vram": 4
+  },
+  {
+   "name": "GeForce GTX 1650 SUPER",
+   "maker": "Nvidia",
+   "year": 2019,
+   "score": 10,
+   "s1080": 15,
+   "s4k": 7,
+   "msrp": 159,
+   "vram": 4
+  },
+  {
+   "name": "Radeon R9 390",
+   "maker": "AMD",
+   "year": 2015,
+   "score": 10,
+   "s1080": 13,
+   "s4k": 6,
+   "msrp": 329,
+   "vram": 8
+  },
+  {
+   "name": "Radeon RX 6500 XT",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 9,
+   "s1080": 14,
+   "s4k": 6,
+   "msrp": 199,
+   "vram": 4
+  },
+  {
+   "name": "GeForce GTX 980",
+   "maker": "Nvidia",
+   "year": 2014,
+   "score": 9,
+   "s1080": 13,
+   "s4k": 6,
+   "msrp": 549,
+   "vram": 4
+  },
+  {
+   "name": "Radeon RX 570",
+   "maker": "AMD",
+   "year": 2017,
+   "score": 9,
+   "s1080": 12,
+   "s4k": 6,
+   "msrp": 169,
+   "vram": 4
+  },
+  {
+   "name": "GeForce GTX 1650 GDDR6",
+   "maker": "Nvidia",
+   "year": 2020,
+   "score": 9,
+   "s1080": 12,
+   "s4k": 6,
+   "msrp": 149,
+   "vram": 4
+  },
+  {
+   "name": "GeForce GTX 970",
+   "maker": "Nvidia",
+   "year": 2014,
+   "score": 8,
+   "s1080": 11,
+   "s4k": 6,
+   "msrp": 329,
+   "vram": 4
+  },
+  {
+   "name": "GeForce GTX 1650",
+   "maker": "Nvidia",
+   "year": 2019,
+   "score": 8,
+   "s1080": 11,
+   "s4k": 6,
+   "msrp": 149,
+   "vram": 4
+  },
+  {
+   "name": "Radeon RX 6400",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 8,
+   "s1080": 10,
+   "s4k": 5,
+   "msrp": 159,
+   "vram": 4
+  },
+  {
+   "name": "GeForce GTX 1060 3 GB",
+   "maker": "Nvidia",
+   "year": 2016,
+   "score": 8,
+   "s1080": 11,
+   "s4k": 5,
+   "msrp": 199,
+   "vram": 3
+  },
+  {
+   "name": "GeForce GTX 1050 Ti",
+   "maker": "Nvidia",
+   "year": 2016,
+   "score": 6,
+   "s1080": 8,
+   "s4k": 4,
+   "msrp": 139,
+   "vram": 4
+  },
+  {
+   "name": "GeForce GTX 1630",
+   "maker": "Nvidia",
+   "year": 2022,
+   "score": 5,
+   "s1080": 7,
+   "s4k": 4,
+   "vram": 4
+  },
+  {
+   "name": "Radeon RX 560",
+   "maker": "AMD",
+   "year": 2017,
+   "score": 5,
+   "s1080": 6,
+   "s4k": 3,
+   "msrp": 99,
+   "vram": 4
+  },
+  {
+   "name": "GeForce GTX 1050",
+   "maker": "Nvidia",
+   "year": 2016,
+   "score": 4,
+   "s1080": 6,
+   "s4k": 3,
+   "msrp": 109,
+   "vram": 2
+  }
+ ],
+ "cpus": [
+  {
+   "name": "Ryzen 7 9850X3D",
+   "maker": "AMD",
+   "year": 2026,
+   "score": 104,
+   "msrp": 499,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Ryzen 7 9800X3D",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 100,
+   "msrp": 479,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Ryzen 9 9950X3D",
+   "maker": "AMD",
+   "year": 2025,
+   "score": 99,
+   "msrp": 699,
+   "cores": 16,
+   "threads": 32
+  },
+  {
+   "name": "Ryzen 9 9900X3D",
+   "maker": "AMD",
+   "year": 2025,
+   "score": 90,
+   "msrp": 599,
+   "cores": 12,
+   "threads": 24
+  },
+  {
+   "name": "Ryzen 7 7800X3D",
+   "maker": "AMD",
+   "year": 2023,
+   "score": 90,
+   "msrp": 449,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Ryzen 9 7950X3D",
+   "maker": "AMD",
+   "year": 2023,
+   "score": 87,
+   "msrp": 699,
+   "cores": 16,
+   "threads": 32
+  },
+  {
+   "name": "Ryzen 5 7600X3D",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 84,
+   "msrp": 299,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Core i9-14900K",
+   "maker": "Intel",
+   "year": 2023,
+   "score": 81,
+   "msrp": 589,
+   "cores": 24,
+   "threads": 32
+  },
+  {
+   "name": "Ryzen 9 9950X",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 80,
+   "msrp": 649,
+   "cores": 16,
+   "threads": 32
+  },
+  {
+   "name": "Core i9-13900K",
+   "maker": "Intel",
+   "year": 2022,
+   "score": 80,
+   "msrp": 589,
+   "cores": 24,
+   "threads": 32
+  },
+  {
+   "name": "Core Ultra 7 270K Plus",
+   "maker": "Intel",
+   "year": 2026,
+   "score": 80,
+   "msrp": 299,
+   "cores": 24,
+   "threads": 24
+  },
+  {
+   "name": "Core i7-14700K",
+   "maker": "Intel",
+   "year": 2023,
+   "score": 79,
+   "msrp": 409,
+   "cores": 20,
+   "threads": 28
+  },
+  {
+   "name": "Core i7-13700K",
+   "maker": "Intel",
+   "year": 2022,
+   "score": 79,
+   "msrp": 409,
+   "cores": 16,
+   "threads": 24
+  },
+  {
+   "name": "Ryzen 7 9700X",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 78,
+   "msrp": 359,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Ryzen 9 9900X",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 77,
+   "msrp": 499,
+   "cores": 12,
+   "threads": 24
+  },
+  {
+   "name": "Core i5-14600K",
+   "maker": "Intel",
+   "year": 2023,
+   "score": 76,
+   "msrp": 319,
+   "cores": 14,
+   "threads": 20
+  },
+  {
+   "name": "Core Ultra 5 250K Plus",
+   "maker": "Intel",
+   "year": 2026,
+   "score": 76,
+   "msrp": 199,
+   "cores": 18,
+   "threads": 18
+  },
+  {
+   "name": "Ryzen 5 9600X",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 75,
+   "msrp": 279,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Ryzen 7 5800X3D",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 75,
+   "msrp": 449,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Core Ultra 9 285K",
+   "maker": "Intel",
+   "year": 2024,
+   "score": 74,
+   "msrp": 589,
+   "cores": 24,
+   "threads": 24
+  },
+  {
+   "name": "Core i5-13600K",
+   "maker": "Intel",
+   "year": 2022,
+   "score": 74,
+   "msrp": 319,
+   "cores": 14,
+   "threads": 20
+  },
+  {
+   "name": "Core Ultra 7 265K",
+   "maker": "Intel",
+   "year": 2024,
+   "score": 73,
+   "msrp": 394,
+   "cores": 20,
+   "threads": 20
+  },
+  {
+   "name": "Ryzen 9 7950X",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 73,
+   "msrp": 699,
+   "cores": 16,
+   "threads": 32
+  },
+  {
+   "name": "Ryzen 7 7700X",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 73,
+   "msrp": 399,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Ryzen 7 5700X3D",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 73,
+   "msrp": 249,
+   "cores": 8,
+   "threads": 16,
+   "est": true
+  },
+  {
+   "name": "Ryzen 5 7600X",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 70,
+   "msrp": 299,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Core Ultra 5 245K",
+   "maker": "Intel",
+   "year": 2024,
+   "score": 70,
+   "msrp": 309,
+   "cores": 14,
+   "threads": 14
+  },
+  {
+   "name": "Core i7-12700K",
+   "maker": "Intel",
+   "year": 2021,
+   "score": 67,
+   "msrp": 409,
+   "cores": 12,
+   "threads": 20
+  },
+  {
+   "name": "Ryzen 5 7600",
+   "maker": "AMD",
+   "year": 2023,
+   "score": 66,
+   "msrp": 229,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Core i9-12900K",
+   "maker": "Intel",
+   "year": 2021,
+   "score": 66,
+   "msrp": 589,
+   "cores": 16,
+   "threads": 24
+  },
+  {
+   "name": "Core Ultra 5 225",
+   "maker": "Intel",
+   "year": 2025,
+   "score": 65,
+   "cores": 10,
+   "threads": 10
+  },
+  {
+   "name": "Core i5-12600K",
+   "maker": "Intel",
+   "year": 2021,
+   "score": 62,
+   "msrp": 289,
+   "cores": 10,
+   "threads": 16
+  },
+  {
+   "name": "Core i9-11900K",
+   "maker": "Intel",
+   "year": 2021,
+   "score": 61,
+   "msrp": 539,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Core i5-14400F",
+   "maker": "Intel",
+   "year": 2024,
+   "score": 60,
+   "msrp": 196,
+   "cores": 10,
+   "threads": 16
+  },
+  {
+   "name": "Ryzen 9 5950X",
+   "maker": "AMD",
+   "year": 2020,
+   "score": 60,
+   "msrp": 799,
+   "cores": 16,
+   "threads": 32
+  },
+  {
+   "name": "Ryzen 9 5900X",
+   "maker": "AMD",
+   "year": 2020,
+   "score": 60,
+   "msrp": 549,
+   "cores": 12,
+   "threads": 24
+  },
+  {
+   "name": "Ryzen 7 5800X",
+   "maker": "AMD",
+   "year": 2020,
+   "score": 58,
+   "msrp": 449,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Core i5-13400F",
+   "maker": "Intel",
+   "year": 2023,
+   "score": 57,
+   "msrp": 196,
+   "cores": 10,
+   "threads": 16,
+   "est": true
+  },
+  {
+   "name": "Ryzen 7 5700X",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 57,
+   "msrp": 299,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Ryzen 5 5600X",
+   "maker": "AMD",
+   "year": 2020,
+   "score": 57,
+   "msrp": 299,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Ryzen 5 5600",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 56,
+   "msrp": 199,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Core i5-11600K",
+   "maker": "Intel",
+   "year": 2021,
+   "score": 56,
+   "msrp": 262,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Core i9-10900K",
+   "maker": "Intel",
+   "year": 2020,
+   "score": 56,
+   "msrp": 488,
+   "cores": 10,
+   "threads": 20
+  },
+  {
+   "name": "Core i5-12400F",
+   "maker": "Intel",
+   "year": 2022,
+   "score": 55,
+   "msrp": 167,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Core i7-10700K",
+   "maker": "Intel",
+   "year": 2020,
+   "score": 54,
+   "msrp": 374,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Core i5-11400F",
+   "maker": "Intel",
+   "year": 2021,
+   "score": 54,
+   "msrp": 157,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Core i5-10600K",
+   "maker": "Intel",
+   "year": 2020,
+   "score": 50,
+   "msrp": 262,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Core i9-9900K",
+   "maker": "Intel",
+   "year": 2018,
+   "score": 49,
+   "msrp": 488,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Core i7-9700K",
+   "maker": "Intel",
+   "year": 2018,
+   "score": 49,
+   "msrp": 374,
+   "cores": 8,
+   "threads": 8
+  },
+  {
+   "name": "Ryzen 5 5500",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 48,
+   "msrp": 159,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Ryzen 7 3700X",
+   "maker": "AMD",
+   "year": 2019,
+   "score": 47,
+   "msrp": 329,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Core i5-10400F",
+   "maker": "Intel",
+   "year": 2020,
+   "score": 46,
+   "msrp": 155,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Ryzen 5 3600",
+   "maker": "AMD",
+   "year": 2019,
+   "score": 46,
+   "msrp": 199,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Core i7-8700K",
+   "maker": "Intel",
+   "year": 2017,
+   "score": 45,
+   "msrp": 359,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Core i5-9400F",
+   "maker": "Intel",
+   "year": 2019,
+   "score": 43,
+   "msrp": 182,
+   "cores": 6,
+   "threads": 6
+  },
+  {
+   "name": "Core i3-10100",
+   "maker": "Intel",
+   "year": 2020,
+   "score": 41,
+   "msrp": 122,
+   "cores": 4,
+   "threads": 8
+  },
+  {
+   "name": "Ryzen 5 2600X",
+   "maker": "AMD",
+   "year": 2018,
+   "score": 38,
+   "msrp": 229,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Core i7-7700K",
+   "maker": "Intel",
+   "year": 2017,
+   "score": 37,
+   "msrp": 339,
+   "cores": 4,
+   "threads": 8,
+   "est": true
+  },
+  {
+   "name": "Ryzen 5 2600",
+   "maker": "AMD",
+   "year": 2018,
+   "score": 36,
+   "msrp": 199,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Ryzen 7 1800X",
+   "maker": "AMD",
+   "year": 2017,
+   "score": 36,
+   "msrp": 499,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Ryzen 5 1600X",
+   "maker": "AMD",
+   "year": 2017,
+   "score": 33,
+   "msrp": 249,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Ryzen 5 1600",
+   "maker": "AMD",
+   "year": 2017,
+   "score": 32,
+   "msrp": 219,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Ryzen 9 7900X3D",
+   "maker": "AMD",
+   "year": 2023,
+   "score": 80,
+   "msrp": 599,
+   "cores": 12,
+   "threads": 24
+  },
+  {
+   "name": "Ryzen 9 7900X",
+   "maker": "AMD",
+   "year": 2022,
+   "score": 72,
+   "msrp": 549,
+   "cores": 12,
+   "threads": 24
+  },
+  {
+   "name": "Ryzen 9 7900",
+   "maker": "AMD",
+   "year": 2023,
+   "score": 70,
+   "msrp": 429,
+   "cores": 12,
+   "threads": 24
+  },
+  {
+   "name": "Ryzen 7 7700",
+   "maker": "AMD",
+   "year": 2023,
+   "score": 71,
+   "msrp": 329,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Ryzen 5 9600",
+   "maker": "AMD",
+   "year": 2025,
+   "score": 75,
+   "msrp": 249,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Ryzen 5 7500F",
+   "maker": "AMD",
+   "year": 2023,
+   "score": 69,
+   "msrp": 179,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Ryzen 7 8700G",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 65,
+   "msrp": 329,
+   "cores": 8,
+   "threads": 16,
+   "est": true
+  },
+  {
+   "name": "Ryzen 5 8600G",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 63,
+   "msrp": 229,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Ryzen 5 8500G",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 56,
+   "msrp": 179,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Ryzen 5 8400F",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 59,
+   "msrp": 169,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Ryzen 5 5600X3D",
+   "maker": "AMD",
+   "year": 2023,
+   "score": 71,
+   "msrp": 229,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Ryzen 7 5700",
+   "maker": "AMD",
+   "year": 2023,
+   "score": 54,
+   "msrp": 199,
+   "cores": 8,
+   "threads": 16,
+   "est": true
+  },
+  {
+   "name": "Ryzen 7 5700G",
+   "maker": "AMD",
+   "year": 2021,
+   "score": 52,
+   "msrp": 359,
+   "cores": 8,
+   "threads": 16,
+   "est": true
+  },
+  {
+   "name": "Ryzen 5 5600G",
+   "maker": "AMD",
+   "year": 2021,
+   "score": 50,
+   "msrp": 259,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Ryzen 5 5500GT",
+   "maker": "AMD",
+   "year": 2024,
+   "score": 48,
+   "msrp": 125,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Ryzen 9 3900X",
+   "maker": "AMD",
+   "year": 2019,
+   "score": 46,
+   "msrp": 499,
+   "cores": 12,
+   "threads": 24,
+   "est": true
+  },
+  {
+   "name": "Ryzen 9 3950X",
+   "maker": "AMD",
+   "year": 2019,
+   "score": 46,
+   "msrp": 749,
+   "cores": 16,
+   "threads": 32,
+   "est": true
+  },
+  {
+   "name": "Ryzen 5 3600X",
+   "maker": "AMD",
+   "year": 2019,
+   "score": 43,
+   "msrp": 249,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Ryzen 3 3300X",
+   "maker": "AMD",
+   "year": 2020,
+   "score": 40,
+   "msrp": 120,
+   "cores": 4,
+   "threads": 8,
+   "est": true
+  },
+  {
+   "name": "Ryzen 7 2700X",
+   "maker": "AMD",
+   "year": 2018,
+   "score": 39,
+   "msrp": 329,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Ryzen 5 3400G",
+   "maker": "AMD",
+   "year": 2019,
+   "score": 31,
+   "msrp": 149,
+   "cores": 4,
+   "threads": 8,
+   "est": true
+  },
+  {
+   "name": "Ryzen 7 1700",
+   "maker": "AMD",
+   "year": 2017,
+   "score": 32,
+   "msrp": 329,
+   "cores": 8,
+   "threads": 16,
+   "est": true
+  },
+  {
+   "name": "Core i9-14900KF",
+   "maker": "Intel",
+   "year": 2023,
+   "score": 81,
+   "msrp": 564,
+   "cores": 24,
+   "threads": 32
+  },
+  {
+   "name": "Core i9-14900KS",
+   "maker": "Intel",
+   "year": 2024,
+   "score": 82,
+   "msrp": 689,
+   "cores": 24,
+   "threads": 32,
+   "est": true
+  },
+  {
+   "name": "Core i7-14700KF",
+   "maker": "Intel",
+   "year": 2023,
+   "score": 79,
+   "msrp": 384,
+   "cores": 20,
+   "threads": 28
+  },
+  {
+   "name": "Core i7-14700F",
+   "maker": "Intel",
+   "year": 2024,
+   "score": 72,
+   "msrp": 359,
+   "cores": 20,
+   "threads": 28,
+   "est": true
+  },
+  {
+   "name": "Core i5-14600KF",
+   "maker": "Intel",
+   "year": 2023,
+   "score": 76,
+   "msrp": 294,
+   "cores": 14,
+   "threads": 20
+  },
+  {
+   "name": "Core i5-14400",
+   "maker": "Intel",
+   "year": 2024,
+   "score": 60,
+   "msrp": 221,
+   "cores": 10,
+   "threads": 16
+  },
+  {
+   "name": "Core i3-14100F",
+   "maker": "Intel",
+   "year": 2024,
+   "score": 51,
+   "msrp": 109,
+   "cores": 4,
+   "threads": 8,
+   "est": true
+  },
+  {
+   "name": "Core i9-13900KF",
+   "maker": "Intel",
+   "year": 2022,
+   "score": 80,
+   "msrp": 564,
+   "cores": 24,
+   "threads": 32
+  },
+  {
+   "name": "Core i7-13700KF",
+   "maker": "Intel",
+   "year": 2022,
+   "score": 79,
+   "msrp": 384,
+   "cores": 16,
+   "threads": 24
+  },
+  {
+   "name": "Core i7-13700F",
+   "maker": "Intel",
+   "year": 2023,
+   "score": 71,
+   "msrp": 359,
+   "cores": 16,
+   "threads": 24,
+   "est": true
+  },
+  {
+   "name": "Core i5-13600KF",
+   "maker": "Intel",
+   "year": 2022,
+   "score": 74,
+   "msrp": 294,
+   "cores": 14,
+   "threads": 20
+  },
+  {
+   "name": "Core i5-13400",
+   "maker": "Intel",
+   "year": 2023,
+   "score": 57,
+   "msrp": 221,
+   "cores": 10,
+   "threads": 16,
+   "est": true
+  },
+  {
+   "name": "Core i3-13100F",
+   "maker": "Intel",
+   "year": 2023,
+   "score": 51,
+   "msrp": 109,
+   "cores": 4,
+   "threads": 8,
+   "est": true
+  },
+  {
+   "name": "Core i9-12900KF",
+   "maker": "Intel",
+   "year": 2021,
+   "score": 66,
+   "msrp": 564,
+   "cores": 16,
+   "threads": 24
+  },
+  {
+   "name": "Core i7-12700KF",
+   "maker": "Intel",
+   "year": 2021,
+   "score": 67,
+   "msrp": 384,
+   "cores": 12,
+   "threads": 20
+  },
+  {
+   "name": "Core i7-12700F",
+   "maker": "Intel",
+   "year": 2022,
+   "score": 65,
+   "msrp": 314,
+   "cores": 12,
+   "threads": 20,
+   "est": true
+  },
+  {
+   "name": "Core i5-12600KF",
+   "maker": "Intel",
+   "year": 2021,
+   "score": 62,
+   "msrp": 264,
+   "cores": 10,
+   "threads": 16
+  },
+  {
+   "name": "Core i5-12400",
+   "maker": "Intel",
+   "year": 2022,
+   "score": 55,
+   "msrp": 192,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Core i3-12100F",
+   "maker": "Intel",
+   "year": 2022,
+   "score": 50,
+   "msrp": 97,
+   "cores": 4,
+   "threads": 8,
+   "est": true
+  },
+  {
+   "name": "Core Ultra 9 285",
+   "maker": "Intel",
+   "year": 2025,
+   "score": 72,
+   "msrp": 549,
+   "cores": 24,
+   "threads": 24,
+   "est": true
+  },
+  {
+   "name": "Core Ultra 7 265KF",
+   "maker": "Intel",
+   "year": 2024,
+   "score": 73,
+   "msrp": 379,
+   "cores": 20,
+   "threads": 20
+  },
+  {
+   "name": "Core Ultra 7 265",
+   "maker": "Intel",
+   "year": 2025,
+   "score": 70,
+   "msrp": 384,
+   "cores": 20,
+   "threads": 20,
+   "est": true
+  },
+  {
+   "name": "Core Ultra 5 245KF",
+   "maker": "Intel",
+   "year": 2024,
+   "score": 70,
+   "msrp": 294,
+   "cores": 14,
+   "threads": 14
+  },
+  {
+   "name": "Core Ultra 5 225F",
+   "maker": "Intel",
+   "year": 2025,
+   "score": 65,
+   "msrp": 221,
+   "cores": 10,
+   "threads": 10
+  },
+  {
+   "name": "Core i7-11700K",
+   "maker": "Intel",
+   "year": 2021,
+   "score": 57,
+   "msrp": 399,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Core i5-11400",
+   "maker": "Intel",
+   "year": 2021,
+   "score": 54,
+   "msrp": 182,
+   "cores": 6,
+   "threads": 12
+  },
+  {
+   "name": "Core i7-10700",
+   "maker": "Intel",
+   "year": 2020,
+   "score": 51,
+   "msrp": 323,
+   "cores": 8,
+   "threads": 16,
+   "est": true
+  },
+  {
+   "name": "Core i5-10400",
+   "maker": "Intel",
+   "year": 2020,
+   "score": 46,
+   "msrp": 182,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Core i3-10100F",
+   "maker": "Intel",
+   "year": 2020,
+   "score": 41,
+   "msrp": 79,
+   "cores": 4,
+   "threads": 8
+  },
+  {
+   "name": "Core i9-9900KF",
+   "maker": "Intel",
+   "year": 2019,
+   "score": 49,
+   "msrp": 463,
+   "cores": 8,
+   "threads": 16
+  },
+  {
+   "name": "Core i5-9600K",
+   "maker": "Intel",
+   "year": 2018,
+   "score": 44,
+   "msrp": 262,
+   "cores": 6,
+   "threads": 6
+  },
+  {
+   "name": "Core i7-8700",
+   "maker": "Intel",
+   "year": 2017,
+   "score": 43,
+   "msrp": 303,
+   "cores": 6,
+   "threads": 12,
+   "est": true
+  },
+  {
+   "name": "Core i5-8400",
+   "maker": "Intel",
+   "year": 2017,
+   "score": 37,
+   "msrp": 182,
+   "cores": 6,
+   "threads": 6,
+   "est": true
+  }
+ ]
+}

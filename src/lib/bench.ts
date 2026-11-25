@@ -25,6 +25,14 @@ export interface BenchItem {
   vram?: number;
   cores?: number;
   threads?: number;
+  /** Full list only: desktop or laptop part */
+  form?: Form;
+  /** Full list only: placed from laptop-vs-desktop game tests rather than from specs */
+  fromTests?: boolean;
+  /** Full list only: too old for any current test, no score */
+  unrated?: boolean;
+  socket?: string;
+  arch?: string;
 }
 
 export const GPUS: BenchItem[] = [
@@ -91,6 +99,7 @@ export const GPUS: BenchItem[] = [
   { name: 'GeForce RTX 2060', maker: 'Nvidia', year: 2019, score: 20, s1080: 25, s4k: 14, msrp: 349, vram: 6 },
   { name: 'GeForce RTX 3050', maker: 'Nvidia', year: 2022, score: 20, s1080: 24, s4k: 14, msrp: 249, vram: 8 },
   { name: 'GeForce GTX 1070 Ti', maker: 'Nvidia', year: 2017, score: 18, s1080: 22, s4k: 13, msrp: 449, vram: 8 },
+  { name: 'Radeon RX Vega 56', maker: 'AMD', year: 2017, score: 18, s1080: 22, s4k: 12, msrp: 399, vram: 8 },
   { name: 'GeForce GTX 1070', maker: 'Nvidia', year: 2016, score: 16, s1080: 20, s4k: 11, msrp: 379, vram: 8 },
   { name: 'GeForce GTX 1660 Ti', maker: 'Nvidia', year: 2019, score: 16, s1080: 20, s4k: 11, msrp: 279, vram: 6 },
   { name: 'GeForce GTX 1660 SUPER', maker: 'Nvidia', year: 2019, score: 16, s1080: 20, s4k: 12, msrp: 229, vram: 6 },
@@ -99,13 +108,19 @@ export const GPUS: BenchItem[] = [
   { name: 'GeForce GTX 980 Ti', maker: 'Nvidia', year: 2015, score: 13, s1080: 16, s4k: 9, msrp: 649, vram: 6 },
   { name: 'Radeon RX 5500 XT', maker: 'AMD', year: 2019, score: 13, s1080: 17, s4k: 9, msrp: 199, vram: 8 },
   { name: 'Radeon RX 580', maker: 'AMD', year: 2017, score: 12, s1080: 16, s4k: 8, msrp: 229, vram: 8 },
+  { name: 'Radeon R9 Fury X', maker: 'AMD', year: 2015, score: 12, s1080: 15, s4k: 8, msrp: 649, vram: 4 },
   { name: 'GeForce GTX 1060 6 GB', maker: 'Nvidia', year: 2016, score: 11, s1080: 14, s4k: 7, msrp: 249, vram: 6 },
+  { name: 'Radeon RX 5500 XT 4 GB', maker: 'AMD', year: 2019, score: 11, s1080: 14, s4k: 7, msrp: 169, vram: 4 },
   { name: 'GeForce GTX 1650 SUPER', maker: 'Nvidia', year: 2019, score: 10, s1080: 15, s4k: 7, msrp: 159, vram: 4 },
+  { name: 'Radeon R9 390', maker: 'AMD', year: 2015, score: 10, s1080: 13, s4k: 6, msrp: 329, vram: 8 },
   { name: 'Radeon RX 6500 XT', maker: 'AMD', year: 2022, score: 9, s1080: 14, s4k: 6, msrp: 199, vram: 4 },
   { name: 'GeForce GTX 980', maker: 'Nvidia', year: 2014, score: 9, s1080: 13, s4k: 6, msrp: 549, vram: 4 },
+  { name: 'GeForce GTX 1650 GDDR6', maker: 'Nvidia', year: 2020, score: 9, s1080: 12, s4k: 6, msrp: 149, vram: 4 },
   { name: 'GeForce GTX 970', maker: 'Nvidia', year: 2014, score: 8, s1080: 11, s4k: 6, msrp: 329, vram: 4 },
   { name: 'GeForce GTX 1650', maker: 'Nvidia', year: 2019, score: 8, s1080: 11, s4k: 6, msrp: 149, vram: 4 },
   { name: 'GeForce GTX 1050 Ti', maker: 'Nvidia', year: 2016, score: 6, s1080: 8, s4k: 4, msrp: 139, vram: 4 },
+  { name: 'GeForce GTX 1630', maker: 'Nvidia', year: 2022, score: 5, s1080: 7, s4k: 4, vram: 4 },
+  { name: 'Radeon RX 560', maker: 'AMD', year: 2017, score: 5, s1080: 6, s4k: 3, msrp: 99, vram: 4 },
 ];
 
 export const CPUS: BenchItem[] = [
@@ -191,6 +206,7 @@ export const CPU_TEST = {
 };
 
 export type Kind = 'gpu' | 'cpu';
+export type Form = 'desktop' | 'laptop';
 export const benchList = (k: Kind) => (k === 'gpu' ? GPUS : CPUS);
 const norm = (s: string) => s.toLowerCase().replace(/^(nvidia |amd |intel )/, '').replace(/^(geforce |radeon )/, '').replace(/[^a-z0-9]+/g, '');
 export const findBench = (k: Kind, name: string) => benchList(k).find((b) => norm(b.name) === norm(name));
@@ -276,3 +292,63 @@ export function usedRange(b: BenchItem, rate: number, newPrice?: number): { low:
   if (b.vram !== undefined && b.vram < 8) notes.push(`only ${b.vram} GB of video memory`);
   return { low: Math.round(mid * 0.85), high: Math.round(mid * 1.15), mid: Math.round(mid), note: notes.join(', ') };
 }
+
+// ---- Full list (every desktop and laptop chip) -----------------------------------
+// catalog/benchmarks.json, rebuilt with the hardware catalog twice a week by tools/bench/build_list.py:
+// every AM4/AM5 and LGA 1151-1851 desktop processor, Ryzen and Core laptop processors from 2015 on,
+// and GeForce GT/GTX/RTX, Radeon HD/R/RX and Arc graphics cards (desktop and laptop) from 2008 on.
+// Comes from the network, so every field is checked before use.
+
+const num = (v: unknown, lo: number, hi: number) => (typeof v === 'number' && Number.isFinite(v) && v >= lo && v <= hi ? v : undefined);
+const str = (v: unknown, max = 80) => (typeof v === 'string' && v.length > 0 && v.length <= max ? v : undefined);
+
+function parseRow(x: unknown, kind: Kind): BenchItem | undefined {
+  if (!x || typeof x !== 'object') return undefined;
+  const o = x as Record<string, unknown>;
+  const name = str(o.name);
+  const maker = o.maker === 'Nvidia' || o.maker === 'AMD' || o.maker === 'Intel' ? o.maker : undefined;
+  if (!name || !maker) return undefined;
+  const score = num(o.score, 0, 1000);
+  const tested = o.tested === true;
+  return {
+    name,
+    maker,
+    year: num(o.year, 1990, 2100) ?? 0,
+    score: score ?? 0,
+    unrated: score === undefined,
+    s1080: kind === 'gpu' ? num(o.s1080, 0, 1000) : undefined,
+    s4k: kind === 'gpu' ? num(o.s4k, 0, 1000) : undefined,
+    est: score !== undefined && !tested,
+    fromTests: o.from_tests === true,
+    msrp: num(o.msrp, 1, 100000),
+    vram: num(o.vram, 0, 1024),
+    cores: num(o.cores, 1, 1024),
+    threads: num(o.threads, 1, 2048),
+    form: o.form === 'laptop' ? 'laptop' : 'desktop',
+    socket: str(o.socket, 20),
+    arch: str(o.arch, 40),
+  };
+}
+
+export interface FullBench {
+  gpus: BenchItem[];
+  cpus: BenchItem[];
+  /** false: the built-in desktop lists, because the full list couldn't be loaded */
+  full: boolean;
+}
+
+export function parseFullBench(raw: unknown): FullBench | undefined {
+  if (!raw || typeof raw !== 'object') return undefined;
+  const o = raw as Record<string, unknown>;
+  if (!Array.isArray(o.gpus) || !Array.isArray(o.cpus)) return undefined;
+  const gpus = o.gpus.slice(0, 5000).map((x) => parseRow(x, 'gpu')).filter((x): x is BenchItem => !!x);
+  const cpus = o.cpus.slice(0, 5000).map((x) => parseRow(x, 'cpu')).filter((x): x is BenchItem => !!x);
+  if (gpus.length < 20 || cpus.length < 20) return undefined;
+  return { gpus, cpus, full: true };
+}
+
+export const BUILTIN_BENCH: FullBench = {
+  gpus: GPUS.map((b) => ({ ...b, form: 'desktop' as Form })),
+  cpus: CPUS.map((b) => ({ ...b, form: 'desktop' as Form })),
+  full: false,
+};

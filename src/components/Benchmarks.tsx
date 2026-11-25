@@ -1,6 +1,21 @@
 import { useState } from 'react';
 import type { AppData } from '../lib/useData';
-import { BENCH_NOTE, benchList, bottleneck, CPU_TEST, GPU_TEST, gpuAvgFps, gpuScore, type Kind, type Res } from '../lib/bench';
+import { BENCH_NOTE, bottleneck, CPU_TEST, GPU_TEST, gpuAvgFps, gpuScore, type BenchItem, type Kind, type Res } from '../lib/bench';
+import { useFullBench } from '../lib/useFullBench';
+
+type FormPick = 'desktop' | 'laptop' | 'both';
+const FORMS: [FormPick, string][] = [
+  ['desktop', 'Desktop'],
+  ['laptop', 'Laptop'],
+  ['both', 'Both'],
+];
+
+function tag(b: BenchItem): string {
+  if (b.unrated) return 'not rated: too old for current game tests';
+  if (b.fromTests) return 'from laptop vs desktop tests';
+  if (b.est) return 'estimate';
+  return 'tested';
+}
 
 const remember = (k: string, fallback: string) => {
   try {
@@ -18,8 +33,10 @@ const store = (k: string, v: string) => {
 };
 
 function BottleneckChecker() {
-  const cpus = [...benchList('cpu')].sort((a, b) => b.score - a.score);
-  const gpus = [...benchList('gpu')].sort((a, b) => b.score - a.score);
+  const all = useFullBench();
+  const byName = (a: BenchItem, b: BenchItem) => b.score - a.score || a.name.localeCompare(b.name);
+  const cpus = all.cpus.filter((x) => !x.unrated).sort(byName);
+  const gpus = all.gpus.filter((x) => !x.unrated).sort(byName);
   const [cpu, setCpu] = useState(() => remember('hwt-bn-cpu', 'Ryzen 7 7800X3D'));
   const [gpu, setGpu] = useState(() => remember('hwt-bn-gpu', 'GeForce RTX 5070'));
   const [res, setRes] = useState<Res>(() => remember('hwt-bn-res', '1440p') as Res);
@@ -39,7 +56,10 @@ function BottleneckChecker() {
           <span className="muted small">Processor</span>
           <select className="select" value={c.name} onChange={(e) => (setCpu(e.target.value), store('hwt-bn-cpu', e.target.value))}>
             {cpus.map((x) => (
-              <option key={x.name}>{x.name}</option>
+              <option key={x.name} value={x.name}>
+                {x.name}
+                {x.form === 'laptop' ? ' (laptop)' : ''}
+              </option>
             ))}
           </select>
         </label>
@@ -81,6 +101,11 @@ function BottleneckChecker() {
           </div>
         </div>
         <p>{r.text}</p>
+        {(c.est || g.est) && (
+          <p className="muted small">
+            {[c.est && c.name, g.est && g.name].filter(Boolean).join(' and ')} {c.est && g.est ? "weren't" : "wasn't"} tested directly, so this is an estimate.
+          </p>
+        )}
         <p className="muted small">You get about {r.fps} fps on average across the test games below at High and Ultra settings. Esports titles run much faster, and the heaviest new games slower.</p>
       </div>
     </div>
@@ -92,12 +117,16 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
   const [q, setQ] = useState('');
   const [maker, setMaker] = useState('all');
   const [res, setRes] = useState<Res>(() => remember('hwt-bench-res', '1440p') as Res);
+  const [form, setForm] = useState<FormPick>(() => remember('hwt-bench-form', 'desktop') as FormPick);
+  const [shown, setShown] = useState(150);
+  const all = useFullBench();
   const gpu = kind === 'gpu';
-  const scoreOf = (b: (ReturnType<typeof benchList>)[number]) => (gpu ? gpuScore(b, res) : b.score);
-  const list = [...benchList(kind)].sort((a, b) => scoreOf(b) - scoreOf(a));
+  const scoreOf = (b: BenchItem) => (b.unrated ? -1 : gpu ? gpuScore(b, res) : b.score);
+  const list = [...(gpu ? all.gpus : all.cpus)].filter((b) => form === 'both' || b.form === form).sort((a, b) => scoreOf(b) - scoreOf(a) || a.name.localeCompare(b.name));
   const makers = [...new Set(list.map((b) => b.maker))];
   const rows = list.filter((b) => (maker === 'all' || b.maker === maker) && q.toLowerCase().split(/\s+/).every((w) => b.name.toLowerCase().includes(w)));
-  const top = list[0] ? scoreOf(list[0]) : 100;
+  const top = list[0] && !list[0].unrated ? scoreOf(list[0]) : 100;
+  const counts = { tested: list.filter((b) => !b.unrated && !b.est).length, est: list.filter((b) => b.est).length, unrated: list.filter((b) => b.unrated).length };
 
   return (
     <div className="page">
@@ -156,9 +185,17 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
                 onClick={() => {
                   setKind(k);
                   setMaker('all');
+                  setShown(150);
                   store('hwt-bench-kind', k);
                 }}
               >
+                {l}
+              </button>
+            ))}
+          </div>
+          <div className="seg">
+            {FORMS.map(([k, l]) => (
+              <button key={k} className={form === k ? 'seg-btn on' : 'seg-btn'} onClick={() => (setForm(k), setShown(150), store('hwt-bench-form', k))}>
                 {l}
               </button>
             ))}
@@ -180,24 +217,35 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
           </select>
           <input className="search used-search" placeholder="Search…" value={q} onChange={(e) => setQ(e.target.value)} />
         </div>
+        <p className="muted small bench-counts">
+          {list.length} {gpu ? 'graphics cards' : 'processors'}: {counts.tested} tested, {counts.est} estimated
+          {counts.unrated ? `, ${counts.unrated} not rated` : ''}.{!all.full && ' Showing the built-in desktop list: the full list loads with the hardware catalog.'}
+        </p>
         <div className="bench-list">
-          {rows.map((b) => (
-            <div key={b.name} className="bench-row">
+          {rows.slice(0, shown).map((b) => (
+            <div key={b.name} className={b.unrated ? 'bench-row unrated' : 'bench-row'}>
               <div className="bench-name">
-                <strong>{b.name}</strong>
+                <strong>
+                  {b.name}
+                  {form === 'both' && b.form === 'laptop' && !/laptop|max-q|\dm\b/i.test(b.name) ? ' (laptop)' : ''}
+                </strong>
                 <span className="muted small">
-                  {b.year}
+                  {b.year || ''}
                   {b.vram ? ` · ${b.vram} GB` : ''}
                   {b.cores ? ` · ${b.cores} cores${b.threads ? ` / ${b.threads} threads` : ''}` : ''}
-                  {b.est ? ' · estimate' : ''}
+                  {b.socket ? ` · ${b.socket}` : ''}
+                  {' · '}
+                  <span className={b.est || b.unrated ? 'bench-tag est' : 'bench-tag'}>{tag(b)}</span>
                 </span>
               </div>
               <div className="bench-bar">
-                <div className={`mk-${b.maker.toLowerCase()}`} style={{ width: `${(scoreOf(b) / top) * 100}%` }} />
+                {!b.unrated && <div className={`mk-${b.maker.toLowerCase()}`} style={{ width: `${Math.max(0.5, (scoreOf(b) / top) * 100)}%` }} />}
               </div>
-              {gpu ? (
+              {b.unrated ? (
+                <span className="bench-score muted">–</span>
+              ) : gpu ? (
                 <span className="bench-score bench-fps">
-                  <b>{Math.round(gpuAvgFps(b, res))} fps</b>
+                  <b>{gpuAvgFps(b, res) < 10 ? gpuAvgFps(b, res).toFixed(1) : Math.round(gpuAvgFps(b, res))} fps</b>
                   <span className="muted small">score {scoreOf(b)}</span>
                 </span>
               ) : (
@@ -206,7 +254,25 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
             </div>
           ))}
           {!rows.length && <p className="muted">Nothing matches.</p>}
+          {rows.length > shown && (
+            <button className="btn" onClick={() => setShown((n) => n + 300)}>
+              Show more ({rows.length - shown} left)
+            </button>
+          )}
         </div>
+        <details className="bench-setup small">
+          <summary>How are untested and laptop {gpu ? 'cards' : 'chips'} rated?</summary>
+          {gpu ? (
+            <p>
+              Cards marked <b>tested</b> come from the game tests above. The rest are <b>estimates</b>: their computing power (from the TechPowerUp GPU database) is put on the same scale using the tested cards of the same generation, so they show what they'd get on the same PC in the same games. Laptop graphics run at lower power than the desktop card of the same name, so their spec sheet says less: they're placed using laptop vs desktop game tests (Notebookcheck, Tom's Hardware, Jarrod's Tech), and a laptop card is never shown above the desktop card with the same name. Real laptops vary a lot with their power limit and cooling, often by 10-20%. Generations nobody tests in current games any more (before about 2014) are shown as <b>not rated</b> instead of with a guessed number.
+            </p>
+          ) : (
+            <p>
+              Processors marked <b>tested</b> come from the game tests above. The rest are <b>estimates</b>, worked out from the tested chips of the same generation using the boost clock and the number of cores and threads (specs from PCPartPicker, Intel ARK and amd.com). Laptop processors are rated like the desktop chips with the same cores, minus 5% for 45 W and up, 10% for 35 W and 15% for 15-30 W models, because they can't hold their boost clock for long and use slower memory. Laptop APUs (Ryzen with built-in graphics) have less cache, so they're based on the desktop G chips. Chips from generations with no tested model are shown as <b>not rated</b>.
+            </p>
+          )}
+          <p className="muted">New processors and graphics cards are added on their own when the hardware catalog is rebuilt (twice a week) once they appear in the spec databases, as estimates first. They get a tested score once two independent reviews agree.</p>
+        </details>
       </div>
       <p className="muted small">{BENCH_NOTE}</p>
       </div>
