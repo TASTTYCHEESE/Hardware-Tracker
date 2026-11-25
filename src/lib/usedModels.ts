@@ -43,19 +43,19 @@ const mk = (m: Omit<UsedModel, 'id'>): UsedModel => ({ ...m, id: `${m.kind}|${m.
 // ---- Extra benchmark entries: variants that aren't in the Benchmarks tab -----------------
 // Same chip or a close relative of a benchmarked one; scores on the same scale.
 const GPU_EXTRA: BenchItem[] = [
-  { name: 'GeForce RTX 5060 Ti 8 GB', maker: 'Nvidia', year: 2025, score: 43, msrp: 379, vram: 8 },
-  { name: 'Radeon RX 9060 XT 8 GB', maker: 'AMD', year: 2025, score: 41, msrp: 299, vram: 8 },
-  { name: 'GeForce RTX 4060 Ti 16 GB', maker: 'Nvidia', year: 2023, score: 38, msrp: 499, vram: 16 },
-  { name: 'Radeon RX 6700', maker: 'AMD', year: 2022, score: 33, msrp: 369, vram: 10 },
-  { name: 'GeForce RTX 3060 8 GB', maker: 'Nvidia', year: 2022, score: 23, msrp: 329, vram: 8 },
-  { name: 'GeForce RTX 2060 12 GB', maker: 'Nvidia', year: 2021, score: 22, msrp: 299, vram: 12 },
-  { name: 'Arc A580', maker: 'Intel', year: 2023, score: 24, msrp: 179, vram: 8 },
-  { name: 'Arc A380', maker: 'Intel', year: 2022, score: 10, msrp: 139, vram: 6 },
-  { name: 'GeForce RTX 3050 6 GB', maker: 'Nvidia', year: 2024, score: 13, msrp: 169, vram: 6 },
+  { name: 'GeForce RTX 5060 Ti 8 GB', maker: 'Nvidia', year: 2025, score: 49, msrp: 379, vram: 8 },
+  { name: 'Radeon RX 9060 XT 8 GB', maker: 'AMD', year: 2025, score: 44, msrp: 299, vram: 8 },
+  { name: 'GeForce RTX 4060 Ti 16 GB', maker: 'Nvidia', year: 2023, score: 42, msrp: 499, vram: 16 },
+  { name: 'Radeon RX 6700', maker: 'AMD', year: 2022, score: 32, msrp: 369, vram: 10 },
+  { name: 'GeForce RTX 3060 8 GB', maker: 'Nvidia', year: 2022, score: 25, msrp: 329, vram: 8 },
+  { name: 'GeForce RTX 2060 12 GB', maker: 'Nvidia', year: 2021, score: 27, msrp: 299, vram: 12 },
+  { name: 'Arc A580', maker: 'Intel', year: 2023, score: 28, msrp: 179, vram: 8 },
+  { name: 'Arc A380', maker: 'Intel', year: 2022, score: 11, msrp: 139, vram: 6 },
+  { name: 'GeForce RTX 3050 6 GB', maker: 'Nvidia', year: 2024, score: 16, msrp: 169, vram: 6 },
   { name: 'Radeon RX 6400', maker: 'AMD', year: 2022, score: 8, msrp: 159, vram: 4 },
-  { name: 'Radeon RX 570', maker: 'AMD', year: 2017, score: 11, msrp: 169, vram: 4 },
-  { name: 'GeForce GTX 1060 3 GB', maker: 'Nvidia', year: 2016, score: 11, msrp: 199, vram: 3 },
-  { name: 'GeForce GTX 1050', maker: 'Nvidia', year: 2016, score: 5, msrp: 109, vram: 2 },
+  { name: 'Radeon RX 570', maker: 'AMD', year: 2017, score: 9, msrp: 169, vram: 4 },
+  { name: 'GeForce GTX 1060 3 GB', maker: 'Nvidia', year: 2016, score: 8, msrp: 199, vram: 3 },
+  { name: 'GeForce GTX 1050', maker: 'Nvidia', year: 2016, score: 4, msrp: 109, vram: 2 },
 ];
 
 const CPU_EXTRA: BenchItem[] = [
