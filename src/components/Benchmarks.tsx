@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { AppData } from '../lib/useData';
-import { BENCH_NOTE, benchList, bottleneck, type Kind, type Res } from '../lib/bench';
+import { BENCH_NOTE, benchList, bottleneck, GPU_TEST, gpuAvgFps, gpuScore, type Kind, type Res } from '../lib/bench';
 
 const remember = (k: string, fallback: string) => {
   try {
@@ -81,7 +81,7 @@ function BottleneckChecker() {
           </div>
         </div>
         <p>{r.text}</p>
-        <p className="muted small">You get about {r.fps} fps on average in modern games at high settings. Esports titles run much faster, and the heaviest new games slower.</p>
+        <p className="muted small">You get about {r.fps} fps on average across the test games below at High and Ultra settings. Esports titles run much faster, and the heaviest new games slower.</p>
       </div>
     </div>
   );
@@ -91,10 +91,13 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
   const [kind, setKind] = useState<Kind>(() => remember('hwt-bench-kind', 'gpu') as Kind);
   const [q, setQ] = useState('');
   const [maker, setMaker] = useState('all');
-  const list = [...benchList(kind)].sort((a, b) => b.score - a.score);
+  const [res, setRes] = useState<Res>(() => remember('hwt-bench-res', '1440p') as Res);
+  const gpu = kind === 'gpu';
+  const scoreOf = (b: (ReturnType<typeof benchList>)[number]) => (gpu ? gpuScore(b, res) : b.score);
+  const list = [...benchList(kind)].sort((a, b) => scoreOf(b) - scoreOf(a));
   const makers = [...new Set(list.map((b) => b.maker))];
   const rows = list.filter((b) => (maker === 'all' || b.maker === maker) && q.toLowerCase().split(/\s+/).every((w) => b.name.toLowerCase().includes(w)));
-  const top = list[0]?.score ?? 100;
+  const top = list[0] ? scoreOf(list[0]) : 100;
 
   return (
     <div className="page">
@@ -107,10 +110,24 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
       <div className="card">
         <h3>{kind === 'gpu' ? 'Graphics card' : 'Processor'} performance ranking</h3>
         <p className="muted small">
-          {kind === 'gpu'
-            ? 'Average gaming performance at 1440p, relative to the GeForce RTX 4090 (100).'
+          {gpu
+            ? `Average frame rate across ${GPU_TEST.games.length} games at ${res}, and the score relative to the GeForce RTX 4090 (100).`
             : 'Average gaming performance, relative to the Ryzen 7 9800X3D (100).'}
         </p>
+        {gpu && (
+          <details className="bench-setup small">
+            <summary>What are they tested on?</summary>
+            <p>
+              <strong>Games:</strong> {GPU_TEST.games.join(', ')}.
+            </p>
+            <p>
+              <strong>PC:</strong> {GPU_TEST.pc}. <strong>Settings:</strong> {GPU_TEST.settings}.
+            </p>
+            <p className="muted">
+              The fps is the average across all {GPU_TEST.games.length} games (geometric mean, so no single game counts more), from Tom's Hardware's 2026 tests. Cards that weren't in those tests are placed using Tom's older tests and 3DMark Steel Nomad, so their fps is an estimate of what they would get on the same PC.
+            </p>
+          </details>
+        )}
         <div className="deal-row">
           <div className="seg">
             {(
@@ -132,6 +149,15 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
               </button>
             ))}
           </div>
+          {gpu && (
+            <div className="seg">
+              {(['1080p', '1440p', '4K'] as Res[]).map((x) => (
+                <button key={x} className={res === x ? 'seg-btn on' : 'seg-btn'} onClick={() => (setRes(x), store('hwt-bench-res', x))}>
+                  {x}
+                </button>
+              ))}
+            </div>
+          )}
           <select className="select" value={maker} onChange={(e) => setMaker(e.target.value)}>
             <option value="all">All makers</option>
             {makers.map((m) => (
@@ -152,9 +178,16 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
                 </span>
               </div>
               <div className="bench-bar">
-                <div className={`mk-${b.maker.toLowerCase()}`} style={{ width: `${(b.score / top) * 100}%` }} />
+                <div className={`mk-${b.maker.toLowerCase()}`} style={{ width: `${(scoreOf(b) / top) * 100}%` }} />
               </div>
-              <b className="bench-score">{b.score}</b>
+              {gpu ? (
+                <span className="bench-score bench-fps">
+                  <b>{Math.round(gpuAvgFps(b, res))} fps</b>
+                  <span className="muted small">score {scoreOf(b)}</span>
+                </span>
+              ) : (
+                <b className="bench-score">{b.score}</b>
+              )}
             </div>
           ))}
           {!rows.length && <p className="muted">Nothing matches.</p>}

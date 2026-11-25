@@ -11,7 +11,11 @@ export interface BenchItem {
   name: string;
   maker: 'Nvidia' | 'AMD' | 'Intel';
   year: number;
+  /** GPUs: 1440p score. CPUs: the only score. */
   score: number;
+  /** GPUs: 1080p and 4K scores, RTX 4090 = 100 at that resolution */
+  s1080?: number;
+  s4k?: number;
   /** USD launch price */
   msrp?: number;
   vram?: number;
@@ -20,84 +24,84 @@ export interface BenchItem {
 }
 
 export const GPUS: BenchItem[] = [
-  { name: 'GeForce RTX 5090', maker: 'Nvidia', year: 2025, score: 130, msrp: 1999, vram: 32 },
-  { name: 'GeForce RTX 4090', maker: 'Nvidia', year: 2022, score: 100, msrp: 1599, vram: 24 },
-  { name: 'GeForce RTX 5080', maker: 'Nvidia', year: 2025, score: 95, msrp: 999, vram: 16 },
-  { name: 'Radeon RX 7900 XTX', maker: 'AMD', year: 2022, score: 85, msrp: 999, vram: 24 },
-  { name: 'Radeon RX 9070 XT', maker: 'AMD', year: 2025, score: 84, msrp: 599, vram: 16 },
-  { name: 'GeForce RTX 4080 SUPER', maker: 'Nvidia', year: 2024, score: 83, msrp: 999, vram: 16 },
-  { name: 'GeForce RTX 5070 Ti', maker: 'Nvidia', year: 2025, score: 83, msrp: 749, vram: 16 },
-  { name: 'GeForce RTX 4080', maker: 'Nvidia', year: 2022, score: 82, msrp: 1199, vram: 16 },
-  { name: 'Radeon RX 7900 XT', maker: 'AMD', year: 2022, score: 76, msrp: 899, vram: 20 },
-  { name: 'Radeon RX 9070', maker: 'AMD', year: 2025, score: 75, msrp: 549, vram: 16 },
-  { name: 'GeForce RTX 4070 Ti SUPER', maker: 'Nvidia', year: 2024, score: 73, msrp: 799, vram: 16 },
-  { name: 'GeForce RTX 3090 Ti', maker: 'Nvidia', year: 2022, score: 70, msrp: 1999, vram: 24 },
-  { name: 'GeForce RTX 4070 Ti', maker: 'Nvidia', year: 2023, score: 69, msrp: 799, vram: 12 },
-  { name: 'GeForce RTX 5070', maker: 'Nvidia', year: 2025, score: 68, msrp: 549, vram: 12 },
-  { name: 'Radeon RX 7900 GRE', maker: 'AMD', year: 2024, score: 66, msrp: 549, vram: 16 },
-  { name: 'GeForce RTX 4070 SUPER', maker: 'Nvidia', year: 2024, score: 64, msrp: 599, vram: 12 },
-  { name: 'GeForce RTX 3090', maker: 'Nvidia', year: 2020, score: 64, msrp: 1499, vram: 24 },
-  { name: 'GeForce RTX 3080 Ti', maker: 'Nvidia', year: 2021, score: 63, msrp: 1199, vram: 12 },
-  { name: 'Radeon RX 6950 XT', maker: 'AMD', year: 2022, score: 62, msrp: 1099, vram: 16 },
-  { name: 'Radeon RX 7800 XT', maker: 'AMD', year: 2023, score: 60, msrp: 499, vram: 16 },
-  { name: 'Radeon RX 6900 XT', maker: 'AMD', year: 2020, score: 58, msrp: 999, vram: 16 },
-  { name: 'GeForce RTX 3080', maker: 'Nvidia', year: 2020, score: 57, msrp: 699, vram: 10 },
-  { name: 'Radeon RX 6800 XT', maker: 'AMD', year: 2020, score: 56, msrp: 649, vram: 16 },
-  { name: 'GeForce RTX 4070', maker: 'Nvidia', year: 2023, score: 55, msrp: 599, vram: 12 },
-  { name: 'GeForce RTX 5060 Ti 16 GB', maker: 'Nvidia', year: 2025, score: 51, msrp: 429, vram: 16 },
-  { name: 'Radeon RX 7700 XT', maker: 'AMD', year: 2023, score: 51, msrp: 449, vram: 12 },
-  { name: 'Radeon RX 9060 XT 16 GB', maker: 'AMD', year: 2025, score: 49, msrp: 349, vram: 16 },
-  { name: 'Radeon RX 6800', maker: 'AMD', year: 2020, score: 48, msrp: 579, vram: 16 },
-  { name: 'GeForce RTX 3070 Ti', maker: 'Nvidia', year: 2021, score: 47, msrp: 599, vram: 8 },
-  { name: 'GeForce RTX 2080 Ti', maker: 'Nvidia', year: 2018, score: 44, msrp: 999, vram: 11 },
-  { name: 'GeForce RTX 5060', maker: 'Nvidia', year: 2025, score: 43, msrp: 299, vram: 8 },
-  { name: 'GeForce RTX 3070', maker: 'Nvidia', year: 2020, score: 42, msrp: 499, vram: 8 },
-  { name: 'GeForce RTX 4060 Ti', maker: 'Nvidia', year: 2023, score: 42, msrp: 399, vram: 8 },
-  { name: 'Radeon RX 6750 XT', maker: 'AMD', year: 2022, score: 40, msrp: 549, vram: 12 },
-  { name: 'Radeon RX 6700 XT', maker: 'AMD', year: 2021, score: 39, msrp: 479, vram: 12 },
-  { name: 'Arc B580', maker: 'Intel', year: 2024, score: 38, msrp: 249, vram: 12 },
-  { name: 'GeForce RTX 3060 Ti', maker: 'Nvidia', year: 2020, score: 37, msrp: 399, vram: 8 },
-  { name: 'GeForce RTX 2080 SUPER', maker: 'Nvidia', year: 2019, score: 36, msrp: 699, vram: 8 },
-  { name: 'Arc A770', maker: 'Intel', year: 2022, score: 36, msrp: 329, vram: 16 },
-  { name: 'Radeon RX 7600 XT', maker: 'AMD', year: 2024, score: 35, msrp: 329, vram: 16 },
-  { name: 'GeForce RTX 2080', maker: 'Nvidia', year: 2018, score: 34, msrp: 699, vram: 8 },
-  { name: 'Arc B570', maker: 'Intel', year: 2025, score: 34, msrp: 219, vram: 10 },
-  { name: 'GeForce RTX 4060', maker: 'Nvidia', year: 2023, score: 33, msrp: 299, vram: 8 },
-  { name: 'GeForce RTX 5050', maker: 'Nvidia', year: 2025, score: 33, msrp: 249, vram: 8 },
-  { name: 'Radeon RX 7600', maker: 'AMD', year: 2023, score: 32, msrp: 269, vram: 8 },
-  { name: 'GeForce RTX 2070 SUPER', maker: 'Nvidia', year: 2019, score: 32, msrp: 499, vram: 8 },
-  { name: 'Arc A750', maker: 'Intel', year: 2022, score: 31, msrp: 289, vram: 8 },
-  { name: 'Radeon VII', maker: 'AMD', year: 2019, score: 30, msrp: 699, vram: 16 },
-  { name: 'Radeon RX 5700 XT', maker: 'AMD', year: 2019, score: 29, msrp: 399, vram: 8 },
-  { name: 'GeForce RTX 3060', maker: 'Nvidia', year: 2021, score: 29, msrp: 329, vram: 12 },
-  { name: 'GeForce GTX 1080 Ti', maker: 'Nvidia', year: 2017, score: 28, msrp: 699, vram: 11 },
-  { name: 'Radeon RX 6650 XT', maker: 'AMD', year: 2022, score: 28, msrp: 399, vram: 8 },
-  { name: 'Radeon RX 6600 XT', maker: 'AMD', year: 2021, score: 28, msrp: 379, vram: 8 },
-  { name: 'GeForce RTX 2070', maker: 'Nvidia', year: 2018, score: 28, msrp: 499, vram: 8 },
-  { name: 'GeForce RTX 2060 SUPER', maker: 'Nvidia', year: 2019, score: 26, msrp: 399, vram: 8 },
-  { name: 'Radeon RX 5700', maker: 'AMD', year: 2019, score: 25, msrp: 349, vram: 8 },
-  { name: 'Radeon RX 6600', maker: 'AMD', year: 2021, score: 23, msrp: 329, vram: 8 },
-  { name: 'Radeon RX 5600 XT', maker: 'AMD', year: 2020, score: 22, msrp: 279, vram: 6 },
-  { name: 'Radeon RX Vega 64', maker: 'AMD', year: 2017, score: 22, msrp: 499, vram: 8 },
-  { name: 'GeForce GTX 1080', maker: 'Nvidia', year: 2016, score: 20, msrp: 599, vram: 8 },
-  { name: 'GeForce RTX 2060', maker: 'Nvidia', year: 2019, score: 20, msrp: 349, vram: 6 },
-  { name: 'GeForce RTX 3050', maker: 'Nvidia', year: 2022, score: 20, msrp: 249, vram: 8 },
-  { name: 'GeForce GTX 1070 Ti', maker: 'Nvidia', year: 2017, score: 18, msrp: 449, vram: 8 },
-  { name: 'GeForce GTX 1070', maker: 'Nvidia', year: 2016, score: 16, msrp: 379, vram: 8 },
-  { name: 'GeForce GTX 1660 Ti', maker: 'Nvidia', year: 2019, score: 16, msrp: 279, vram: 6 },
-  { name: 'GeForce GTX 1660 SUPER', maker: 'Nvidia', year: 2019, score: 16, msrp: 229, vram: 6 },
-  { name: 'GeForce GTX 1660', maker: 'Nvidia', year: 2019, score: 15, msrp: 219, vram: 6 },
-  { name: 'Radeon RX 590', maker: 'AMD', year: 2018, score: 14, msrp: 279, vram: 8 },
-  { name: 'GeForce GTX 980 Ti', maker: 'Nvidia', year: 2015, score: 13, msrp: 649, vram: 6 },
-  { name: 'Radeon RX 5500 XT', maker: 'AMD', year: 2019, score: 13, msrp: 199, vram: 8 },
-  { name: 'Radeon RX 580', maker: 'AMD', year: 2017, score: 12, msrp: 229, vram: 8 },
-  { name: 'GeForce GTX 1060 6 GB', maker: 'Nvidia', year: 2016, score: 11, msrp: 249, vram: 6 },
-  { name: 'GeForce GTX 1650 SUPER', maker: 'Nvidia', year: 2019, score: 10, msrp: 159, vram: 4 },
-  { name: 'Radeon RX 6500 XT', maker: 'AMD', year: 2022, score: 9, msrp: 199, vram: 4 },
-  { name: 'GeForce GTX 980', maker: 'Nvidia', year: 2014, score: 9, msrp: 549, vram: 4 },
-  { name: 'GeForce GTX 970', maker: 'Nvidia', year: 2014, score: 8, msrp: 329, vram: 4 },
-  { name: 'GeForce GTX 1650', maker: 'Nvidia', year: 2019, score: 8, msrp: 149, vram: 4 },
-  { name: 'GeForce GTX 1050 Ti', maker: 'Nvidia', year: 2016, score: 6, msrp: 139, vram: 4 },
+  { name: 'GeForce RTX 5090', maker: 'Nvidia', year: 2025, score: 130, s1080: 125, s4k: 142, msrp: 1999, vram: 32 },
+  { name: 'GeForce RTX 4090', maker: 'Nvidia', year: 2022, score: 100, s1080: 100, s4k: 100, msrp: 1599, vram: 24 },
+  { name: 'GeForce RTX 5080', maker: 'Nvidia', year: 2025, score: 95, s1080: 98, s4k: 94, msrp: 999, vram: 16 },
+  { name: 'Radeon RX 7900 XTX', maker: 'AMD', year: 2022, score: 85, s1080: 89, s4k: 81, msrp: 999, vram: 24 },
+  { name: 'Radeon RX 9070 XT', maker: 'AMD', year: 2025, score: 84, s1080: 90, s4k: 79, msrp: 599, vram: 16 },
+  { name: 'GeForce RTX 4080 SUPER', maker: 'Nvidia', year: 2024, score: 83, s1080: 88, s4k: 79, msrp: 999, vram: 16 },
+  { name: 'GeForce RTX 5070 Ti', maker: 'Nvidia', year: 2025, score: 83, s1080: 88, s4k: 80, msrp: 749, vram: 16 },
+  { name: 'GeForce RTX 4080', maker: 'Nvidia', year: 2022, score: 82, s1080: 87, s4k: 77, msrp: 1199, vram: 16 },
+  { name: 'Radeon RX 7900 XT', maker: 'AMD', year: 2022, score: 76, s1080: 81, s4k: 69, msrp: 899, vram: 20 },
+  { name: 'Radeon RX 9070', maker: 'AMD', year: 2025, score: 75, s1080: 81, s4k: 69, msrp: 549, vram: 16 },
+  { name: 'GeForce RTX 4070 Ti SUPER', maker: 'Nvidia', year: 2024, score: 73, s1080: 79, s4k: 68, msrp: 799, vram: 16 },
+  { name: 'GeForce RTX 3090 Ti', maker: 'Nvidia', year: 2022, score: 70, s1080: 75, s4k: 66, msrp: 1999, vram: 24 },
+  { name: 'GeForce RTX 4070 Ti', maker: 'Nvidia', year: 2023, score: 69, s1080: 76, s4k: 62, msrp: 799, vram: 12 },
+  { name: 'GeForce RTX 5070', maker: 'Nvidia', year: 2025, score: 68, s1080: 75, s4k: 63, msrp: 549, vram: 12 },
+  { name: 'Radeon RX 7900 GRE', maker: 'AMD', year: 2024, score: 66, s1080: 73, s4k: 59, msrp: 549, vram: 16 },
+  { name: 'GeForce RTX 4070 SUPER', maker: 'Nvidia', year: 2024, score: 64, s1080: 72, s4k: 57, msrp: 599, vram: 12 },
+  { name: 'GeForce RTX 3090', maker: 'Nvidia', year: 2020, score: 64, s1080: 70, s4k: 58, msrp: 1499, vram: 24 },
+  { name: 'GeForce RTX 3080 Ti', maker: 'Nvidia', year: 2021, score: 63, s1080: 68, s4k: 57, msrp: 1199, vram: 12 },
+  { name: 'Radeon RX 6950 XT', maker: 'AMD', year: 2022, score: 62, s1080: 69, s4k: 55, msrp: 1099, vram: 16 },
+  { name: 'Radeon RX 7800 XT', maker: 'AMD', year: 2023, score: 60, s1080: 67, s4k: 52, msrp: 499, vram: 16 },
+  { name: 'Radeon RX 6900 XT', maker: 'AMD', year: 2020, score: 58, s1080: 66, s4k: 51, msrp: 999, vram: 16 },
+  { name: 'GeForce RTX 3080', maker: 'Nvidia', year: 2020, score: 57, s1080: 64, s4k: 50, msrp: 699, vram: 10 },
+  { name: 'Radeon RX 6800 XT', maker: 'AMD', year: 2020, score: 56, s1080: 63, s4k: 48, msrp: 649, vram: 16 },
+  { name: 'GeForce RTX 4070', maker: 'Nvidia', year: 2023, score: 55, s1080: 63, s4k: 48, msrp: 599, vram: 12 },
+  { name: 'GeForce RTX 5060 Ti 16 GB', maker: 'Nvidia', year: 2025, score: 51, s1080: 59, s4k: 45, msrp: 429, vram: 16 },
+  { name: 'Radeon RX 7700 XT', maker: 'AMD', year: 2023, score: 51, s1080: 58, s4k: 43, msrp: 449, vram: 12 },
+  { name: 'Radeon RX 9060 XT 16 GB', maker: 'AMD', year: 2025, score: 49, s1080: 57, s4k: 42, msrp: 349, vram: 16 },
+  { name: 'Radeon RX 6800', maker: 'AMD', year: 2020, score: 48, s1080: 57, s4k: 40, msrp: 579, vram: 16 },
+  { name: 'GeForce RTX 3070 Ti', maker: 'Nvidia', year: 2021, score: 47, s1080: 54, s4k: 39, msrp: 599, vram: 8 },
+  { name: 'GeForce RTX 2080 Ti', maker: 'Nvidia', year: 2018, score: 44, s1080: 51, s4k: 36, msrp: 999, vram: 11 },
+  { name: 'GeForce RTX 5060', maker: 'Nvidia', year: 2025, score: 43, s1080: 51, s4k: 29, msrp: 299, vram: 8 },
+  { name: 'GeForce RTX 3070', maker: 'Nvidia', year: 2020, score: 42, s1080: 50, s4k: 33, msrp: 499, vram: 8 },
+  { name: 'GeForce RTX 4060 Ti', maker: 'Nvidia', year: 2023, score: 42, s1080: 50, s4k: 31, msrp: 399, vram: 8 },
+  { name: 'Radeon RX 6750 XT', maker: 'AMD', year: 2022, score: 40, s1080: 48, s4k: 33, msrp: 549, vram: 12 },
+  { name: 'Radeon RX 6700 XT', maker: 'AMD', year: 2021, score: 39, s1080: 46, s4k: 32, msrp: 479, vram: 12 },
+  { name: 'Arc B580', maker: 'Intel', year: 2024, score: 38, s1080: 44, s4k: 33, msrp: 249, vram: 12 },
+  { name: 'GeForce RTX 3060 Ti', maker: 'Nvidia', year: 2020, score: 37, s1080: 44, s4k: 30, msrp: 399, vram: 8 },
+  { name: 'GeForce RTX 2080 SUPER', maker: 'Nvidia', year: 2019, score: 36, s1080: 44, s4k: 29, msrp: 699, vram: 8 },
+  { name: 'Arc A770', maker: 'Intel', year: 2022, score: 36, s1080: 42, s4k: 28, msrp: 329, vram: 16 },
+  { name: 'Radeon RX 7600 XT', maker: 'AMD', year: 2024, score: 35, s1080: 45, s4k: 28, msrp: 329, vram: 16 },
+  { name: 'GeForce RTX 2080', maker: 'Nvidia', year: 2018, score: 34, s1080: 41, s4k: 27, msrp: 699, vram: 8 },
+  { name: 'Arc B570', maker: 'Intel', year: 2025, score: 34, s1080: 39, s4k: 25, msrp: 219, vram: 10 },
+  { name: 'GeForce RTX 4060', maker: 'Nvidia', year: 2023, score: 33, s1080: 41, s4k: 23, msrp: 299, vram: 8 },
+  { name: 'GeForce RTX 5050', maker: 'Nvidia', year: 2025, score: 33, s1080: 40, s4k: 22, msrp: 249, vram: 8 },
+  { name: 'Radeon RX 7600', maker: 'AMD', year: 2023, score: 32, s1080: 40, s4k: 23, msrp: 269, vram: 8 },
+  { name: 'GeForce RTX 2070 SUPER', maker: 'Nvidia', year: 2019, score: 32, s1080: 39, s4k: 24, msrp: 499, vram: 8 },
+  { name: 'Arc A750', maker: 'Intel', year: 2022, score: 31, s1080: 38, s4k: 24, msrp: 289, vram: 8 },
+  { name: 'Radeon VII', maker: 'AMD', year: 2019, score: 30, s1080: 36, s4k: 22, msrp: 699, vram: 16 },
+  { name: 'Radeon RX 5700 XT', maker: 'AMD', year: 2019, score: 29, s1080: 36, s4k: 22, msrp: 399, vram: 8 },
+  { name: 'GeForce RTX 3060', maker: 'Nvidia', year: 2021, score: 29, s1080: 35, s4k: 21, msrp: 329, vram: 12 },
+  { name: 'GeForce GTX 1080 Ti', maker: 'Nvidia', year: 2017, score: 28, s1080: 35, s4k: 21, msrp: 699, vram: 11 },
+  { name: 'Radeon RX 6650 XT', maker: 'AMD', year: 2022, score: 28, s1080: 37, s4k: 22, msrp: 399, vram: 8 },
+  { name: 'Radeon RX 6600 XT', maker: 'AMD', year: 2021, score: 28, s1080: 36, s4k: 20, msrp: 379, vram: 8 },
+  { name: 'GeForce RTX 2070', maker: 'Nvidia', year: 2018, score: 28, s1080: 34, s4k: 21, msrp: 499, vram: 8 },
+  { name: 'GeForce RTX 2060 SUPER', maker: 'Nvidia', year: 2019, score: 26, s1080: 30, s4k: 19, msrp: 399, vram: 8 },
+  { name: 'Radeon RX 5700', maker: 'AMD', year: 2019, score: 25, s1080: 32, s4k: 18, msrp: 349, vram: 8 },
+  { name: 'Radeon RX 6600', maker: 'AMD', year: 2021, score: 23, s1080: 30, s4k: 17, msrp: 329, vram: 8 },
+  { name: 'Radeon RX 5600 XT', maker: 'AMD', year: 2020, score: 22, s1080: 26, s4k: 16, msrp: 279, vram: 6 },
+  { name: 'Radeon RX Vega 64', maker: 'AMD', year: 2017, score: 22, s1080: 26, s4k: 16, msrp: 499, vram: 8 },
+  { name: 'GeForce GTX 1080', maker: 'Nvidia', year: 2016, score: 20, s1080: 24, s4k: 14, msrp: 599, vram: 8 },
+  { name: 'GeForce RTX 2060', maker: 'Nvidia', year: 2019, score: 20, s1080: 25, s4k: 14, msrp: 349, vram: 6 },
+  { name: 'GeForce RTX 3050', maker: 'Nvidia', year: 2022, score: 20, s1080: 24, s4k: 14, msrp: 249, vram: 8 },
+  { name: 'GeForce GTX 1070 Ti', maker: 'Nvidia', year: 2017, score: 18, s1080: 22, s4k: 13, msrp: 449, vram: 8 },
+  { name: 'GeForce GTX 1070', maker: 'Nvidia', year: 2016, score: 16, s1080: 20, s4k: 11, msrp: 379, vram: 8 },
+  { name: 'GeForce GTX 1660 Ti', maker: 'Nvidia', year: 2019, score: 16, s1080: 20, s4k: 11, msrp: 279, vram: 6 },
+  { name: 'GeForce GTX 1660 SUPER', maker: 'Nvidia', year: 2019, score: 16, s1080: 20, s4k: 12, msrp: 229, vram: 6 },
+  { name: 'GeForce GTX 1660', maker: 'Nvidia', year: 2019, score: 15, s1080: 18, s4k: 10, msrp: 219, vram: 6 },
+  { name: 'Radeon RX 590', maker: 'AMD', year: 2018, score: 14, s1080: 17, s4k: 9, msrp: 279, vram: 8 },
+  { name: 'GeForce GTX 980 Ti', maker: 'Nvidia', year: 2015, score: 13, s1080: 16, s4k: 9, msrp: 649, vram: 6 },
+  { name: 'Radeon RX 5500 XT', maker: 'AMD', year: 2019, score: 13, s1080: 17, s4k: 9, msrp: 199, vram: 8 },
+  { name: 'Radeon RX 580', maker: 'AMD', year: 2017, score: 12, s1080: 16, s4k: 8, msrp: 229, vram: 8 },
+  { name: 'GeForce GTX 1060 6 GB', maker: 'Nvidia', year: 2016, score: 11, s1080: 14, s4k: 7, msrp: 249, vram: 6 },
+  { name: 'GeForce GTX 1650 SUPER', maker: 'Nvidia', year: 2019, score: 10, s1080: 15, s4k: 7, msrp: 159, vram: 4 },
+  { name: 'Radeon RX 6500 XT', maker: 'AMD', year: 2022, score: 9, s1080: 14, s4k: 6, msrp: 199, vram: 4 },
+  { name: 'GeForce GTX 980', maker: 'Nvidia', year: 2014, score: 9, s1080: 13, s4k: 6, msrp: 549, vram: 4 },
+  { name: 'GeForce GTX 970', maker: 'Nvidia', year: 2014, score: 8, s1080: 11, s4k: 6, msrp: 329, vram: 4 },
+  { name: 'GeForce GTX 1650', maker: 'Nvidia', year: 2019, score: 8, s1080: 11, s4k: 6, msrp: 149, vram: 4 },
+  { name: 'GeForce GTX 1050 Ti', maker: 'Nvidia', year: 2016, score: 6, s1080: 8, s4k: 4, msrp: 139, vram: 4 },
 ];
 
 export const CPUS: BenchItem[] = [
@@ -157,7 +161,14 @@ export const CPUS: BenchItem[] = [
 ];
 
 export const BENCH_NOTE =
-  'Approximate gaming performance, not our own tests. GPUs at 1440p, RTX 4090 = 100: the average of several independent sources (Tom\'s Hardware game tests from 2020 to 2026 and UL 3DMark Steel Nomad), each put on the same scale, with results that disagree with the rest left out, and checked against TechSpot and Notebookcheck. Cards within about 3 points of each other perform the same in practice. CPUs in games with a very fast graphics card, Ryzen 7 9800X3D = 100. Real results depend on the game, settings and the rest of the PC.';
+  'Approximate gaming performance, not our own tests. GPU scores: RTX 4090 = 100 at each resolution, the average of several independent sources (Tom\'s Hardware game tests from 2020 to 2026 and UL 3DMark Steel Nomad), each put on the same scale, with results that disagree with the rest left out, and checked against TechSpot and Notebookcheck. Cards within about 3 points of each other perform the same in practice. CPUs in games with a very fast graphics card, Ryzen 7 9800X3D = 100. Real results depend on the game, settings and the rest of the PC.';
+
+/** How the GPU fps are measured: Tom's Hardware's 2026 test suite (the main source). */
+export const GPU_TEST = {
+  games: ['Alan Wake II', 'Apex Legends', 'Arc Raiders', 'Black Myth: Wukong', 'Clair Obscur: Expedition 33', 'Counter-Strike 2', 'Cyberpunk 2077', 'Fortnite', 'Marvel Rivals', "Marvel's Spider-Man 2", 'Stalker 2'],
+  pc: 'AMD Ryzen 7 9800X3D, 32 GB DDR5-6000 CL30, Asus TUF Gaming X670E-Plus',
+  settings: 'a mix of High and Ultra presets depending on the game, native resolution, no upscaling or frame generation',
+};
 
 export type Kind = 'gpu' | 'cpu';
 export const benchList = (k: Kind) => (k === 'gpu' ? GPUS : CPUS);
@@ -166,8 +177,12 @@ export const findBench = (k: Kind, name: string) => benchList(k).find((b) => nor
 
 // ---- Bottleneck -------------------------------------------------------------
 export type Res = '1080p' | '1440p' | '4K';
-/** Average fps an RTX 4090 would reach if nothing else held it back (typical modern games, high settings). */
-const GPU_FPS_4090: Record<Res, number> = { '1080p': 215, '1440p': 160, '4K': 95 };
+/** Average fps of an RTX 4090 in the test games above (geometric mean of the 11 games, Tom's Hardware 2026). */
+export const GPU_FPS_4090: Record<Res, number> = { '1080p': 183.6, '1440p': 143.4, '4K': 89.1 };
+/** A graphics card's score at a resolution (RTX 4090 = 100). */
+export const gpuScore = (b: BenchItem, res: Res) => (res === '1080p' ? b.s1080 : res === '4K' ? b.s4k : undefined) ?? b.score;
+/** Average fps in the test games at a resolution. */
+export const gpuAvgFps = (b: BenchItem, res: Res) => (gpuScore(b, res) / 100) * GPU_FPS_4090[res];
 /** Average fps a Ryzen 7 9800X3D can feed in the same games, at any resolution. */
 const CPU_FPS_TOP = 230;
 
@@ -182,7 +197,7 @@ export interface Bottleneck {
 }
 
 export function bottleneck(cpu: BenchItem, gpu: BenchItem, res: Res): Bottleneck {
-  const gpuFps = Math.round((gpu.score / 100) * GPU_FPS_4090[res]);
+  const gpuFps = Math.round(gpuAvgFps(gpu, res));
   const cpuFps = Math.round((cpu.score / 100) * CPU_FPS_TOP);
   const fps = Math.min(gpuFps, cpuFps);
   const ratio = cpuFps / gpuFps;

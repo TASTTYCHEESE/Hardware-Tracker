@@ -6,6 +6,7 @@
     "notes": [
       "Graphics card benchmarks redone from several independent sources: Tom's Hardware game tests (2020 to 2026 suites) and UL 3DMark Steel Nomad, each put on the same 1440p scale and averaged, with results that disagree with the rest left out. Checked against TechSpot and Notebookcheck.",
       "Fixes cards that were ranked wrong, for example the RTX 4080 was shown well ahead of the RTX 5070 Ti and RX 9070 XT; they are in fact about equal. The RTX 5080, RX 9070 and the RTX 40 and RX 7000 cards also moved up, and a few old cards moved slightly.",
+      "Benchmarks now show the average frame rate of each graphics card at 1080p, 1440p or 4K (pick one), with what they were tested on: the 11 games, the test PC and the settings.",
       "The bottleneck checker, deal checker and used prices use the new numbers."
     ]
   },

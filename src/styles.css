@@ -504,6 +504,11 @@ textarea {
 .bench-row { display: grid; grid-template-columns: minmax(180px, 260px) 1fr 44px; gap: 12px; align-items: center; padding: 7px 0; border-top: 1px solid var(--line); }
 .bench-name { display: flex; flex-direction: column; min-width: 0; }
 .bench-score { text-align: right; font-variant-numeric: tabular-nums; }
+.bench-row:has(.bench-fps) { grid-template-columns: minmax(180px, 260px) 1fr 76px; }
+.bench-fps { display: flex; flex-direction: column; align-items: flex-end; line-height: 1.2; white-space: nowrap; }
+.bench-setup { margin: 4px 0 12px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; }
+.bench-setup summary { cursor: pointer; font-weight: 600; }
+.bench-setup p { margin: 6px 0 0; }
 .bn-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin: 10px 0 14px; }
 .bn-form label, .bn-form > div { display: flex; flex-direction: column; gap: 4px; }
 .bn-form .select { min-width: 220px; }
@@ -528,6 +533,7 @@ textarea {
   .bench-row { grid-template-columns: 1fr 40px; gap: 4px 10px; }
   .bench-row .bench-bar { grid-column: 1 / -1; grid-row: 2; }
   .bench-row .bench-score { grid-row: 1; grid-column: 2; }
+  .bench-row:has(.bench-fps) { grid-template-columns: 1fr 76px; }
   .bn-line { grid-template-columns: 1fr 64px; gap: 4px 10px; }
   .bn-line .bench-bar { grid-column: 1 / -1; grid-row: 2; }
   .bn-line b { grid-row: 1; grid-column: 2; }
