@@ -3,6 +3,8 @@ import type { Category, FeedArticle } from '../lib/types';
 import { CatBadge, catLabel } from './Common';
 import { isNvidiaDriver } from '../lib/feeds';
 import { langName } from '../lib/translate';
+import { useNewsChecks } from '../lib/factcheck';
+import { CheckedTitle, FactCheckNote } from './FactCheck';
 
 const ORDER: Category[] = ['GPU', 'CPU', 'RAM', 'Industry', 'Other'];
 
@@ -10,6 +12,7 @@ const ORDER: Category[] = ['GPU', 'CPU', 'RAM', 'Industry', 'Other'];
 export function HeadlineColumns({ articles, empty, limit = 15 }: { articles: FeedArticle[]; empty?: string; showTime?: boolean; limit?: number }) {
   const [cat, setCat] = useState<Category | 'All' | 'Drivers'>('All');
   const [all, setAll] = useState(false);
+  const checks = useNewsChecks();
   if (!articles.length) return <p className="muted">{empty ?? 'No headlines.'}</p>;
   const counts = Object.fromEntries(ORDER.map((c) => [c, articles.filter((a) => a.category === c).length]));
   const drivers = articles.filter(isNvidiaDriver).length;
@@ -38,8 +41,9 @@ export function HeadlineColumns({ articles, empty, limit = 15 }: { articles: Fee
             </span>
             <CatBadge c={a.category} />
             <span className="hl-title" title={a.origTitle ? `Translated from ${langName(a.lang)}. Original: ${a.origTitle}` : undefined}>
-              {a.title}
+              <CheckedTitle title={a.title} check={checks.get(a.origLink || a.link)} />
               {a.lang && <span className="muted small"> · translated</span>}
+              <FactCheckNote check={checks.get(a.origLink || a.link)} compact />
             </span>
             <span className="hl-src muted small">{a.source}</span>
           </a>

@@ -620,3 +620,27 @@ textarea {
   .build-big { font-size: 22px; }
   .model-picker .select { flex-basis: 100%; }
 }
+
+/* Fact checks */
+.fc-tag { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; padding: 0 6px; border-radius: 8px; border: 1px solid var(--line); white-space: nowrap; vertical-align: middle; }
+.fc-tag.fc-confirmed { color: var(--down); border-color: #1f5a41; }
+.fc-tag.fc-rumor, .fc-tag.fc-unverified { color: var(--mixed); border-color: #6a5420; }
+.fc-tag.fc-none { color: var(--muted, #8a93a3); margin: 2px 0 4px; }
+.fc { margin: 6px 0; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); font-size: 13px; }
+.fc-head { font-weight: 700; }
+.fc-date { font-weight: 400; opacity: 0.75; }
+.fc-note { margin-top: 3px; }
+.fc-src { margin-top: 3px; opacity: 0.8; font-size: 12px; }
+.fc-confirmed { border-color: #1f5a41; }
+.fc-confirmed .fc-head { color: var(--down); }
+.fc-rumor, .fc-unverified { border-color: #6a5420; }
+.fc-rumor .fc-head, .fc-unverified .fc-head { color: var(--mixed); }
+.fc-big { border-width: 2px; padding: 10px 12px; font-size: 14px; }
+.fc-big.fc-corrected { border-color: #f2c14e; background: rgba(242, 193, 78, 0.12); }
+.fc-big.fc-corrected .fc-head { color: #f2c14e; font-size: 15px; }
+.fc-big.fc-false { border-color: #ff6b6b; background: rgba(255, 107, 107, 0.13); }
+.fc-big.fc-false .fc-head { color: #ff6b6b; font-size: 15px; }
+.fc-big.fc-confirmed { background: rgba(61, 220, 151, 0.08); }
+.fc-orig { display: block; margin-top: 3px; font-size: 12px; font-weight: 400; opacity: 0.75; }
+.fc-struck { text-decoration: line-through; opacity: 0.7; }
+.hl-title .fc, .hl-title .fc-orig { white-space: normal; }

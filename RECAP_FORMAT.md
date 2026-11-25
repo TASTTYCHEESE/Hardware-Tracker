@@ -31,3 +31,44 @@ picks up new files automatically. The shape is the `Recap` type in
 Regions: country codes from `src/lib/regions.ts` (US, CA, BR, UK, DE, FR, IT, ES, NL, PL, BG, CN, JP, KR, TW, IN, AU) plus `EU` and `Global`. Use the local currency code (Bulgaria uses EUR since 2026). Keep `model` names
 identical across recaps (e.g. "RTX 5080", "RX 9070 XT",
 "DDR5-6000 2x16GB (cheapest)") so the Prices page can draw history lines.
+
+## Fact checks and follow-ups
+
+Every item is fact checked before the recap is saved: `"confirmed"` needs two independent reliable
+sources or the official source; one source means `"rumor"`.
+
+Items with only one source are followed for 5 days. When a later check changes one, edit that
+older recap file in place: set the new `status` and add `update`. The app then shows a large box on
+the item saying what changed and when.
+
+```jsonc
+{ "headline": "...", "detail": "...",
+  "status": "confirmed",            // "confirmed" | "rumor" | "corrected" | "false" | "unverified"
+  "update": { "date": "2026-11-27", "from": "rumor", "note": "Now confirmed by AMD's press release." } }
+```
+
+- `corrected`: the item was partly wrong; fix `detail` and say in `update.note` what was wrong.
+- `false`: it turned out not to be true; keep `detail` as it was (the app crosses it out) and explain in `update.note`.
+- `unverified`: still only one source after 5 days; stop following it.
+
+## Live news fact checks (`news-checks/checks.json`)
+
+Headlines in the live news feed come straight from the news sites and are checked after they
+appear. Results go in `news-checks/checks.json` in the repo, keyed by the article's link:
+
+```jsonc
+{ "updated": "2026-11-26T09:00:00Z",
+  "items": {
+    "https://www.example.com/article": {
+      "verdict": "corrected",        // "confirmed" | "rumor" | "corrected" | "false" | "unverified"
+      "title": "The correct headline (only for corrected)",
+      "note": "What was checked or what is wrong, in plain words",
+      "checked": "2026-11-26",
+      "first": "2026-11-25",          // first check: rumors are followed for 5 days from here
+      "sources": [ { "title": "...", "url": "https://..." } ],
+      "history": [ { "date": "2026-11-25", "verdict": "rumor", "note": "..." } ] } } }
+```
+
+The app shows corrected and false headlines in a large coloured box, with the original headline
+crossed out, and a small tag on confirmed and one-source headlines. Entries older than 30 days can
+be removed.

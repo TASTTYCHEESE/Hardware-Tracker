@@ -16,9 +16,13 @@ export interface Source {
 export interface NewsItem {
   headline: string;
   detail: string;
-  /** "confirmed" = official/launched; "rumor" = leak or report */
-  status?: 'confirmed' | 'rumor';
+  /** "confirmed" = two or more independent sources or official; "rumor" = one source so far.
+   *  After a follow-up check: "corrected" (the detail was fixed), "false" (it turned out wrong),
+   *  "unverified" (still one source after 5 days). */
+  status?: 'confirmed' | 'rumor' | 'corrected' | 'false' | 'unverified';
   sources?: Source[];
+  /** Set when a later fact check changed this item: shown in a clear box on the item. */
+  update?: { date: string; from?: string; note: string };
 }
 
 export interface Section {

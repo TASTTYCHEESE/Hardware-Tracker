@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { Category, Recap } from '../lib/types';
 import { CatBadge, DirBadge } from './Common';
+import { RecapItemUpdate } from './FactCheck';
 import { REGION_LABEL, fmtDate, fmtPct, money, pct, safeUrl } from '../lib/format';
 
 const TYPE_LABEL = { daily: 'Daily recap', weekly: 'Weekly recap', catchup: 'Catch-up' } as const;
@@ -85,8 +86,10 @@ export function RecapView({ r, compact = false }: { r: Recap; compact?: boolean 
                   <h4>
                     {it.headline}
                     {it.status === 'rumor' && <span className="badge rumor">Rumor</span>}
+                    {it.status === 'unverified' && <span className="badge rumor">Not confirmed</span>}
                   </h4>
-                  <p>{it.detail}</p>
+                  <RecapItemUpdate item={it} />
+                  <p className={it.status === 'false' ? 'fc-struck' : undefined}>{it.detail}</p>
                   {it.sources && it.sources.length > 0 && (
                     <div className="story-src">
                       {it.sources.map((src) => (

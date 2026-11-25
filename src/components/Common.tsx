@@ -1,3 +1,4 @@
+import { RecapItemUpdate } from './FactCheck';
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import { safeUrl } from '../lib/format';
 import type { Category, Direction, NewsItem, Source } from '../lib/types';
@@ -42,9 +43,11 @@ export function NewsCard({ item, cat }: { item: NewsItem; cat?: Category }) {
         {cat && <CatBadge c={cat} />}
         {item.status === 'rumor' && <span className="badge rumor">Rumor / leak</span>}
         {item.status === 'confirmed' && <span className="badge confirmed">Confirmed</span>}
+        {item.status === 'unverified' && <span className="badge rumor">Not confirmed</span>}
       </header>
       <h4>{item.headline}</h4>
-      <p>{item.detail}</p>
+      <RecapItemUpdate item={item} />
+      <p className={item.status === 'false' ? 'fc-struck' : undefined}>{item.detail}</p>
       <Sources list={item.sources} />
     </article>
   );

@@ -2,6 +2,8 @@ import { useMemo, useState } from 'react';
 import { keywordHits } from '../lib/newsAlerts';
 import { isNvidiaDriver } from '../lib/feeds';
 import { langName } from '../lib/translate';
+import { useNewsChecks } from '../lib/factcheck';
+import { CheckedTitle, FactCheckNote } from './FactCheck';
 import type { AppData } from '../lib/useData';
 import type { Category } from '../lib/types';
 import { CatBadge, catLabel } from './Common';
@@ -14,6 +16,7 @@ const FILTERS: (Category | 'All' | 'Drivers')[] = ['All', 'GPU', 'CPU', 'RAM', '
 export function News({ data, openReader }: { data: AppData; openReader?: (url: string) => void }) {
   const [cat, setCat] = useState<Category | 'All' | 'Drivers'>('All');
   const [q, setQ] = useState('');
+  const checks = useNewsChecks();
   const [bell, setBell] = useState(false);
   const [kw, setKw] = useState('');
   const keywords = data.settings.newsKeywords ?? [];
@@ -128,7 +131,10 @@ export function News({ data, openReader }: { data: AppData; openReader?: (url: s
                 {a.source} · {ago(a.date)}
               </span>
             </div>
-            <h4 title={a.origTitle ? `Original: ${a.origTitle}` : undefined}>{a.title}</h4>
+            <h4 title={a.origTitle ? `Original: ${a.origTitle}` : undefined}>
+              <CheckedTitle title={a.title} check={checks.get(a.origLink || a.link)} />
+            </h4>
+            <FactCheckNote check={checks.get(a.origLink || a.link)} />
             {a.lang && <div className="muted small translated">Translated from {langName(a.lang)} · opens the translated page</div>}
             {a.summary && <p className="muted">{a.summary}</p>}
           </a>
