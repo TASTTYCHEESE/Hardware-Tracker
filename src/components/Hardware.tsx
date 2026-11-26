@@ -2,11 +2,13 @@ import { useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState
 import { api } from '../lib/platform';
 import type { AppData } from '../lib/useData';
 import { familyOf } from '../lib/family';
-import { fmtDate, midSentence } from '../lib/format';
+import { fmtDate, midSentence, safeUrl } from '../lib/format';
 import { StickyTable } from './Common';
 import {
   fmtBytes,
   formatValue,
+  fullCount,
+  isFullSpecs,
   labelFor,
   specRows,
   type CatalogCategory,
@@ -628,6 +630,31 @@ function Detail({
               ))}
             </tbody>
           </table>
+        </>
+      )}
+      {isFullSpecs(item.full) && (
+        <>
+          <h3 className="hw-sub">All specifications ({fullCount(item)})</h3>
+          <p className="muted small">
+            Everything {item.maker} lists for this product, from <a href={safeUrl(item.full.url)}>{item.full.src}</a>.
+          </p>
+          {item.full.g.map(([g, list]) => (
+            <details key={g} className="hw-full" open>
+              <summary>
+                {g} <span className="muted small">({list.length})</span>
+              </summary>
+              <table className="hw-specs">
+                <tbody>
+                  {list.map(([k, v], i) => (
+                    <tr key={i}>
+                      <th>{k}</th>
+                      <td>{v}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </details>
+          ))}
         </>
       )}
       {wd.length > 0 && (

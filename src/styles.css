@@ -673,3 +673,8 @@ textarea {
 .hh-confirm { margin-top: 10px; padding: 10px 12px; border: 1px solid #6b2a2a; border-radius: 10px; background: rgba(255, 107, 107, .06); }
 .hh-confirm p { margin: 0; }
 .bench-note { margin: 8px 0 0; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--panel-2); border-radius: 6px; }
+
+/* All specifications (the maker's full list) */
+.hw-full { margin: 4px 0; }
+.hw-full > summary { cursor: pointer; font-weight: 600; padding: 6px 0 2px; }
+.cmp-table tr.cmp-group th { color: var(--fg, inherit); font-weight: 700; font-size: 14px; padding-top: 14px; background: transparent; }

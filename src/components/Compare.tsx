@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { api } from '../lib/platform';
 import type { AppData } from '../lib/useData';
-import { META_KEYS, formatValue, type CatalogCategory, type CatalogIndex, type CatalogItem } from '../lib/catalog';
+import { META_KEYS, formatValue, isFullSpecs, type CatalogCategory, type CatalogIndex, type CatalogItem } from '../lib/catalog';
 import { perfFor } from '../lib/perf';
 import { saveElementAsImage } from '../lib/image';
 import { modelName } from './PriceProducts';
-import { midSentence, money } from '../lib/format';
+import { midSentence, money, safeUrl } from '../lib/format';
 
 type Group = 'hardware' | 'peripherals';
 const MAX = 4;
@@ -76,6 +76,25 @@ export function Compare({ data }: { data: AppData }) {
         if (!META_KEYS.has(k) && !out.some((r) => r.k === k) && k !== 'date' && typeof p[k] !== 'object') out.push({ k, label: k.replace(/_/g, ' ').replace(/^\w/, (c) => c.toUpperCase()) });
     return out;
   }, [cat, picked.map((p) => p.id).join()]);
+
+  // The maker's full spec lists, lined up by group and label (only rows at least one product has).
+  const fullRows = useMemo(() => {
+    const groups: { g: string; labels: string[] }[] = [];
+    for (const p of picked)
+      if (isFullSpecs(p.full))
+        for (const [g, list] of p.full.g) {
+          let e = groups.find((x) => x.g === g);
+          if (!e) groups.push((e = { g, labels: [] }));
+          for (const [k] of list) if (!e.labels.includes(k)) e.labels.push(k);
+        }
+    const get = (p: CatalogItem, g: string, k: string) => (isFullSpecs(p.full) ? p.full.g.find(([x]) => x === g)?.[1].find(([l]) => l === k)?.[1] : undefined);
+    return groups.map(({ g, labels }) => ({ g, rows: labels.map((k) => ({ k, vals: picked.map((p) => get(p, g, k)) })) }));
+  }, [picked.map((p) => p.id).join()]);
+  const wdRows = useMemo(() => {
+    const keys: string[] = [];
+    for (const p of picked) for (const k of Object.keys(p.wd ?? {})) if (!keys.includes(k)) keys.push(k);
+    return keys.map((k) => ({ k, vals: picked.map((p) => p.wd?.[k]) }));
+  }, [picked.map((p) => p.id).join()]);
 
   // Price and value rows for GPUs and CPUs.
   const pc = cat?.id === 'gpu' ? 'GPU' : cat?.id === 'cpu' ? 'CPU' : null;
@@ -236,8 +255,26 @@ export function Compare({ data }: { data: AppData }) {
                   </tr>
                 );
               })}
+              {fullRows.map(({ g, rows: list }) => (
+                <FullGroup key={g} title={g} rows={list} />
+              ))}
+              {wdRows.length > 0 && <FullGroup title="More details (Wikidata)" rows={wdRows} />}
             </tbody>
           </table>
+          {picked.some((p) => isFullSpecs(p.full)) && (
+            <p className="muted small">
+              The grouped rows are every spec the makers list, from{' '}
+              {picked
+                .filter((p) => isFullSpecs(p.full))
+                .map((p, i) => (
+                  <span key={p.id}>
+                    {i ? ', ' : ''}
+                    <a href={safeUrl(p.full!.url)}>{p.name}</a>
+                  </span>
+                ))}
+              .
+            </p>
+          )}
           <p className="muted small">
             Green = best in that row (higher is better, except power draw, weight, price, latency and similar). Performance and value use approximate review averages; prices are the latest
             weekly price in your first price-tracker country, or the launch price (MSRP) when there's none yet. Hardware Tracker · {new Date().toLocaleDateString()}
@@ -245,5 +282,26 @@ export function Compare({ data }: { data: AppData }) {
         </div>
       )}
     </div>
+  );
+}
+
+function FullGroup({ title, rows }: { title: string; rows: { k: string; vals: (string | undefined)[] }[] }) {
+  return (
+    <>
+      <tr className="cmp-group">
+        <th colSpan={rows[0] ? rows[0].vals.length + 1 : 1}>{title}</th>
+      </tr>
+      {rows.map(({ k, vals }) => {
+        const allSame = vals.length > 1 && vals.every((v) => (v ?? '') === (vals[0] ?? ''));
+        return (
+          <tr key={k} className={allSame ? 'same' : ''}>
+            <th>{k}</th>
+            {vals.map((v, i) => (
+              <td key={i}>{v ?? <span className="muted">–</span>}</td>
+            ))}
+          </tr>
+        );
+      })}
+    </>
   );
 }

@@ -50,3 +50,4 @@ export const safeUrl = (u: unknown): string | undefined => (typeof u === 'string
 export function midSentence(name: string): string {
   return name.replace(/\b([A-Z])([a-z])/g, (_m, a: string, b: string) => a.toLowerCase() + b);
 }
+

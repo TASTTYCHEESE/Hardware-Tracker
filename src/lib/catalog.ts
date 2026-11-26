@@ -35,7 +35,26 @@ export interface CatalogItem {
   link?: string;
   /** extra specifications from Wikidata, label -> value */
   wd?: Record<string, string>;
+  /** every spec the maker publishes, in the maker's own groups, with the page it came from */
+  full?: FullSpecs;
   [key: string]: unknown;
+}
+
+export interface FullSpecs {
+  /** where it came from, e.g. "Intel ARK" */
+  src: string;
+  url: string;
+  /** [group, [[label, value], ...]] */
+  g: [string, [string, string][]][];
+}
+
+/** Count of the maker's published specs on an item. */
+export function fullCount(item: { full?: FullSpecs }): number {
+  return item.full ? item.full.g.reduce((n, [, rows]) => n + rows.length, 0) : 0;
+}
+
+export function isFullSpecs(v: unknown): v is FullSpecs {
+  return !!v && typeof v === 'object' && typeof (v as FullSpecs).src === 'string' && Array.isArray((v as FullSpecs).g);
 }
 
 export interface CatalogCategory {
@@ -54,7 +73,7 @@ export interface CatalogCategory {
 }
 
 /** Keys that are shown in the header, not as specifications. */
-export const META_KEYS = new Set(['id', 'name', 'maker', 'year', 'date', 'year_note', 'link', 'wd', 'chip_id', 'kind']);
+export const META_KEYS = new Set(['id', 'name', 'maker', 'year', 'date', 'year_note', 'link', 'wd', 'chip_id', 'kind', 'full']);
 
 const PRETTY: Record<string, string> = {
   maker: 'Manufacturer',

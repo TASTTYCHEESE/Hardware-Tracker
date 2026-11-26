@@ -954,6 +954,13 @@ def main():
                         i[k] = re.sub(r"\bMobile\b", "Laptop GPU", i[k])
                 if isinstance(i.get("generation"), str):
                     i["generation"] = re.sub(r"\bMobile\b", "Laptop", i["generation"])
+    # Every spec the maker publishes (tools/specs/full.py), shown under "All specifications".
+    try:
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "specs"))
+        import full as full_specs
+        full_specs.attach_all(CATEGORIES)
+    except Exception as e:  # never lose a catalog build over the extra specs
+        print("full specs skipped:", e, file=sys.stderr)
     for c in CATEGORIES:
         disambiguate(c)
         c["items"].sort(key=lambda i: (-(i.get("year") or 0), i["name"].lower()))
@@ -985,7 +992,7 @@ def main():
 TELL_APART = ["chipset", "capacity", "speed", "kit", "cas_latency", "size", "screen_size", "resolution", "refresh_rate",
               "wattage", "memory", "socket", "form_factor", "interface", "type", "connection_type", "color"]
 META_KEYS = {"id", "pop_rank", "link", "steam_share", "steam_peak", "steam_peak_month", "first_word_latency", "date", "year",
-             "year_note", "chip_id", "wd", "name"}
+             "year_note", "chip_id", "wd", "full", "name"}
 
 
 def disambiguate(c):
