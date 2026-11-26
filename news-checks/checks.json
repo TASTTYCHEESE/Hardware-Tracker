@@ -1,238 +1,254 @@
 {
-  "updated": "2026-11-26T12:20:00Z",
-  "items": {
-    "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
-      "verdict": "confirmed",
-      "note": "Confirmed: 4,837 MHz on liquid nitrogen, revealed by AMD's Jack Huynh, with GPU-Z screenshots from Skatterbencher; Wccftech reports the same 4.837 GHz. The article calls the old record 4,789 MHz, but February's record was 4,769 MHz (Wccftech, TechSpot).",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "Wccftech: RX 9060 XT 4.769 GHz record (Feb 2026, previous record)",
-          "url": "https://wccftech.com/amd-breaks-gpu-frequency-overlocking-world-record-by-pushing-radeon-rx-9060-xt-to-4-769-ghz/"
-        },
-        {
-          "title": "TechSpot: RX 9060 XT 4,769 MHz record",
-          "url": "https://www.techspot.com/news/111422-300-radeon-rx-9060-xt-smashed-world-gpu.html"
-        }
-      ],
-      "history": []
+ "updated": "2026-11-26T15:25:00Z",
+ "items": {
+  "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
+   "verdict": "confirmed",
+   "note": "Confirmed: 4,837 MHz on liquid nitrogen, revealed by AMD's Jack Huynh, with GPU-Z screenshots from Skatterbencher; Wccftech reports the same 4.837 GHz. The article calls the old record 4,789 MHz, but February's record was 4,769 MHz (Wccftech, TechSpot).",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "Wccftech: RX 9060 XT 4.769 GHz record (Feb 2026, previous record)",
+     "url": "https://wccftech.com/amd-breaks-gpu-frequency-overlocking-world-record-by-pushing-radeon-rx-9060-xt-to-4-769-ghz/"
     },
-    "https://www.kitguru.net/channel/generaltech/matthew-wilson/thermal-grizzly-expands-enthusiast-toolkit-with-new-delid-heat-mate-and-tg-padmate/": {
-      "verdict": "confirmed",
-      "note": "TweakTown also reports the TG PadMate kit; Thermal Grizzly lists its tools on its own site.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "TweakTown: Thermal Grizzly introduces TG PadMate",
-          "url": "https://www.tweaktown.com/news/114731/thermal-grizzly-introduces-tgpadmate-kit-for-replacing-thermal-pads-on-graphics-cards-and-ssds/index.html"
-        },
-        {
-          "title": "Thermal Grizzly tools",
-          "url": "https://www.thermal-grizzly.com/en/products/tools"
-        }
-      ],
-      "history": []
-    },
-    "https://www.kitguru.net/peripherals/mouse/joao-silva/zowie-brings-8000hz-wireless-and-a-display-equipped-receiver-to-its-esports-mouse-lineup/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no other report or Zowie page found yet.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [],
-      "history": []
-    },
-    "https://www.kitguru.net/components/cooling/joao-silva/geometric-future-launches-colour-matched-psus-and-fans-for-themed-pc-builds/": {
-      "verdict": "rumor",
-      "note": "Only one source so far.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [],
-      "history": []
-    },
-    "https://wccftech.com/tsmc-plans-22-6-billion-chip-fab-with-2nm-tech-in-brazos-county-texas-with-construction-from-2027-to-2031-and-2099-jobs-filings-show/": {
-      "verdict": "confirmed",
-      "note": "Confirmed: TSMC applied for a Texas tax abatement for a US$22.6 billion fab in Brazos County (2nm and beyond, building 2027 to 2031), reported from the filing by the Taipei Times and TrendForce. It's a filing, not a final decision on the site.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "Taipei Times: TSMC applies for tax abatement for Texas fab",
-          "url": "https://taipeitimes.com/News/biz/archives/2026/11/26/2003868388"
-        },
-        {
-          "title": "TrendForce: TSMC reportedly eyes US$22.6B fab in Brazos County",
-          "url": "https://www.trendforce.com/news/2026/11/24/news-tsmc-reportedly-eyes-us22-6b-fab-for-2nm-and-beyond-in-brazos-county-texas-targeting-2031-completion/"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "verdict": "rumor",
-          "note": "Based on Texas filings; TSMC hasn't announced it, and other reports name different sites and amounts."
-        }
-      ]
-    },
-    "https://wccftech.com/nvidia-notifies-board-partners-of-20-30-reduction-in-gaming-gpu-supply/": {
-      "verdict": "rumor",
-      "note": "Still one source: VideoCardz, TechPowerUp and TweakTown now report it too, but all of them repeat the same Board Channels forum post. Nvidia hasn't commented.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "TechPowerUp (January report, up to 20%)",
-          "url": "https://www.techpowerup.com/345244/nvidia-reportedly-cuts-aic-partner-gpu-supply-by-up-to-20"
-        },
-        {
-          "title": "VideoCardz: Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-          "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"
-        },
-        {
-          "title": "TechPowerUp: Nvidia cuts RTX 50-series supply, per reports",
-          "url": "https://www.techpowerup.com/355196/nvidia-cuts-rtx-50-series-supply-as-rtx-60-series-faces-possible-delay-per-reports"
-        }
-      ],
-      "history": []
-    },
-    "https://wccftech.com/nvidia-faces-booming-demand-despite-woes-as-b300-lead-times-reportedly-stretch-to-40-weeks-for-new-orders-gb300-buyers-now-face-14-to-26-weeks-says-report/": {
-      "verdict": "rumor",
-      "note": "Still one source: a single Taiwanese media report, repeated by other sites. Nvidia hasn't confirmed lead times.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [],
-      "history": []
-    },
-    "https://wccftech.com/intel-core-ultra-9-4970k-bfc-reportedly-gets-5-5-ghz-turbo-clock-alongside-144-mb-llc-cache/": {
-      "verdict": "rumor",
-      "note": "A leak, not an Intel announcement. Tom's Hardware, TechPowerUp and Notebookcheck report the same leaked spec list (up to 5.5 GHz, 144 MB cache, February 2027), so the leak is real, but the specs aren't confirmed.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "Tom's Hardware (October leak)",
-          "url": "https://www.tomshardware.com/pc-components/cpus/rumored-intel-nova-lake-table-lists-three-bfc-chips-with-up-to-144mb-of-l3-next-gen-cpu-lineup-takes-shape-with-up-to-28-cores-in-core-ultra-9-4970k-bfc"
-        },
-        {
-          "title": "Tom's Hardware: 7 Nova Lake-S CPUs detailed in new leak",
-          "url": "https://www.tomshardware.com/pc-components/cpus/7-new-intel-nova-lake-s-core-ultra-4000-series-cpus-detailed-in-new-leak-lineup-includes-5-5ghz-ultra-9-4970k-bfc-ahead-of-the-expected-february-2027-release"
-        },
-        {
-          "title": "TechPowerUp: Core Ultra 4000 Nova Lake-S preliminary specs leaked",
-          "url": "https://www.techpowerup.com/355195/intel-core-ultra-4000-nova-lake-s-preliminary-specs-leaked"
-        }
-      ],
-      "history": []
-    },
-    "https://wccftech.com/nvidia-rtx-5070s-cheapest-listing-in-japan-climbs-44-in-four-months/": {
-      "verdict": "rumor",
-      "note": "Only one report so far.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [],
-      "history": []
-    },
-    "https://wccftech.com/your-chrome-extensions-could-be-silently-wearing-out-your-ssd-adobe-acrobat-extension-implicated-in-over-300gb-of-write-activity-in-just-three-days/": {
-      "verdict": "rumor",
-      "note": "Still one source: one user's measurement, repeated by other sites. Adobe hasn't commented and no outlet has reproduced it.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [],
-      "history": []
-    },
-    "https://www.computerbase.de/news/arbeitsspeicher/sk-hynix-3d-dram-soll-bis-2031-mit-100-layern-in-serie-gehen.100524/": {
-      "verdict": "confirmed",
-      "note": "Confirmed as SK hynix's target: TheElec and DigiTimes report the plan for about 100-layer 3D DRAM in mass production around 2031. It's a plan, not a product.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "TheElec: SK hynix targets 100-layer 3D DRAM production within five years",
-          "url": "https://www.thelec.net/news/articleView.html?idxno=15925"
-        },
-        {
-          "title": "DigiTimes: SK Hynix eyes 100-layer 3D DRAM production by 2031",
-          "url": "https://www.digitimes.com/news/a20261126VL216/dram-sk-hynix-3d-production-manufacturing.html"
-        }
-      ],
-      "history": []
-    },
-    "https://www.computerbase.de/news/wirtschaft/mitarbeiterkonto-kompromittiert-angreifer-gelangen-bei-1password-an-kundendaten-und-quellcode.100526/": {
-      "verdict": "confirmed",
-      "note": "Confirmed by 1Password: an attacker used an employee's GitHub account and took customer records and internal source code. BleepingComputer and SecurityWeek report the same.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "1Password: update on a security incident",
-          "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
-        },
-        {
-          "title": "BleepingComputer: 1Password customer data stolen after employee GitHub account breach",
-          "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/"
-        }
-      ],
-      "history": []
-    },
-    "https://www.computerbase.de/news/prozessoren/intel-core-ultra-4000-bfc-geruechte-melden-start-mit-nur-max-5-5-ghz-im-februar-2027.100515/": {
-      "verdict": "rumor",
-      "note": "A leak, as the headline says. Several outlets report the same leaked list; Intel hasn't announced specs or a date.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "Tom's Hardware: 7 Nova Lake-S CPUs detailed in new leak",
-          "url": "https://www.tomshardware.com/pc-components/cpus/7-new-intel-nova-lake-s-core-ultra-4000-series-cpus-detailed-in-new-leak-lineup-includes-5-5ghz-ultra-9-4970k-bfc-ahead-of-the-expected-february-2027-release"
-        }
-      ],
-      "history": []
-    },
-    "https://www.computerbase.de/news/apps/3dmark-cpu-rumble-neuer-benchmark-misst-cpu-leistung-in-spielen.100521/": {
-      "verdict": "confirmed",
-      "note": "Confirmed by UL. Note it's a benchmark for Android and iOS phones and tablets, not for PCs.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "UL: Announcing 3DMark CPU Rumble",
-          "url": "https://benchmarks.ul.com/news/announcing-cpu-rumble"
-        },
-        {
-          "title": "VideoCardz: 3DMark launches CPU Rumble for Android and iOS",
-          "url": "https://videocardz.com/newz/3dmark-launches-cpu-rumble-a-new-gaming-cpu-benchmark-for-android-and-ios"
-        }
-      ],
-      "history": []
-    },
-    "https://www.computerbase.de/news/storage/xl-flash-gen-3-kioxias-spezial-nand-beschleunigt-lesezugriffe-auf-3-mikrosekunden.100516/": {
-      "verdict": "confirmed",
-      "note": "Confirmed by Kioxia's announcement: XL-FLASH Gen 3 with about 3 µs read latency, shown at the KIOXIA Forum. igor'sLAB and Guru3D report the same.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "igor'sLAB: Kioxia XL-FLASH Gen 3, 3 µs latency",
-          "url": "https://www.igorslab.de/en/kioxia-third-generation-xl-flash-3-microsecond-read-latency-70-percent-higher-bit-density/"
-        },
-        {
-          "title": "Guru3D: Kioxia previews XL-FLASH Gen 3",
-          "url": "https://www.guru3d.com/story/kioxia-previews-xlflash-gen-3-as-a-lowlatency-memory-tier-between-dram-and-ssds/"
-        }
-      ],
-      "history": []
-    },
-    "https://www.computerbase.de/news/grafikkarten/geforce-rtx-5090-mehr-ware-senkt-preise-im-handel-unter-8-000-euro.100509/": {
-      "verdict": "confirmed",
-      "note": "Confirmed: GameStar's price comparison also shows RTX 5090 prices in Germany falling. The cheapest cards are still far above the €2,099 launch price.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "GameStar: RTX 5090 wird günstiger",
-          "url": "https://www.gamestar.de/artikel/rtx-5090-preis-sinkt-grafikkarten-preisvergleich,3463873.html"
-        }
-      ],
-      "history": []
+    {
+     "title": "TechSpot: RX 9060 XT 4,769 MHz record",
+     "url": "https://www.techspot.com/news/111422-300-radeon-rx-9060-xt-smashed-world-gpu.html"
     }
+   ],
+   "history": []
+  },
+  "https://www.kitguru.net/channel/generaltech/matthew-wilson/thermal-grizzly-expands-enthusiast-toolkit-with-new-delid-heat-mate-and-tg-padmate/": {
+   "verdict": "confirmed",
+   "note": "TweakTown also reports the TG PadMate kit; Thermal Grizzly lists its tools on its own site.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "TweakTown: Thermal Grizzly introduces TG PadMate",
+     "url": "https://www.tweaktown.com/news/114731/thermal-grizzly-introduces-tgpadmate-kit-for-replacing-thermal-pads-on-graphics-cards-and-ssds/index.html"
+    },
+    {
+     "title": "Thermal Grizzly tools",
+     "url": "https://www.thermal-grizzly.com/en/products/tools"
+    }
+   ],
+   "history": []
+  },
+  "https://www.kitguru.net/peripherals/mouse/joao-silva/zowie-brings-8000hz-wireless-and-a-display-equipped-receiver-to-its-esports-mouse-lineup/": {
+   "verdict": "rumor",
+   "note": "Only one source so far: no other report or Zowie page found yet.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [],
+   "history": []
+  },
+  "https://www.kitguru.net/components/cooling/joao-silva/geometric-future-launches-colour-matched-psus-and-fans-for-themed-pc-builds/": {
+   "verdict": "rumor",
+   "note": "Only one source so far.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [],
+   "history": []
+  },
+  "https://wccftech.com/tsmc-plans-22-6-billion-chip-fab-with-2nm-tech-in-brazos-county-texas-with-construction-from-2027-to-2031-and-2099-jobs-filings-show/": {
+   "verdict": "confirmed",
+   "note": "Confirmed: TSMC applied for a Texas tax abatement for a US$22.6 billion fab in Brazos County (2nm and beyond, building 2027 to 2031), reported from the filing by the Taipei Times and TrendForce. It's a filing, not a final decision on the site.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "Taipei Times: TSMC applies for tax abatement for Texas fab",
+     "url": "https://taipeitimes.com/News/biz/archives/2026/11/26/2003868388"
+    },
+    {
+     "title": "TrendForce: TSMC reportedly eyes US$22.6B fab in Brazos County",
+     "url": "https://www.trendforce.com/news/2026/11/24/news-tsmc-reportedly-eyes-us22-6b-fab-for-2nm-and-beyond-in-brazos-county-texas-targeting-2031-completion/"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-11-26",
+     "verdict": "rumor",
+     "note": "Based on Texas filings; TSMC hasn't announced it, and other reports name different sites and amounts."
+    }
+   ]
+  },
+  "https://wccftech.com/nvidia-notifies-board-partners-of-20-30-reduction-in-gaming-gpu-supply/": {
+   "verdict": "rumor",
+   "note": "Still one source: VideoCardz, TechPowerUp and TweakTown now report it too, but all of them repeat the same Board Channels forum post. Nvidia hasn't commented.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "TechPowerUp (January report, up to 20%)",
+     "url": "https://www.techpowerup.com/345244/nvidia-reportedly-cuts-aic-partner-gpu-supply-by-up-to-20"
+    },
+    {
+     "title": "VideoCardz: Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+     "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"
+    },
+    {
+     "title": "TechPowerUp: Nvidia cuts RTX 50-series supply, per reports",
+     "url": "https://www.techpowerup.com/355196/nvidia-cuts-rtx-50-series-supply-as-rtx-60-series-faces-possible-delay-per-reports"
+    }
+   ],
+   "history": []
+  },
+  "https://wccftech.com/nvidia-faces-booming-demand-despite-woes-as-b300-lead-times-reportedly-stretch-to-40-weeks-for-new-orders-gb300-buyers-now-face-14-to-26-weeks-says-report/": {
+   "verdict": "rumor",
+   "note": "Still one source: a single Taiwanese media report, repeated by other sites. Nvidia hasn't confirmed lead times.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [],
+   "history": []
+  },
+  "https://wccftech.com/intel-core-ultra-9-4970k-bfc-reportedly-gets-5-5-ghz-turbo-clock-alongside-144-mb-llc-cache/": {
+   "verdict": "rumor",
+   "note": "A leak, not an Intel announcement. Tom's Hardware, TechPowerUp and Notebookcheck report the same leaked spec list (up to 5.5 GHz, 144 MB cache, February 2027), so the leak is real, but the specs aren't confirmed.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "Tom's Hardware (October leak)",
+     "url": "https://www.tomshardware.com/pc-components/cpus/rumored-intel-nova-lake-table-lists-three-bfc-chips-with-up-to-144mb-of-l3-next-gen-cpu-lineup-takes-shape-with-up-to-28-cores-in-core-ultra-9-4970k-bfc"
+    },
+    {
+     "title": "Tom's Hardware: 7 Nova Lake-S CPUs detailed in new leak",
+     "url": "https://www.tomshardware.com/pc-components/cpus/7-new-intel-nova-lake-s-core-ultra-4000-series-cpus-detailed-in-new-leak-lineup-includes-5-5ghz-ultra-9-4970k-bfc-ahead-of-the-expected-february-2027-release"
+    },
+    {
+     "title": "TechPowerUp: Core Ultra 4000 Nova Lake-S preliminary specs leaked",
+     "url": "https://www.techpowerup.com/355195/intel-core-ultra-4000-nova-lake-s-preliminary-specs-leaked"
+    }
+   ],
+   "history": []
+  },
+  "https://wccftech.com/nvidia-rtx-5070s-cheapest-listing-in-japan-climbs-44-in-four-months/": {
+   "verdict": "rumor",
+   "note": "Only one report so far.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [],
+   "history": []
+  },
+  "https://wccftech.com/your-chrome-extensions-could-be-silently-wearing-out-your-ssd-adobe-acrobat-extension-implicated-in-over-300gb-of-write-activity-in-just-three-days/": {
+   "verdict": "rumor",
+   "note": "Still one source: one user's measurement, repeated by other sites. Adobe hasn't commented and no outlet has reproduced it.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [],
+   "history": []
+  },
+  "https://www.computerbase.de/news/arbeitsspeicher/sk-hynix-3d-dram-soll-bis-2031-mit-100-layern-in-serie-gehen.100524/": {
+   "verdict": "confirmed",
+   "note": "Confirmed as SK hynix's target: TheElec and DigiTimes report the plan for about 100-layer 3D DRAM in mass production around 2031. It's a plan, not a product.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "TheElec: SK hynix targets 100-layer 3D DRAM production within five years",
+     "url": "https://www.thelec.net/news/articleView.html?idxno=15925"
+    },
+    {
+     "title": "DigiTimes: SK Hynix eyes 100-layer 3D DRAM production by 2031",
+     "url": "https://www.digitimes.com/news/a20261126VL216/dram-sk-hynix-3d-production-manufacturing.html"
+    }
+   ],
+   "history": []
+  },
+  "https://www.computerbase.de/news/wirtschaft/mitarbeiterkonto-kompromittiert-angreifer-gelangen-bei-1password-an-kundendaten-und-quellcode.100526/": {
+   "verdict": "confirmed",
+   "note": "Confirmed by 1Password: an attacker used an employee's GitHub account and took customer records and internal source code. BleepingComputer and SecurityWeek report the same.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "1Password: update on a security incident",
+     "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+    },
+    {
+     "title": "BleepingComputer: 1Password customer data stolen after employee GitHub account breach",
+     "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/"
+    }
+   ],
+   "history": []
+  },
+  "https://www.computerbase.de/news/prozessoren/intel-core-ultra-4000-bfc-geruechte-melden-start-mit-nur-max-5-5-ghz-im-februar-2027.100515/": {
+   "verdict": "rumor",
+   "note": "A leak, as the headline says. Several outlets report the same leaked list; Intel hasn't announced specs or a date.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "Tom's Hardware: 7 Nova Lake-S CPUs detailed in new leak",
+     "url": "https://www.tomshardware.com/pc-components/cpus/7-new-intel-nova-lake-s-core-ultra-4000-series-cpus-detailed-in-new-leak-lineup-includes-5-5ghz-ultra-9-4970k-bfc-ahead-of-the-expected-february-2027-release"
+    }
+   ],
+   "history": []
+  },
+  "https://www.computerbase.de/news/apps/3dmark-cpu-rumble-neuer-benchmark-misst-cpu-leistung-in-spielen.100521/": {
+   "verdict": "confirmed",
+   "note": "Confirmed by UL. Note it's a benchmark for Android and iOS phones and tablets, not for PCs.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "UL: Announcing 3DMark CPU Rumble",
+     "url": "https://benchmarks.ul.com/news/announcing-cpu-rumble"
+    },
+    {
+     "title": "VideoCardz: 3DMark launches CPU Rumble for Android and iOS",
+     "url": "https://videocardz.com/newz/3dmark-launches-cpu-rumble-a-new-gaming-cpu-benchmark-for-android-and-ios"
+    }
+   ],
+   "history": []
+  },
+  "https://www.computerbase.de/news/storage/xl-flash-gen-3-kioxias-spezial-nand-beschleunigt-lesezugriffe-auf-3-mikrosekunden.100516/": {
+   "verdict": "confirmed",
+   "note": "Confirmed by Kioxia's announcement: XL-FLASH Gen 3 with about 3 µs read latency, shown at the KIOXIA Forum. igor'sLAB and Guru3D report the same.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "igor'sLAB: Kioxia XL-FLASH Gen 3, 3 µs latency",
+     "url": "https://www.igorslab.de/en/kioxia-third-generation-xl-flash-3-microsecond-read-latency-70-percent-higher-bit-density/"
+    },
+    {
+     "title": "Guru3D: Kioxia previews XL-FLASH Gen 3",
+     "url": "https://www.guru3d.com/story/kioxia-previews-xlflash-gen-3-as-a-lowlatency-memory-tier-between-dram-and-ssds/"
+    }
+   ],
+   "history": []
+  },
+  "https://www.computerbase.de/news/grafikkarten/geforce-rtx-5090-mehr-ware-senkt-preise-im-handel-unter-8-000-euro.100509/": {
+   "verdict": "confirmed",
+   "note": "Confirmed: GameStar's price comparison also shows RTX 5090 prices in Germany falling. The cheapest cards are still far above the €2,099 launch price.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "GameStar: RTX 5090 wird günstiger",
+     "url": "https://www.gamestar.de/artikel/rtx-5090-preis-sinkt-grafikkarten-preisvergleich,3463873.html"
+    }
+   ],
+   "history": []
+  },
+  "https://www.tomshardware.com/pc-components/cooling/new-delidding-tool-helps-you-bake-your-cpu-in-the-oven-to-remove-heatspreader-delid-heat-mate-complements-delid-die-mate-reducing-mechanical-stress-on-the-cpu": {
+   "verdict": "confirmed",
+   "note": "Thermal Grizzly's Delid-Heat-Mate is real: an oven tray that heats the CPU upside down until the indium solder melts, reported by TechPowerUp and Wccftech from Thermal Grizzly's launch.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "TechPowerUp: Thermal Grizzly Launches Delid Heat Mate",
+     "url": "https://www.techpowerup.com/355224/thermal-grizzly-launches-delid-heat-mate-for-lower-risk-diy-cpu-delidding"
+    },
+    {
+     "title": "Wccftech: Thermal Grizzly launches Delid-Heat-Mate",
+     "url": "https://wccftech.com/thermal-grizzly-launches-delid-heat-mate/"
+    }
+   ]
   }
+ }
 }
