@@ -151,6 +151,8 @@ def build_gpus():
             "tdp": g.get("thermal_design_power_w"), "psu": g.get("suggested_psu_w"),
             "power_connectors": g.get("power_connectors"), "outputs": g.get("display_connectors") or None,
             "slots": g.get("board_slot_width"), "length_mm": num(g.get("board_length_mm")),
+            "width_mm": num(g.get("board_width_mm")), "chip_package": g.get("chip_package"),
+            "density": num(g.get("transistor_density_k_mm2")),
             "directx": ver("directx"), "opengl": ver("opengl"), "vulkan": ver("vulkan"), "opencl": ver("opencl"),
             "cuda": ver("cuda"), "shader_model": ver("shader_model"),
             "link": g.get("tpu_url"),
@@ -189,7 +191,7 @@ def build_gpus():
     log(f"Steam survey matched {matched} GPU chips")
     GPU_DATA["fields"] = [("generation", "Generation", None), ("architecture", "Architecture", None), ("gpu_chip", "GPU chip", None),
          ("date", "Release date", None), ("foundry", "Foundry", None), ("process_nm", "Process", "nm"),
-         ("transistors_m", "Transistors", "million"), ("die_mm2", "Die size", "mm²"), ("bus", "Bus interface", None),
+         ("transistors_m", "Transistors", "million"), ("density", "Transistor density", "thousand per mm²"), ("die_mm2", "Die size", "mm²"), ("chip_package", "Chip package", None), ("bus", "Bus interface", None),
          ("base_clock", "Base clock", "MHz"), ("boost_clock", "Boost clock", "MHz"), ("memory", "Memory", None),
          ("memory_type", "Memory type", None), ("memory_bus", "Memory bus", "bit"), ("memory_clock", "Memory clock", "MHz"),
          ("bandwidth", "Bandwidth", "GB/s"), ("cores", "Cores (CUDA / stream processors)", None), ("tmus", "Texture units (TMUs)", None), ("rops", "Render output units (ROPs)", None),
@@ -198,7 +200,7 @@ def build_gpus():
          ("fp16", "FP16 performance", "GFLOPS"), ("fp64", "FP64 performance", "GFLOPS"), ("pixel_rate", "Pixel rate", "GPixel/s"),
          ("texture_rate", "Texture rate", "GTexel/s"), ("tdp", "TDP", "W"), ("psu", "Suggested PSU", "W"),
          ("power_connectors", "Power connectors", None), ("outputs", "Outputs", None), ("slots", "Slot width", None),
-         ("length_mm", "Board length", "mm"), ("directx", "DirectX version", None), ("opengl", "OpenGL version", None), ("vulkan", "Vulkan version", None),
+         ("length_mm", "Board length", "mm"), ("width_mm", "Board width", "mm"), ("directx", "DirectX version", None), ("opengl", "OpenGL version", None), ("vulkan", "Vulkan version", None),
          ("opencl", "OpenCL version", None), ("cuda", "CUDA compute capability (version)", None), ("shader_model", "Shader model version", None)]
     GPU_DATA["items"] = items
     return {norm(i["name"]): i for i in items}

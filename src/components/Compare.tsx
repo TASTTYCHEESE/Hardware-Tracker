@@ -6,6 +6,7 @@ import { perfFor } from '../lib/perf';
 import { saveElementAsImage } from '../lib/image';
 import { modelName } from './PriceProducts';
 import { midSentence, money, safeUrl } from '../lib/format';
+import { COMMON_NAMES, commonName, commonValue } from '../lib/specAlias';
 
 type Group = 'hardware' | 'peripherals';
 const MAX = 4;
@@ -79,16 +80,30 @@ export function Compare({ data }: { data: AppData }) {
 
   // The maker's full spec lists, lined up by group and label (only rows at least one product has).
   const fullRows = useMemo(() => {
+    // Products from different makers (Intel and AMD) name their specs differently: line the shared ones up first.
+    const mixed = new Set(picked.filter((p) => isFullSpecs(p.full)).map((p) => p.full!.src)).size > 1;
+    const out: { g: string; rows: { k: string; vals: (string | undefined)[] }[] }[] = [];
+    if (mixed) {
+      const rows = COMMON_NAMES.map((k) => ({ k, vals: picked.map((p) => (isFullSpecs(p.full) ? commonValue(p.full, k) : undefined)) })).filter(
+        (r) => r.vals.filter(Boolean).length > 1,
+      );
+      if (rows.length) out.push({ g: 'Side by side', rows });
+    }
+    const shared = new Set(out[0]?.rows.map((r) => r.k));
     const groups: { g: string; labels: string[] }[] = [];
     for (const p of picked)
       if (isFullSpecs(p.full))
         for (const [g, list] of p.full.g) {
           let e = groups.find((x) => x.g === g);
           if (!e) groups.push((e = { g, labels: [] }));
-          for (const [k] of list) if (!e.labels.includes(k)) e.labels.push(k);
+          for (const [k] of list) {
+            const c = commonName(k);
+            if (!e.labels.includes(k) && !(c && shared.has(c))) e.labels.push(k);
+          }
         }
     const get = (p: CatalogItem, g: string, k: string) => (isFullSpecs(p.full) ? p.full.g.find(([x]) => x === g)?.[1].find(([l]) => l === k)?.[1] : undefined);
-    return groups.map(({ g, labels }) => ({ g, rows: labels.map((k) => ({ k, vals: picked.map((p) => get(p, g, k)) })) }));
+    for (const { g, labels } of groups) if (labels.length) out.push({ g, rows: labels.map((k) => ({ k, vals: picked.map((p) => get(p, g, k)) })) });
+    return out;
   }, [picked.map((p) => p.id).join()]);
   const wdRows = useMemo(() => {
     const keys: string[] = [];
@@ -263,7 +278,7 @@ export function Compare({ data }: { data: AppData }) {
           </table>
           {picked.some((p) => isFullSpecs(p.full)) && (
             <p className="muted small">
-              The grouped rows are every spec the makers list, from{' '}
+              The grouped rows are every spec the makers list{new Set(picked.filter((p) => isFullSpecs(p.full)).map((p) => p.full!.src)).size > 1 ? ' (specs both makers list, under different names, are lined up under "Side by side")' : ''}, from{' '}
               {picked
                 .filter((p) => isFullSpecs(p.full))
                 .map((p, i) => (

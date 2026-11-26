@@ -27,7 +27,8 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 CPU_CACHE = os.path.join(HERE, 'cpu-official.json')
 AMD_PAGES = os.path.join(HERE, 'amd-pages.json')  # amd.com pages read in full (the CSV misses some rows)
-CPU_PAGES = os.path.join(HERE, 'cpu-pages.json')  # chips not in the dataset, read from the maker's page (or CPU-World)
+PAGES_DIR = os.path.join(HERE, 'pages')  # <category>.json: {item id: spec page read in full}, for parts no dataset covers
+CPU_PAGES = os.path.join(PAGES_DIR, 'cpu.json')
 CPU_BASE = 'https://raw.githubusercontent.com/felixsteinke/cpu-spec-dataset/main/dataset/'
 
 # ---------- names ----------
@@ -244,11 +245,45 @@ def attach_cpus(items: list, refresh: bool = True) -> int:
         threads = num(spec(f, 'Total Threads') or spec(f, '# of Threads'))
         if threads:
             it['threads'] = int(threads)
+        # Socket, memory and PCIe were guessed from the architecture; use the maker's values instead.
+        sock = spec(f, 'CPU Socket') or spec(f, 'Sockets Supported')
+        mem = spec(f, 'System Memory Type') or spec(f, 'Memory Types')
+        pcie = spec(f, 'PCI Express Version') or spec(f, 'PCI Express Revision')
+        if sock:
+            it['socket'] = re.sub(r'^FC', '', sock)
+        if mem:
+            kinds = sorted(set(re.findall(r'(?:LP)?DDR\d[A-Z]?', mem)), key=lambda x: x[::-1])
+            it['memory_support'] = ', '.join(kinds) if kinds else mem
+        if pcie:
+            v = re.findall(r'\d\.\d', pcie)
+            it['pcie'] = f"PCIe {max(v)}" if v else pcie
+        if sock or mem or pcie:
+            it.pop('platform_note', None)
+    return n
+
+
+def attach_pages(c: dict) -> int:
+    """Spec pages read one by one (tools/specs/pages/<category>.json), for every category except processors."""
+    path = os.path.join(PAGES_DIR, f"{c['id']}.json")
+    if not os.path.exists(path):
+        return 0
+    pages = json.load(open(path, encoding='utf-8'))
+    n = 0
+    for it in c['items']:
+        f = page_full(pages.get(it.get('id')))
+        if f:
+            it['full'] = f
+            n += 1
     return n
 
 
 def attach_all(categories: list, refresh: bool = True) -> None:
     for c in categories:
+        if c['id'] != 'cpu':
+            n = attach_pages(c)
+            if n:
+                print(f"full specs: {n} of {len(c['items'])} {c['id']}", file=sys.stderr)
+            continue
         if c['id'] == 'cpu':
             n = attach_cpus(c['items'], refresh)
             src = {'name': 'Intel ARK and amd.com spec pages (via cpu-spec-dataset)', 'url': 'https://github.com/felixsteinke/cpu-spec-dataset'}
