@@ -36,6 +36,8 @@ export function SettingsPage({ data }: { data: AppData }) {
     <div className="page narrow">
       <h1>Settings</h1>
 
+      {/* Phones and the web app get recaps straight from the app's server, so there's no folder to pick. */}
+      {desktop && (
       <section className="card">
         <h3>Recap folder</h3>
         <p className="muted small">
@@ -68,6 +70,7 @@ export function SettingsPage({ data }: { data: AppData }) {
           </div>
         )}
       </section>
+      )}
 
       {api.platform === 'android' && (
         <section className="card">

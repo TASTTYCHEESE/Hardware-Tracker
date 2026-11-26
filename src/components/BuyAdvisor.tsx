@@ -5,7 +5,7 @@ import type { CatalogCategory, CatalogIndex, CatalogItem } from '../lib/catalog'
 import { familyOf } from '../lib/family';
 import { countdown, launchTime, useLaunches, type Launch } from '../lib/launches';
 import { perfFor } from '../lib/perf';
-import { money, REGION_LABEL } from '../lib/format';
+import { midSentence, money, REGION_LABEL } from '../lib/format';
 import { loadCategory } from './Compare';
 import { DealChecker, UsedPrices } from './Deals';
 import { modelName } from './PriceProducts';
@@ -182,7 +182,7 @@ function BuyList({ data }: { data: AppData }) {
           ))}
         </select>
         <div className="cmp-search">
-          <input className="search" placeholder={cat ? `What do you want to buy? (search ${cat.name.toLowerCase()})` : 'Loading…'} value={q} onChange={(e) => setQ(e.target.value)} disabled={!cat} />
+          <input className="search" placeholder={cat ? `What do you want to buy? (search ${midSentence(cat.name)})` : 'Loading…'} value={q} onChange={(e) => setQ(e.target.value)} disabled={!cat} />
           {results.length > 0 && (
             <div className="cmp-results card">
               {results.map((r) => {

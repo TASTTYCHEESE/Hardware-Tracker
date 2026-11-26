@@ -2,6 +2,7 @@ import { useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState
 import { api } from '../lib/platform';
 import type { AppData } from '../lib/useData';
 import { familyOf } from '../lib/family';
+import { fmtDate, midSentence } from '../lib/format';
 import { StickyTable } from './Common';
 import {
   fmtBytes,
@@ -105,7 +106,7 @@ export function Hardware({
       <div className="section-head">
         <h1>{group === 'hardware' ? 'PC hardware' : 'Peripherals'}</h1>
         <span className="muted small">
-          {total.toLocaleString()} products in {cats.length} categories · catalog updated {new Date(index.updated).toLocaleDateString()}
+          {total.toLocaleString()} products in {cats.length} categories · catalog updated {fmtDate(index.updated)}
           {index.offline ? ' · offline copy' : ''}
         </span>
       </div>
@@ -305,9 +306,11 @@ function CategoryView({
   useLayoutEffect(() => {
     const el = stickyRef.current;
     if (!el) return;
-    const ro = new ResizeObserver(() => setStickyH(el.offsetHeight));
+    // On phones the filters scroll away with the page (pinned, they'd cover half the screen).
+    const h = () => (getComputedStyle(el).position === 'sticky' ? el.offsetHeight : 0);
+    const ro = new ResizeObserver(() => setStickyH(h()));
     ro.observe(el);
-    setStickyH(el.offsetHeight);
+    setStickyH(h());
     return () => ro.disconnect();
   }, [cat]);
   const cols = (cat?.fields ?? []).filter((f) => f.k !== 'date' && f.k !== 'color').slice(0, selected ? 2 : 4);
@@ -341,7 +344,7 @@ function CategoryView({
       </div>
 
       {error && <p className="muted">{error}</p>}
-      {!cat && !error && <p className="muted">Downloading {info.name.toLowerCase()} ({fmtBytes(info.bytes)})… This happens once; after that it works offline.</p>}
+      {!cat && !error && <p className="muted">Downloading {midSentence(info.name)} ({fmtBytes(info.bytes)})… This happens once; after that it works offline.</p>}
 
       {cat && cat.items.length === 0 && (
         <div className="card">
@@ -359,7 +362,7 @@ function CategoryView({
             ← All categories
           </button>
           <div className="hw-filters">
-            <input className="search" placeholder={`Search ${info.count.toLocaleString()} ${info.name.replace(/^[A-Z][a-z]/, (m) => m.toLowerCase())}…`} value={q} onChange={(e) => setQ(e.target.value)} autoFocus />
+            <input className="search" placeholder={`Search ${info.count.toLocaleString()} ${midSentence(info.name)}…`} value={q} onChange={(e) => setQ(e.target.value)} autoFocus />
             {options.kind && extraSelect('kind', options.kind)}
             {options.maker && (
               <select className="select" value={maker} onChange={(e) => setMaker(e.target.value)}>
@@ -565,8 +568,13 @@ function Detail({
     : item.year
       ? String(item.year)
       : '';
+  // Phones: the panel sits above the list, so bring it into view when a product is tapped.
+  const panel = useRef<HTMLElement>(null);
+  useEffect(() => {
+    if (matchMedia('(max-width: 760px)').matches) panel.current?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }, [item.id]);
   return (
-    <aside className="card hw-detail">
+    <aside className="card hw-detail" ref={panel}>
       <div className="hw-detail-head">
         <div>
           <div className="muted small">{item.maker}</div>

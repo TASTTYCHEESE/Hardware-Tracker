@@ -29,7 +29,7 @@ export function fmtPct(p: number): string {
 }
 
 export function fmtDate(d: string | number): string {
-  const date = typeof d === 'number' ? new Date(d) : new Date(`${d}T12:00:00`);
+  const date = typeof d === 'number' || d.length > 10 ? new Date(d) : new Date(`${d}T12:00:00`);
   return date.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
 }
 
@@ -44,3 +44,9 @@ export function ago(ts: number): string {
 
 /** Links from recaps and feeds: only http(s) web addresses, anything else becomes inert. */
 export const safeUrl = (u: unknown): string | undefined => (typeof u === 'string' && /^https?:\/\//i.test(u) ? u : undefined);
+
+/** "Graphics cards (GPUs)" -> "graphics cards (GPUs)": lower-case a category name for use mid-sentence,
+ *  keeping abbreviations like GPUs, SSDs and AIO as they are. */
+export function midSentence(name: string): string {
+  return name.replace(/\b([A-Z])([a-z])/g, (_m, a: string, b: string) => a.toLowerCase() + b);
+}

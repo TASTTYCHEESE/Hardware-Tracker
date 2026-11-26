@@ -140,10 +140,19 @@ export default function App() {
     window.addEventListener('mouseup', onMouse);
     window.addEventListener('keydown', onKey);
     const off = window.hwt?.onHistory?.((d: number) => fire(d < 0 ? -1 : 1));
+    // Android back button (MainActivity.java): go back like mouse button 4. Returns false when
+    // there's nothing to go back to, and then the app closes as usual.
+    const w = window as unknown as { __hwtBack?: () => boolean };
+    w.__hwtBack = () => {
+      if (!readingRef.current && histRef.current.i === 0) return false;
+      step(-1);
+      return true;
+    };
     return () => {
       window.removeEventListener('mousedown', onMouse);
       window.removeEventListener('mouseup', onMouse);
       window.removeEventListener('keydown', onKey);
+      delete w.__hwtBack;
       off?.();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps

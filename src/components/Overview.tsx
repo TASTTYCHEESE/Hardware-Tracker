@@ -31,7 +31,7 @@ export function Overview({ data, go }: { data: AppData; go: (v: string) => void 
         <section className="block">
           <div className="block-head">
             <h2>Price direction</h2>
-            <span className="muted small">as of {fmtDate(trendSrc.date)} · hover a market for details</span>
+            <span className="muted small">as of {fmtDate(trendSrc.date)} · {matchMedia('(hover: hover)').matches ? 'hover over a market for details' : 'tap a market for details'}</span>
           </div>
           <div className="pulse-grid">
             {CATS.map((c) => {

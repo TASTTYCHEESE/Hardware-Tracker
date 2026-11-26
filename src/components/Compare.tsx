@@ -5,7 +5,7 @@ import { META_KEYS, formatValue, type CatalogCategory, type CatalogIndex, type C
 import { perfFor } from '../lib/perf';
 import { saveElementAsImage } from '../lib/image';
 import { modelName } from './PriceProducts';
-import { money } from '../lib/format';
+import { midSentence, money } from '../lib/format';
 
 type Group = 'hardware' | 'peripherals';
 const MAX = 4;
@@ -129,7 +129,7 @@ export function Compare({ data }: { data: AppData }) {
         </select>
         {picked.length < MAX && (
           <div className="cmp-search">
-            <input className="search" placeholder={cat ? `Add a product to compare (search ${cat.name.toLowerCase()})…` : 'Loading…'} value={q} onChange={(e) => setQ(e.target.value)} disabled={!cat} />
+            <input className="search" placeholder={cat ? `Add a product to compare (search ${midSentence(cat.name)})…` : 'Loading…'} value={q} onChange={(e) => setQ(e.target.value)} disabled={!cat} />
             {results.length > 0 && (
               <div className="cmp-results card">
                 {results.map((r) => (

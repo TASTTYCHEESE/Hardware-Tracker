@@ -70,7 +70,8 @@ export function Sparkline({ values, w = 140, h = 36 }: { values: number[]; w?: n
 
 /**
  * Wide tables: the horizontal scroll bar sits at the top and stays on screen while you scroll
- * down, and so do the column headers. Shift + wheel (or a sideways trackpad swipe) scrolls sideways.
+ * down, and so do the column headers. Shift + wheel, a sideways trackpad swipe or a finger drag on a
+ * phone scrolls sideways.
  * `top` is how far from the top of the page the bar should stick (below any sticky toolbar).
  */
 export function StickyTable({ top = '0px', children }: { top?: string; children: ReactNode }) {
@@ -91,7 +92,10 @@ export function StickyTable({ top = '0px', children }: { top?: string; children:
   }, []);
   const over = w.full > w.view + 1;
   const shift = (x: number) => {
-    if (inner.current) inner.current.style.transform = x ? `translateX(${-x}px)` : '';
+    if (!inner.current) return;
+    inner.current.style.transform = x ? `translateX(${-x}px)` : '';
+    // The first column (the product name) stays in place while the rest slides.
+    inner.current.style.setProperty('--st-x', `${x}px`);
   };
   useEffect(() => {
     if (!over) shift(0);
@@ -108,8 +112,61 @@ export function StickyTable({ top = '0px', children }: { top?: string; children:
       e.preventDefault();
       b.scrollLeft += dx;
     };
+    // Phones: drag the table sideways with a finger (it doesn't scroll natively because the
+    // header row has to stay pinned). Vertical drags still scroll the page as usual.
+    let x0 = 0, y0 = 0, s0 = 0, lock: 'x' | 'y' | null = null, lastX = 0, lastT = 0, v = 0, raf = 0;
+    const onStart = (e: TouchEvent) => {
+      const b = bar.current;
+      cancelAnimationFrame(raf);
+      if (!b || e.touches.length !== 1) return (lock = 'y');
+      x0 = lastX = e.touches[0].clientX;
+      y0 = e.touches[0].clientY;
+      s0 = b.scrollLeft;
+      lastT = performance.now();
+      v = 0;
+      lock = null;
+    };
+    const onMove = (e: TouchEvent) => {
+      const b = bar.current;
+      if (!b || lock === 'y' || e.touches.length !== 1) return;
+      const t = e.touches[0];
+      const dx = t.clientX - x0, dy = t.clientY - y0;
+      if (!lock) {
+        if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return;
+        lock = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y';
+        if (lock === 'y') return;
+      }
+      e.preventDefault();
+      b.scrollLeft = s0 - dx;
+      const now = performance.now();
+      if (now > lastT) v = (lastX - t.clientX) / (now - lastT);
+      lastX = t.clientX;
+      lastT = now;
+    };
+    const onEnd = () => {
+      const b = bar.current;
+      if (lock !== 'x' || !b || performance.now() - lastT > 100) return;
+      // Keep gliding a little after the finger lets go.
+      let last = performance.now();
+      const glide = (now: number) => {
+        b.scrollLeft += v * (now - last);
+        v *= Math.pow(0.95, (now - last) / 16);
+        last = now;
+        if (Math.abs(v) > 0.02) raf = requestAnimationFrame(glide);
+      };
+      raf = requestAnimationFrame(glide);
+    };
     el.addEventListener('wheel', onWheel, { passive: false });
-    return () => el.removeEventListener('wheel', onWheel);
+    el.addEventListener('touchstart', onStart, { passive: true });
+    el.addEventListener('touchmove', onMove, { passive: false });
+    el.addEventListener('touchend', onEnd, { passive: true });
+    return () => {
+      cancelAnimationFrame(raf);
+      el.removeEventListener('wheel', onWheel);
+      el.removeEventListener('touchstart', onStart);
+      el.removeEventListener('touchmove', onMove);
+      el.removeEventListener('touchend', onEnd);
+    };
   }, []);
   return (
     <div className="st-wrap" ref={wrap} style={{ ['--st-top' as string]: top, ['--st-bar' as string]: over ? '16px' : '0px' }}>

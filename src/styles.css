@@ -443,7 +443,7 @@ textarea {
 .buy-btns .fav { font-size: 18px; }
 
 /* Wide tables: sticky top scroll bar and sticky column headers (StickyTable) */
-.st-wrap { overflow-x: clip; min-width: 0; }
+.st-wrap { overflow-x: clip; min-width: 0; touch-action: pan-y pinch-zoom; }
 .st-bar { position: sticky; top: var(--st-top, 0px); z-index: 7; height: 16px; overflow-x: auto; overflow-y: hidden; background: var(--bg); }
 .st-bar::-webkit-scrollbar { height: 12px; }
 .st-bar::-webkit-scrollbar-track { background: var(--panel); border-radius: 6px; }
@@ -451,6 +451,13 @@ textarea {
 .st-bar::-webkit-scrollbar-thumb:hover { background: var(--muted); }
 .st-inner { width: max-content; min-width: 100%; }
 .st-inner > .ptable { overflow: clip; }
+.st-inner .ptable td:first-child, .st-inner .ptable th:first-child { position: relative; z-index: 2; transform: translateX(var(--st-x, 0px)); box-shadow: 1px 0 0 var(--line); }
+.st-inner .ptable td:first-child { background: var(--panel); }
+/* covers the seam at the pinned column's left edge so sliding cells don't peek through */
+.st-inner .ptable td:first-child::before, .st-inner .ptable thead th:first-child::before { content: ''; position: absolute; top: 0; bottom: 0; left: -8px; width: 10px; background: inherit; }
+.st-inner .ptable .hw-row:hover td:first-child { background: var(--panel-2); }
+.st-inner .ptable .hw-row.on td:first-child { background: linear-gradient(rgba(90, 169, 255, .12), rgba(90, 169, 255, .12)), var(--panel); }
+.st-inner .ptable thead th:first-child { position: sticky; z-index: 7; }
 .st-inner thead th { position: sticky; top: calc(var(--st-top, 0px) + var(--st-bar, 0px)); z-index: 6; box-shadow: 0 1px 0 var(--line); }
 .reader-tr { margin: 6px 0 2px; padding: 6px 10px; background: var(--panel-2); border-radius: 8px; display: inline-block; }
 
@@ -473,6 +480,8 @@ textarea {
   .page-head { flex-direction: column; align-items: flex-start; gap: 8px; margin-bottom: 20px; }
   .seg { max-width: 100%; overflow-x: auto; }
   .seg-btn { white-space: nowrap; }
+  .hw-sticky { position: static; }
+  .st-inner .ptable td:first-child, .st-inner .ptable th:first-child { max-width: 42vw; min-width: 0; }
 }
 
 /* ---- App version ---- */

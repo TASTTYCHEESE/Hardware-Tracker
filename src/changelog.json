@@ -13,7 +13,10 @@
       "Every entry says whether it was tested, estimated from tested chips of the same generation, or not rated (too old for current game tests). New chips are added on their own with the twice-weekly catalog update.",
       "Fact checks on live news: every headline is checked against other reliable sources after it appears. Corrected or false headlines get a large coloured box with the original headline crossed out, so nobody is misled; confirmed and one-source headlines get a small tag.",
       "Recaps follow up on rumors for 5 days: when a second source confirms one, or it turns out wrong, the item shows a clear \"Now confirmed\", \"Corrected\" or \"False\" box with the date.",
-      "The bottleneck checker, deal checker and used prices use the new numbers."
+      "The bottleneck checker, deal checker and used prices use the new numbers.",
+      "Phones: wide tables (PC Hardware, Price tracker) now slide sideways with your finger, and the product name column stays in place while you slide.",
+      "Android: the phone's back button now goes back inside the app, like the back button on a mouse. It only leaves the app when there's nothing left to go back to.",
+      "Polish: on phones the PC Hardware filters scroll away instead of covering half the screen, and a tapped product's details scroll into view. Dates, wording and some translations are tidied up, and Settings no longer shows the recap folder on phones and the web, where it doesn't apply."
     ]
   },
   {

@@ -1,4 +1,4 @@
-import { safeUrl } from '../lib/format';
+import { fmtDate, safeUrl } from '../lib/format';
 import { useMemo, useState } from 'react';
 import { countdown, launchLabel, launchTime, useLaunches, type Launch } from '../lib/launches';
 import { catLabel } from './Common';
@@ -41,7 +41,7 @@ export function Launches() {
     <div className="page">
       <div className="section-head">
         <h1>Launch calendar</h1>
-        <span className="muted small">Upcoming launches, events and rumored dates{updated ? ` · updated ${updated}` : ''}. The daily recap keeps this up to date.</span>
+        <span className="muted small">Upcoming launches, events and rumored dates{updated ? ` · updated ${fmtDate(updated)}` : ''}. The daily recap keeps this up to date.</span>
       </div>
       <div className="toolbar">
         <div className="tabs">
@@ -64,7 +64,7 @@ export function Launches() {
           {items.map((e) => (
             <div key={e.title + e.date} className={`card cal-item ${e.status}`}>
               <div className="cal-when">
-                <strong>{e.status === 'cancelled' ? '—' : countdown(e.date, now)}</strong>
+                <strong>{e.status === 'cancelled' ? '—' : countdown(e.date, now).replace(/^./, (c) => c.toUpperCase())}</strong>
                 <span className="muted small">{launchLabel(e.date)}</span>
               </div>
               <div className="cal-body">
