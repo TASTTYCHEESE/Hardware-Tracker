@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T03:20:00Z",
+ "updated": "2026-11-26T06:20:00Z",
  "items": {
   "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
    "verdict": "confirmed",
@@ -46,6 +46,64 @@
   "https://www.kitguru.net/components/cooling/joao-silva/geometric-future-launches-colour-matched-psus-and-fans-for-themed-pc-builds/": {
    "verdict": "rumor",
    "note": "Only one source so far.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [],
+   "history": []
+  },
+  "https://wccftech.com/tsmc-plans-22-6-billion-chip-fab-with-2nm-tech-in-brazos-county-texas-with-construction-from-2027-to-2031-and-2099-jobs-filings-show/": {
+   "verdict": "rumor",
+   "note": "Based on Texas filings; TSMC hasn't announced it, and other reports name different sites and amounts.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [],
+   "history": []
+  },
+  "https://wccftech.com/nvidia-notifies-board-partners-of-20-30-reduction-in-gaming-gpu-supply/": {
+   "verdict": "rumor",
+   "note": "Only one report of this new cut so far. Earlier supply cuts of up to 20% were reported in January.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "TechPowerUp (January report, up to 20%)",
+     "url": "https://www.techpowerup.com/345244/nvidia-reportedly-cuts-aic-partner-gpu-supply-by-up-to-20"
+    }
+   ],
+   "history": []
+  },
+  "https://wccftech.com/nvidia-faces-booming-demand-despite-woes-as-b300-lead-times-reportedly-stretch-to-40-weeks-for-new-orders-gb300-buyers-now-face-14-to-26-weeks-says-report/": {
+   "verdict": "rumor",
+   "note": "Based on one China Times report citing unnamed supply-chain sources.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [],
+   "history": []
+  },
+  "https://wccftech.com/intel-core-ultra-9-4970k-bfc-reportedly-gets-5-5-ghz-turbo-clock-alongside-144-mb-llc-cache/": {
+   "verdict": "rumor",
+   "note": "Leak. The 28-core 4970K BFC with up to 144 MB cache was also in October's leak (Tom's Hardware, TechPowerUp); the 5.5 GHz clock is new and single-source.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "Tom's Hardware (October leak)",
+     "url": "https://www.tomshardware.com/pc-components/cpus/rumored-intel-nova-lake-table-lists-three-bfc-chips-with-up-to-144mb-of-l3-next-gen-cpu-lineup-takes-shape-with-up-to-28-cores-in-core-ultra-9-4970k-bfc"
+    }
+   ],
+   "history": []
+  },
+  "https://wccftech.com/nvidia-rtx-5070s-cheapest-listing-in-japan-climbs-44-in-four-months/": {
+   "verdict": "rumor",
+   "note": "Only one report so far.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [],
+   "history": []
+  },
+  "https://wccftech.com/your-chrome-extensions-could-be-silently-wearing-out-your-ssd-adobe-acrobat-extension-implicated-in-over-300gb-of-write-activity-in-just-three-days/": {
+   "verdict": "rumor",
+   "note": "Based on one user's Reddit report.",
    "checked": "2026-11-26",
    "first": "2026-11-26",
    "sources": [],
