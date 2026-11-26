@@ -222,6 +222,15 @@ export const gpuAvgFps = (b: BenchItem, res: Res) => (gpuScore(b, res) / 100) * 
 /** Average fps a Ryzen 7 9800X3D can feed in the same games, at any resolution. */
 // In the GPU test games at 1080p the RTX 5090 reaches 204 fps with this CPU and is partly held back by it.
 const CPU_FPS_TOP = 215;
+/** Average fps a processor reaches with the RTX 5090 in the graphics card test games at a resolution:
+ *  what it can feed (its score × the 9800X3D's 215 fps), but never more than the RTX 5090 itself can draw
+ *  there. At 1440p and 4K the RTX 5090 becomes the limit for the fastest chips. An estimate, since the
+ *  processor tests give scores, not frame rates. */
+export function cpuAvgFps(cpu: BenchItem, res: Res): number {
+  const card = GPUS.find((g) => g.name === 'GeForce RTX 5090');
+  const feed = (cpu.score / 100) * CPU_FPS_TOP;
+  return card ? Math.min(feed, gpuAvgFps(card, res)) : feed;
+}
 
 export interface Bottleneck {
   gpuFps: number;

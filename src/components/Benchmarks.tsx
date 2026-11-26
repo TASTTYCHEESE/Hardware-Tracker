@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { AppData } from '../lib/useData';
-import { BENCH_NOTE, bottleneck, CPU_TEST, GPU_TEST, gpuAvgFps, gpuScore, type BenchItem, type Kind, type Res } from '../lib/bench';
+import { BENCH_NOTE, bottleneck, cpuAvgFps, CPU_TEST, GPU_TEST, gpuAvgFps, gpuScore, type BenchItem, type Kind, type Res } from '../lib/bench';
 import { useFullBench } from '../lib/useFullBench';
 
 type FormPick = 'desktop' | 'laptop' | 'both';
@@ -122,20 +122,22 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
   const all = useFullBench();
   const gpu = kind === 'gpu';
   const scoreOf = (b: BenchItem) => (b.unrated ? -1 : gpu ? gpuScore(b, res) : b.score);
-  // What the row shows: fps for graphics cards (one decimal under 10), the score for processors.
+  const fpsOf = (b: BenchItem) => (gpu ? gpuAvgFps(b, res) : cpuAvgFps(b, res));
+  // The fps the row shows (one decimal under 10).
   const shownOf = (b: BenchItem) => {
     if (b.unrated) return -1;
-    if (!gpu) return b.score;
-    const f = gpuAvgFps(b, res);
+    const f = fpsOf(b);
     return f < 10 ? Math.round(f * 10) / 10 : Math.round(f);
   };
-  // Same number shown: the newer part first, then the one with better specs (more memory, or
-  // more cores and threads), then the exact score.
+  // Same fps shown: the newer part first, then the one with better specs (more memory, or more
+  // cores and threads), then the exact score. Processors at 1440p and 4K often share the RTX 5090's
+  // limit, so there the score decides first: otherwise any new chip would rank above faster old ones.
   const list = [...(gpu ? all.gpus : all.cpus)]
     .filter((b) => form === 'both' || b.form === form)
     .sort(
       (a, b) =>
         shownOf(b) - shownOf(a) ||
+        (gpu ? 0 : scoreOf(b) - scoreOf(a)) ||
         (b.year || 0) - (a.year || 0) ||
         (b.vram || 0) - (a.vram || 0) ||
         (b.cores || 0) - (a.cores || 0) ||
@@ -145,7 +147,7 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
     );
   const makers = [...new Set(list.map((b) => b.maker))];
   const rows = list.filter((b) => (maker === 'all' || b.maker === maker) && q.toLowerCase().split(/\s+/).every((w) => b.name.toLowerCase().includes(w)));
-  const top = list[0] && !list[0].unrated ? scoreOf(list[0]) : 100;
+  const top = list[0] && !list[0].unrated ? fpsOf(list[0]) : 100;
   const counts = { tested: list.filter((b) => !b.unrated && !b.est).length, est: list.filter((b) => b.est).length, unrated: list.filter((b) => b.unrated).length };
 
   return (
@@ -161,7 +163,7 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
         <p className="muted small">
           {gpu
             ? `Average frame rate across ${GPU_TEST.games.length} games at ${res}, and the score relative to the GeForce RTX 4090 (100).`
-            : `Average gaming performance across ${CPU_TEST.games.length} games, relative to the Ryzen 7 9800X3D (100).`}
+            : `Average frame rate at ${res} with a GeForce RTX 5090, and the score relative to the Ryzen 7 9800X3D (100) from ${CPU_TEST.games.length} games.`}
         </p>
         {!gpu && (
           <details className="bench-setup small">
@@ -173,7 +175,7 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
               <strong>PC:</strong> {CPU_TEST.pc}. <strong>Settings:</strong> {CPU_TEST.settings}.
             </p>
             <p className="muted">
-              The score is the average across all the games (geometric mean), from Tom's Hardware's 2026 tests, checked against TechSpot / Hardware Unboxed's 14-game tests (they agree within about 2%). Older processors come from Tom's 2020-2022 tests, done with an RTX 3090. The sources give scores, not frame rates, so there's no fps here: the bottleneck checker above shows what a processor means in fps with your graphics card. Models marked "estimate" weren't tested themselves and are placed from a close sibling (for example the F version of a tested chip).
+              The score is the average across all the games (geometric mean), from Tom's Hardware's 2026 tests, checked against TechSpot / Hardware Unboxed's 14-game tests (they agree within about 2%). Older processors come from Tom's 2020-2022 tests, done with an RTX 3090. The sources give scores, not frame rates, so the fps is worked out from the score: the Ryzen 7 9800X3D feeds about 215 fps on average in the graphics card test games, and the others in proportion to their score. It's capped at what the RTX 5090 itself draws at that resolution (about 186 fps at 1440p and 127 fps at 4K), which is why the fastest chips show the same fps at higher resolutions: there the graphics card is the limit. The bottleneck checker above shows what a processor means with your own graphics card. Models marked "estimate" weren't tested themselves and are placed from a close sibling (for example the F version of a tested chip).
             </p>
           </details>
         )}
@@ -220,17 +222,15 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
               </button>
             ))}
           </div>
-          {gpu && (
-            <div className="seg">
-              {(['1080p', '1440p', '4K'] as Res[]).map((x) => (
-                <button key={x} className={res === x ? 'seg-btn on' : 'seg-btn'} onClick={() => (setRes(x), store('hwt-bench-res', x))}>
-                  {x}
-                </button>
-              ))}
-            </div>
-          )}
+          <div className="seg">
+            {(['1080p', '1440p', '4K'] as Res[]).map((x) => (
+              <button key={x} className={res === x ? 'seg-btn on' : 'seg-btn'} onClick={() => (setRes(x), store('hwt-bench-res', x))}>
+                {x}
+              </button>
+            ))}
+          </div>
           <select className="select" value={maker} onChange={(e) => setMaker(e.target.value)}>
-            <option value="all">All makers</option>
+            <option value="all">All brands</option>
             {makers.map((m) => (
               <option key={m}>{m}</option>
             ))}
@@ -241,6 +241,11 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
           {list.length} {gpu ? 'graphics cards' : 'processors'}: {counts.tested} tested, {counts.est} estimated
           {counts.unrated ? `, ${counts.unrated} not rated` : ''}.{!all.full && ' Showing the built-in desktop list: the full list loads with the hardware catalog.'}
         </p>
+        {!gpu && res !== '1080p' && (
+          <p className="small bench-note">
+            At {res} the RTX 5090 is the limit for the faster processors, so many of them show the same fps. The score below each one still shows how fast the processor itself is.
+          </p>
+        )}
         <div className="bench-list">
           {rows.slice(0, shown).map((b) => (
             <div key={b.name} className={b.unrated ? 'bench-row unrated' : 'bench-row'}>
@@ -259,17 +264,15 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
                 </span>
               </div>
               <div className="bench-bar">
-                {!b.unrated && <div className={`mk-${b.maker.toLowerCase()}`} style={{ width: `${Math.max(0.5, (scoreOf(b) / top) * 100)}%` }} />}
+                {!b.unrated && <div className={`mk-${b.maker.toLowerCase()}`} style={{ width: `${Math.max(0.5, (fpsOf(b) / top) * 100)}%` }} />}
               </div>
               {b.unrated ? (
                 <span className="bench-score muted">–</span>
-              ) : gpu ? (
+              ) : (
                 <span className="bench-score bench-fps">
-                  <b>{gpuAvgFps(b, res) < 10 ? gpuAvgFps(b, res).toFixed(1) : Math.round(gpuAvgFps(b, res))} fps</b>
+                  <b>{shownOf(b)} fps</b>
                   <span className="muted small">score {scoreOf(b)}</span>
                 </span>
-              ) : (
-                <b className="bench-score">{b.score}</b>
               )}
             </div>
           ))}
