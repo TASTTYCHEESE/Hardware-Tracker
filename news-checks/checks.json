@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T15:25:00Z",
+ "updated": "2026-11-26T18:20:00Z",
  "items": {
   "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
    "verdict": "confirmed",
@@ -247,6 +247,30 @@
     {
      "title": "Wccftech: Thermal Grizzly launches Delid-Heat-Mate",
      "url": "https://wccftech.com/thermal-grizzly-launches-delid-heat-mate/"
+    }
+   ]
+  },
+  "https://www.tomshardware.com/tech-industry/photonics/inside-the-indium-phosphide-squeeze-and-the-optical-boom-inp-remains-tightly-constrained-as-the-demand-from-ai-puts-the-entire-supply-chain-under-pressure": {
+   "verdict": "confirmed",
+   "note": "The indium phosphide shortage for AI optical parts is also reported by TrendForce, and Lumentum's CEO has warned about it.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "TrendForce: InP shortage emerges as AI optical interconnect bottleneck",
+     "url": "https://www.trendforce.com/news/2026/08/06/news-inp-shortage-emerges-as-ai-optical-interconnect-bottleneck/"
+    }
+   ]
+  },
+  "https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license": {
+   "verdict": "rumor",
+   "note": "Widely repeated, but every article traces back to one report. Nvidia and the US Commerce Department haven't confirmed it yet.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "Benzinga: Nvidia pauses server shipments to 4 Southeast Asian nations (report)",
+     "url": "https://www.benzinga.com/markets/tech/26/11/63661506/nvidia-pauses-server-shipments-to-4-southeast-asian-nations-as-us-tightens-china-ai-chip-controls-report"
     }
    ]
   }
