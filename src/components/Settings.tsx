@@ -3,6 +3,7 @@ import type { AppData } from '../lib/useData';
 import { androidUpdateStatus, api, openAndroidInstallSettings } from '../lib/platform';
 import { DEFAULT_FEEDS } from '../lib/feeds';
 import { LanguagePicker } from './LanguagePicker';
+import { HeadlineHistory } from './HeadlineHistory';
 
 export function SettingsPage({ data }: { data: AppData }) {
   const s = data.settings;
@@ -110,6 +111,8 @@ export function SettingsPage({ data }: { data: AppData }) {
         <p className="muted small">The language of the whole app, including news and recaps (translated with Google Translate). Product names stay as they are.</p>
         <LanguagePicker data={data} />
       </section>
+
+      <HeadlineHistory data={data} />
 
       <section className="card">
         <h3>Notifications</h3>

@@ -28,6 +28,8 @@ interface Settings {
   newsKeywords?: string[];
   /** ids of keyword-alert articles already seen */
   newsSeen?: string[];
+  /** Desktop: keep saved headlines for 3, 14 or 30 days; 0 or unset = forever */
+  newsKeepDays?: 0 | 3 | 14 | 30;
   /** translate non-English headlines to English (default on) */
   translateNews?: boolean;
   /** products the user added to the price tracker */
@@ -87,6 +89,8 @@ interface HwtApi {
   archiveArticles(list: FeedArticle[]): Promise<void>;
   listArchiveDays(): Promise<string[]>;
   readArchiveDay(day: string): Promise<FeedArticle[]>;
+  /** Delete saved headline days; returns how many were deleted. */
+  deleteArchiveDays?(days: string[]): Promise<number>;
   onDataChanged(cb: () => void): () => void;
   onNavigate?(cb: (target: string) => void): () => void;
   onHistory?(cb: (direction: number) => void): () => void;
@@ -115,6 +119,14 @@ declare global {
 
 const LS_KEY = 'hwt-settings';
 const ARCHIVE_KEY = 'hwt-news-archive';
+/** How many days of saved headlines phones and the web keep. */
+export const PHONE_KEEP_DAYS = 14;
+/** Phones and the web keep the last 2 weeks (today + 13 days); the oldest day drops off. */
+function pruneOld<T>(all: Record<string, T>): Record<string, T> {
+  const cutoff = localDay(Date.now() - (PHONE_KEEP_DAYS - 1) * 864e5);
+  for (const d of Object.keys(all)) if (d < cutoff) delete all[d];
+  return all;
+}
 
 /** Local calendar day (YYYY-MM-DD) of a timestamp; today when 0. */
 export function localDay(ts?: number): string {
@@ -408,16 +420,35 @@ const webApi: HwtApi = {
         const cur = (all[day] ||= []);
         if (!cur.some((x) => x.id === a.id)) cur.push(a);
       }
-      localStorage.setItem(ARCHIVE_KEY, JSON.stringify(all));
+      localStorage.setItem(ARCHIVE_KEY, JSON.stringify(pruneOld(all)));
     } catch {
       /* storage full or blocked */
     }
   },
   async listArchiveDays() {
     try {
-      return Object.keys(JSON.parse(localStorage.getItem(ARCHIVE_KEY) || '{}')).sort().reverse();
+      const all = JSON.parse(localStorage.getItem(ARCHIVE_KEY) || '{}');
+      const n = Object.keys(all).length;
+      const kept = pruneOld(all);
+      if (Object.keys(kept).length !== n) localStorage.setItem(ARCHIVE_KEY, JSON.stringify(kept));
+      return Object.keys(kept).sort().reverse();
     } catch {
       return [];
+    }
+  },
+  async deleteArchiveDays(days) {
+    try {
+      const all: Record<string, FeedArticle[]> = JSON.parse(localStorage.getItem(ARCHIVE_KEY) || '{}');
+      let n = 0;
+      for (const d of days) {
+        if (!Object.prototype.hasOwnProperty.call(all, d)) continue;
+        delete all[d];
+        n++;
+      }
+      localStorage.setItem(ARCHIVE_KEY, JSON.stringify(all));
+      return n;
+    } catch {
+      return 0;
     }
   },
   async readArchiveDay(day) {

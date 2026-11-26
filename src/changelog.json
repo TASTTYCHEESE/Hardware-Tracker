@@ -16,7 +16,8 @@
       "The bottleneck checker, deal checker and used prices use the new numbers.",
       "Phones: wide tables (PC Hardware, Price tracker) now slide sideways with your finger, and the product name column stays in place while you slide.",
       "Android: the phone's back button now goes back inside the app, like the back button on a mouse. It only leaves the app when there's nothing left to go back to.",
-      "Polish: on phones the PC Hardware filters scroll away instead of covering half the screen, and a tapped product's details scroll into view. Dates, wording and some translations are tidied up, and Settings no longer shows the recap folder on phones and the web, where it doesn't apply."
+      "Polish: on phones the PC Hardware filters scroll away instead of covering half the screen, and a tapped product's details scroll into view. Dates, wording and some translations are tidied up, and Settings no longer shows the recap folder on phones and the web, where it doesn't apply.",
+      "Headline history in Settings: phones keep the last 2 weeks of saved headlines (the oldest day drops off as a new one comes in), and on desktop you choose 3 days, 2 weeks, 1 month or forever. On both you can delete everything, the oldest 3 days, 2 weeks or month, or tick the days you want gone. Recaps always stay."
     ]
   },
   {

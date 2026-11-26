@@ -324,11 +324,37 @@ ipcMain.handle('archive-articles', async (_e, articles) => {
     const merged = existing.concat(list.filter((a) => !ids.has(a.id))).slice(-600);
     fs.writeFileSync(path.join(newsDir(), `${day}.json`), JSON.stringify(merged));
   }
+  pruneArchive();
 });
 
-ipcMain.handle('list-archive-days', async () =>
-  fs.readdirSync(newsDir()).filter((n) => /^\d{4}-\d{2}-\d{2}\.json$/.test(n)).map((n) => n.slice(0, 10)).sort().reverse(),
-);
+const archiveDays = () => fs.readdirSync(newsDir()).filter((n) => /^\d{4}-\d{2}-\d{2}\.json$/.test(n)).map((n) => n.slice(0, 10)).sort().reverse();
+const deleteDays = (days) => {
+  let n = 0;
+  for (const day of days) {
+    if (typeof day !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(day)) continue;
+    try {
+      fs.unlinkSync(path.join(newsDir(), `${day}.json`));
+      n++;
+    } catch {
+      /* already gone */
+    }
+  }
+  return n;
+};
+/** "Keep headlines for" setting: 3, 14 or 30 days, or 0 / unset = forever. Today counts as day 1. */
+const KEEP_DAYS = new Set([0, 3, 14, 30]);
+const pruneArchive = () => {
+  const keep = Number(readSettings().newsKeepDays) || 0;
+  if (!keep || !KEEP_DAYS.has(keep)) return 0;
+  const cutoff = dayOf(Date.now() - (keep - 1) * 864e5);
+  return deleteDays(archiveDays().filter((d) => d < cutoff));
+};
+
+ipcMain.handle('list-archive-days', async () => {
+  pruneArchive();
+  return archiveDays();
+});
+ipcMain.handle('delete-archive-days', async (_e, days) => (Array.isArray(days) ? deleteDays(days.slice(0, 5000)) : 0));
 
 ipcMain.handle('read-archive-day', async (_e, day) => (/^\d{4}-\d{2}-\d{2}$/.test(day) ? readDay(day) : []));
 
@@ -348,6 +374,7 @@ ipcMain.handle('set-settings', async (_e, patch) => {
   }
   if ('dataDir' in clean && clean.dataDir && (typeof clean.dataDir !== 'string' || !path.isAbsolute(clean.dataDir))) throw new Error('Bad folder');
   for (const k of ['catalogUrl', 'syncUrl']) if (clean[k] && (typeof clean[k] !== 'string' || !/^https?:\/\//i.test(clean[k]))) throw new Error('Bad URL');
+  if ('newsKeepDays' in clean && !KEEP_DAYS.has(clean.newsKeepDays)) throw new Error('Bad setting');
   patch = clean;
   const next = { ...readSettings(), ...patch };
   writeSettings(next);
@@ -357,6 +384,7 @@ ipcMain.handle('set-settings', async (_e, patch) => {
   }
   if ('startWithWindows' in patch) applyLoginItem();
   if ('autoInstallUpdates' in patch && upd) upd.applySettings();
+  if ('newsKeepDays' in patch) pruneArchive();
   return { ...next, dataDir: dataDir() };
 });
 

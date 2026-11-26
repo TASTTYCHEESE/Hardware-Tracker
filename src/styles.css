@@ -658,3 +658,17 @@ textarea {
 .fc-orig { display: block; margin-top: 3px; font-size: 12px; font-weight: 400; opacity: 0.75; }
 .fc-struck { text-decoration: line-through; opacity: 0.7; }
 .hl-title .fc, .hl-title .fc-orig { white-space: normal; }
+
+/* ---- Settings: headline history ---- */
+.btn.danger { background: transparent; color: var(--up); border: 1px solid #6b2a2a; }
+.btn.danger:hover:not(:disabled) { background: rgba(255, 107, 107, .1); }
+.link-btn { background: none; border: 0; padding: 0; color: var(--accent); font: inherit; cursor: pointer; }
+.link-btn:hover { text-decoration: underline; }
+.hh .ok { color: var(--down); }
+.hh-keep .seg { flex-wrap: wrap; }
+.hh-count { margin: 10px 0 0; }
+.hh-pick { margin-top: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
+.hh-days { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 2px 12px; max-height: 260px; overflow: auto; margin: 8px 0 10px; }
+.hh-days .check { margin: 0; padding: 4px 0; }
+.hh-confirm { margin-top: 10px; padding: 10px 12px; border: 1px solid #6b2a2a; border-radius: 10px; background: rgba(255, 107, 107, .06); }
+.hh-confirm p { margin: 0; }

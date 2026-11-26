@@ -12,6 +12,7 @@ contextBridge.exposeInMainWorld('hwt', {
   archiveArticles: (list) => ipcRenderer.invoke('archive-articles', list),
   listArchiveDays: () => ipcRenderer.invoke('list-archive-days'),
   readArchiveDay: (day) => ipcRenderer.invoke('read-archive-day', day),
+  deleteArchiveDays: (days) => ipcRenderer.invoke('delete-archive-days', days),
   notify: (title, body) => ipcRenderer.invoke('notify', { title, body }),
   appInfo: () => ipcRenderer.invoke('app-info'),
   checkForUpdates: () => ipcRenderer.invoke('check-updates'),
