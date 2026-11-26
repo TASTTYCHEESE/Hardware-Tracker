@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T18:20:00Z",
+ "updated": "2026-11-26T21:20:00Z",
  "items": {
   "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
    "verdict": "confirmed",
@@ -264,13 +264,33 @@
   },
   "https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license": {
    "verdict": "rumor",
-   "note": "Widely repeated, but every article traces back to one report. Nvidia and the US Commerce Department haven't confirmed it yet.",
+   "note": "Widely repeated, but all of it traces back to one Financial Times report. Nvidia and the US Commerce Department haven't confirmed it yet.",
    "checked": "2026-11-26",
    "first": "2026-11-26",
    "sources": [
     {
      "title": "Benzinga: Nvidia pauses server shipments to 4 Southeast Asian nations (report)",
      "url": "https://www.benzinga.com/markets/tech/26/11/63661506/nvidia-pauses-server-shipments-to-4-southeast-asian-nations-as-us-tightens-china-ai-chip-controls-report"
+    },
+    {
+     "title": "US News (Reuters): Nvidia halts server shipments to four Southeast Asian countries, FT reports",
+     "url": "https://www.usnews.com/news/top-news/articles/2026-11-26/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports"
+    }
+   ]
+  },
+  "https://www.tomshardware.com/tech-industry/big-tech/dennys-touts-renewed-support-for-nvidia-ceo-jensen-huang-following-reinstatement-says-some-things-you-just-dont-take-off-the-menu": {
+   "verdict": "confirmed",
+   "note": "Denny's posted the statement welcoming Jensen Huang back as Nvidia CEO, reported by CNBC and Kotaku.",
+   "checked": "2026-11-26",
+   "first": "2026-11-26",
+   "sources": [
+    {
+     "title": "CNBC: Denny's welcomes Jensen Huang back as Nvidia CEO",
+     "url": "https://www.cnbc.com/2026/11/26/dennys-jensen-huang-nvidia.html"
+    },
+    {
+     "title": "Kotaku: Denny's posts statement celebrating Jensen Huang's return",
+     "url": "https://kotaku.com/dennys-posts-statement-celebrating-jensen-huangs-return-as-nvidia-ceo-some-things-you-just-dont-take-off-the-menu-2001000521"
     }
    ]
   }
