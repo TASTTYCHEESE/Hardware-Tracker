@@ -143,11 +143,17 @@ def build_gpus():
             'fp32': x.get('fp32'), 'vram': gb(x.get('memory')), 'dx': dx(x.get('directx')),
         }
         if t:
-            r.update({'score': t['score'], 's1080': t.get('s1080'), 's4k': t.get('s4k'), 'tested': not t.get('est')})
-            if t.get('msrp'):
-                r['msrp'] = t['msrp']
-            if t.get('vram'):
-                r['vram'] = t['vram']
+            exact = norm(t['name']) == key
+            # Matched through the bare name (e.g. "RTX 3080 12 GB" -> tested "RTX 3080"): same chip, so the
+            # score carries over as an estimate, but the memory size and release year stay this card's own.
+            r.update({'score': t['score'], 's1080': t.get('s1080'), 's4k': t.get('s4k'), 'tested': exact and not t.get('est')})
+            if exact:
+                if t.get('msrp'):
+                    r['msrp'] = t['msrp']
+                if t.get('vram'):
+                    r['vram'] = t['vram']
+                if t.get('year'):
+                    r['year'] = t['year']
         rows.append(r)
     # tested cards the catalog doesn't have (or names it differently)
     for t in M['gpus']:
@@ -321,6 +327,8 @@ def build_cpus():
             r.update({'score': t['score'], 'tested': not t.get('est')})
             if t.get('msrp'):
                 r['msrp'] = t['msrp']
+            if t.get('year'):
+                r['year'] = t['year']  # hand-checked launch year (the catalog has e.g. the 14900KS in 2023)
         rows.append(r)
     for t in M['cpus']:
         if norm(t['name']) not in seen:

@@ -122,7 +122,27 @@ export function Benchmarks({ data: _data }: { data: AppData }) {
   const all = useFullBench();
   const gpu = kind === 'gpu';
   const scoreOf = (b: BenchItem) => (b.unrated ? -1 : gpu ? gpuScore(b, res) : b.score);
-  const list = [...(gpu ? all.gpus : all.cpus)].filter((b) => form === 'both' || b.form === form).sort((a, b) => scoreOf(b) - scoreOf(a) || a.name.localeCompare(b.name));
+  // What the row shows: fps for graphics cards (one decimal under 10), the score for processors.
+  const shownOf = (b: BenchItem) => {
+    if (b.unrated) return -1;
+    if (!gpu) return b.score;
+    const f = gpuAvgFps(b, res);
+    return f < 10 ? Math.round(f * 10) / 10 : Math.round(f);
+  };
+  // Same number shown: the newer part first, then the one with better specs (more memory, or
+  // more cores and threads), then the exact score.
+  const list = [...(gpu ? all.gpus : all.cpus)]
+    .filter((b) => form === 'both' || b.form === form)
+    .sort(
+      (a, b) =>
+        shownOf(b) - shownOf(a) ||
+        (b.year || 0) - (a.year || 0) ||
+        (b.vram || 0) - (a.vram || 0) ||
+        (b.cores || 0) - (a.cores || 0) ||
+        (b.threads || 0) - (a.threads || 0) ||
+        scoreOf(b) - scoreOf(a) ||
+        a.name.localeCompare(b.name),
+    );
   const makers = [...new Set(list.map((b) => b.maker))];
   const rows = list.filter((b) => (maker === 'all' || b.maker === maker) && q.toLowerCase().split(/\s+/).every((w) => b.name.toLowerCase().includes(w)));
   const top = list[0] && !list[0].unrated ? scoreOf(list[0]) : 100;
