@@ -2,7 +2,7 @@
   {
     "version": "0.9.9",
     "date": "2026-11-26",
-    "title": "The Accuracy Update",
+    "title": "The Final Beta Update",
     "notes": [
       "Graphics card benchmarks redone from several independent sources: Tom's Hardware game tests (2020 to 2026 suites) and UL 3DMark Steel Nomad, each put on the same 1440p scale and averaged, with results that disagree with the rest left out. Checked against TechSpot and Notebookcheck.",
       "Fixes cards that were ranked wrong, for example the RTX 4080 was shown well ahead of the RTX 5070 Ti and RX 9070 XT; they are in fact about equal. The RTX 5080, RX 9070 and the RTX 40 and RX 7000 cards also moved up, and a few old cards moved slightly.",
