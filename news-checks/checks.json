@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T06:15:00Z",
+  "updated": "2026-11-27T09:15:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -305,6 +305,23 @@
           "url": "https://chipdispatch.com/articles/export-banned-nvidia-b300-servers-sell-openly-in-shenzhen-at-3-4-million"
         }
       ]
+    },
+    "https://www.computerbase.de/news/prozessoren/tau-scaling-cpus-huawei-entwickelt-eigene-eda-werkzeuge.100550/": {
+      "verdict": "confirmed",
+      "note": "SCMP and Digital Today also report Chinese EDA software firms working with Huawei on chip-design tools for its Tau Scaling approach.",
+      "checked": "2026-11-27",
+      "first": "2026-11-27",
+      "sources": [
+        {
+          "title": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/big-tech/article/3356853/chinas-chip-software-firms-back-huaweis-new-scaling-law-can-they-catch-us-rivals"
+        },
+        {
+          "title": "Digital Today",
+          "url": "https://www.digitaltoday.co.kr/en/view/63321/chinas-eda-industry-joins-huaweis-tau-scaling-3d-chip-push-commercialisation-seen-4-to-5-years-away"
+        }
+      ],
+      "history": []
     }
   }
 }
