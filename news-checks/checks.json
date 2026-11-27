@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T09:15:00Z",
+  "updated": "2026-11-27T12:20:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -319,6 +319,49 @@
         {
           "title": "Digital Today",
           "url": "https://www.digitaltoday.co.kr/en/view/63321/chinas-eda-industry-joins-huaweis-tau-scaling-3d-chip-push-commercialisation-seen-4-to-5-years-away"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/big-tech/nvidia-agrees-to-usd290-million-settlement-over-2018-crypto-mining-gpu-sales-ends-eight-year-investor-lawsuit-without-admitting-wrongdoing": {
+      "verdict": "rumor",
+      "note": "The class action itself is well documented (class certified in March 2026), but no second source for the $290 million settlement was found yet.",
+      "checked": "2026-11-27",
+      "first": "2026-11-27",
+      "sources": [
+        {
+          "title": "The Block: class certified",
+          "url": "https://www.theblock.co/news/regulation/2026-03-26-nvidia-faces-certified-class-action-over-crypto-revenue-disclosures-395248"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival": {
+      "verdict": "confirmed",
+      "note": "Local TV and DatacenterDynamics also report Texas regulators (TCEQ) resuming data center permits after the governor's pause.",
+      "checked": "2026-11-27",
+      "first": "2026-11-27",
+      "sources": [
+        {
+          "title": "DatacenterDynamics",
+          "url": "https://datacenterdynamics.com/en/news/texas-environmental-regulator-resumes-data-center-permitting-following-ercot-review"
+        },
+        {
+          "title": "CBS Austin",
+          "url": "https://cbsaustin.com/news/local/governor-abbott-tceq-resume-data-center-permitting-after-moratorium-ends"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/external-hdds/20tb-wd-elements-external-hdd-is-at-its-lowest-price-this-year-usd549-storage-drive-is-2-75-cents-per-gb": {
+      "verdict": "rumor",
+      "note": "Only a Slickdeals post also shows the $549.99 price; the live Amazon listing was not checked. Deal prices change quickly.",
+      "checked": "2026-11-27",
+      "first": "2026-11-27",
+      "sources": [
+        {
+          "title": "Slickdeals",
+          "url": "https://slickdeals.net/f/20111139-wd-20tb-elements-desktop-external-hard-drive-usb-3-0-drive-for-plug-and-play-storage-wdbwlg0200hbk-nesn-549-99"
         }
       ],
       "history": []
