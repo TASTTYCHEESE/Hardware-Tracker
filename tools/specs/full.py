@@ -293,8 +293,14 @@ def attach_all(categories: list, refresh: bool = True) -> None:
 
 
 if __name__ == '__main__':
-    path = os.path.join(HERE, '..', '..', 'catalog', 'cpu.json')
-    cat = json.load(open(path, encoding='utf-8'))
-    attach_all([cat])
-    with open(path, 'w', encoding='utf-8') as f:
-        f.write(json.dumps(cat, ensure_ascii=False, separators=(',', ':')))
+    import glob
+    cat_dir = os.path.join(HERE, '..', '..', 'catalog')
+    paths = [os.path.join(cat_dir, 'cpu.json')] + [os.path.join(cat_dir, os.path.basename(p)) for p in glob.glob(os.path.join(PAGES_DIR, '*.json'))
+                                                   if os.path.basename(p) != 'cpu.json']
+    for path in paths:
+        if not os.path.exists(path):
+            continue
+        cat = json.load(open(path, encoding='utf-8'))
+        attach_all([cat], refresh=os.path.basename(path) == 'cpu.json')
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(json.dumps(cat, ensure_ascii=False, separators=(',', ':')))
