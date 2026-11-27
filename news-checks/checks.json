@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T12:20:00Z",
+  "updated": "2026-11-27T19:19:17Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -36,20 +36,50 @@
       "history": []
     },
     "https://www.kitguru.net/peripherals/mouse/joao-silva/zowie-brings-8000hz-wireless-and-a-display-equipped-receiver-to-its-esports-mouse-lineup/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no other report or Zowie page found yet.",
-      "checked": "2026-11-26",
+      "verdict": "confirmed",
+      "note": "Confirmed: Zowie's own press release announces the EW mice with 8K wireless polling and a receiver with a display.",
+      "checked": "2026-11-27",
       "first": "2026-11-26",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "ZOWIE press release: New EW version gaming mice",
+          "url": "https://zowie.benq.com/en-us/news/2026/zowie-ew-mice-press-release.html"
+        },
+        {
+          "title": "Funky Kit: ZOWIE announces EW version of its gaming mice with 8K polling rate",
+          "url": "https://www.funkykit.com/news/zowie-announces-ew-version-of-its-gaming-mice-with-8k-polling-rate"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-26",
+          "verdict": "rumor",
+          "note": "Only one source so far: no other report or Zowie page found yet."
+        }
+      ]
     },
     "https://www.kitguru.net/components/cooling/joao-silva/geometric-future-launches-colour-matched-psus-and-fans-for-themed-pc-builds/": {
-      "verdict": "rumor",
-      "note": "Only one source so far.",
-      "checked": "2026-11-26",
+      "verdict": "confirmed",
+      "note": "Confirmed: TechPowerUp and eTeknix also report the Alpha series PSUs and Squama 3005 fans in matching colours.",
+      "checked": "2026-11-27",
       "first": "2026-11-26",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "TechPowerUp: Geometric Future debuts a color-matching PSU and fan lineup",
+          "url": "https://www.techpowerup.com/355159/geometric-future-debuts-a-color-matching-psu-and-fan-lineup-alpha-series-and-squama-3005"
+        },
+        {
+          "title": "eTeknix: Geometric Future launches colourful PSU and fan series",
+          "url": "https://www.eteknix.com/geometric-future-launches-colourful-power-supply-and-fan-series/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-26",
+          "verdict": "rumor",
+          "note": "Only one source so far."
+        }
+      ]
     },
     "https://wccftech.com/tsmc-plans-22-6-billion-chip-fab-with-2nm-tech-in-brazos-county-texas-with-construction-from-2027-to-2031-and-2099-jobs-filings-show/": {
       "verdict": "confirmed",
@@ -76,8 +106,8 @@
     },
     "https://wccftech.com/nvidia-notifies-board-partners-of-20-30-reduction-in-gaming-gpu-supply/": {
       "verdict": "rumor",
-      "note": "Still one source: VideoCardz, TechPowerUp and TweakTown now report it too, but all of them repeat the same Board Channels forum post. Nvidia hasn't commented.",
-      "checked": "2026-11-26",
+      "note": "Still one source: everything traces back to one post on a Chinese distribution forum. KitGuru points out that the post is about supply for China, and it is unclear whether other regions are affected. Nvidia hasn't commented.",
+      "checked": "2026-11-27",
       "first": "2026-11-26",
       "sources": [
         {
@@ -98,7 +128,7 @@
     "https://wccftech.com/nvidia-faces-booming-demand-despite-woes-as-b300-lead-times-reportedly-stretch-to-40-weeks-for-new-orders-gb300-buyers-now-face-14-to-26-weeks-says-report/": {
       "verdict": "rumor",
       "note": "Still one source: a single Taiwanese media report, repeated by other sites. Nvidia hasn't confirmed lead times.",
-      "checked": "2026-11-26",
+      "checked": "2026-11-27",
       "first": "2026-11-26",
       "sources": [],
       "history": []
@@ -106,7 +136,7 @@
     "https://wccftech.com/intel-core-ultra-9-4970k-bfc-reportedly-gets-5-5-ghz-turbo-clock-alongside-144-mb-llc-cache/": {
       "verdict": "rumor",
       "note": "A leak, not an Intel announcement. Tom's Hardware, TechPowerUp and Notebookcheck report the same leaked spec list (up to 5.5 GHz, 144 MB cache, February 2027), so the leak is real, but the specs aren't confirmed.",
-      "checked": "2026-11-26",
+      "checked": "2026-11-27",
       "first": "2026-11-26",
       "sources": [
         {
@@ -127,7 +157,7 @@
     "https://wccftech.com/nvidia-rtx-5070s-cheapest-listing-in-japan-climbs-44-in-four-months/": {
       "verdict": "rumor",
       "note": "Only one report so far.",
-      "checked": "2026-11-26",
+      "checked": "2026-11-27",
       "first": "2026-11-26",
       "sources": [],
       "history": []
@@ -135,7 +165,7 @@
     "https://wccftech.com/your-chrome-extensions-could-be-silently-wearing-out-your-ssd-adobe-acrobat-extension-implicated-in-over-300gb-of-write-activity-in-just-three-days/": {
       "verdict": "rumor",
       "note": "Still one source: one user's measurement, repeated by other sites. Adobe hasn't commented and no outlet has reproduced it.",
-      "checked": "2026-11-26",
+      "checked": "2026-11-27",
       "first": "2026-11-26",
       "sources": [],
       "history": []
@@ -177,7 +207,7 @@
     "https://www.computerbase.de/news/prozessoren/intel-core-ultra-4000-bfc-geruechte-melden-start-mit-nur-max-5-5-ghz-im-februar-2027.100515/": {
       "verdict": "rumor",
       "note": "A leak, as the headline says. Several outlets report the same leaked list; Intel hasn't announced specs or a date.",
-      "checked": "2026-11-26",
+      "checked": "2026-11-27",
       "first": "2026-11-26",
       "sources": [
         {
@@ -248,7 +278,8 @@
           "title": "Wccftech: Thermal Grizzly launches Delid-Heat-Mate",
           "url": "https://wccftech.com/thermal-grizzly-launches-delid-heat-mate/"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.tomshardware.com/tech-industry/photonics/inside-the-indium-phosphide-squeeze-and-the-optical-boom-inp-remains-tightly-constrained-as-the-demand-from-ai-puts-the-entire-supply-chain-under-pressure": {
       "verdict": "confirmed",
@@ -260,12 +291,13 @@
           "title": "TrendForce: InP shortage emerges as AI optical interconnect bottleneck",
           "url": "https://www.trendforce.com/news/2026/08/06/news-inp-shortage-emerges-as-ai-optical-interconnect-bottleneck/"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license": {
-      "verdict": "rumor",
-      "note": "Widely repeated, but all of it traces back to one Financial Times report. Nvidia and the US Commerce Department haven't confirmed it yet.",
-      "checked": "2026-11-26",
+      "verdict": "confirmed",
+      "note": "Confirmed by two separate reports: the Financial Times and, separately, the Wall Street Journal (cited by TechCrunch) both say Nvidia told partners such as Dell and Super Micro to pause server shipments to four Southeast Asian countries. Nvidia hasn't commented publicly.",
+      "checked": "2026-11-27",
       "first": "2026-11-26",
       "sources": [
         {
@@ -275,6 +307,17 @@
         {
           "title": "US News (Reuters): Nvidia halts server shipments to four Southeast Asian countries, FT reports",
           "url": "https://www.usnews.com/news/top-news/articles/2026-11-26/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports"
+        },
+        {
+          "title": "TechCrunch (citing the Wall Street Journal): Nvidia hits pause on chip shipments to Southeast Asia",
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-26",
+          "verdict": "rumor",
+          "note": "Widely repeated, but all of it traces back to one Financial Times report. Nvidia and the US Commerce Department haven't confirmed it yet."
         }
       ]
     },
@@ -292,7 +335,8 @@
           "title": "Kotaku: Denny's posts statement celebrating Jensen Huang's return",
           "url": "https://kotaku.com/dennys-posts-statement-celebrating-jensen-huangs-return-as-nvidia-ceo-some-things-you-just-dont-take-off-the-menu-2001000521"
         }
-      ]
+      ],
+      "history": []
     },
     "https://wccftech.com/export-banned-nvidia-blackwell-b300-servers-openly-sold-china-3-4-million/": {
       "verdict": "rumor",
@@ -304,7 +348,8 @@
           "title": "Chip Dispatch: Nvidia B300 servers sold in Shenzhen despite export ban",
           "url": "https://chipdispatch.com/articles/export-banned-nvidia-b300-servers-sell-openly-in-shenzhen-at-3-4-million"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.computerbase.de/news/prozessoren/tau-scaling-cpus-huawei-entwickelt-eigene-eda-werkzeuge.100550/": {
       "verdict": "confirmed",
@@ -324,17 +369,31 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/big-tech/nvidia-agrees-to-usd290-million-settlement-over-2018-crypto-mining-gpu-sales-ends-eight-year-investor-lawsuit-without-admitting-wrongdoing": {
-      "verdict": "rumor",
-      "note": "The class action itself is well documented (class certified in March 2026), but no second source for the $290 million settlement was found yet.",
+      "verdict": "confirmed",
+      "note": "Confirmed: Reuters (cited by ComputerBase), Law360 and VideoCardz all report the $290 million settlement of the 2018 shareholder class action. The court still has to approve it.",
       "checked": "2026-11-27",
       "first": "2026-11-27",
       "sources": [
         {
           "title": "The Block: class certified",
           "url": "https://www.theblock.co/news/regulation/2026-03-26-nvidia-faces-certified-class-action-over-crypto-revenue-disclosures-395248"
+        },
+        {
+          "title": "Law360: Nvidia to exit investors' crypto chips case for $290M",
+          "url": "https://law360.com/articles/2559852/nvidia-to-exit-investors-crypto-chips-case-for-290m"
+        },
+        {
+          "title": "ComputerBase (citing Reuters): Nvidia stimmt Vergleich über 290 Millionen US-Dollar zu",
+          "url": "https://www.computerbase.de/news/wirtschaft/kryptomining-nvidia-stimmt-vergleich-ueber-290-millionen-us-dollar-zu.100535/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-11-27",
+          "verdict": "rumor",
+          "note": "The class action itself is well documented (class certified in March 2026), but no second source for the $290 million settlement was found yet."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival": {
       "verdict": "confirmed",
@@ -362,6 +421,124 @@
         {
           "title": "Slickdeals",
           "url": "https://slickdeals.net/f/20111139-wd-20tb-elements-desktop-external-hard-drive-usb-3-0-drive-for-plug-and-play-storage-wdbwlg0200hbk-nesn-549-99"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/analyst-jeff-pu-says-dram-prices-could-halve-in-2028-as-the-ai-memory-boom-cools-but-cheaper-ram-isnt-coming-next-year/": {
+      "verdict": "rumor",
+      "note": "An analyst's forecast, and only one report of it so far: the other sites found just repeat Wccftech. A separate Bernstein forecast from July also expected DRAM prices to fall by about half in 2028.",
+      "checked": "2026-11-27",
+      "first": "2026-11-27",
+      "sources": [
+        {
+          "title": "Notebookcheck: Bernstein expects DRAM prices to drop about 53% in 2028 (July 2026)",
+          "url": "https://www.notebookcheck.net/DRAM-crisis-Analysts-expect-drastic-price-drop-in-2028.1337992.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/hpe-ceo-antonio-neri-says-ai-cloud-companies-are-not-a-use-of-our-capital-and-sales-to-them-require-guarantees-and-prepayments/": {
+      "verdict": "confirmed",
+      "note": "Said on HPE's Q4 earnings call. Stocktwits and TIKR also report that HPE won't finance 'neocloud or high-risk customers'.",
+      "checked": "2026-11-27",
+      "first": "2026-11-27",
+      "sources": [
+        {
+          "title": "Stocktwits (Yahoo Finance): Hewlett Packard steers clear of financing 'neocloud or high-risk customers'",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/hewlett-packard-steers-clear-financing-055850464.html"
+        },
+        {
+          "title": "TIKR: HPE won't finance 'neocloud or high-risk customers'",
+          "url": "https://www.tikr.com/blog/hpe-wont-finance-neocloud-or-high-risk-customers-dell-carries-4-4-billion-of-lower-grade-receivables"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/nvidia-profile-inspector-creator-releases-g-sync-tweaks-tackling-oled-vrr-flicker-annoying-60-fps-stutter/": {
+      "verdict": "confirmed",
+      "note": "TweakTown and El Chapuzas Informático also report the free 'G-SYNC Tweaks' tool from the NVIDIA Profile Inspector developer (Orbmu2k). It makes low frame rate compensation start near the monitor's minimum refresh rate instead of about 60 Hz, which reduces flicker on OLED monitors.",
+      "checked": "2026-11-27",
+      "first": "2026-11-27",
+      "sources": [
+        {
+          "title": "TweakTown: New 'GSYNC Tweaks' app fixes LFC kicking in at 60Hz",
+          "url": "https://www.tweaktown.com/news/114773/new-gsync-tweaks-app-fixes-lfc-kicking-in-at-60hz-on-240hz-g-sync-monitors-app-built-by-nvidia-profile-inspector-developer/index.html"
+        },
+        {
+          "title": "El Chapuzas Informático: G-SYNC Tweaks",
+          "url": "https://elchapuzasinformatico.com/2026/11/nvidia-g-sync-tweaks/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/flextailgear-mb200-electric-air-duster-black-friday-deal/": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The Amazon price wasn't checked, and deal prices change quickly.",
+      "checked": "2026-11-27",
+      "first": "2026-11-27",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/peripherals/gaming-chairs/grab-a-new-secretlab-gaming-chair-or-desk-to-upgrade-your-setup-in-its-black-friday-sale-with-up-to-usd537-off-individual-discounts-and-big-bundle-deals-mean-you-can-score-huge-savings-on-top-models-including-the-titan-evo-and-magnus-pro": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The store prices weren't checked, and deal prices change quickly.",
+      "checked": "2026-11-27",
+      "first": "2026-11-27",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/this-clever-usd11-external-pc-power-switch-lets-you-boot-your-rig-without-reaching-under-your-desk-this-must-buy-upgrade-for-your-desk-has-rgb-mechanical-keys-and-a-two-meter-cable-a-perfect-gift-for-a-techie": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly.",
+      "checked": "2026-11-27",
+      "first": "2026-11-27",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/grafikkarten/gpu-demo-gallery-36-klassische-grafikkarten-demos-laufen-jetzt-im-browser.100554/": {
+      "verdict": "confirmed",
+      "note": "Hardware Busters and other sites also report the gallery of 36 classic GPU tech demos (from 3dfx to NVIDIA's Dawn) ported to the browser by developer Archit Khode.",
+      "checked": "2026-11-27",
+      "first": "2026-11-27",
+      "sources": [
+        {
+          "title": "Hardware Busters: 36 classic GPU tech demos now run in a browser tab",
+          "url": "https://hwbusters.com/news/36-classic-gpu-tech-demos-from-3dfxs-demoroom-to-nvidias-dawn-now-run-in-a-browser-tab/"
+        },
+        {
+          "title": "Digital Today: Classic GPU demos run in browser",
+          "url": "https://www.digitaltoday.co.kr/en/view/131780/classic-gpu-demos-run-in-browser-show-30-years-of-graphics-tech-progress"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/apps/google-play-weltweite-offenlegung-von-entwicklerdaten-sorgt-fuer-kritik.100553/": {
+      "verdict": "confirmed",
+      "note": "heise also reports that Google is making app developers worldwide show their address in the Play Store, and that the change is being criticized.",
+      "checked": "2026-11-27",
+      "first": "2026-11-27",
+      "sources": [
+        {
+          "title": "heise: Play Store: Weltweite Offenlegung von Entwickleradressen stößt auf Kritik",
+          "url": "https://www.heise.de/news/Play-Store-Google-zwingt-App-Entwickler-weltweit-zur-Angabe-ihrer-Adresse-11540239.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/ransomwarehelp-datenretter-sollen-heimlich-loesegeld-an-hacker-gezahlt-haben.100538/": {
+      "verdict": "confirmed",
+      "note": "The US Justice Department announced the indictment of RansomwareHelp's CTO, and Krebs on Security reports it too. These are charges, not a conviction, as the headline's 'sollen' says.",
+      "checked": "2026-11-27",
+      "first": "2026-11-27",
+      "sources": [
+        {
+          "title": "US DOJ press release: indictment in scheme to defraud ransomware victims",
+          "url": "https://www.justice.gov/opa/pr/colombian-national-indicted-scheme-defraud-victims-ransomware-attacks"
+        },
+        {
+          "title": "Krebs on Security: CTO of RansomwareHelp indicted for wire fraud",
+          "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
         }
       ],
       "history": []
