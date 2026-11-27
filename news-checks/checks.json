@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T00:15:00Z",
+ "updated": "2026-11-27T03:20:00Z",
  "items": {
   "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
    "verdict": "confirmed",
@@ -291,6 +291,18 @@
     {
      "title": "Kotaku: Denny's posts statement celebrating Jensen Huang's return",
      "url": "https://kotaku.com/dennys-posts-statement-celebrating-jensen-huangs-return-as-nvidia-ceo-some-things-you-just-dont-take-off-the-menu-2001000521"
+    }
+   ]
+  },
+  "https://wccftech.com/export-banned-nvidia-blackwell-b300-servers-openly-sold-china-3-4-million/": {
+   "verdict": "rumor",
+   "note": "Repeated by Tom's Hardware and others, but all of them trace back to the same report of Shenzhen sellers. Nvidia hasn't confirmed it.",
+   "checked": "2026-11-27",
+   "first": "2026-11-27",
+   "sources": [
+    {
+     "title": "Chip Dispatch: Nvidia B300 servers sold in Shenzhen despite export ban",
+     "url": "https://chipdispatch.com/articles/export-banned-nvidia-b300-servers-sell-openly-in-shenzhen-at-3-4-million"
     }
    ]
   }
