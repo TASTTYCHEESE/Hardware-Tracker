@@ -33,8 +33,10 @@ def main() -> None:
         c = json.load(open(os.path.join(cat_dir, f'{cid}.json'), encoding='utf-8'))
         seen = tried.get(cid, {})
         todo = sorted((i for i in c['items'] if 'full' not in i and i['id'] not in seen and i.get('kind') != 'GPU chip'), key=order)
+        skip = {'id', 'name', 'maker', 'year', 'pop_rank', 'steam_share', 'steam_peak', 'steam_peak_month', 'link', 'chip_id', 'kind', 'wd', 'full'}
         for i in todo[:n]:
-            print(f"{i['id']}\t{i['name']}\t{i.get('maker') or ''}\t{i.get('year') or ''}")
+            known = '; '.join(f"{k}={v}" for k, v in i.items() if k not in skip and isinstance(v, (str, int, float)))
+            print(f"{i['id']}\t{i['name']}\t{i.get('maker') or ''}\t{i.get('year') or ''}\t{known}")
         return
     total = have = 0
     for f in sorted(glob.glob(os.path.join(cat_dir, '*.json'))):
