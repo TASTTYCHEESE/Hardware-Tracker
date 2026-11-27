@@ -1,3 +1,4 @@
+import { keepCatalogNames } from '../lib/i18n';
 import { useEffect, useMemo, useState } from 'react';
 import { api } from '../lib/platform';
 import type { CatalogItem } from '../lib/catalog';
@@ -63,6 +64,7 @@ export function AddProducts({
     api
       .catalogCategory(id)
       .then((c) => {
+        keepCatalogNames(c);
         // Products sold in shops (they have a PCPartPicker rank), most popular first.
         const list = c.items
           .filter((i) => typeof i.pop_rank === 'number' && (id === 'cpu' || i.kind === 'GPU chip') && !/mobile|max-q|laptop/i.test(i.name))

@@ -1,3 +1,4 @@
+import { uiLocale } from '../lib/locale';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { convert, loadRates, type Currency, type Rates } from '../lib/fx';
 import type { AppData } from '../lib/useData';
@@ -29,7 +30,7 @@ function ProductName({ p, mine, remove }: { p: { model: string; category: Catego
 }
 
 const shortDate = (d: string) =>
-  new Date(`${d}T12:00:00`).toLocaleDateString(undefined, { day: 'numeric', month: 'short', ...(d.slice(0, 4) === String(new Date().getFullYear()) ? {} : { year: 'numeric' }) });
+  new Date(`${d}T12:00:00`).toLocaleDateString(uiLocale(), { day: 'numeric', month: 'short', ...(d.slice(0, 4) === String(new Date().getFullYear()) ? {} : { year: 'numeric' }) });
 
 const CAT_ORDER = ['GPU', 'CPU', 'RAM', 'Other'];
 const ORDER = COUNTRY_CODES as string[];

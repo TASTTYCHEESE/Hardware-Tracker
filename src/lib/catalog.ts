@@ -1,3 +1,4 @@
+import { uiLocale } from './locale';
 // PC Hardware catalog types (see tools/catalog/build.py for how it's built).
 
 export interface CatalogCategoryInfo {
@@ -89,7 +90,7 @@ export function labelFor(cat: CatalogCategory, key: string): string {
 export function formatValue(v: unknown, unit?: string): string {
   if (v === null || v === undefined || v === '') return '–';
   if (typeof v === 'number') {
-    const s = Number.isInteger(v) ? v.toLocaleString() : v.toLocaleString(undefined, { maximumFractionDigits: 3 });
+    const s = Number.isInteger(v) ? v.toLocaleString() : v.toLocaleString(uiLocale(), { maximumFractionDigits: 3 });
     return unit ? (unit === '"' || unit === '°' || unit === 'x' ? `${s}${unit}` : `${s} ${unit}`) : s;
   }
   if (typeof v === 'boolean') return v ? 'Yes' : 'No';

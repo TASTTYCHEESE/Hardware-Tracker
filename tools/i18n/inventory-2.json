@@ -1,0 +1,388 @@
+{
+ "Search {0} mice…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Mice list; {0} is the number of products, e.g. \"Search 9,688 mice…\"",
+  "placeholders": true
+ },
+ "Search {0} network cards (wired)…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Network cards (wired) list; {0} is the number of products, e.g. \"Search 9,688 network cards (wired)…\"",
+  "placeholders": true
+ },
+ "Search {0} graphics cards…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Graphics cards list; {0} is the number of products, e.g. \"Search 9,688 graphics cards…\"",
+  "placeholders": true
+ },
+ "Search {0} VR headsets…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the VR headsets list; {0} is the number of products, e.g. \"Search 9,688 VR headsets…\"",
+  "placeholders": true
+ },
+ "Search {0} custom water cooling…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Custom water cooling list; {0} is the number of products, e.g. \"Search 9,688 custom water cooling…\"",
+  "placeholders": true
+ },
+ "Search {0} thermal paste…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Thermal paste list; {0} is the number of products, e.g. \"Search 9,688 thermal paste…\"",
+  "placeholders": true
+ },
+ "Search {0} power supplies (PSU)…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Power supplies (PSU) list; {0} is the number of products, e.g. \"Search 9,688 power supplies (PSU)…\"",
+  "placeholders": true
+ },
+ "Search {0} game controllers…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Game controllers list; {0} is the number of products, e.g. \"Search 9,688 game controllers…\"",
+  "placeholders": true
+ },
+ "Search {0} drawing tablets…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Drawing tablets list; {0} is the number of products, e.g. \"Search 9,688 drawing tablets…\"",
+  "placeholders": true
+ },
+ "Search {0} graphics cards (GPUs)…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Graphics cards (GPUs) list; {0} is the number of products, e.g. \"Search 9,688 graphics cards (GPUs)…\"",
+  "placeholders": true
+ },
+ "Search {0} sound cards…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Sound cards list; {0} is the number of products, e.g. \"Search 9,688 sound cards…\"",
+  "placeholders": true
+ },
+ "Search {0} AIO water coolers…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the AIO water coolers list; {0} is the number of products, e.g. \"Search 9,688 AIO water coolers…\"",
+  "placeholders": true
+ },
+ "Search {0} webcams…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Webcams list; {0} is the number of products, e.g. \"Search 9,688 webcams…\"",
+  "placeholders": true
+ },
+ "Search {0} memory (RAM)…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Memory (RAM) list; {0} is the number of products, e.g. \"Search 9,688 memory (RAM)…\"",
+  "placeholders": true
+ },
+ "Search {0} external storage…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the External storage list; {0} is the number of products, e.g. \"Search 9,688 external storage…\"",
+  "placeholders": true
+ },
+ "Search {0} monitors…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Monitors list; {0} is the number of products, e.g. \"Search 9,688 monitors…\"",
+  "placeholders": true
+ },
+ "Search {0} mouse pads…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Mouse pads list; {0} is the number of products, e.g. \"Search 9,688 mouse pads…\"",
+  "placeholders": true
+ },
+ "Search {0} cases…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Cases list; {0} is the number of products, e.g. \"Search 9,688 cases…\"",
+  "placeholders": true
+ },
+ "Search {0} processors (CPUs)…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Processors (CPUs) list; {0} is the number of products, e.g. \"Search 9,688 processors (CPUs)…\"",
+  "placeholders": true
+ },
+ "Search {0} chipsets…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Chipsets list; {0} is the number of products, e.g. \"Search 9,688 chipsets…\"",
+  "placeholders": true
+ },
+ "Search {0} hard drives (HDD)…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Hard drives (HDD) list; {0} is the number of products, e.g. \"Search 9,688 hard drives (HDD)…\"",
+  "placeholders": true
+ },
+ "Search {0} CPU coolers…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the CPU coolers list; {0} is the number of products, e.g. \"Search 9,688 CPU coolers…\"",
+  "placeholders": true
+ },
+ "Search {0} UPS (battery backup)…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the UPS (battery backup) list; {0} is the number of products, e.g. \"Search 9,688 UPS (battery backup)…\"",
+  "placeholders": true
+ },
+ "Search {0} capture cards…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Capture cards list; {0} is the number of products, e.g. \"Search 9,688 capture cards…\"",
+  "placeholders": true
+ },
+ "Search {0} microphones…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Microphones list; {0} is the number of products, e.g. \"Search 9,688 microphones…\"",
+  "placeholders": true
+ },
+ "Search {0} printers & scanners…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Printers & scanners list; {0} is the number of products, e.g. \"Search 9,688 printers & scanners…\"",
+  "placeholders": true
+ },
+ "Search {0} SSDs…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the SSDs list; {0} is the number of products, e.g. \"Search 9,688 SSDs…\"",
+  "placeholders": true
+ },
+ "Search {0} operating systems…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Operating systems list; {0} is the number of products, e.g. \"Search 9,688 operating systems…\"",
+  "placeholders": true
+ },
+ "Search {0} routers & networking…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Routers & networking list; {0} is the number of products, e.g. \"Search 9,688 routers & networking…\"",
+  "placeholders": true
+ },
+ "Search {0} case accessories…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Case accessories list; {0} is the number of products, e.g. \"Search 9,688 case accessories…\"",
+  "placeholders": true
+ },
+ "Search {0} streaming gear…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Streaming gear list; {0} is the number of products, e.g. \"Search 9,688 streaming gear…\"",
+  "placeholders": true
+ },
+ "Search {0} speakers…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Speakers list; {0} is the number of products, e.g. \"Search 9,688 speakers…\"",
+  "placeholders": true
+ },
+ "Search {0} optical drives…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Optical drives list; {0} is the number of products, e.g. \"Search 9,688 optical drives…\"",
+  "placeholders": true
+ },
+ "Search {0} fan controllers…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Fan controllers list; {0} is the number of products, e.g. \"Search 9,688 fan controllers…\"",
+  "placeholders": true
+ },
+ "Search {0} case fans…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Case fans list; {0} is the number of products, e.g. \"Search 9,688 case fans…\"",
+  "placeholders": true
+ },
+ "Search {0} motherboards…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Motherboards list; {0} is the number of products, e.g. \"Search 9,688 motherboards…\"",
+  "placeholders": true
+ },
+ "Search {0} headphones & headsets…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Headphones & headsets list; {0} is the number of products, e.g. \"Search 9,688 headphones & headsets…\"",
+  "placeholders": true
+ },
+ "Search {0} keyboards…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Keyboards list; {0} is the number of products, e.g. \"Search 9,688 keyboards…\"",
+  "placeholders": true
+ },
+ "Search {0} wi-fi cards…": {
+  "where": "components/Hardware.tsx:369",
+  "context": "search box placeholder in the Wi-Fi cards list; {0} is the number of products, e.g. \"Search 9,688 wi-fi cards…\"",
+  "placeholders": true
+ },
+ "today": {
+  "where": "lib/launches.ts:47",
+  "context": "countdown to a product launch date in the Launch calendar (\"in 3 days\", \"in about 2 months\", \"this month\"); {0} is a number",
+  "placeholders": false
+ },
+ "tomorrow": {
+  "where": "lib/launches.ts:47",
+  "context": "countdown to a product launch date in the Launch calendar (\"in 3 days\", \"in about 2 months\", \"this month\"); {0} is a number",
+  "placeholders": false
+ },
+ "this year": {
+  "where": "lib/launches.ts:47",
+  "context": "countdown to a product launch date in the Launch calendar (\"in 3 days\", \"in about 2 months\", \"this month\"); {0} is a number",
+  "placeholders": false
+ },
+ "in about {0} years": {
+  "where": "lib/launches.ts:47",
+  "context": "countdown to a product launch date in the Launch calendar (\"in 3 days\", \"in about 2 months\", \"this month\"); {0} is a number",
+  "placeholders": true
+ },
+ "in about a year": {
+  "where": "lib/launches.ts:47",
+  "context": "countdown to a product launch date in the Launch calendar (\"in 3 days\", \"in about 2 months\", \"this month\"); {0} is a number",
+  "placeholders": false
+ },
+ "this month": {
+  "where": "lib/launches.ts:47",
+  "context": "countdown to a product launch date in the Launch calendar (\"in 3 days\", \"in about 2 months\", \"this month\"); {0} is a number",
+  "placeholders": false
+ },
+ "passed": {
+  "where": "lib/launches.ts:47",
+  "context": "countdown to a product launch date in the Launch calendar (\"in 3 days\", \"in about 2 months\", \"this month\"); {0} is a number",
+  "placeholders": false
+ },
+ "Any manufacturer": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Manufacturer\" filter dropdown in the Wi-Fi cards list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any connection": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Connection\" filter dropdown in the Keyboards list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any sensor": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Sensor\" filter dropdown in the Mice list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any interface": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Interface\" filter dropdown in the Wi-Fi cards list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any year": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Year\" filter dropdown in the Streaming gear list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any gpu": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"GPU\" filter dropdown in the Graphics cards list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any display": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Display\" filter dropdown in the VR headsets list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any part": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Part\" filter dropdown in the Custom water cooling list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any 80 plus rating": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"80 PLUS rating\" filter dropdown in the Power supplies (PSU) list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any generation": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Generation\" filter dropdown in the Graphics cards (GPUs) list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any architecture": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Architecture\" filter dropdown in the Graphics cards (GPUs) list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any memory type": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Memory type\" filter dropdown in the Motherboards list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any radiator size": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Radiator size\" filter dropdown in the CPU coolers list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any color": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Color\" filter dropdown in the AIO water coolers list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any focus": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Focus\" filter dropdown in the Webcams list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any total capacity": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Total capacity\" filter dropdown in the Memory (RAM) list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any panel": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Panel\" filter dropdown in the Monitors list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any refresh rate": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Refresh rate\" filter dropdown in the Monitors list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any resolution": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Resolution\" filter dropdown in the Monitors list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any class": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Class\" filter dropdown in the Monitors list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any surface": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Surface\" filter dropdown in the Mouse pads list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any speed / control": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Speed / control\" filter dropdown in the Mouse pads list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any side panel": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Side panel\" filter dropdown in the Cases list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any microarchitecture": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Microarchitecture\" filter dropdown in the Processors (CPUs) list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any socket": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Socket\" filter dropdown in the Motherboards list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any cores": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Cores\" filter dropdown in the Processors (CPUs) list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any segment": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Segment\" filter dropdown in the Chipsets list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any cpu overclocking": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"CPU overclocking\" filter dropdown in the Chipsets list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any spindle speed": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Spindle speed\" filter dropdown in the Hard drives (HDD) list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any form factor": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Form factor\" filter dropdown in the Motherboards list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any capsule": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Capsule\" filter dropdown in the Microphones list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any technology": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Technology\" filter dropdown in the Printers & scanners list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any protocol": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Protocol\" filter dropdown in the SSDs list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any wi-fi standard": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Wi-Fi standard\" filter dropdown in the Wi-Fi cards list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any channels": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Channels\" filter dropdown in the Speakers list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any size": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Size\" filter dropdown in the Case fans list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any chipset": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Chipset\" filter dropdown in the Motherboards list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any wireless": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Wireless\" filter dropdown in the Headphones & headsets list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ },
+ "Any style": {
+  "where": "components/Hardware.tsx:324",
+  "context": "first option of the \"Style\" filter dropdown in the Keyboards list, meaning \"no filter on this, show all\". Match the grammatical gender/number of the noun."
+ }
+}

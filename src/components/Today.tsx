@@ -1,3 +1,4 @@
+import { uiLocale } from '../lib/locale';
 import { useEffect, useState } from 'react';
 import type { AppData } from '../lib/useData';
 import type { FeedArticle } from '../lib/types';
@@ -35,7 +36,7 @@ export function Today({ data, go, offset = 0 }: { data: AppData; go: (v: string)
       <header className="page-head">
         <div>
           <h1>{LABEL[offset]}</h1>
-          <p className="muted">{new Date(`${day}T12:00:00`).toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })}</p>
+          <p className="muted">{new Date(`${day}T12:00:00`).toLocaleDateString(uiLocale(), { weekday: 'long', day: 'numeric', month: 'long' })}</p>
         </div>
         <button className="link" onClick={() => go('archive')}>
           Older days in the Archive →

@@ -1,3 +1,4 @@
+import { uiLocale } from '../lib/locale';
 import { useState } from 'react';
 import DOMPurify from 'dompurify';
 import type { AppData } from '../lib/useData';
@@ -7,7 +8,7 @@ import changelog from '../changelog.json';
 type Entry = { version: string; date: string; title: string; notes: string[] };
 const LOG = changelog as Entry[];
 
-const fmtDay = (d: string) => (d ? new Date(d.length === 10 ? `${d}T12:00:00` : d).toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' }) : '');
+const fmtDay = (d: string) => (d ? new Date(d.length === 10 ? `${d}T12:00:00` : d).toLocaleDateString(uiLocale(), { day: 'numeric', month: 'long', year: 'numeric' }) : '');
 
 /** Release notes come as HTML (GitHub) or Markdown (latest.yml). */
 function Notes({ text }: { text: string }) {

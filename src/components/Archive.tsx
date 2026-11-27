@@ -1,3 +1,4 @@
+import { uiLocale } from '../lib/locale';
 import { useEffect, useMemo, useState } from 'react';
 import type { AppData } from '../lib/useData';
 import type { FeedArticle } from '../lib/types';
@@ -53,7 +54,7 @@ export function Archive({ data, selected, select }: { data: AppData; selected?: 
           return (
             <button key={d} className={d === day ? 'recap-item active' : 'recap-item'} onClick={() => select(d)}>
               <span className="recap-title">
-                {d === localDay() ? 'Today' : new Date(`${d}T12:00:00`).toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })}
+                {d === localDay() ? 'Today' : new Date(`${d}T12:00:00`).toLocaleDateString(uiLocale(), { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })}
               </span>
               <span className="row tight">
                 {rs.map((r) => (

@@ -1,3 +1,4 @@
+import { uiLocale } from './locale';
 import type { Region } from './types';
 import { COUNTRIES, type CountryCode } from './regions';
 
@@ -30,7 +31,7 @@ export function fmtPct(p: number): string {
 
 export function fmtDate(d: string | number): string {
   const date = typeof d === 'number' || d.length > 10 ? new Date(d) : new Date(`${d}T12:00:00`);
-  return date.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
+  return date.toLocaleDateString(uiLocale(), { day: 'numeric', month: 'short', year: 'numeric' });
 }
 
 export function ago(ts: number): string {

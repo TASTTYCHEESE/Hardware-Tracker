@@ -19,7 +19,8 @@
       "Polish: on phones the PC Hardware filters scroll away instead of covering half the screen, and a tapped product's details scroll into view. Dates, wording and some translations are tidied up, and Settings no longer shows the recap folder on phones and the web, where it doesn't apply.",
       "Headline history in Settings: phones keep the last 2 weeks of saved headlines (the oldest day drops off as a new one comes in), and on desktop you choose 3 days, 2 weeks, 1 month or forever. On both you can delete everything, the oldest 3 days, 2 weeks or month, or tick the days you want gone. Recaps always stay.",
       "Benchmarks: when two parts show the same fps (or score), the newer one is listed first, then the one with more memory or more cores. Fixed some release years (e.g. Core i9-14900KS is 2024, Ryzen 7 5700X is 2022) and memory sizes of the RTX 3080 12 GB and 3080 Ti 20 GB, which are now marked as estimates.",
-      "Processor benchmarks now show the average fps with an RTX 5090, with the score below it, and you can pick 1080p, 1440p or 4K like for graphics cards. The fps is worked out from the score (the tests give scores, not frame rates). The brand filter now says \"All brands\"."
+      "Processor benchmarks now show the average fps with an RTX 5090, with the score below it, and you can pick 1080p, 1440p or 4K like for graphics cards. The fps is worked out from the score (the tests give scores, not frame rates). The brand filter now says \"All brands\".",
+      "Translations rewritten: the app's text in every language now reads naturally, translated with its meaning in mind instead of word for word. Brand and product names stay as they are, sentences split over several pieces are translated as one, and dates follow the chosen language."
     ]
   },
   {

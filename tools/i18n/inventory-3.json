@@ -1,0 +1,437 @@
+{
+ "\"My products\" shows just the products you added. Ones not on the weekly price list yet can be requested with one click.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "\"Price / perf.\" is the price per point of approximate gaming performance (GPUs and CPUs) or per GB (memory); \"best value\" marks the cheapest per point in each category. \"Change\" compares the two most recent data points; \"Since first\" compares with the first price we recorded. \"Last change\" is the date the price last moved. Green on \"vs MSRP\" means below launch price. European, Japanese and most other prices include VAT; US and Canada prices don't include sales tax.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "\"Restart and update\" button to install a downloaded update right away.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "\"Start with Windows\" is now \"Start when you sign in\", since it works on Mac too.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "${0} to go (needs a {1}% drop)": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: price alert progress: how much the price must fall to reach the user's target price, e.g. '$139.99 to go (needs a 32% drop)'",
+  "placeholders": true
+ },
+ "ATX, SFX and other power supplies.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Air coolers and all-in-one liquid coolers.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "All news · updated {0}m ago →": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: short label in the app",
+  "placeholders": true
+ },
+ "All-in-one liquid CPU coolers, by radiator size.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Android: the phone's back button now goes back inside the app, like the back button on a mouse. It only leaves the app when there's nothing left to go back to.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: price alert progress: how much the price must fall to reach the user's target price, e.g. '$139.99 to go (needs a 32% drop)'",
+  "placeholders": false
+ },
+ "Approximate gaming performance, not our own tests. GPU scores: RTX {0} = {1} at each resolution, the average of several independent sources (Tom's Hardware game tests from {2} to {3} and UL {4}DMark Steel Nomad), each put on the same scale, with results that disagree with the rest left out, and checked against TechSpot and Notebookcheck. Cards within about {5} points of each other perform the same in practice. CPU scores: games at {6}p with an RTX {7} Ryzen {8} {9}X3D = {10} the average of Tom's Hardware ({11} and older tests) and TechSpot / Hardware Unboxed. Real results depend on the game, settings and the rest of the PC.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": true
+ },
+ "Benchmarks list every processor and graphics card, not just the popular ones: all AM4 and AM5 desktop Ryzens, Intel LGA {0} to LGA {1} ({2}th gen Core to Core Ultra), every GeForce GT/GTX/RTX and Radeon HD/R9/RX card since {3} plus Arc. About {4} processors and {5} graphics cards.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": true
+ },
+ "Benchmarks now show the average frame rate of each graphics card at {0}p, {1}p or {2}K (pick one), with what they were tested on: the {3} games, the test PC and the settings.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": true
+ },
+ "Benchmarks: when two parts show the same fps (or score), the newer one is listed first, then the one with more memory or more cores. Fixed some release years (e.g. Core i9-{0}KS is {1} Ryzen {2} {3}X is {4}) and memory sizes of the RTX {5} {6} GB and {7} Ti {8} GB, which are now marked as estimates.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": true
+ },
+ "Buy or wait? has two new tabs. \"Is this a good deal?\": type the part and the price you were offered (new or used, in your currency) and get a verdict, with faster options for less money. \"Used prices\": what older graphics cards and processors are fairly worth second-hand.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "CD, DVD and Blu-ray drives.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Case and radiator fans.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Cloth, hard and glass mouse pads.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Couldn't reach: VideoCardz, KitGuru, Wccftech, TechPowerUp, ComputerBase (DE), Tom's Hardware, Guru3D. You can change feeds in Settings.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "Desktop memory kits, DDR to DDR5.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Desktop speakers and sound bars.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Desktop, laptop and server processors, from early chips to the newest releases.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Ethernet adapters.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Every entry says whether it was tested, estimated from tested chips of the same generation, or not rated (too old for current game tests). New chips are added on their own with the twice-weekly catalog update.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "Every graphics chip since {0} with full specifications, plus retail cards from MSI, Asus, Gigabyte, Sapphire and the other board partners.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": true
+ },
+ "Fact checks on live news: every headline is checked against other reliable sources after it appears. Corrected or false headlines get a large coloured box with the original headline crossed out, so nobody is misled; confirmed and one-source headlines get a small tag.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "Fan hubs and controllers.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Fixes cards that were ranked wrong, for example the RTX {0} was shown well ahead of the RTX {1} Ti and RX {2} XT; they are in fact about equal. The RTX {3} RX {4} and the RTX {5} and RX {6} cards also moved up, and a few old cards moved slightly.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": true
+ },
+ "Gamepads, arcade sticks, wheels and flight sticks.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Gaming and office mice.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Gaming, office and professional monitors.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Graphics card benchmarks redone from several independent sources: Tom's Hardware game tests ({0} to {1} suites) and UL {2}DMark Steel Nomad, each put on the same {3}p scale and averaged, with results that disagree with the rest left out. Checked against TechSpot and Notebookcheck.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": true
+ },
+ "Graphics card performance ranking": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: short label in the app",
+  "placeholders": false
+ },
+ "Graphics chips and cards are now one section called \"Graphics cards (GPUs)\". VR headsets now have data.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "Headline history in Settings: phones keep the last {0} weeks of saved headlines (the oldest day drops off as a new one comes in), and on desktop you choose {1} days, {2} weeks, {3} month or forever. On both you can delete everything, the oldest {4} days, {5} weeks or month, or tick the days you want gone. Recaps always stay.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": true
+ },
+ "Headphones, headsets and earbuds.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "In {0} days": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: countdown on an upcoming-events calendar card, e.g. 'In 3 days'; must read correctly for any number",
+  "placeholders": true
+ },
+ "In {0} months": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: countdown on an upcoming-events calendar card, e.g. 'In 3 days'; must read correctly for any number",
+  "placeholders": true
+ },
+ "Inkjet, laser and {0}D printers, and scanners.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: short label in the app",
+  "placeholders": true
+ },
+ "Internal and external video capture cards.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Internal sound cards.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Laptop graphics chips are now called \"Laptop GPU\" instead of \"Mobile\" (just \"Laptop\" on phones).": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "Lighting kits, card readers and other case add-ons.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Mechanical, membrane, wired and wireless keyboards.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Morning summary: a notification with today's TL;DR (after {0}:{1})": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: short label in the app",
+  "placeholders": true
+ },
+ "Motherboard chipsets (Intel Z/B/H, AMD X/B/A series).": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Motherboards for every socket and form factor.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "New \"Sell my whole PC\" tab: pick the parts in your PC and see what it's fairly worth as a whole, part by part, and for a quick sale.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "New Desktop / Laptop / Both switch: laptop processors (Ryzen from {0} Intel from {1}th gen, Core Ultra) and laptop graphics, on the same scale as desktop parts, so they can be compared in one ranking.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": true
+ },
+ "New processors and graphics cards are added on their own when the hardware catalog is rebuilt (twice a week) once they appear in the spec databases, as estimates first. They get a tested score once two independent reviews agree.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "Notifications while the app is closed work in the Windows, Mac, Linux and Android apps. The iPhone web app can't receive them (that would need a paid push server), so open the app to see new recaps and alerts.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "PC cases from mini-ITX to full tower.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Pen tablets and pen displays.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Phones: wide tables (PC Hardware, Price tracker) now slide sideways with your finger, and the product name column stays in place while you slide.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "Polish: on phones the PC Hardware filters scroll away instead of covering half the screen, and a tapped product's details scroll into view. Dates, wording and some translations are tidied up, and Settings no longer shows the recap folder on phones and the web, where it doesn't apply.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "Portable and desktop external drives.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Price tracker: \"+ Add products\" lets you pick GPUs and CPUs from the catalog, or build a memory kit by type, speed (MT/s), size, latency and desktop or laptop.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "Price tracker: new price-to-performance column with a \"best value\" tag and a \"Best price to performance\" sort. Products without a shop price yet use their launch price (MSRP).": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "Processor benchmarks now show the average fps with an RTX {0} with the score below it, and you can pick {1}p, {2}p or {3}K like for graphics cards. The fps is worked out from the score (the tests give scores, not frame rates). The brand filter now says \"All brands\".": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: count of brands in a catalog category card, e.g. '70 brands' or '2017–2024 · 3 brands' (years · brands)",
+  "placeholders": true
+ },
+ "Processor benchmarks redone the same way: Tom's Hardware's {0} tests (RTX {1} {2} games) checked against TechSpot / Hardware Unboxed, with Tom's older tests for older chips, and a \"What are they tested on?\" box. Adds the Ryzen {3} {4}X3D, Ryzen {5} {6}X3D and Core Ultra {7}S Plus chips; Ryzen {8} non-X3D and Core Ultra {9}S were rated too high before.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": true
+ },
+ "Recaps follow up on rumors for {0} days: when a second source confirms one, or it turns out wrong, the item shows a clear \"Now confirmed\", \"Corrected\" or \"False\" box with the date.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": true
+ },
+ "Retail and OEM operating system editions.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Routers, mesh Wi-Fi and network switches.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Solid state drives: NVMe, SATA, M.{0} and more.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: short label in the app",
+  "placeholders": true
+ },
+ "Spinning hard drives for desktops, NAS and servers.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Stream decks, lights and audio interfaces.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "The \"All categories\" button stays visible while you scroll.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "The Archive keeps the news headlines of each day. Recaps aren't affected: they always stay. On this device the last {0} weeks are kept, and the oldest day is removed as a new one comes in.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": true
+ },
+ "The Final Beta Update": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: short label in the app",
+  "placeholders": false
+ },
+ "The bottleneck checker, deal checker and used prices use the new numbers.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Thermal compounds.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Translate non-English headlines to English (uses Google Translate; only the headline and summary are sent)": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "USB and XLR microphones for streaming and calls.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Uninterruptible power supplies.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "VR headsets used for PC gaming: display, resolution, refresh rate, field of view, tracking and more.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "Water blocks, pumps, reservoirs and radiators.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Webcams and streaming cameras.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "Wireless network adapters.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: one-line description of a hardware catalog category on the PC Hardware / Peripherals page",
+  "placeholders": false
+ },
+ "a mix of High and Ultra presets depending on the game, native resolution, no upscaling or frame generation.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: a sentence from the app's changelog, settings help or price-tracker help text",
+  "placeholders": false
+ },
+ "not rated": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: short label in the app",
+  "placeholders": false
+ },
+ "{0} brand": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: count of brands in a catalog category card, e.g. '70 brands' or '2017–2024 · 3 brands' (years · brands)",
+  "placeholders": true
+ },
+ "{0} brands": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: count of brands in a catalog category card, e.g. '70 brands' or '2017–2024 · 3 brands' (years · brands)",
+  "placeholders": true
+ },
+ "{0} drops": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: short label in the app",
+  "placeholders": true
+ },
+ "{0} graphics cards: {1} tested, {2} estimated, {3} not rated.": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: short label in the app",
+  "placeholders": true
+ },
+ "{0}–{1} · {2} brands": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: count of brands in a catalog category card, e.g. '70 brands' or '2017–2024 · 3 brands' (years · brands)",
+  "placeholders": true
+ },
+ "€{0} to go (needs a {1}% drop)": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: price alert progress: how much the price must fall to reach the user's target price, e.g. '$139.99 to go (needs a 32% drop)'",
+  "placeholders": true
+ },
+ "■ Flat": {
+  "where": "rendered UI",
+  "context": "Hardware Tracker UI text: short label in the app",
+  "placeholders": false
+ }
+}

@@ -1,3 +1,4 @@
+import { uiLocale } from '../lib/locale';
 import { fmtDate, safeUrl } from '../lib/format';
 import { useMemo, useState } from 'react';
 import { countdown, launchLabel, launchTime, useLaunches, type Launch } from '../lib/launches';
@@ -32,7 +33,7 @@ export function Launches() {
   const groups = new Map<string, Launch[]>();
   for (const e of list) {
     const parts = e.date.split('-');
-    const k = parts.length === 1 ? parts[0] : new Date(launchTime(e.date)).toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
+    const k = parts.length === 1 ? parts[0] : new Date(launchTime(e.date)).toLocaleDateString(uiLocale(), { month: 'long', year: 'numeric' });
     if (!groups.has(k)) groups.set(k, []);
     groups.get(k)!.push(e);
   }

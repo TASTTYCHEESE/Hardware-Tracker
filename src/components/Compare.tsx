@@ -1,3 +1,4 @@
+import { keepCatalogNames } from '../lib/i18n';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { api } from '../lib/platform';
 import type { AppData } from '../lib/useData';
@@ -18,7 +19,11 @@ const NEUTRAL = new Set(['length_mm', 'slots', 'steam_peak_month', 'year', 'thic
 
 const catCache = new Map<string, CatalogCategory>();
 export async function loadCategory(id: string) {
-  if (!catCache.has(id)) catCache.set(id, await api.catalogCategory(id));
+  if (!catCache.has(id)) {
+    const c = await api.catalogCategory(id);
+    keepCatalogNames(c);
+    catCache.set(id, c);
+  }
   return catCache.get(id)!;
 }
 

@@ -1,3 +1,4 @@
+import { uiLocale } from './locale';
 import { useEffect, useState } from 'react';
 import { api } from './platform';
 import seed from '../data/launches-seed.json';
@@ -39,8 +40,8 @@ export function launchTime(d: string): number {
 export function launchLabel(d: string): string {
   const parts = d.split('-');
   const t = new Date(launchTime(d));
-  if (parts.length === 3) return t.toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
-  if (parts.length === 2) return t.toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
+  if (parts.length === 3) return t.toLocaleDateString(uiLocale(), { day: 'numeric', month: 'long', year: 'numeric' });
+  if (parts.length === 2) return t.toLocaleDateString(uiLocale(), { month: 'long', year: 'numeric' });
   return parts[0];
 }
 

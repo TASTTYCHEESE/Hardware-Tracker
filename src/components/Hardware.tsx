@@ -1,3 +1,5 @@
+import { uiLocale } from '../lib/locale';
+import { keepCatalogNames } from '../lib/i18n';
 import { useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { api } from '../lib/platform';
 import type { AppData } from '../lib/useData';
@@ -183,6 +185,7 @@ function CategoryView({
     api
       .catalogCategory(info.id)
       .then((c) => {
+        keepCatalogNames(c);
         memo.set(`${info.id}@${version}`, c);
         setCat(c);
       })
@@ -562,7 +565,7 @@ function Detail({
   // Family tree: the same tier across generations (for a retail card, its GPU chip's family).
   const family = useMemo(() => familyOf(chip ?? item, cat.items, cat.id), [chip, item, cat]);
   const released = item.date
-    ? new Date(`${item.date.length === 7 ? `${item.date}-01` : item.date}T12:00:00`).toLocaleDateString(undefined, {
+    ? new Date(`${item.date.length === 7 ? `${item.date}-01` : item.date}T12:00:00`).toLocaleDateString(uiLocale(), {
         year: 'numeric',
         month: 'long',
         ...(item.date.length > 7 ? { day: 'numeric' } : {}),

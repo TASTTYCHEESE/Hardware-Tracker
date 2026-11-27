@@ -3,8 +3,14 @@
 // rendered page: every visible text (and placeholder / tooltip) is looked up in a ready-made
 // dictionary (src/i18n/<lang>.json, made by tools/i18n/build.cjs), and anything not in it
 // (news, recaps, new text) is translated with Google Translate's public endpoint and cached.
+// The dictionaries are written with context (where the text is shown and what it means), not word
+// for word. Keys may hold placeholders ({0}, {1}...) for numbers, dates and names, so sentences
+// built from values are looked up whole. A run of text pieces inside one element ("Put up to ",
+// "4", " products side by side.") is joined and looked up as one sentence first.
+// Brand, product, chip and architecture names are never translated (see keepCatalogNames).
 // Elements with translate="no" or class "notranslate" are left alone.
 import { api } from './platform';
+import { setUiLocale } from './locale';
 
 /** Languages, most spoken first (total speakers, Ethnologue 2025). English is the default. */
 export const LANGS: { code: string; name: string; english: string }[] = [
@@ -34,10 +40,22 @@ const ATTRS = ['placeholder', 'title', 'aria-label'];
 const SKIP_TAGS = new Set(['SCRIPT', 'STYLE', 'TEXTAREA', 'CODE', 'PRE', 'NOSCRIPT', 'svg', 'SVG']);
 const PHONE = typeof window !== 'undefined' ? window.matchMedia('(max-width: 760px)') : null;
 
+/** Names that stay as they are in every language: makers, chips, architectures, sources. */
+const keep = new Set<string>();
+const NAME_KEYS = ['maker', 'generation', 'architecture', 'family', 'series', 'brand', 'memory_type', 'socket', 'chipset'];
+/** Remember a catalog category's names so they are never sent to the translator. */
+export function keepCatalogNames(cat: { items?: Record<string, unknown>[] }) {
+  for (const i of cat.items ?? []) {
+    if (typeof i.name === 'string') keep.add(i.name);
+    for (const k of NAME_KEYS) if (typeof i[k] === 'string') keep.add(i[k] as string);
+  }
+}
+
 /** Text worth translating: has words, and isn't just a product name, model number or value. */
 export function translatable(s: string): boolean {
   const t = s.trim();
   if (t.length < 2 || !/\p{L}{2}/u.test(t)) return false;
+  if (keep.has(t)) return false;
   if (/^https?:\/\//.test(t)) return false;
   // "GeForce RTX 5070 Laptop GPU", "DDR5-6000 2x16GB", "Ryzen 7 9800X3D": every word capitalised or a number.
   if (/\d/.test(t) && t.split(/\s+/).every((w) => /^[^\p{Ll}]/u.test(w) || /\d/.test(w))) return false;
@@ -56,7 +74,8 @@ const pending = new Set<string>();
 let flushTimer: ReturnType<typeof setTimeout> | null = null;
 const listeners = new Set<() => void>();
 
-const cacheKey = (l: string) => `hwt-i18n-${l}`;
+// v2: the old cache held word-for-word machine translations of interface texts; start fresh.
+const cacheKey = (l: string) => `hwt-i18n2-${l}`;
 function loadCache(l: string) {
   try {
     return JSON.parse(localStorage.getItem(cacheKey(l)) || '{}');
@@ -77,10 +96,33 @@ function saveCache() {
 /** Phones show "Laptop" where wider screens say "Laptop GPU". */
 const shorten = (s: string) => (PHONE?.matches ? s.replace(/\bLaptop GPU\b/g, 'Laptop') : s);
 
+/** Dictionary keys with placeholders, compiled to patterns: "in {0} days" -> /^in (.+?) days$/. */
+let templates: { re: RegExp; key: string }[] = [];
+function compileTemplates() {
+  const esc = (x: string) => x.replace(/[.*+?^$()|[\]\\]/g, '\\$&');
+  templates = Object.keys(dict)
+    .filter((k) => /\{\d\}/.test(k))
+    .map((key) => ({ key, re: new RegExp('^' + key.split(/(\{\d\})/).map((p) => (/^\{\d\}$/.test(p) ? '(.+?)' : esc(p))).join('') + '$', 's') }))
+    .sort((a, b) => b.key.length - a.key.length); // most specific first
+}
+/** A value inside a sentence: translate it too when the dictionary knows it (e.g. a country). */
+const inner = (v: string): string => dict[v.trim()] ?? (v.trim() ? fromTemplate(v.trim()) : undefined) ?? v;
+function fromTemplate(core: string): string | undefined {
+  for (const t of templates) {
+    const m = core.match(t.re);
+    if (!m) continue;
+    const order = [...t.key.matchAll(/\{(\d)\}/g)].map((x) => +x[1]);
+    const vals: Record<number, string> = {};
+    order.forEach((n, i) => (vals[n] = inner(m[i + 1])));
+    return dict[t.key].replace(/\{(\d)\}/g, (_, n) => vals[+n] ?? '');
+  }
+  return undefined;
+}
+
 function lookup(text: string): string | null {
   const core = text.trim();
   if (lang === 'en' || !translatable(core)) return null;
-  const hit = dict[core] ?? cache[core];
+  const hit = dict[core] ?? fromTemplate(core) ?? cache[core];
   if (hit === undefined) {
     if (core.length <= 4000) {
       pending.add(core);
@@ -101,11 +143,49 @@ function skipped(el: Element | null): boolean {
   return false;
 }
 
+/** The run of text nodes next to each other that this node belongs to (React splits "a {n} b"). */
+function textRun(node: Text): Text[] {
+  let a: ChildNode = node;
+  while (a.previousSibling?.nodeType === Node.TEXT_NODE) a = a.previousSibling;
+  const run: Text[] = [];
+  for (let n: ChildNode | null = a; n?.nodeType === Node.TEXT_NODE; n = n.nextSibling) run.push(n as Text);
+  return run;
+}
+const englishOf = (n: Text) => (applied.get(n) === n.nodeValue ? orig.get(n) : n.nodeValue) ?? '';
+
+/** Translate a split sentence as a whole: the first piece gets the sentence, the rest are emptied. */
+function doRun(run: Text[]): boolean {
+  if (lang === 'en') return false;
+  const whole = run.map(englishOf).join('');
+  const core = whole.trim();
+  if (!translatable(core)) return false;
+  const hit = dict[core] ?? fromTemplate(core) ?? cache[core];
+  if (hit === undefined) {
+    // Not known yet: have the whole sentence translated (never the loose pieces); English until then.
+    if (core.length <= 4000) {
+      pending.add(core);
+      scheduleFlush();
+    }
+    return true;
+  }
+  const lead = whole.match(/^\s*/)![0];
+  const tail = whole.match(/\s*$/)![0];
+  run.forEach((n, i) => {
+    if (!orig.has(n) || applied.get(n) !== n.nodeValue) orig.set(n, n.nodeValue ?? '');
+    const v = i === 0 ? shorten(lead + hit + tail) : '';
+    applied.set(n, v);
+    n.nodeValue = v;
+  });
+  return true;
+}
+
 function doText(node: Text) {
   const cur = node.nodeValue ?? '';
   if (applied.get(node) === cur) return; // our own write
   orig.set(node, cur);
   if (skipped(node.parentElement)) return;
+  const run = textRun(node);
+  if (run.length > 1 && doRun(run)) return;
   const out = shorten(lookup(cur) ?? cur);
   if (out !== cur) {
     applied.set(node, out);
@@ -236,6 +316,7 @@ export async function setLanguage(code: string) {
   if (next === lang && observer) return;
   restore();
   lang = next;
+  setUiLocale(next);
   document.documentElement.lang = next;
   try {
     localStorage.setItem('hwt-lang', next);
@@ -248,6 +329,7 @@ export async function setLanguage(code: string) {
     const load = dictionaries[`../i18n/${next}.json`];
     if (load) dict = (await load().catch(() => ({ default: {} }))).default;
   }
+  compileTemplates();
   if (lang !== next) return;
   walk(document.body);
   observe();

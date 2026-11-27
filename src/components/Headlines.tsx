@@ -1,3 +1,4 @@
+import { uiLocale } from '../lib/locale';
 import { useState } from 'react';
 import type { Category, FeedArticle } from '../lib/types';
 import { CatBadge, catLabel } from './Common';
@@ -37,7 +38,7 @@ export function HeadlineColumns({ articles, empty, limit = 15 }: { articles: Fee
         {shown.map((a) => (
           <a className="hl" key={a.id} href={a.link} target="_blank" rel="noreferrer">
             <span className="hl-time muted small">
-              {a.date ? new Date(a.date).toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' }) : ''}
+              {a.date ? new Date(a.date).toLocaleTimeString(uiLocale(), { hour: '2-digit', minute: '2-digit' }) : ''}
             </span>
             <CatBadge c={a.category} />
             <span className="hl-title" title={a.origTitle ? `Translated from ${langName(a.lang)}. Original: ${a.origTitle}` : undefined}>
