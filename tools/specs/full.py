@@ -40,6 +40,7 @@ def norm(s: str) -> str:
     s = re.sub(r'\bx[ -]series\b|\bextreme edition\b|\bwith .*thermal solution\b|\bavengers.*$|\bstandard folding box\b|\bboxed\b', '', s)
     s = re.sub(r'[^a-z0-9]+', ' ', s).strip()
     s = re.sub(r'^amd threadripper', 'amd ryzen threadripper', s)
+    s = re.sub(r'\bcore2\b', 'core 2', s)  # Intel ARK writes "Core 2 Duo" as "Core(TM)2 Duo"
     return re.sub(r'\s+', ' ', s)
 
 
