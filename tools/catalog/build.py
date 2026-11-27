@@ -657,7 +657,8 @@ def build_pcpp_categories(gpu_by_norm):
             if card.get("pop_rank"):
                 g["pop_rank"] = min(g.get("pop_rank", 10**9), card["pop_rank"])
             # Steam usage stays on the chip (Steam counts chips, not retail cards); the card panel shows the chip's.
-            for k in ("generation", "architecture", "memory_type", "memory_bus", "cores", "sms", "tensor_cores", "rt_cores", "tdp", "bus", "outputs"):
+            # Outputs and power differ between partner cards, so those are not copied from the chip (the panel shows the chip's separately).
+            for k in ("generation", "architecture", "memory_type", "memory_bus", "cores", "sms", "tensor_cores", "rt_cores", "bus"):
                 if g.get(k) and k not in card:
                     card[k] = g[k]
         items.append(card)
