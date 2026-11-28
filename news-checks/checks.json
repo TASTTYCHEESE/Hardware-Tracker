@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T03:12:37Z",
+  "updated": "2026-11-28T06:13:33Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -626,6 +626,90 @@
     "https://www.tomshardware.com/pc-components/sandisks-lightning-fast-optimus-gx-pro-8100-2tb-nvme-ssd-is-21-percent-off-and-usd0-18-cents-per-gb-usd349-for-a-pcie-5-0-m-2-ssd-is-about-as-good-as-it-gets-for-black-friday": {
       "verdict": "rumor",
       "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. $349 for 2 TB works out to about 17.5 cents per GB.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/ea-is-de-liveservicing-skate-with-major-progression-changes/": {
+      "verdict": "confirmed",
+      "note": "EA's official Skate post (24 Nov) says Season 5 ends on 1 December 2026 and that skate.Pass, skate.Premium Pass and Tix are going away, in favour of smaller, more frequent updates. All areas will be open to everyone with Rip Chips.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [
+        {
+          "title": "EA: Skate update 0.33 features (official)",
+          "url": "https://www.ea.com/games/skate/skate/news/update-033-features"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/the-witcher-3-remastered-update-fixes-dozens-of-issues-but-sign-builds-take-a-hit/": {
+      "verdict": "confirmed",
+      "note": "CD Projekt Red's official notes for patch 5.02 (26 Nov) list the Sign cuts: Catalyst Aard/Igni bonus down 10%, Sustained Glyphs 3 s shorter, plus weaker Adrenaline Rush, Magic Sensibilities and Piercing Cold mutations.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [
+        {
+          "title": "CD Projekt Red: Patch 5.02 for The Witcher 3: Wild Hunt Remastered is live (official)",
+          "url": "https://www.thewitcher.com/gb/en/news/52162/patch-5-02-for-the-witcher-3-wild-hunt-remastered-is-live"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/hollow-knight-silksong-gets-free-sea-of-sorrow-expansion-next-month/": {
+      "verdict": "rumor",
+      "note": "The free Sea of Sorrow expansion itself was officially announced in December 2025. The new 11 December release date is credited to a Team Cherry trailer, but no second outlet or official page with that date was found yet.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [
+        {
+          "title": "Game Informer: Sea of Sorrow is a free expansion (Dec 2025 announcement)",
+          "url": "https://gameinformer.com/2025/12/16/hollow-knight-silksong-sea-of-sorrow-is-a-free-nautical-expansion-launching-next-year"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/vermintide-2-players-can-now-create-custom-levels-assets-and-more/": {
+      "verdict": "rumor",
+      "note": "Only one report found so far; no Fatshark announcement or other reliable outlet checked confirms the new level and asset tools.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/new-radical-games-project-reportedly-cancelled-following-layoffs/": {
+      "verdict": "rumor",
+      "note": "A report, as the headline says. No statement from the studio or a second reliable outlet was found.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/mustafa-mahmoud/chief-strategy-officer-claims-2027-will-see-xbox-fix-its-weak-brand-image/": {
+      "verdict": "rumor",
+      "note": "Based on a single post on X by Xbox strategy chief Matthew Ball (\"We are fixing this. Will roll out in 2027.\"), replying to criticism of how Xbox links games to its brand. It is a personal post, not a Microsoft announcement, and the post itself wasn't checked.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/mustafa-mahmoud/marvel-1943-rise-of-hydra-actor-calls-reports-of-its-one-button-gameplay-ridiculous/": {
+      "verdict": "rumor",
+      "note": "The earlier one-button gameplay claims came from one report (Insider Gaming). The actor's reply wasn't found in a second reliable source.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [
+        {
+          "title": "Insider Gaming: Marvel 1943 reportedly light on gameplay, uses one button",
+          "url": "https://insider-gaming.com/marvel-1943-rise-of-hydra-reportedly-light-on-gameplay-uses-one-button/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/mustafa-mahmoud/ea-motives-iron-man-may-finally-be-shown-off-at-the-game-awards/": {
+      "verdict": "rumor",
+      "note": "Speculation: EA has acknowledged a leaked Iron Man trailer, but neither EA nor The Game Awards has said the game will be shown there.",
       "checked": "2026-11-28",
       "first": "2026-11-28",
       "sources": [],
