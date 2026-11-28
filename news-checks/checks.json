@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T21:12:25Z",
+  "updated": "2026-11-28T00:14:07Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -107,7 +107,7 @@
     "https://wccftech.com/nvidia-notifies-board-partners-of-20-30-reduction-in-gaming-gpu-supply/": {
       "verdict": "rumor",
       "note": "Still one source: everything traces back to one post on a Chinese distribution forum. KitGuru points out that the post is about supply for China, and it is unclear whether other regions are affected. Nvidia hasn't commented.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "first": "2026-11-26",
       "sources": [
         {
@@ -128,7 +128,7 @@
     "https://wccftech.com/nvidia-faces-booming-demand-despite-woes-as-b300-lead-times-reportedly-stretch-to-40-weeks-for-new-orders-gb300-buyers-now-face-14-to-26-weeks-says-report/": {
       "verdict": "rumor",
       "note": "Still one source: a single Taiwanese media report, repeated by other sites. Nvidia hasn't confirmed lead times.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "first": "2026-11-26",
       "sources": [],
       "history": []
@@ -136,7 +136,7 @@
     "https://wccftech.com/intel-core-ultra-9-4970k-bfc-reportedly-gets-5-5-ghz-turbo-clock-alongside-144-mb-llc-cache/": {
       "verdict": "rumor",
       "note": "A leak, not an Intel announcement. Tom's Hardware, TechPowerUp and Notebookcheck report the same leaked spec list (up to 5.5 GHz, 144 MB cache, February 2027), so the leak is real, but the specs aren't confirmed.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "first": "2026-11-26",
       "sources": [
         {
@@ -157,7 +157,7 @@
     "https://wccftech.com/nvidia-rtx-5070s-cheapest-listing-in-japan-climbs-44-in-four-months/": {
       "verdict": "rumor",
       "note": "Only one report so far.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "first": "2026-11-26",
       "sources": [],
       "history": []
@@ -165,7 +165,7 @@
     "https://wccftech.com/your-chrome-extensions-could-be-silently-wearing-out-your-ssd-adobe-acrobat-extension-implicated-in-over-300gb-of-write-activity-in-just-three-days/": {
       "verdict": "rumor",
       "note": "Still one source: one user's measurement, repeated by other sites. Adobe hasn't commented and no outlet has reproduced it.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "first": "2026-11-26",
       "sources": [],
       "history": []
@@ -207,7 +207,7 @@
     "https://www.computerbase.de/news/prozessoren/intel-core-ultra-4000-bfc-geruechte-melden-start-mit-nur-max-5-5-ghz-im-februar-2027.100515/": {
       "verdict": "rumor",
       "note": "A leak, as the headline says. Several outlets report the same leaked list; Intel hasn't announced specs or a date.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "first": "2026-11-26",
       "sources": [
         {
@@ -341,7 +341,7 @@
     "https://wccftech.com/export-banned-nvidia-blackwell-b300-servers-openly-sold-china-3-4-million/": {
       "verdict": "rumor",
       "note": "Repeated by Tom's Hardware and others, but all of them trace back to the same report of Shenzhen sellers. Nvidia hasn't confirmed it.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "first": "2026-11-27",
       "sources": [
         {
@@ -428,7 +428,7 @@
     "https://wccftech.com/analyst-jeff-pu-says-dram-prices-could-halve-in-2028-as-the-ai-memory-boom-cools-but-cheaper-ram-isnt-coming-next-year/": {
       "verdict": "rumor",
       "note": "An analyst's forecast, and only one report of it so far: the other sites found just repeat Wccftech. A separate Bernstein forecast from July also expected DRAM prices to fall by about half in 2028.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "first": "2026-11-27",
       "sources": [
         {
@@ -541,6 +541,70 @@
           "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
         }
       ],
+      "history": []
+    },
+    "https://www.kitguru.net/components/graphic-cards/matthew-wilson/rumoured-nvidia-gpu-supply-cuts-appear-to-be-limited-to-china/": {
+      "verdict": "rumor",
+      "note": "Still one source: the report traces back to a single post on a Chinese distribution forum (via VideoCardz), which talks about allocations for China. Other sites repeat it; Nvidia hasn't commented.",
+      "sources": [
+        {
+          "title": "VideoCardz: Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+          "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"
+        },
+        {
+          "title": "Overclock3D: Nvidia makes heavy cuts to GPU supply in China (report)",
+          "url": "https://overclock3d.net/news/gpu-displays/nvidia-makes-heavy-cuts-to-gpu-supply-in-china-report/"
+        }
+      ],
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "history": []
+    },
+    "https://www.kitguru.net/components/cooling/matthew-wilson/asrock-combines-dual-pumps-and-loop-expansion-in-new-taichi-aqua-cooler/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: TweakTown and Notebookcheck also report the ASRock Taichi AQUA 360 LCD with two pumps and G1/4 ports for expanding the loop. Price and release date not given.",
+      "sources": [
+        {
+          "title": "TweakTown: ASRock's new Taichi Aqua 360 LCD cooler blends custom closed-loop cooling with an AIO",
+          "url": "https://www.tweaktown.com/news/111976/asrocks-new-taichi-aqua-360-lcd-cooler-blends-custom-closed-loop-cooling-with-an-aio/index.html"
+        },
+        {
+          "title": "Notebookcheck: ASRock's new AIO cooler lets users open the loop and add a GPU water block",
+          "url": "https://www.notebookcheck.net/ASRock-s-new-AIO-cooler-lets-users-open-the-loop-and-add-a-GPU-water-block.1461695.0.html"
+        }
+      ],
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "history": []
+    },
+    "https://www.kitguru.net/components/cases/joao-silva/xeron-unveils-upgraded-c-lab-pc-case/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: TechPowerUp and ThinkComputers report the same XERON C LAB launch: 4mm aluminium frame, dual 360mm radiators, back-connect boards, US$249, Q1 2027.",
+      "sources": [
+        {
+          "title": "TechPowerUp: XERON Launches Upgraded C LAB Chassis",
+          "url": "https://www.techpowerup.com/355158/xeron-launches-upgraded-c-lab-chassis"
+        },
+        {
+          "title": "ThinkComputers: XERON's C LAB case pairs a floating aluminum frame with room for dual 360mm radiators",
+          "url": "https://thinkcomputers.org/xerons-c-lab-case-pairs-a-floating-aluminum-frame-with-room-for-dual-360mm-radiators/"
+        }
+      ],
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/acer-cuts-100-off-predator-atlas-gaming-handhelds-for-black-friday/": {
+      "verdict": "rumor",
+      "note": "A shopping deal. Acer's UK offers page currently shows reward bundles, not a £100 cut; the retailer prices weren't checked, and deal prices change quickly.",
+      "sources": [
+        {
+          "title": "Acer UK: Predator Atlas offers",
+          "url": "https://uk-offers.acer.com/atlas/"
+        }
+      ],
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
       "history": []
     }
   }
