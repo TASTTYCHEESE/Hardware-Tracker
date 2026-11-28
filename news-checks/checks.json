@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T00:14:07Z",
+  "updated": "2026-11-28T03:12:37Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -605,6 +605,30 @@
       ],
       "checked": "2026-11-28",
       "first": "2026-11-28",
+      "history": []
+    },
+    "https://www.tomshardware.com/laptops/gaming-laptops/this-lenovo-loq-notebook-with-arc-b390-graphics-is-just-usd799-this-black-friday-get-a-gaming-ready-panther-lake-laptop-for-a-super-low-price": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. No other outlet found reporting this $799 LOQ deal.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/get-a-perfect-alienware-4k-oled-32-display-with-rgb-subpixels-for-usd150-off-165-hz-refresh-rate-1000-nits-hdr-and-dolby-vision-support-with-the-aw3226q": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. No other outlet found reporting this $150 AW3226Q discount.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/sandisks-lightning-fast-optimus-gx-pro-8100-2tb-nvme-ssd-is-21-percent-off-and-usd0-18-cents-per-gb-usd349-for-a-pcie-5-0-m-2-ssd-is-about-as-good-as-it-gets-for-black-friday": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. $349 for 2 TB works out to about 17.5 cents per GB.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
       "history": []
     }
   }
