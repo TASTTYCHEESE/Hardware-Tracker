@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T06:13:33Z",
+  "updated": "2026-11-28T09:14:39Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -415,7 +415,7 @@
     "https://www.tomshardware.com/pc-components/external-hdds/20tb-wd-elements-external-hdd-is-at-its-lowest-price-this-year-usd549-storage-drive-is-2-75-cents-per-gb": {
       "verdict": "rumor",
       "note": "Only a Slickdeals post also shows the $549.99 price; the live Amazon listing was not checked. Deal prices change quickly.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "first": "2026-11-27",
       "sources": [
         {
@@ -475,7 +475,7 @@
     "https://wccftech.com/flextailgear-mb200-electric-air-duster-black-friday-deal/": {
       "verdict": "rumor",
       "note": "A shopping deal. The Amazon price wasn't checked, and deal prices change quickly.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "first": "2026-11-27",
       "sources": [],
       "history": []
@@ -483,7 +483,7 @@
     "https://www.tomshardware.com/peripherals/gaming-chairs/grab-a-new-secretlab-gaming-chair-or-desk-to-upgrade-your-setup-in-its-black-friday-sale-with-up-to-usd537-off-individual-discounts-and-big-bundle-deals-mean-you-can-score-huge-savings-on-top-models-including-the-titan-evo-and-magnus-pro": {
       "verdict": "rumor",
       "note": "A shopping deal. The store prices weren't checked, and deal prices change quickly.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "first": "2026-11-27",
       "sources": [],
       "history": []
@@ -491,7 +491,7 @@
     "https://www.tomshardware.com/pc-components/this-clever-usd11-external-pc-power-switch-lets-you-boot-your-rig-without-reaching-under-your-desk-this-must-buy-upgrade-for-your-desk-has-rgb-mechanical-keys-and-a-two-meter-cable-a-perfect-gift-for-a-techie": {
       "verdict": "rumor",
       "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly.",
-      "checked": "2026-11-27",
+      "checked": "2026-11-28",
       "first": "2026-11-27",
       "sources": [],
       "history": []
@@ -713,6 +713,190 @@
       "checked": "2026-11-28",
       "first": "2026-11-28",
       "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/gigabyte-control-center-development-team-fired-ai-analysis-frame-pacing-nvidia-gpus/": {
+      "verdict": "rumor",
+      "note": "Unconfirmed: the claim that Gigabyte fired the team comes from posts on social media, repeated by other sites with 'allegedly'. Gigabyte hasn't confirmed it.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/sk-hynix-employees-have-accrued-about-170000-each-in-bonuses-through-the-third-quarter-with-payouts-split-between-cash-and-company-stock/": {
+      "verdict": "rumor",
+      "note": "SK hynix's 2026 bonus deal (profit sharing, 60% paid in company stock) is confirmed by Korean and international press. The figure of about $170,000 per employee for Q3 comes from one report's calculation.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [
+        {
+          "title": "The Korea Times: SK hynix labor, management reach tentative agreement for 2026 wages",
+          "url": "https://www.koreatimes.co.kr/business/companies/20260820/sk-hynix-labor-management-reach-tentative-agreement-for-2026-wages"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/new-intel-driver-documentation-explicitly-mentions-raptor-lake-s-next/": {
+      "verdict": "confirmed",
+      "note": "Raptor Lake Next is real: an Intel driver listing names 'RPL-NEXT', and Tom's Hardware, Guru3D and TweakTown report it, along with shipping records of the chips. Intel hasn't announced models, prices or a launch date.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Intel's one-two punch plan in desktop CPUs, 'Raptor Lake Next' teased",
+          "url": "https://www.tomshardware.com/pc-components/cpus/intels-one-two-punch-plan-in-desktop-cpus-is-taking-shape-z990-spotted-nova-lake-detailed-raptor-lake-next-teased"
+        },
+        {
+          "title": "Guru3D: Intel Raptor Lake Next CPUs surface in driver and shipping records",
+          "url": "https://www.guru3d.com/story/intel-raptor-lake-next-cpus-surface-in-driver-and-shipping-records/"
+        },
+        {
+          "title": "TweakTown: Raptor Lake Next CPUs leak in shipping records",
+          "url": "https://www.tweaktown.com/news/114306/intels-raptor-lake-next-cpus-leak-in-shipping-records-with-clock-speeds-cache-sizes-and-four-new-part-numbers/index.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/intel-razor-lake-ax-gpu-performance-comparable-to-rtx-5070-ti/": {
+      "verdict": "rumor",
+      "note": "Intel has put Razor Lake-AX on its roadmap for 2028, but the 'RTX 5070 Ti Laptop' performance and 192 GB memory figures are estimates from leaks, not Intel numbers.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [
+        {
+          "title": "Notebookcheck: Intel Razor Lake-AX gets official 2028 roadmap confirmation",
+          "url": "https://notebookcheck.net/Intel-Razor-Lake-AX-gets-official-2028-roadmap-confirmation-after-months-of-leaks.1426885.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/supply-chain-source-confirms-msi-will-have-limited-inventory-for-rtx-50-series-cards-this-month/": {
+      "verdict": "rumor",
+      "note": "One unnamed supply chain source. No statement from MSI and no second reliable report found.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/elon-musk-struggles-to-get-chips-as-teslas-first-ai5-chips-will-reportedly-go-to-optimus-humanoid-robots-with-scarce-tsmc-capacity-allocated-to-microsoft-and-google/": {
+      "verdict": "rumor",
+      "note": "A report, as the headline says. Tesla and TSMC haven't confirmed where the first AI5 chips go or how TSMC capacity is split.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/nvidia-dlss-5-red-dead-redemption-2-31-4k-performance-natural-lighting/": {
+      "verdict": "rumor",
+      "note": "One test. Another test (GameGPU, RTX 5070 Ti) found a bigger drop, 146 to 77 FPS at 4K, so the cost depends on the card and settings.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [
+        {
+          "title": "GameGPU: DLSS 5 lowered RTX 5070 Ti performance from 146 to 77 FPS in Red Dead Redemption at 4K",
+          "url": "https://en.gamegpu.com/news/igry/dlss-5-snizil-proizvoditelnost-rtx-5070-ti-s-146-do-77-fps-v-red-dead-redemption-v-4k"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/this-pcie-5-0-expansion-card-turns-a-single-x16-slot-into-four-gpu-connections-opening-up-new-possibilities-for-local-ai-rigs/": {
+      "verdict": "rumor",
+      "note": "Only one report found so far; the card wasn't found in another reliable outlet or on a maker's product page.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/chinese-researchers-develop-ray-tracing-algorithm-that-delivers-up-to-59-faster-rendering-with-less-than-1-additional-memory-usage/": {
+      "verdict": "rumor",
+      "note": "Only one report found; the research paper itself wasn't checked. The 59% figure is the researchers' own result, not an independent test.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/intel-gaudi-chips-ai-optimizations-outperform-nvidia-h100/": {
+      "verdict": "rumor",
+      "note": "Based on one benchmark write-up (SAIL Research's work on Gaudi decode throughput). Not reproduced by an independent outlet.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/razer-audio-utility-wearing-down-ssds-3-2gb-io-write-bytes/": {
+      "verdict": "rumor",
+      "note": "One user's measurement. Razer hasn't commented and no outlet has reproduced it. 3.2 GB in two hours is a lot of logging, but not enough to wear out an SSD quickly.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/asrock-launches-taichi-aqua-360-lcd/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: TweakTown and Notebookcheck also report the ASRock Taichi AQUA 360 LCD with two pumps and G1/4 ports for expanding the loop.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [
+        {
+          "title": "TweakTown: ASRock's new Taichi Aqua 360 LCD cooler blends custom closed-loop cooling with an AIO",
+          "url": "https://www.tweaktown.com/news/111976/asrocks-new-taichi-aqua-360-lcd-cooler-blends-custom-closed-loop-cooling-with-an-aio/index.html"
+        },
+        {
+          "title": "Notebookcheck: ASRock's new AIO cooler lets users open the loop and add a GPU water block",
+          "url": "https://www.notebookcheck.net/ASRock-s-new-AIO-cooler-lets-users-open-the-loop-and-add-a-GPU-water-block.1461695.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/kuehlung/taichi-aqua-360-lcd-asrock-oeffnet-den-wasserkreislauf-beim-aio-kuehler.100567/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: TweakTown and Notebookcheck also report the ASRock Taichi AQUA 360 LCD with two pumps and G1/4 ports for expanding the loop.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [
+        {
+          "title": "TweakTown: ASRock's new Taichi Aqua 360 LCD cooler blends custom closed-loop cooling with an AIO",
+          "url": "https://www.tweaktown.com/news/111976/asrocks-new-taichi-aqua-360-lcd-cooler-blends-custom-closed-loop-cooling-with-an-aio/index.html"
+        },
+        {
+          "title": "Notebookcheck: ASRock's new AIO cooler lets users open the loop and add a GPU water block",
+          "url": "https://www.notebookcheck.net/ASRock-s-new-AIO-cooler-lets-users-open-the-loop-and-add-a-GPU-water-block.1461695.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/waferhersteller-sumco-angebots-nachfrage-differenz-wohl-noch-groesser-als-gedacht.100556/": {
+      "verdict": "confirmed",
+      "note": "Sumco's own quarterly report says building new capacity doesn't pay at current prices, and it had already postponed two new wafer fabs. SEMI reports wafer shipments up 13.4% year on year in Q3. How large the shortage gets is a forecast (from Commercial Times).",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [
+        {
+          "title": "TrendForce: Sumco delays construction of two silicon wafer fabs",
+          "url": "https://www.trendforce.com/news/2026/04/06/news-sumco-delays-construction-of-two-silicon-wafer-fabs-amid-market-shift/"
+        },
+        {
+          "title": "SEMI: Worldwide silicon wafer shipments increase 13.4 percent year on year in Q3 2026",
+          "url": "https://www.semi.org/en/semi-press-release/worldwide-silicon-wafer-shipments-increase-13.4-percent-year-on-year-in-q3-2026-semi-reports"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/lieferzeiten-fuer-ausruestung-in-china-geht-es-doch-nicht-schneller.100561/": {
+      "verdict": "confirmed",
+      "note": "Chip-equipment lead times of up to about 24 months are also reported by TrendForce, and SMIC's capacity crunch by TrendForce and SCMP. Based on Digitimes and SMIC's results.",
+      "checked": "2026-11-28",
+      "first": "2026-11-28",
+      "sources": [
+        {
+          "title": "TrendForce: Chip equipment crunch reportedly pushes lead times to 24 months",
+          "url": "https://www.trendforce.com/news/2026/08/19/news-chip-equipment-crunch-reportedly-pushes-lead-times-to-24-months-giving-chinas-toolmakers-a-boost/"
+        },
+        {
+          "title": "SCMP: SMIC weighs more capacity as AI-related chip demand exceeds forecasts",
+          "url": "https://scmp.com/tech/big-tech/article/3363996/smic-weighs-more-capacity-ai-related-chip-demand-exceeds-forecasts"
+        }
+      ],
       "history": []
     }
   }
