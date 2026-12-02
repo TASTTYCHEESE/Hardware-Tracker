@@ -1,19 +1,19 @@
 {
- "version": "2026-11-30T0503",
- "updated": "2026-11-30T05:03Z",
+ "version": "2026-12-02T1716",
+ "updated": "2026-12-02T17:16Z",
  "categories": [
   {
    "id": "cpu",
    "name": "Processors (CPUs)",
    "group": "hardware",
    "description": "Desktop, laptop and server processors, from early chips to the newest releases.",
-   "count": 1166,
+   "count": 1173,
    "makers": 30,
    "years": [
     1971,
-    2025
+    2026
    ],
-   "bytes": 500159,
+   "bytes": 503555,
    "file": "cpu.json"
   },
   {
@@ -27,7 +27,7 @@
     1986,
     2025
    ],
-   "bytes": 5419509,
+   "bytes": 5419532,
    "file": "gpu.json"
   },
   {
@@ -319,7 +319,7 @@
     2013,
     2026
    ],
-   "bytes": 14923,
+   "bytes": 14921,
    "file": "vr-headset.json"
   },
   {
