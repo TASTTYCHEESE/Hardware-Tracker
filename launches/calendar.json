@@ -1,14 +1,7 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-02",
   "entries": [
-    {
-      "date": "2026-11-30",
-      "title": "Cyber Monday sales",
-      "category": "Other",
-      "status": "event",
-      "note": "Black Friday brought almost no real GPU discounts; prebuilt PCs had the biggest cuts."
-    },
     {
       "date": "2026-12",
       "title": "GeForce RTX 50 Super series",
@@ -51,11 +44,21 @@
     },
     {
       "date": "2027-01",
-      "title": "Intel Nova Lake (Core Ultra 400)",
+      "title": "Intel Nova Lake (Core Ultra Series 4)",
       "category": "CPU",
       "maker": "Intel",
       "status": "rumor",
-      "note": "Expected very late 2026 or at CES 2027."
+      "note": "Intel confirmed the Core Ultra Series 4 name on 1 December and says the chips are 'arriving soon'. The reveal is expected at its CES event on 5 January. The launch date is not official yet.",
+      "source": "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january"
+    },
+    {
+      "date": "2027-01-05",
+      "title": "Intel CES 2027 Global Flagship Event",
+      "category": "CPU",
+      "maker": "Intel",
+      "status": "event",
+      "note": "Venetian, Las Vegas, 3:00-5:30 pm PT, livestreamed. A Core Ultra Series 4 (Nova Lake) reveal is expected.",
+      "source": "https://www.intel.com/content/www/us/en/events/ces.html"
     },
     {
       "date": "2027-02",
@@ -105,6 +108,15 @@
       "status": "rumor",
       "note": "Not expected before late 2027. Initial GFX13 (RDNA 5) driver support is queued for Linux 7.5 (early 2027).",
       "source": "https://www.phoronix.com/news/AMD-RDNA5-Linux-7.5-Initial"
+    },
+    {
+      "date": "2028",
+      "title": "GeForce RTX 60 series (Rubin)",
+      "category": "GPU",
+      "maker": "NVIDIA",
+      "status": "rumor",
+      "note": "Kopite7kimi (30 Nov) says Nvidia has set a release schedule for the GR202/GR203/GR204/GR206 chips but gives no date. Earlier reports pointed to 2028.",
+      "source": "https://wccftech.com/nvidia-starts-preparing-next-gen-geforce-rtx-60-rubin-gpus/"
     }
   ]
 }

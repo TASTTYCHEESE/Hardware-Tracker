@@ -15,13 +15,18 @@
         {
           "headline": "Intel Razor Lake-AX prototype photographed with four LPDDR5X sites",
           "detail": "A scratched engineering sample of Intel's Razor Lake-AX laptop chip was listed on the Chinese site Goofish for about 660 RMB (about $100), with its memory removed. Photos show a large multi-tile die next to four on-package LPDDR5X sites. Intel has said the chip targets 2028 and high-end laptops; the photo itself comes from leakers HXL and yuuki_ans.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "Wccftech",
               "url": "https://wccftech.com/intel-next-gen-razor-lake-ax-soc-huge-die-on-package-memory/"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-02",
+            "from": "rumor",
+            "note": "Followed for 5 days and still found no second independent source or official confirmation, so we stopped following it. Intel has publicly put Razor Lake-AX on its 2028 roadmap, but the photographed sample itself has not been confirmed."
+          }
         }
       ]
     },

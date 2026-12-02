@@ -1,0 +1,354 @@
+{
+  "id": "daily-2026-12-02",
+  "type": "daily",
+  "date": "2026-12-02",
+  "title": "Intel confirms Core Ultra Series 4 is near; AMD quietly adds seven Ryzen 8000 chips",
+  "summary": "This recap covers 28 November to 2 December, after some daily runs were missed. Intel officially teased Core Ultra Series 4 (Nova Lake) as 'arriving soon' and lists a CES flagship event for 5 January. AMD added seven Zen 4 Ryzen 8000 desktop chips for AM5, several of them with an NPU. Micron started sampling the first 64GB DDR5 CUDIMM and CSODIMM modules. Cyber Monday did not bring real graphics card discounts in the US: the RTX 5070 Ti is still about $1,400 and the RTX 5090 $6,499.",
+  "takeaways": [
+    "Nova Lake desktop chips are now officially close. Expect the reveal at Intel's CES event on 5 January, with Z990 boards from MSI and others. If you are about to buy a high-end Intel desktop, waiting about five weeks makes sense.",
+    "The new Ryzen 8000 chips are Zen 4 parts with new names. They are not a reason to upgrade an AM5 system you already have, and AMD has given no prices yet.",
+    "GPU prices stayed high through Cyber Monday. Our watchlist cards did not drop 10% or more anywhere we could check on a live listing.",
+    "There is still no sign of memory prices easing. Counterpoint says NAND revenue hit a record in Q3, driven by prices rather than volume."
+  ],
+  "sections": [
+    {
+      "category": "GPU",
+      "items": [
+        {
+          "headline": "Leaker says Nvidia now has a release schedule for GeForce RTX 60 (Rubin)",
+          "detail": "On 30 November kopite7kimi posted that Nvidia has set a release schedule for the RTX 60 series. He listed four chips: GR202, GR203, GR204 and GR206. There is no GR207, so no entry-level part replaces the RTX 5050's GB207. He gave no date and called his own outlook 'optimistic'. Earlier reports put the launch in 2028 because of memory shortages. All of this comes from one leaker.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/nvidia-starts-preparing-next-gen-geforce-rtx-60-rubin-gpus/"
+            },
+            {
+              "title": "VideoCardz",
+              "url": "https://videocardz.com/newz/nvidia-reportedly-has-a-release-schedule-for-geforce-rtx-60-rubin-gpus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "CPU",
+      "items": [
+        {
+          "headline": "Intel officially teases Core Ultra Series 4 (Nova Lake) as 'arriving soon'",
+          "detail": "On 1 December Intel posted a short countdown video on X ending with 'Intel Core Ultra Series 4 arriving soon'. This is Intel's first official use of the name for Nova Lake. The teaser gives no specs or date. Intel's CES page lists a Global Flagship Event on Tuesday, 5 January 2027, 3:00-5:30 pm PT, at the Venetian in Las Vegas. CEO Lip-Bu Tan said in October that Intel will talk more about Nova Lake at CES and that it uses the 18A-P node.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Intel on X",
+              "url": "https://x.com/intel/status/2127823507362885694"
+            },
+            {
+              "title": "Intel at CES (event page)",
+              "url": "https://www.intel.com/content/www/us/en/events/ces.html"
+            },
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january"
+            },
+            {
+              "title": "PC Gamer",
+              "url": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/"
+            },
+            {
+              "title": "TechPowerUp",
+              "url": "https://www.techpowerup.com/355383/intel-posts-first-teaser-video-of-core-ultra-series-4-processors"
+            }
+          ]
+        },
+        {
+          "headline": "MSI teases its first Z990 motherboards for Nova Lake",
+          "detail": "Also on 1 December, MSI teased Z990 boards on X, including a MAG Z990 Tomahawk WiFi 7, for the new LGA 1954 socket. That suggests board launches at CES alongside the CPUs. NZXT has also registered N9 and N7 Z990 and Z970 boards with the EEC.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "PC Gamer",
+              "url": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/msi-teases-first-next-gen-z990-motherboards-lga-1954-socket-intel-nova-lake-support/"
+            }
+          ]
+        },
+        {
+          "headline": "AMD adds seven Zen 4 Ryzen 8000 desktop chips for AM5, some with an NPU",
+          "detail": "AMD quietly added the Ryzen 7 8695G (8 cores, 4.1/5.0 GHz, Radeon 780M, 16 TOPS NPU, 65 W), Ryzen 7 8695F (no iGPU, with NPU), Ryzen 5 8595G (Radeon 760M, NPU), Ryzen 5 8495G and 8495GE (Radeon 740M), Ryzen 5 8395F and Ryzen 3 8295GE (4 cores, 35 W). PRO versions also exist. They are 4 nm Zen 4 parts, so they are new names rather than a new generation. AMD has not given prices or availability.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "AMD: Ryzen 7 8695G",
+              "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8695g.html"
+            },
+            {
+              "title": "AMD: Ryzen 5 8395F",
+              "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8395f.html"
+            },
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu"
+            },
+            {
+              "title": "TechPowerUp",
+              "url": "https://www.techpowerup.com/355393/amd-expands-ryzen-8000-with-ryzen-7-8695g-and-six-more-zen-4-skus"
+            }
+          ]
+        },
+        {
+          "headline": "Intel reportedly readies two new boxed coolers for Nova Lake-S",
+          "detail": "Images shared by leaker momomo_us show two coolers: the DVA-F, which replaces the DVA-A and adds three heat pipes, and the DVA-G, a slightly taller version of the entry-level DVA-E. Both would ship with non-K chips. LGA 1954 keeps LGA 1851's cooler mounting, so current coolers should fit. Noctua and MSI have said this already.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/intel-reportedly-prepares-new-boxed-coolers-for-nova-lake-s-cpus/"
+            }
+          ]
+        },
+        {
+          "headline": "Zen 6 laptop leaks: 'Ryzen AIR' low-power names and first Radeon 960M/940M benchmarks",
+          "detail": "Leaker HXL posted that AMD may use 'Ryzen AIR' for low-power Medusa Point chips, for example the Ryzen AIR 9 575 and AIR 7 555, and keep 'Ryzen AI' for standard ones. Separately, momomo_us shared FurMark, Ashes and PassMark runs of engineering samples with Radeon 960M and 940M iGPUs, which are reportedly based on RDNA 4m. AMD has confirmed none of this.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech (naming)",
+              "url": "https://wccftech.com/amd-zen-6-medusa-point-naming-convention-leaked/"
+            },
+            {
+              "title": "Wccftech (benchmarks)",
+              "url": "https://wccftech.com/rdna-4m-based-radeon-960m-and-radeon-940m-benchmarks/"
+            },
+            {
+              "title": "VideoCardz",
+              "url": "https://videocardz.com/newz/amd-radeon-940m-and-radeon-960m-graphics-spotted-in-zen-6-medusa-point-benchmark-leaks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "RAM",
+      "items": [
+        {
+          "headline": "Micron samples the first 64GB DDR5 CUDIMM and CSODIMM modules on its 1-gamma node",
+          "detail": "Micron announced on 1 December that 64GB CUDIMM (desktop) and CSODIMM (laptop) modules at 8,000 MT/s are now sampling with OEMs. 8,800 and 9,200 MT/s grades are planned, and Micron claims more than 20% lower power. That allows 128GB laptops with two modules and 256GB desktops with four. They will reach buyers through OEM and partner products, not Crucial, which has shut down. Micron gave no shipping date.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Micron press release",
+              "url": "https://www.micron.com/about/press/news/micron-expands-ai-pc-memory-portfolio"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/microns-1%ce%b3-ddr5-modules-sampling-64-gb-cudimm-csodimm-memory-9200-mtps/"
+            }
+          ]
+        },
+        {
+          "headline": "Counterpoint: NAND revenue hit a record in Q3, up 23% on just 6% more bits",
+          "detail": "Global NAND revenue rose about 23% from the previous quarter (about 400% year on year), while bit shipments grew only about 6%, so prices drove most of the gain (average selling price about +16%). Samsung leads with 28% of revenue, ahead of SK hynix with 19%. Long-term deals already cover over half of 2027-2028 capacity at several suppliers, and Counterpoint expects supply to stay tight through 2027. Consumer SSD prices are likely to stay high.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Counterpoint Research",
+              "url": "https://counterpointresearch.com/en/insights/nand-revenue-jumps-23-percent-to-a-record-on-just-6-percent-bit-growth-samsung-leads"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/nand-revenue-explodes-23-as-ai-demand-pushes-prices-higher/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Jensen Huang questioned for about 12 hours by House committees",
+          "detail": "Jensen Huang, who resigned as Nvidia CEO in November and was later reinstated by the board according to Wccftech, appeared on 1 December before a closed-door session of the House Foreign Affairs and China select committees. The session concerned Megaspeed and chip exports. Lawmakers including Moolenaar, Meeks and Mast said afterwards that he often answered 'I don't recall', and that he called smuggling reports 'propaganda' at first but later acknowledged diversion had occurred. He kept his position that Megaspeed broke no law. Nvidia's general counsel is due to testify next, and Huang is due at a public Senate Banking hearing this week. The hearing date is confirmed by earlier reports, but the account of what was said comes from one outlet.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/jensen-huang-dodges-the-media-using-a-300k-decoy-car-after-his-testimony-lawmakers-say-he-entered-calling-nvidia-chip-smuggling-propaganda-and-left-admitting-diversion/"
+            },
+            {
+              "title": "Axios (hearing scheduled)",
+              "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+            }
+          ]
+        },
+        {
+          "headline": "Gigabyte says a Blackwell server found in Shanghai was shipped to a Malaysian customer",
+          "detail": "At a 30 November press conference, Gigabyte said the Nvidia Blackwell server that Bloomberg traced to a Shanghai data center was a sample shipped to a Malaysian customer in late 2025. Gigabyte said it 'should never have reached China' and that it will stop shipments if the customer broke its no-diversion agreement. We read this only in Wccftech's account, which cites Reuters and UDN.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/gigabyte-says-banned-nvidia-blackwell-server-found-in-shanghai-data-center-was-shipped-to-a-malaysian-customer-in-december-2025/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "headline": "User reports Nvidia's NVContainer wrote 27TB to an SSD in five months",
+          "detail": "This follows Nvidia's idle SSD-write bug, which was patched in hotfix driver 621.35 on 20 November and then reportedly came back. One user found the Nvidia container service had written about 27TB. Until a final fix ships, check your drive's total writes if you use the Nvidia App.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/nvidia-gpu-drivers-nvcontainer-27tb-ssd-writes-disable-services/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "category": "GPU",
+      "region": "US",
+      "direction": "flat",
+      "change": "~0% vs 27 Nov",
+      "note": "Cyber Monday changed little. The cheapest RTX 5070 Ti fell about 3% to $1,399.99, while the cheapest RTX 5080 rose about 5% to $2,199.99. The RTX 5090 ($6,499) and RTX 5070 ($899.99) did not move."
+    },
+    {
+      "category": "GPU",
+      "region": "BG",
+      "direction": "flat",
+      "change": "0% vs 28 Nov",
+      "note": "The cheapest RTX 5070 is still 749.99 EUR (MSI Ventus 3X OC at Plasico). Other shops list RTX 5070 cards at about 1,050 EUR."
+    }
+  ],
+  "alerts": [],
+  "prices": [
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "BG",
+      "currency": "EUR",
+      "price": 749.99,
+      "date": "2026-12-02",
+      "source": "pazaruvaj.com (Plasico, MSI Ventus 3X OC)"
+    },
+    {
+      "model": "RTX 5070 Ti",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 1399.99,
+      "msrp": 749,
+      "date": "2026-11-30",
+      "source": "Tom's Hardware Cyber Monday GPU deals (MSI Ventus 3X OC at Amazon)"
+    },
+    {
+      "model": "RTX 5090",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 6499,
+      "msrp": 1999,
+      "date": "2026-11-30",
+      "source": "Tom's Hardware Cyber Monday GPU deals (Gigabyte Gaming at Newegg)"
+    },
+    {
+      "model": "RTX 5080",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 2199.99,
+      "msrp": 999,
+      "date": "2026-11-30",
+      "source": "Tom's Hardware Cyber Monday GPU deals (Gigabyte Windforce at Newegg)"
+    },
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 899.99,
+      "msrp": 549,
+      "date": "2026-11-30",
+      "source": "Tom's Hardware Cyber Monday GPU deals (Zotac Twin Edge / Gigabyte Windforce at Newegg)"
+    },
+    {
+      "model": "RTX 5060",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 439.99,
+      "msrp": 299,
+      "date": "2026-11-30",
+      "source": "Tom's Hardware Cyber Monday GPU deals (Gigabyte Eagle at Newegg)"
+    },
+    {
+      "model": "RTX 5060 Ti 8GB",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 499.99,
+      "msrp": 379,
+      "date": "2026-11-30",
+      "source": "Tom's Hardware Cyber Monday GPU deals (Zotac Twin Edge OC at Newegg)"
+    },
+    {
+      "model": "RX 9070 XT",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 979.99,
+      "msrp": 599,
+      "date": "2026-11-30",
+      "source": "Tom's Hardware Cyber Monday GPU deals (Asus Prime OC at Newegg/Amazon)"
+    },
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 150482,
+      "date": "2026-12-01",
+      "source": "gpuprix.com (MSI Ventus 2X OC at Amazon Japan)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tom's Hardware: Cyber Monday GPU deals (updated 30 Nov)",
+      "url": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel"
+    },
+    {
+      "title": "pazaruvaj.com: MSI RTX 5070 Ventus 3X OC",
+      "url": "https://www.pazaruvaj.com/p/msi-geforce-rtx-5070-ventus-3x-oc-12gb-gddr7-192bit-geforce-rtx-5070-12g-ventus-3x-oc-pP1186016392"
+    },
+    {
+      "title": "JAR Computers: MSI RTX 5070 Ventus 2X OC",
+      "url": "https://www.jarcomputers.com/msi-gf-rtx-5070-ventus-2x-oc-912-v532-003-prod-vcrmsi912v532003.html"
+    },
+    {
+      "title": "gpuprix: RTX 5070 Japan",
+      "url": "https://gpuprix.com/japan/gpus/geforce-rtx-5070"
+    },
+    {
+      "title": "Intel at CES",
+      "url": "https://www.intel.com/content/www/us/en/events/ces.html"
+    },
+    {
+      "title": "Micron press release",
+      "url": "https://www.micron.com/about/press/news/micron-expands-ai-pc-memory-portfolio"
+    },
+    {
+      "title": "Counterpoint Research",
+      "url": "https://counterpointresearch.com/en/insights/nand-revenue-jumps-23-percent-to-a-record-on-just-6-percent-bit-growth-samsung-leads"
+    }
+  ]
+}
