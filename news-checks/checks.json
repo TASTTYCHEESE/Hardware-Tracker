@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T00:15:43Z",
+  "updated": "2026-12-03T06:13:40Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -788,12 +788,27 @@
       "history": []
     },
     "https://www.kitguru.net/gaming/mustafa-mahmoud/chief-strategy-officer-claims-2027-will-see-xbox-fix-its-weak-brand-image/": {
-      "verdict": "rumor",
-      "note": "Based on a single post on X by Xbox strategy chief Matthew Ball (\"We are fixing this. Will roll out in 2027.\"), replying to criticism of how Xbox links games to its brand. It is a personal post, not a Microsoft announcement, and the post itself wasn't checked.",
+      "verdict": "confirmed",
+      "note": "Confirmed: Pure Xbox and Windows Central also report that Xbox strategy chief Matthew Ball promised to fix how Xbox links games to its brand in 2027. It's his post on X, not a formal Microsoft announcement.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Pure Xbox: Xbox CSO responds to criticism around game branding, promises to fix in 2027",
+          "url": "https://www.purexbox.com/news/2026/11/xbox-cso-responds-to-criticism-around-game-branding-promises-to-fix-in-2027"
+        },
+        {
+          "title": "Windows Central: Microsoft will link the Xbox brand to first-party games harder in 2027",
+          "url": "https://windowscentral.com/gaming/xbox/microsoft-will-link-the-xbox-brand-against-first-party-games-harder-in-2027"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Based on a single post on X by Xbox strategy chief Matthew Ball (\"We are fixing this. Will roll out in 2027.\"), replying to criticism of how Xbox links games to its brand. It is a personal post, not a Microsoft announcement, and the post itself wasn't checked."
+        }
+      ]
     },
     "https://www.kitguru.net/gaming/mustafa-mahmoud/marvel-1943-rise-of-hydra-actor-calls-reports-of-its-one-button-gameplay-ridiculous/": {
       "verdict": "rumor",
@@ -1563,6 +1578,164 @@
           "url": "https://www.techspot.com/news/114772-nvidia-may-have-set-rtx-6000-release-schedules.html"
         }
       ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/ssds/highpoint-rocket-7602l-gen5-ssd-aic-review": {
+      "verdict": "confirmed",
+      "note": "A review. The card is real: HighPoint launched the Rocket 7602L, a bootable dual-port PCIe 5.0 M.2 add-in card, in August, as TechPowerUp and StorageNewsletter report.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "TechPowerUp: HighPoint launches Rocket 7602L bootable dual-port PCIe Gen 5 M.2 card",
+          "url": "https://www.techpowerup.com/351351/highpoint-launches-rocket-7602l-bootable-dual-port-pcie-gen-5-m-2-add-in-card"
+        },
+        {
+          "title": "StorageNewsletter: HighPoint launches the Rocket 7602L",
+          "url": "https://www.storagenewsletter.com/2026/08/11/highpoint-launches-the-rocket-7602l-the-industrys-premier-bootable-dual-port-pcie-gen5-m-2-aic-for-workstations-and-edge-servers/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/mustafa-mahmoud/bungie-details-the-future-of-marathon-in-lengthy-40-minute-video/": {
+      "verdict": "confirmed",
+      "note": "Confirmed by Bungie's own post 'The Future of Marathon'. The video's length wasn't checked.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Bungie: The Future of Marathon",
+          "url": "https://bungie.net/7/en/News/Article/futureofmarathon"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/mustafa-mahmoud/kirby-and-the-world-beyond-officially-arrives-march-2027/": {
+      "verdict": "rumor",
+      "note": "The game is real and Nintendo announced it for spring 2027 in September. No second source or Nintendo page with a March 2027 date was found yet.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "VGC: Kirby and the World Beyond coming in Spring 2027",
+          "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-is-an-all-new-kirby-3d-adventure-coming-in-spring-2027/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/components/cases/leo-waldock/cougar-cfv220-rgb-case-review/": {
+      "verdict": "confirmed",
+      "note": "A review. The case is real: Cougar launched the CFV220 RGB mid-tower in July, as TechPowerUp and Guru3D report.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "TechPowerUp: Cougar expands PC case lineup with CFV220 RGB",
+          "url": "https://www.techpowerup.com/350731/cougar-expands-pc-case-lineup-with-cfv220-rgb-mid-tower-chassis"
+        },
+        {
+          "title": "Guru3D: Cougar launches CFV220 RGB mid-tower chassis",
+          "url": "https://www.guru3d.com/story/cougar-launches-cfv220-rgb-midtower-chassis-with-threesided-glass-design/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-2-win-a-biwin-nv7400-2tb-ssd/": {
+      "verdict": "confirmed",
+      "note": "KitGuru's own giveaway. The prize is a real product: the Biwin Black Opal NV7400 2TB SSD, reviewed by Tom's Hardware.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Biwin Black Opal NV7400 2TB SSD review",
+          "url": "https://www.tomshardware.com/pc-components/ssds/biwin-black-opal-nv7400-2tb-ssd-review"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/smartphones/signature-27-motorola-bringt-kleinere-konfiguration-fuer-200-euro-weniger.100634/": {
+      "verdict": "rumor",
+      "note": "Only one source for the new 256 GB version at 1,699 euros. Notebookcheck reported on November 24 that the 512 GB model sells for 1,649 euros at some retailers with a coupon, while Motorola lists it at 1,899 euros.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Notebookcheck: Motorola Signature 27 launches in Germany cheaper than expected",
+          "url": "https://notebookcheck.net/Motorola-Signature-27-launches-in-Germany-cheaper-than-expected.1459101.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/artikel/gaming/rayman-legends-retold-benchmark-test.100557/": {
+      "verdict": "confirmed",
+      "note": "ComputerBase's own test. Ubisoft's PC specs list 60 FPS as the target at every tier, and Overclock3D also reports 60 FPS.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Ubisoft: Rayman Legends Retold PC specs revealed",
+          "url": "https://news.ubisoft.com/en-us/article/147ndtGZOPe9TETTjMxApS/rayman-legends-retold-pc-specs-revealed"
+        },
+        {
+          "title": "Overclock3D: Rayman Legends Retold runs at 60 FPS, even on potato PCs",
+          "url": "https://overclock3d.net/news/software/rayman-legends-retold-runs-at-60-fps-even-on-potato-pcs/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/apps/jahre-nach-apple-pay-google-pay-startet-bei-den-sparkassen.100633/": {
+      "verdict": "rumor",
+      "note": "In November, several German sites reported that the Sparkassen will support Google Pay soon. No second source for the actual start yet.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "GoogleWatchBlog: Sparkassen to support Google Pay soon (November)",
+          "url": "https://www.googlewatchblog.de/2026/11/google-pay-sparkassen-unterstuetzen-in-kuerze-googles-bezahlplattform-mobil-bezahlen-mit-sparkassen-card/"
+        },
+        {
+          "title": "Mobiflip: Sparkasse opens up to Google Pay",
+          "url": "https://www.mobiflip.de/nach-jahrelanger-verweigerung-sparkasse-oeffnet-sich-fuer-google-pay/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/steam-deck-launchbox-bringt-seine-spielebibliothek-nativ-auf-linux.100629/": {
+      "verdict": "rumor",
+      "note": "Only one source for the release so far. In August, GamingOnLinux reported that a Linux version was planned for 2027.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "GamingOnLinux: LaunchBox should get a Linux version in 2027 (August)",
+          "url": "https://gamingonlinux.com/2026/08/game-launcher-launchbox-should-get-a-linux-version-in-2027"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/kickstarter-kampagne-gestartet-brickstation-macht-die-playstation-1-von-lego-spielbar.100626/": {
+      "verdict": "confirmed",
+      "note": "The BrickStation kit and its Kickstarter plan are reported by Brick Fanatics, Time Extension and Notebookcheck. The campaign page itself wasn't checked.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Brick Fanatics: Working LEGO PlayStation kit launching on Kickstarter",
+          "url": "https://www.brickfanatics.com/working-lego-playstation-kit-launching-kickstarter"
+        },
+        {
+          "title": "Time Extension: BrickStation turns the LEGO PlayStation into a console you can play",
+          "url": "https://www.timeextension.com/features/brickstation-turns-the-lego-playstation-into-a-console-you-can-actually-play"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/autocad-cs-entwickler-baut-counter-strike-1-6-in-autocad-nach.100624/": {
+      "verdict": "rumor",
+      "note": "Only one report found; the project itself wasn't checked. It's a hobby project.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [],
       "history": []
     }
   }
