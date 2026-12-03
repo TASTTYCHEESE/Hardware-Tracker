@@ -98,13 +98,18 @@
         {
           "headline": "Memory stocks rebound 6-10% after a month-long slide",
           "detail": "On 27 November, SanDisk rose about 10% and Micron and SK hynix about 6% in morning trading. Over the past month SanDisk is still down 48%, Micron 30% and SK hynix 17%. BNP Paribas downgraded Micron on 24 November because it expects DRAM and NAND supply and demand to come close to balance by mid-2027.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "24/7 Wall St.",
               "url": "https://247wallst.com/investing/2026/11/27/sandisk-jumps-10-as-investors-return-to-beaten-down-memory-stocks-micron-and-sk-hynix-rise-6-despite-trendforce-dram-warning/"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-03",
+            "from": "rumor",
+            "note": "Still only one source after 5 days. Other reports we found cover different days (for example, gains of 2-4% on 26 November), so we could not confirm the 27 November figures. No longer followed."
+          }
         }
       ]
     }

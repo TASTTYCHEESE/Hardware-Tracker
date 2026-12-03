@@ -1,7 +1,16 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "entries": [
+    {
+      "date": "2026-12-03",
+      "title": "Senate Banking hearing on export controls with Jensen Huang",
+      "category": "Industry",
+      "maker": "NVIDIA",
+      "status": "event",
+      "note": "'Protecting America's AI Advantage: Oversight of U.S. Export Controls', 10:00 am ET. Jensen Huang is the only witness.",
+      "source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    },
     {
       "date": "2026-12",
       "title": "GeForce RTX 50 Super series",
@@ -90,7 +99,8 @@
       "category": "CPU",
       "maker": "AMD",
       "status": "delayed",
-      "note": "Reportedly slipping, possibly past Computex 2027."
+      "note": "Reportedly slipping, possibly past Computex 2027. A Chiphell leaker (2 Dec) says AMD may preview Olympic Ridge at CES 2027, with retail sales unlikely before the second half of 2027.",
+      "source": "https://wccftech.com/amd-zen-6-based-desktop-cpus-can-reportedly-hit-6-0-ghz/"
     },
     {
       "date": "2027-07",

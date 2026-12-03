@@ -171,8 +171,8 @@
       "items": [
         {
           "headline": "Jensen Huang questioned for about 12 hours by House committees",
-          "detail": "Jensen Huang, who resigned as Nvidia CEO in November and was later reinstated by the board according to Wccftech, appeared on 1 December before a closed-door session of the House Foreign Affairs and China select committees. The session concerned Megaspeed and chip exports. Lawmakers including Moolenaar, Meeks and Mast said afterwards that he often answered 'I don't recall', and that he called smuggling reports 'propaganda' at first but later acknowledged diversion had occurred. He kept his position that Megaspeed broke no law. Nvidia's general counsel is due to testify next, and Huang is due at a public Senate Banking hearing this week. The hearing date is confirmed by earlier reports, but the account of what was said comes from one outlet.",
-          "status": "rumor",
+          "detail": "Jensen Huang, who resigned as Nvidia CEO in November and was later reinstated by the board according to Wccftech, appeared on 1 December before a closed-door session of the House Foreign Affairs and China select committees. The session concerned Megaspeed and chip exports. Lawmakers including Moolenaar, Meeks and Mast said afterwards that he often answered 'I don't recall', and that he called smuggling reports 'propaganda' at first but later acknowledged diversion had occurred. He kept his position that Megaspeed broke no law. Nvidia's general counsel is due to testify next, and Huang is due at a public Senate Banking hearing this week.",
+          "status": "confirmed",
           "sources": [
             {
               "title": "Wccftech",
@@ -181,8 +181,21 @@
             {
               "title": "Axios (hearing scheduled)",
               "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+            },
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang"
+            },
+            {
+              "title": "Senate Banking Committee: 3 Dec hearing",
+              "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-03",
+            "from": "rumor",
+            "note": "Now confirmed. Tom's Hardware separately reports lawmakers' account: Huang could not recall key details and acknowledged chips were diverted to China. The Senate Banking Committee lists his public hearing for 3 December."
+          }
         },
         {
           "headline": "Gigabyte says a Blackwell server found in Shanghai was shipped to a Malaysian customer",
@@ -202,14 +215,27 @@
       "items": [
         {
           "headline": "User reports Nvidia's NVContainer wrote 27TB to an SSD in five months",
-          "detail": "This follows Nvidia's idle SSD-write bug, which was patched in hotfix driver 621.35 on 20 November and then reportedly came back. One user found the Nvidia container service had written about 27TB. Until a final fix ships, check your drive's total writes if you use the Nvidia App.",
-          "status": "rumor",
+          "detail": "A Reddit user on r/pcmasterrace reported that Nvidia's NVContainer process wrote about 27TB to a 2TB SSD in about five months (about 1,800 power-on hours), using CrystalDiskInfo data. The post does not say which driver was installed. Nvidia's first hotfix, 621.35 (20 November), did not stop the excessive writes. Its official fix is Game Ready driver 621.40 (24 November), which lists 'Excessive writes to file nvlog.nvlgstg may occur in background' as fixed. If you use the Nvidia App, update to 621.40 or newer and check your drive's total writes. The 27TB figure comes from one user.",
+          "status": "corrected",
           "sources": [
             {
               "title": "Wccftech",
               "url": "https://wccftech.com/nvidia-gpu-drivers-nvcontainer-27tb-ssd-writes-disable-services/"
+            },
+            {
+              "title": "Wccftech: driver 621.40 fixes excessive SSD writes",
+              "url": "https://wccftech.com/nvidia-driver-621-40-whql-fixes-excessive-ssd-writes/"
+            },
+            {
+              "title": "TweakTown: 621.40 reportedly fixes SSD writes",
+              "url": "https://www.tweaktown.com/news/114872/nvidias-new-geforce-game-ready-driver-621-40-reportedly-fixes-excessive-ssd-writes/index.html"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-03",
+            "from": "rumor",
+            "note": "Corrected: an official fix already exists. Game Ready driver 621.40 (24 November) fixed the background writes, while only the earlier 621.35 hotfix had failed. The 27TB report itself is still from one user, and it does not say which driver was installed."
+          }
         }
       ]
     }
