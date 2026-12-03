@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:13:40Z",
+  "updated": "2026-12-03T09:14:32Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -1736,6 +1736,265 @@
       "checked": "2026-12-03",
       "first": "2026-12-03",
       "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/xbox-series-x-s-shader-performance-gains-mesa-aco-compiler/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: TechSpot and HotHardware also report that Microsoft is using AMD's open-source ACO shader compiler from Mesa for Xbox Series X|S, with gains of up to 16%.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "TechSpot: Microsoft experimenting with open-source AMD code to give Xbox a boost",
+          "url": "https://techspot.com/news/114617-microsoft-experimenting-open-source-amd-code-give-xbox.html"
+        },
+        {
+          "title": "HotHardware: Microsoft unlocks up to 16% more Xbox speed with open-source AMD code",
+          "url": "https://hothardware.com/news/microsoft-unlocks-up-to-16-more-xbox-speed-with-open-source-amd-code"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: Microsoft's DirectX blog (Dec 2) announces that Shader Model 6.10 and the LinAlg matrix API are generally available with Agility SDK 1.621. The 'up to 10x faster' figure in Evolve wasn't checked.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Microsoft DirectX blog: LinAlg Matrix and Shader Model 6.10 are now generally available",
+          "url": "https://devblogs.microsoft.com/directx/agility-sdk-1-621-retail-and-shader-model-6-10/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/intels-flagship-nova-lake-s-to-carry-dual-compute-tiles-with-52-cores/": {
+      "verdict": "rumor",
+      "note": "A leak. Earlier leaks also pointed to dual-tile Nova Lake-S chips with up to 52 cores and 288 MB bLLC, but the '4990X BFC' and '4980X BFC' names weren't found in another reliable source. Intel hasn't announced them.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "TweakTown: Intel Nova Lake CPU full leak: 52 cores, bLLC",
+          "url": "https://www.tweaktown.com/news/106923/intel-nova-lake-cpu-full-leak-52-cores-bllc-is-intels-answer-to-x3d-cache-lga-1954-socket/index.html"
+        },
+        {
+          "title": "Tom's Hardware: Rumored Nova Lake table lists three BFC chips",
+          "url": "https://www.tomshardware.com/pc-components/cpus/rumored-intel-nova-lake-table-lists-three-bfc-chips-with-up-to-144mb-of-l3-next-gen-cpu-lineup-takes-shape-with-up-to-28-cores-in-core-ultra-9-4970k-bfc"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/marvels-iron-man-teaser-full-reveal-december-3-motive/": {
+      "verdict": "rumor",
+      "note": "Only one source found for the December 3 reveal date. EA has confirmed the leaked Iron Man footage was real, and earlier reports expected a reveal at The Game Awards.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "KitGuru: EA Motive's Iron Man may finally be shown off at The Game Awards",
+          "url": "https://www.kitguru.net/gaming/mustafa-mahmoud/ea-motives-iron-man-may-finally-be-shown-off-at-the-game-awards/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/state-of-decay-3-secret-mode-pc-early-access-march-2027/": {
+      "verdict": "rumor",
+      "note": "State of Decay 3 is confirmed for 2027 (Xbox Wire, GamesRadar), but no second source was found yet for Secret Mode as publisher or the March 2, 2027 early access date.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "GamesRadar: State of Decay 3 set for release in 2027",
+          "url": "https://www.gamesradar.com/games/survival/6-years-on-xboxs-open-world-survival-game-state-of-decay-3-is-set-for-release-in-2027/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/lenovo-legion-space-software-excessive-ssd-writes-bug/": {
+      "verdict": "rumor",
+      "note": "Only one report found for the Legion Space measurement (17.5 GB in 3 hours). Lenovo hasn't commented. Similar excessive-write bugs in AMD and Nvidia software have been reported before.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/elon-musks-terafab-weighs-a-stunning-40-billion-asml-order-with-intel-on-standby/": {
+      "verdict": "rumor",
+      "note": "ASML's CEO has confirmed talks with Musk about Terafab (Tom's Hardware), but no second source was found for a $40 billion order. Neither company has announced one.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Tom's Hardware: ASML CEO confirms direct talks with Elon Musk about Terafab",
+          "url": "https://www.tomshardware.com/tech-industry/asml-ceo-confirms-direct-talks-with-elon-musk-about-terafab"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/elon-musk-fears-losing-kids-and-his-mind-the-most-warning-that-anyone-convinced-they-arent-insane-might-be-a-goner/": {
+      "verdict": "rumor",
+      "note": "A quote from Musk; the original interview or a second report wasn't found.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/amd-zen-6-reportedly-brings-a-separate-voltage-curve-for-each-chiplet/": {
+      "verdict": "rumor",
+      "note": "A leak, as the headline says: the same Zen 6 overclocking leak Tom's Hardware reported (per-chiplet control). AMD hasn't announced Zen 6 overclocking features.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Leaked AMD Zen 6 Olympic Ridge overclocking features",
+          "url": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/amd-zen-6-based-desktop-cpus-can-reportedly-hit-6-0-ghz/": {
+      "verdict": "rumor",
+      "note": "One leaker's claim, as the headline says. Earlier leaks also talked of 6 GHz or more (TechSpot, PC Gamer), but AMD hasn't announced Zen 6 desktop clocks.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "TechSpot: AMD Zen 6 desktop CPUs may deliver 24 cores, 7 GHz targets",
+          "url": "https://www.techspot.com/news/111399-amd-zen-6-desktop-cpus-may-deliver-24.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/palantir-ceo-calls-europes-tech-decision-makers-half-idiots-claims-the-continent-has-no-viable-alternative-to-its-ai-technology/": {
+      "verdict": "rumor",
+      "note": "Karp has often criticised Europe's AI stance (Fortune, Fox Business), but this 'half-idiots' quote wasn't found in a second reliable source.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Fortune: Palantir CEO Alex Karp says Europe and Canada are falling behind on AI",
+          "url": "https://fortune.com/2026/02/04/palantir-ceo-alex-karp-europe-canada-falling-behind-ai-adoption-haves-have-nots/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/fallout-76-dune-awakening-free-updates-enshrouded-2027-roadmap/": {
+      "verdict": "rumor",
+      "note": "Partly checked: Dune: Awakening's free Blood and Ice expansion launching December 1 is reported by GamingOnLinux and KeenGamer. The Fallout 76 update and Enshrouded's 2027 roadmap weren't found in a second source yet.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "GamingOnLinux: Dune: Awakening's free Blood and Ice expansion launches December 1",
+          "url": "https://gamingonlinux.com/2026/10/dune-awakenings-free-blood-and-ice-expansion-launches-december-1"
+        },
+        {
+          "title": "KeenGamer: Dune Awakening free Blood and Ice expansion arrives December 1",
+          "url": "https://www.keengamer.com/articles/news/dune-awakening-free-blood-and-ice-expansion-arrives-december-1/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/microsoft-directstorage-1-4-officially-launches-promising-smaller-pc-games-with-up-to-50-smaller-compressed-texture-assets/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: Microsoft's DirectX blog (Dec 1) says DirectStorage 1.4 and the Game Asset Conditioning Library 1.2 are out of preview. The 'up to 50% smaller' figure is Microsoft's own claim and wasn't checked.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Microsoft DirectX blog: DirectStorage 1.4 and GACL 1.2 are now available",
+          "url": "https://devblogs.microsoft.com/directx/directstorage-1-4-and-the-game-asset-conditioning-library-1-2-are-now-available/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/fromsoftwares-dark-souls-3-path-tracing-mod-100-fps-rtx-5080-1440p-december-release/": {
+      "verdict": "confirmed",
+      "note": "The mod is real and targets an end-of-year release (DSOGaming, Digital Citizen). The 100 FPS on an RTX 5080 figure is the modder's own showcase, not an independent test.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "DSOGaming: Take a look at Dark Souls 3 with path tracing and DLSS 5",
+          "url": "https://www.dsogaming.com/videotrailer-news/take-a-look-at-dark-souls-3-with-path-tracing-dlss-5/"
+        },
+        {
+          "title": "Digital Citizen: Dark Souls 3 path tracing mod targets an end of year release",
+          "url": "https://www.digitalcitizen.life/dark-souls-3-path-tracing-mod-adds-dlss-5-and-targets-an-end-of-year-release/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/": {
+      "verdict": "rumor",
+      "note": "Based on one analysis; the figures (2.75x, about 6,800 tokens/s, 40% of Blackwell's hourly revenue) weren't found in a second independent source. Huawei and DeepSeek haven't confirmed them.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/rockstar-games-take-two-crack-down-unofficial-grand-theft-auto-vi-pc-ports/": {
+      "verdict": "rumor",
+      "note": "Take-Two's GitHub takedowns of unofficial GTA VI PC ports are confirmed (TweakTown, PC Guide: the Leonida port and 3,007 repositories). A takedown of Victory-NVIDIA and a 3,400-fork network wasn't found in a second source.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "TweakTown: GTA 6 PC port takedown confirmed",
+          "url": "https://tweaktown.com/news/114877/gta-6-pc-port-takedown-confirmed-take-two-cites-rockstars-ban-on-reverse-engineering"
+        },
+        {
+          "title": "PC Guide: Unofficial GTA 6 PC port and over 3,000 repositories taken down",
+          "url": "https://www.pcguide.com/news/unofficial-gta-6-pc-port-and-over-3000-repositories-taken-down-as-take-two-takes-action/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/review/rayman-legends-retold/": {
+      "verdict": "confirmed",
+      "note": "A review. The game is real and out now; ComputerBase has also tested it.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Ubisoft: Rayman Legends Retold PC specs revealed",
+          "url": "https://news.ubisoft.com/en-us/article/147ndtGZOPe9TETTjMxApS/rayman-legends-retold-pc-specs-revealed"
+        },
+        {
+          "title": "ComputerBase: Rayman Legends Retold im Test",
+          "url": "https://www.computerbase.de/artikel/gaming/rayman-legends-retold-benchmark-test.100557/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/but-can-it-run-crysis-again-the-legendary-2007-pc-gaming-benchmark-is-getting-full-path-tracing-thanks-to-nvidia-rtx-remix/": {
+      "verdict": "rumor",
+      "note": "Only one report found so far for an RTX Remix path tracing project for Crysis.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/monster-hunter-wilds-washed-out-look-pc-mods-fixed-ascendance/": {
+      "verdict": "rumor",
+      "note": "Only one report found so far; Capcom's own statement about fixing the washed-out look with Ascendance wasn't found.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/jensen-huang-dodges-the-media-using-a-300k-decoy-car-after-his-testimony-lawmakers-say-he-entered-calling-nvidia-chip-smuggling-propaganda-and-left-admitting-diversion/": {
+      "verdict": "rumor",
+      "note": "Huang's testimony and lawmakers' claim that he admitted chips were diverted are confirmed (CNBC, CBS News). The $300K decoy car story wasn't found in a second reliable source.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "CNBC: Jensen Huang admitted Nvidia chips had been diverted to China, lawmakers say",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+        }
+      ],
       "history": []
     }
   }
