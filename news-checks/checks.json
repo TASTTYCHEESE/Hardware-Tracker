@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:15:08Z",
+  "updated": "2026-12-03T21:12:49Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -2659,6 +2659,27 @@
         {
           "title": "BleepingComputer: Anthropic cryptography disclosure draws backlash after RSA panic",
           "url": "https://bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027": {
+      "verdict": "rumor",
+      "note": "Only one source found for a new acceleration. Cloudflare's plans are confirmed from earlier: post-quantum certificates (Merkle Tree Certificates) from its own certificate authority were announced for early 2027 (Help Net Security, SiliconANGLE, September), and a full post-quantum target of 2029 (Cloudflare blog, April). No second report of a new, faster timeline was found.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Help Net Security: Post-quantum website certificates from Cloudflare are scheduled for early 2027",
+          "url": "https://www.helpnetsecurity.com/2026/09/30/cloudflare-certificate-authority-2027/"
+        },
+        {
+          "title": "SiliconANGLE: Cloudflare to become a public certificate authority with post-quantum certificates",
+          "url": "https://siliconangle.com/2026/09/29/cloudflare-to-become-a-public-certificate-authority-with-post-quantum-certificates/"
+        },
+        {
+          "title": "Cloudflare blog: post-quantum roadmap (2029)",
+          "url": "https://blog.cloudflare.com/post-quantum-roadmap"
         }
       ],
       "history": []
