@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:14:43Z",
+  "updated": "2026-12-03T18:15:08Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -680,12 +680,23 @@
       "history": []
     },
     "https://www.tomshardware.com/laptops/gaming-laptops/this-lenovo-loq-notebook-with-arc-b390-graphics-is-just-usd799-this-black-friday-get-a-gaming-ready-panther-lake-laptop-for-a-super-low-price": {
-      "verdict": "rumor",
-      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. No other outlet found reporting this $799 LOQ deal.",
+      "verdict": "confirmed",
+      "note": "HotHardware also reported this Lenovo LOQ with Panther Lake and Arc B390 at $799. Deal prices change quickly.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "HotHardware: Lenovo Panther Lake gaming laptop with Arc B390 is $799",
+          "url": "https://hothardware.com/news/lenovo-panther-lake-gaming-laptop-arc-b390-799-cyber-monday"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. No other outlet found reporting this $799 LOQ deal."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/get-a-perfect-alienware-4k-oled-32-display-with-rgb-subpixels-for-usd150-off-165-hz-refresh-rate-1000-nits-hdr-and-dolby-vision-support-with-the-aw3226q": {
       "verdict": "rumor",
@@ -1301,7 +1312,7 @@
     },
     "https://wccftech.com/intel-reportedly-prepares-new-boxed-coolers-for-nova-lake-s-cpus/": {
       "verdict": "rumor",
-      "note": "Unconfirmed for Nova Lake. Intel's change notice for the new RH3 and RM3 boxed coolers lists 14th-gen non-K CPUs on LGA 1700; Tom's Hardware only guesses they should also fit LGA 1954. Intel hasn't said which coolers will ship with Nova Lake-S.",
+      "note": "Unconfirmed for Nova Lake. Intel's change notice for the new RH3 and RM3 boxed coolers lists 14th-gen and Core 300 CPUs on LGA 1700 (Club386, Notebookcheck); Tom's Hardware only guesses they should also fit LGA 1954. Intel hasn't said which coolers will ship with Nova Lake-S.",
       "checked": "2026-12-03",
       "first": "2026-12-03",
       "sources": [
@@ -1312,6 +1323,10 @@
         {
           "title": "TweakTown: Intel swaps 14th Gen non-K stock coolers for RH3 and RM3",
           "url": "https://www.tweaktown.com/news/115040/intel-is-swapping-the-stock-coolers-on-its-14th-gen-non-k-chips-with-larger-rh3-and-rm3-designs/index.html"
+        },
+        {
+          "title": "Club386: Intel updated its stock cooler design for 14th-gen and 300 series CPUs",
+          "url": "https://www.club386.com/?p=165111"
         }
       ],
       "history": []
@@ -1654,17 +1669,31 @@
       "history": []
     },
     "https://www.kitguru.net/gaming/mustafa-mahmoud/kirby-and-the-world-beyond-officially-arrives-march-2027/": {
-      "verdict": "rumor",
-      "note": "The game is real and Nintendo announced it for spring 2027 in September. No second source or Nintendo page with a March 2027 date was found yet.",
+      "verdict": "confirmed",
+      "note": "Nintendo has dated it for March 4, 2027 on Switch 2, with Kirby Joy-Con 2; reported by Gematsu, Game Informer and Siliconera.",
       "checked": "2026-12-03",
       "first": "2026-12-03",
       "sources": [
         {
           "title": "VGC: Kirby and the World Beyond coming in Spring 2027",
           "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-is-an-all-new-kirby-3d-adventure-coming-in-spring-2027/"
+        },
+        {
+          "title": "Gematsu: Kirby and the World Beyond launches March 4, 2027",
+          "url": "https://www.gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027"
+        },
+        {
+          "title": "Game Informer: Kirby and the World Beyond launches in March",
+          "url": "https://gameinformer.com/2026/12/01/kirby-and-the-world-beyond-launches-in-march-alongside-adorable-new-joy-con-for-nintendo"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "The game is real and Nintendo announced it for spring 2027 in September. No second source or Nintendo page with a March 2027 date was found yet."
+        }
+      ]
     },
     "https://www.kitguru.net/components/cases/leo-waldock/cougar-cfv220-rgb-case-review/": {
       "verdict": "confirmed",
@@ -1774,12 +1803,23 @@
       "history": []
     },
     "https://www.computerbase.de/news/gaming/autocad-cs-entwickler-baut-counter-strike-1-6-in-autocad-nach.100624/": {
-      "verdict": "rumor",
-      "note": "Only one report found; the project itself wasn't checked. It's a hobby project.",
+      "verdict": "confirmed",
+      "note": "Notebookcheck also reports the project (Counter-Strike 1.6 with Dust 2 and bots running inside AutoCAD). It's a hobby project.",
       "checked": "2026-12-03",
       "first": "2026-12-03",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Notebookcheck: Counter-Strike 1.6 now runs inside AutoCAD",
+          "url": "https://notebookcheck.net/Counter-Strike-1-6-now-runs-inside-AutoCAD-complete-with-Dust-2-and-bot-matches.1462654.0.html"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Only one report found; the project itself wasn't checked. It's a hobby project."
+        }
+      ]
     },
     "https://wccftech.com/xbox-series-x-s-shader-performance-gains-mesa-aco-compiler/": {
       "verdict": "confirmed",
@@ -1910,21 +1950,31 @@
       "history": []
     },
     "https://wccftech.com/palantir-ceo-calls-europes-tech-decision-makers-half-idiots-claims-the-continent-has-no-viable-alternative-to-its-ai-technology/": {
-      "verdict": "rumor",
-      "note": "Karp has often criticised Europe's AI stance (Fortune, Fox Business), but this 'half-idiots' quote wasn't found in a second reliable source.",
+      "verdict": "confirmed",
+      "note": "The Stuttgarter Zeitung also reports Karp saying many decision-makers in Europe are 'half idiots' ('halbe Idioten'), and that Europe has no alternative to Palantir.",
       "checked": "2026-12-03",
       "first": "2026-12-03",
       "sources": [
         {
           "title": "Fortune: Palantir CEO Alex Karp says Europe and Canada are falling behind on AI",
           "url": "https://fortune.com/2026/02/04/palantir-ceo-alex-karp-europe-canada-falling-behind-ai-adoption-haves-have-nots/"
+        },
+        {
+          "title": "Stuttgarter Zeitung: Palantir-Chef: Viele Entscheider in Europa sind halbe Idioten",
+          "url": "https://www.stuttgarter-zeitung.de/politik/us-software-palantir-chef-viele-entscheider-in-europa-sind-halbe-idioten-79798739.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Karp has often criticised Europe's AI stance (Fortune, Fox Business), but this 'half-idiots' quote wasn't found in a second reliable source."
+        }
+      ]
     },
     "https://wccftech.com/fallout-76-dune-awakening-free-updates-enshrouded-2027-roadmap/": {
       "verdict": "rumor",
-      "note": "Partly checked: Dune: Awakening's free Blood and Ice expansion launching December 1 is reported by GamingOnLinux and KeenGamer. The Fallout 76 update and Enshrouded's 2027 roadmap weren't found in a second source yet.",
+      "note": "Partly checked: Dune: Awakening's free Blood and Ice expansion (December 1) is reported by GamingOnLinux and KeenGamer, and Fallout 76's free World Pets update for December 1 by Massively OP. Enshrouded's 2027 roadmap wasn't found in a second source yet.",
       "checked": "2026-12-03",
       "first": "2026-12-03",
       "sources": [
@@ -1935,6 +1985,10 @@
         {
           "title": "KeenGamer: Dune Awakening free Blood and Ice expansion arrives December 1",
           "url": "https://www.keengamer.com/articles/news/dune-awakening-free-blood-and-ice-expansion-arrives-december-1/"
+        },
+        {
+          "title": "Massively OP: Fallout 76 confirms the World Pets update for December 1",
+          "url": "https://massivelyop.com/2026/10/25/fallout-76-celebrates-25m-players-as-it-confirms-the-world-pets-update-for-a-december-1-launch/"
         }
       ],
       "history": []
@@ -2042,13 +2096,17 @@
     },
     "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month": {
       "verdict": "rumor",
-      "note": "A report based on four unnamed insiders, as the headline says. US officials have warned before about Chinese anti-satellite and 'dogfighting' satellite work, but no second reliable report of this test was found and neither China nor the Pentagon has confirmed it.",
+      "note": "Based on one report: Reuters' exclusive citing unnamed sources (others repeat it). US officials have warned before about Chinese anti-satellite work, but neither China nor the Pentagon has confirmed this test.",
       "checked": "2026-12-03",
       "first": "2026-12-03",
       "sources": [
         {
           "title": "Air & Space Forces Magazine: China developing more on-orbit space weapons (background)",
           "url": "https://www.airandspaceforces.com/china-developing-more-on-orbit-space-weapons-new-report/"
+        },
+        {
+          "title": "Reuters via ThePrint: China tested new space weapon in orbit in October, sources say",
+          "url": "https://theprint.in/world/exclusive-china-tested-new-space-weapon-in-orbit-in-october-sources-say/3114792/"
         }
       ],
       "history": []
@@ -2228,12 +2286,27 @@
       "history": []
     },
     "https://www.kitguru.net/components/memory/joao-silva/xpgs-new-ddr5-memory-uses-etched-rgb-light-bars/": {
-      "verdict": "rumor",
-      "note": "Only one source found so far; XPG's own announcement for this new kit wasn't found.",
+      "verdict": "confirmed",
+      "note": "XPG's new ARMAX AWAKEN RGB DDR5 kits with a nano-imprinted light bar (up to 6000 MT/s) are also reported by TweakTown and Hardware Busters.",
       "checked": "2026-12-03",
       "first": "2026-12-03",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "TweakTown: XPG releases new ARMAX AWAKEN RGB DDR5 series",
+          "url": "https://www.tweaktown.com/news/115034/xpg-releases-new-armax-awaken-rgb-ddr5-series-with-speeds-of-up-to-6000-mt-s/index.html"
+        },
+        {
+          "title": "Hardware Busters: XPG launches ARMAX AWAKEN RGB DDR5",
+          "url": "https://hwbusters.com/?p=125599"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Only one source found so far; XPG's own announcement for this new kit wasn't found."
+        }
+      ]
     },
     "https://www.kitguru.net/gaming/matthew-wilson/fallout-76-pets-can-now-join-players-in-the-wasteland/": {
       "verdict": "confirmed",
@@ -2266,12 +2339,27 @@
       "history": []
     },
     "https://www.kitguru.net/gaming/mustafa-mahmoud/metro-2039-has-gone-gold-months-ahead-of-february-launch/": {
-      "verdict": "rumor",
-      "note": "Only one source found so far; Deep Silver's or 4A Games' own 'gone gold' post wasn't found.",
+      "verdict": "confirmed",
+      "note": "4A Games has said Metro 2039 has gone gold on all platforms ahead of its February 2027 launch; also reported by Insider Gaming and Gaming Trend.",
       "checked": "2026-12-03",
       "first": "2026-12-03",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Insider Gaming: Metro 2039 has gone gold",
+          "url": "https://insider-gaming.com/metro-2039-gone-gold-official/"
+        },
+        {
+          "title": "Gaming Trend: Metro 2039 goes gold",
+          "url": "https://gamingtrend.com/news/metro-2039-goes-gold/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Only one source found so far; Deep Silver's or 4A Games' own 'gone gold' post wasn't found."
+        }
+      ]
     },
     "https://www.computerbase.de/news/gaming/tekken-8-103-jaehrige-fordert-andere-senioren-im-kampfsport-heraus.100646/": {
       "verdict": "confirmed",
@@ -2441,10 +2529,15 @@
     },
     "https://www.computerbase.de/news/smart-home/fritz-box-tausende-potenzielle-luecken-und-preiserhoehung-zum-januar.100641/": {
       "verdict": "rumor",
-      "note": "Only one source found so far for the 'thousands of potential gaps' and a January price increase; FRITZ!'s own statement wasn't found.",
+      "note": "Partly checked: inside-digital also reports that FRITZ!Box models get more expensive. The 'thousands of potential gaps' claim and FRITZ!'s own statement weren't found in a second source.",
       "checked": "2026-12-03",
       "first": "2026-12-03",
-      "sources": [],
+      "sources": [
+        {
+          "title": "inside-digital: FritzBox wird teurer",
+          "url": "https://www.inside-digital.de/news/fritzbox-wird-teurer-hersteller-halbiert-den-speicher"
+        }
+      ],
       "history": []
     },
     "https://www.computerbase.de/news/gaming/trollheim-gnomes-95k-spieler-im-playtest-und-ein-fester-termin-fuer-early-access.100640/": {
@@ -2470,6 +2563,104 @@
       "checked": "2026-12-03",
       "first": "2026-12-03",
       "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. Similar Newegg 5800X3D + Asus TUF B550 bundles have been listed between about $529 and $594 (HotHardware, Slickdeals), but no other outlet was found for this $578 combo.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "HotHardware: Ryzen 7 5800X3D Anniversary bundle at Newegg",
+          "url": "https://hothardware.com/news/ryzen-7-5800x3d-anniversary-cpu-mobo-ram-cooler-bundle"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead": {
+      "verdict": "rumor",
+      "note": "GameStop's eBay sales of items from the Game Informer vault were reported earlier this year (Kotaku, PC Gamer), but no second source was found for the 14,000-item auction reaching $100 million.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Kotaku: GameStop, eBay, Ryan Cohen and the Game Informer auction",
+          "url": "https://kotaku.com/gamestop-ebay-ryan-cohen-auction-game-informer-ban-2000693746"
+        },
+        {
+          "title": "PC Gamer: GameStop CEO suspended from eBay for selling items",
+          "url": "https://pcgamer.com/gaming-industry/gamestop-ebay-saga-gets-weirder-ceo-says-he-was-suspended-from-ebay-for-selling-stuff-on-ebay-to-pay-for-ebay"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software": {
+      "verdict": "confirmed",
+      "note": "Born City also reports that a recent Windows 11 update (KB5127936) causes startup problems on PCs with an old DVD driver. The old PxHlpa64.sys driver used by Roxio/Sonic/Adobe software has long been flagged as incompatible by Windows.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Born City: Windows 11 update KB5127936 causes startup problems with DVD drivers",
+          "url": "https://borncity.com/news/windows-11-oktober-update-kb5127936-loest-startprobleme-mit-dvd-treibern-aus/"
+        },
+        {
+          "title": "Microsoft: Windows 11 release health",
+          "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more": {
+      "verdict": "rumor",
+      "note": "Huang's testimony to Congress and the committees' probe of Nvidia are widely reported (The Next Web, HotHardware), but the committee's 'secret agreement' claim wasn't found in a second source or on the committee's site. It is a claim by lawmakers, not a proven fact; Nvidia says it followed export laws.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "The Next Web: Jensen Huang tells Congress he gave Alice Huang no sensitive Nvidia data",
+          "url": "https://thenextweb.com/news/jensen-huang-congress-statement-alice-huang-megaspeed-export-controls"
+        },
+        {
+          "title": "HotHardware: What Nvidia CEO Huang told Congress",
+          "url": "https://hothardware.com/news/what-nvidia-ceo-huang-told-congress-about-china-chips-and-spy-claims"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income": {
+      "verdict": "rumor",
+      "note": "The RCMP has warned about North Korean IT workers before, and US raids on laptop farms are well documented, but no second report of this Canadian raid was found.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "RCMP: Advisory on North Korean IT workers",
+          "url": "https://rcmp.ca/en/news/2025/07/advisory-north-korean-information-technology-it-workers"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms": {
+      "verdict": "confirmed",
+      "note": "The November 30 Anthropic research describes theoretical attacks on lattice-based post-quantum schemes, not a break of RSA; reported by NPR, MIT Technology Review, The Next Web and BleepingComputer.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "MIT Technology Review: Anthropic's cryptography breakthrough is kind of fine, actually",
+          "url": "https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"
+        },
+        {
+          "title": "NPR: Anthropic has found a theoretical way to crack advanced encryption",
+          "url": "https://www.kuow.org/npr-news/2026-11-30/anthropic-has-found-a-theoretical-way-to-crack-advanced-encryption"
+        },
+        {
+          "title": "BleepingComputer: Anthropic cryptography disclosure draws backlash after RSA panic",
+          "url": "https://bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic"
+        }
+      ],
       "history": []
     }
   }
