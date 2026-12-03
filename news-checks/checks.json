@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:14:32Z",
+  "updated": "2026-12-03T12:14:38Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -781,10 +781,19 @@
     },
     "https://www.kitguru.net/gaming/matthew-wilson/new-radical-games-project-reportedly-cancelled-following-layoffs/": {
       "verdict": "rumor",
-      "note": "A report, as the headline says. No statement from the studio or a second reliable outlet was found.",
+      "note": "A report, as the headline says. Kotaku, PC Gamer and Insider Gaming now report it too, but all rely on the same developer's post; the studio hasn't confirmed which project was cancelled.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
-      "sources": [],
+      "sources": [
+        {
+          "title": "PC Gamer: Purported Simpsons Hit & Run remake may have been scrapped",
+          "url": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/"
+        },
+        {
+          "title": "Kotaku: Fans worry the Simpsons Hit & Run remake may have been killed amid studio layoffs",
+          "url": "https://kotaku.com/fans-worry-the-simpsons-hit-run-remake-may-have-been-killed-amid-studio-layoffs-2001001317"
+        }
+      ],
       "history": []
     },
     "https://www.kitguru.net/gaming/mustafa-mahmoud/chief-strategy-officer-claims-2027-will-see-xbox-fix-its-weak-brand-image/": {
@@ -833,10 +842,19 @@
     },
     "https://wccftech.com/gigabyte-control-center-development-team-fired-ai-analysis-frame-pacing-nvidia-gpus/": {
       "verdict": "rumor",
-      "note": "Unconfirmed: the claim that Gigabyte fired the team comes from posts on social media, repeated by other sites with 'allegedly'. Gigabyte hasn't confirmed it.",
+      "note": "Unconfirmed: the claim that Gigabyte fired the team comes from posts on social media. TechPowerUp and TweakTown also report it, but say 'allegedly' and 'reportedly'. Gigabyte hasn't confirmed it.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
-      "sources": [],
+      "sources": [
+        {
+          "title": "TechPowerUp: Gigabyte RGB effects caught causing stutter, team allegedly fired",
+          "url": "https://techpowerup.com/355291/gigabyte-rgb-effects-caught-causing-stutter-team-allegedly-fired"
+        },
+        {
+          "title": "TweakTown: Gigabyte reportedly fires its Control Center team",
+          "url": "https://www.tweaktown.com/news/114950/gigabyte-reportedly-fires-its-control-center-team-after-rgb-lighting-is-blamed-for-geforce-stutters/index.html"
+        }
+      ],
       "history": []
     },
     "https://wccftech.com/sk-hynix-employees-have-accrued-about-170000-each-in-bonuses-through-the-third-quarter-with-payouts-split-between-cash-and-company-stock/": {
@@ -888,10 +906,15 @@
     },
     "https://wccftech.com/supply-chain-source-confirms-msi-will-have-limited-inventory-for-rtx-50-series-cards-this-month/": {
       "verdict": "rumor",
-      "note": "One unnamed supply chain source. No statement from MSI and no second reliable report found.",
+      "note": "One unnamed supply chain source, about supply for Chinese distributors. TechPowerUp and TweakTown repeat the same report; MSI hasn't made a statement.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
-      "sources": [],
+      "sources": [
+        {
+          "title": "TechPowerUp: MSI's RTX 50 series supply in China reportedly shrinks further",
+          "url": "https://www.techpowerup.com/355278/msis-rtx-50-series-supply-in-china-reportedly-shrinks-further"
+        }
+      ],
       "history": []
     },
     "https://wccftech.com/elon-musk-struggles-to-get-chips-as-teslas-first-ai5-chips-will-reportedly-go-to-optimus-humanoid-robots-with-scarce-tsmc-capacity-allocated-to-microsoft-and-google/": {
@@ -916,12 +939,27 @@
       "history": []
     },
     "https://wccftech.com/this-pcie-5-0-expansion-card-turns-a-single-x16-slot-into-four-gpu-connections-opening-up-new-possibilities-for-local-ai-rigs/": {
-      "verdict": "rumor",
-      "note": "Only one report found so far; the card wasn't found in another reliable outlet or on a maker's product page.",
+      "verdict": "confirmed",
+      "note": "Confirmed: the card is LR-Link's LRSV9500-4I, a PCIe 5.0 x16 card with a Broadcom PEX89048 switch and four MCIO ports, listed on LR-Link's own site and reported by Adrenaline. Uses for local AI rigs are the maker's and the article's suggestions.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "LR-Link: LRSV9500-4I PCIe 5.0 x16 to 4-port MCIO expansion card",
+          "url": "https://www.lr-link.com/products/lrsv9500-4i.html"
+        },
+        {
+          "title": "Adrenaline: PCIe 5.0 expansion card for four GPUs in one slot (LR-Link LRSV9500-4I)",
+          "url": "https://www.adrenaline.com.br/hardware/placa-expansao-pcie-5-0-quatro-gpus-slot-lr-link-lrsv9500-4i/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Only one report found so far; the card wasn't found in another reliable outlet or on a maker's product page."
+        }
+      ]
     },
     "https://wccftech.com/chinese-researchers-develop-ray-tracing-algorithm-that-delivers-up-to-59-faster-rendering-with-less-than-1-additional-memory-usage/": {
       "verdict": "rumor",
@@ -933,10 +971,15 @@
     },
     "https://wccftech.com/intel-gaudi-chips-ai-optimizations-outperform-nvidia-h100/": {
       "verdict": "rumor",
-      "note": "Based on one benchmark write-up (SAIL Research's work on Gaudi decode throughput). Not reproduced by an independent outlet.",
+      "note": "Based on one benchmark write-up (SAIL Research's work on Gaudi decode throughput); TweakTown repeats it and notes it is one inference test after software optimizations. Not reproduced independently.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
-      "sources": [],
+      "sources": [
+        {
+          "title": "TweakTown: Intel's Gaudi2 beats Nvidia's H100 in one AI inference test after software optimizations",
+          "url": "https://www.tweaktown.com/news/114954/intels-four-year-old-gaudi2-beats-nvidias-h100-in-one-ai-inference-test-after-software-optimizations/index.html"
+        }
+      ],
       "history": []
     },
     "https://wccftech.com/razer-audio-utility-wearing-down-ssds-3-2gb-io-write-bytes/": {
@@ -1993,6 +2036,121 @@
         {
           "title": "CNBC: Jensen Huang admitted Nvidia chips had been diverted to China, lawmakers say",
           "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month": {
+      "verdict": "rumor",
+      "note": "A report based on four unnamed insiders, as the headline says. US officials have warned before about Chinese anti-satellite and 'dogfighting' satellite work, but no second reliable report of this test was found and neither China nor the Pentagon has confirmed it.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Air & Space Forces Magazine: China developing more on-orbit space weapons (background)",
+          "url": "https://www.airandspaceforces.com/china-developing-more-on-orbit-space-weapons-new-report/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court": {
+      "verdict": "confirmed",
+      "note": "Confirmed: Epic has said Fortnite is coming to Linux through the new Easy Anti-Cheat Linux v2 (Secure Boot and TPM 2.0 required), and that the Steam Deck isn't supported for now (The FPS Review, Digital Trends, Dexerto). The exact launch date wasn't checked.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "The FPS Review: Fortnite is coming to Linux via Easy Anti-Cheat Linux v2; Steam Deck isn't supported yet",
+          "url": "https://www.thefpsreview.com/2026/10/15/fortnite-is-coming-to-linux-via-easy-anti-cheat-linux-v2-which-needs-secure-boot-tpm-2-0-and-signed-kernels-steam-deck-isnt-supported-yet/"
+        },
+        {
+          "title": "Digital Trends: Epic is rebuilding its anti-cheat tech to bring Fortnite to Linux",
+          "url": "https://digitaltrends.com/gaming/epic-is-rebuilding-its-anti-cheat-tech-to-finally-bring-fortnite-to-linux/"
+        },
+        {
+          "title": "Dexerto: Epic confirms Fortnite is coming to Linux, Steam Deck support isn't guaranteed",
+          "url": "https://www.dexerto.com/fortnite/epic-confirms-fortnite-is-coming-to-linux-but-steam-deck-support-isnt-guaranteed-3418986/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. Notebookcheck reported a similar RTX 5070 Ti PC deal ($720 off), but not this exact listing.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Notebookcheck: RTX 5070 Ti gaming PC with 32GB DDR5 and 2TB SSD scores $720 discount",
+          "url": "https://www.notebookcheck.net/RTX-5070-Ti-gaming-PC-with-32GB-of-DDR5-RAM-and-a-2TB-SSD-scores-720-discount.1445195.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust": {
+      "verdict": "rumor",
+      "note": "The project is real: an AI-assisted, reverse-engineered Rust driver (NVDRIVER v0.1), also reported by Phoronix and XDA. The 26% V100 bandwidth gain and the unlocked features are the developer's own claims and haven't been tested independently.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Phoronix: AI generated, reverse engineered NVDRIVER v0.1 released",
+          "url": "https://phoronix.com/news/NVDRIVER-0.1"
+        },
+        {
+          "title": "XDA: Someone used AI to rewrite Nvidia's Linux driver in Rust",
+          "url": "https://www.xda-developers.com/nvidia-linux-driver-rewritten-in-rust-ai/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression": {
+      "verdict": "confirmed",
+      "note": "Confirmed: Microsoft's DirectX blog announced Zstandard support in DirectStorage 1.4 (March) and the final release with GACL 1.2 (Dec 1). The 'up to 50% smaller' figure is Microsoft's own claim.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Microsoft DirectX blog: DirectStorage 1.4 and GACL 1.2 are now available",
+          "url": "https://devblogs.microsoft.com/directx/directstorage-1-4-and-the-game-asset-conditioning-library-1-2-are-now-available/"
+        },
+        {
+          "title": "Microsoft DirectX blog: DirectStorage 1.4 release adds support for Zstandard",
+          "url": "https://devblogs.microsoft.com/directx/directstorage-1-4-release-adds-support-for-zstandard/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/burn-nor-blaze-kuro-games-co-op-action-game/": {
+      "verdict": "rumor",
+      "note": "Kuro Games' Burn Nor Blaze name was found earlier as a trademark (Pocket Tactics), but the co-op roles described here weren't found in a second source or an official Kuro page.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Pocket Tactics: The team behind Wuthering Waves seemingly names its next game",
+          "url": "https://www.pockettactics.com/burn-nor-blaze-trademark"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/fromsoftware-elden-ring-disappointing-ray-tracing-path-tracing-mod/": {
+      "verdict": "rumor",
+      "note": "Only one report found for this Elden Ring path tracing mod in the works; the modder's own page wasn't checked.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/stripped-down-windows-11-900mb-iso-3-6gb-installed-463mb-ram/": {
+      "verdict": "rumor",
+      "note": "Only one report found for this 900 MB build and its 463 MB idle RAM figure. Similar stripped-down Windows 11 builds (tiny11, nano11) have been reported before, but this one wasn't found elsewhere.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "TechSpot: tiny11 developer squeezes Windows 11 onto a 700 MB CD (earlier, different project)",
+          "url": "https://www.techspot.com/news/114343-tiny11-developer-squeezes-windows-11-onto-700mb-cd.html"
         }
       ],
       "history": []
