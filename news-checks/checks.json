@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:14:38Z",
+  "updated": "2026-12-03T15:14:43Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -2153,6 +2153,323 @@
           "url": "https://www.techspot.com/news/114343-tiny11-developer-squeezes-windows-11-onto-700mb-cd.html"
         }
       ],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/rayman-legends-retold-launches-to-high-praise-though-not-as-high-as-the-original/": {
+      "verdict": "confirmed",
+      "note": "The game is out and has review pages on Metacritic and OpenCritic; Wccftech and ComputerBase have reviewed it too. The exact review scores, and how they compare with the original, weren't checked.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Metacritic: Rayman Legends Retold (PC)",
+          "url": "https://legacy.prod.metacritic.com/game/pc/rayman-legends-retold"
+        },
+        {
+          "title": "Ubisoft: Rayman Legends Retold PC specs revealed",
+          "url": "https://news.ubisoft.com/en-us/article/147ndtGZOPe9TETTjMxApS/rayman-legends-retold-pc-specs-revealed"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/ea-motives-iron-man-will-finally-be-officially-revealed-today/": {
+      "verdict": "rumor",
+      "note": "Wccftech also reports a December 3 reveal, but EA's own announcement of the reveal wasn't found. Earlier reports expected the game at The Game Awards.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Wccftech: Iron Man teaser sets full reveal for December 3",
+          "url": "https://wccftech.com/marvels-iron-man-teaser-full-reveal-december-3-motive/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/insider-claims-halo-studios-will-fully-shut-down-following-halo-fest/": {
+      "verdict": "rumor",
+      "note": "One insider's claim, as the headline says. Xboxygen repeats it; Microsoft hasn't announced a closure. Earlier layoffs at Halo Studios are confirmed (Windows Central).",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Xboxygen: Halo Studios pourrait fermer après le Halo Fest",
+          "url": "https://www.xboxygen.com/News/376233-halo-studios-pourrait-fermer-apres-le-halo-fest-et-la-derniere-mise-a-jour-de-campaign-evolved"
+        },
+        {
+          "title": "Windows Central: Halo Studios hit by layoffs",
+          "url": "https://windowscentral.com/gaming/halo/halo-studios-is-the-latest-xbox-games-studio-to-be-hit-by-layoffs-just-days-after-campaign-evolved-launch-as-reports-reveal-troubled-development"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-3-win-a-cougar-pc-upgrade-bundle/": {
+      "verdict": "confirmed",
+      "note": "KitGuru's own competition; nothing to check.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/components/cpu/joao-silva/intel-teases-core-ultra-series-4-ahead-of-ces-2027/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: Intel posted an official Core Ultra Series 4 'arriving soon' teaser, also reported by PC Gamer and Hardware Busters. Details are expected at CES 2027.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "PC Gamer: Intel drops Core Ultra Series 4 teaser for Nova Lake CPUs",
+          "url": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/"
+        },
+        {
+          "title": "Hardware Busters: Intel confirms Nova Lake as Core Ultra Series 4 in first official teaser",
+          "url": "https://hwbusters.com/news/intel-confirms-nova-lake-as-core-ultra-series-4-in-first-official-arriving-soon-teaser/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/components/memory/joao-silva/xpgs-new-ddr5-memory-uses-etched-rgb-light-bars/": {
+      "verdict": "rumor",
+      "note": "Only one source found so far; XPG's own announcement for this new kit wasn't found.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/fallout-76-pets-can-now-join-players-in-the-wasteland/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: Bethesda announced the World Pets update for December 1, also reported by Massively OP.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Bethesda: Inside the Vault, World Pets",
+          "url": "https://fallout.bethesda.net/pl-PL/news/inside-the-vault-pspsps-ts-world-pets-testing-server"
+        },
+        {
+          "title": "Massively OP: Fallout 76 confirms World Pets update for December 1",
+          "url": "https://massivelyop.com/2026/10/25/fallout-76-celebrates-25m-players-as-it-confirms-the-world-pets-update-for-a-december-1-launch/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/arkane-has-reportedly-found-a-buyer-to-avoid-shutdown/": {
+      "verdict": "rumor",
+      "note": "A report, as the headline says. Earlier reports named possible bidders (including Ubisoft), but no sale has been announced by Microsoft or a buyer.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Wccftech: Ubisoft bid for Arkane Lyon (Schreier report)",
+          "url": "https://wccftech.com/ubisoft-bid-arkane-lyon-schreier-report/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/mustafa-mahmoud/metro-2039-has-gone-gold-months-ahead-of-february-launch/": {
+      "verdict": "rumor",
+      "note": "Only one source found so far; Deep Silver's or 4A Games' own 'gone gold' post wasn't found.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/tekken-8-103-jaehrige-fordert-andere-senioren-im-kampfsport-heraus.100646/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: Dexerto and Inven Global report a 103-year-old entering the seniors' Tekken 8 tournament in Japan.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Dexerto: 103-year-old grandmother competing in Tekken 8 tournament",
+          "url": "https://www.dexerto.com/gaming/103-year-old-grandmother-competing-in-tekken-8-tournament-but-doesnt-actually-want-to-win-3431406/"
+        },
+        {
+          "title": "Inven Global: Tekken 8 tournament sees 103-year-old entrant",
+          "url": "https://www.invenglobal.com/articles/29219/tekken-8-tournament-that-crowned-92-year-old-champion-sees-103-year-old-entrant-this-year"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/gopher64-1-2-4-n64-emulator-verbessert-interrupt-timing-und-touch-steuerung.100645/": {
+      "verdict": "rumor",
+      "note": "Only one report found; the release notes on the project's own page weren't checked. Gopher64 itself is a real N64 emulator (GamingOnLinux).",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "GamingOnLinux: Gopher64 adds controller hotkeys",
+          "url": "https://www.gamingonlinux.com/2026/05/nintendo-64-emulator-gopher64-adds-controller-hotkeys-and-auto-reconnect/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/steamvr-2-19-und-steamos-0-5-valve-macht-vr-streaming-sichtbar-schaerfer.100654/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: GamingOnLinux and Road to VR report that SteamVR 2.19 betas improve streaming image quality, alongside SteamOS 0.5 betas for Steam Frame.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "GamingOnLinux: SteamVR beta 2.19.1 is a big upgrade for streaming",
+          "url": "https://www.gamingonlinux.com/2026/11/steamvr-beta-2-19-1-is-a-big-upgrade-for-streaming-steam-link-and-linux/"
+        },
+        {
+          "title": "Road to VR: SteamVR update improves image quality for Steam Link headsets",
+          "url": "https://roadtovr.com/?p=233498"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/mobilitaet/apple-music-im-auto-bmw-und-mini-integrieren-musikstreaming-dienst-nativ.100651/": {
+      "verdict": "rumor",
+      "note": "Only one source found so far; a BMW Group press release about native Apple Music wasn't found.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/nvidia-affaere-chefjurist-teter-naehrt-zweifel-an-nvidias-und-huangs-handeln.100649/": {
+      "verdict": "rumor",
+      "note": "The Huang investigations are widely reported (The Next Web, Fortune), but what general counsel Tim Teter said wasn't found in a second source.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "The Next Web: Nvidia will keep investigating Jensen Huang",
+          "url": "https://thenextweb.com/news/jensen-huang-nvidia-investigation-senate-lutnick-testify"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/nsa-warnt-ki-funde-bedrohen-einige-derzeit-genutzte-verschluesselung.100644/": {
+      "verdict": "rumor",
+      "note": "Concern that AI findings weaken some encryption is widely reported (MIT Technology Review, Defense One), but the NSA warning itself wasn't found on nsa.gov or in a second report.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "MIT Technology Review: AI's potential threat to encryption",
+          "url": "https://technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/artikel/storage/biwin-mini-ssd-cl100-1-tb-test.100162/": {
+      "verdict": "confirmed",
+      "note": "ComputerBase's own test. The CL100 Mini SSD is real (Biwin's product page, Tom's Hardware).",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Biwin: CL100 Mini SSD",
+          "url": "https://www.biwintech.com/?p=21758"
+        },
+        {
+          "title": "Tom's Hardware: Biwin's CL100 Mini SSD",
+          "url": "https://www.tomshardware.com/pc-components/storage/biwins-cl-100-mini-is-a-particularly-puny-but-potent-ssd-for-portable-gaming-15-x-17-mm-in-size-and-up-to-2tb-in-capacity"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/fortnite-epic-gibt-linux-frei-steam-deck-bleibt-aussen-vor.100643/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: Epic has said Fortnite comes to Linux through Easy Anti-Cheat Linux v2, without Steam Deck support for now (The FPS Review, Digital Trends; also Tom's Hardware).",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "The FPS Review: Fortnite is coming to Linux via Easy Anti-Cheat Linux v2; Steam Deck isn't supported yet",
+          "url": "https://www.thefpsreview.com/2026/10/15/fortnite-is-coming-to-linux-via-easy-anti-cheat-linux-v2-which-needs-secure-boot-tpm-2-0-and-signed-kernels-steam-deck-isnt-supported-yet/"
+        },
+        {
+          "title": "Digital Trends: Epic is rebuilding its anti-cheat tech to bring Fortnite to Linux",
+          "url": "https://digitaltrends.com/gaming/epic-is-rebuilding-its-anti-cheat-tech-to-finally-bring-fortnite-to-linux/"
+        },
+        {
+          "title": "Dexerto: Epic confirms Fortnite is coming to Linux, Steam Deck support isn't guaranteed",
+          "url": "https://www.dexerto.com/fortnite/epic-confirms-fortnite-is-coming-to-linux-but-steam-deck-support-isnt-guaranteed-3418986/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/betriebssysteme/windows-11-27h2-microsoft-will-das-design-endlich-vereinheitlichen.100635/": {
+      "verdict": "rumor",
+      "note": "Windows 11 27H2 as a big 2027 platform update is reported by Windows Central, Windows Latest and PCWorld, but the unified design comes from reports; Microsoft hasn't detailed it.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Windows Latest: Microsoft quietly confirms Windows 11 27H2",
+          "url": "https://www.windowslatest.com/2026/11/30/microsoft-quietly-confirms-windows-11s-biggest-update-in-years-version-27h2-and-heres-when-to-expect-it/"
+        },
+        {
+          "title": "Windows Central: Windows 11 version 27H2 FAQ",
+          "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-version-27h2-faq"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/half-life-3-leak-zeigt-mutmasslich-15-jahre-alten-prototyp.100642/": {
+      "verdict": "rumor",
+      "note": "A leak, as the headline says ('mutmaßlich'). Valve material from the big Steam leak (incl. Half-Life 2: Episode Three) is widely reported, but this Half-Life 3 prototype wasn't found in a second source; Valve hasn't commented.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "PC Gamer: massive cache of Valve data reportedly leaked",
+          "url": "https://pcgamer.com/games/fps/a-massive-cache-of-valve-data-has-reportedly-leaked-online-appearing-to-include-portal-2s-elusive-beta-build-and-a-potential-weapon-from-half-life-2-episode-3"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/grafikkarten/nvdriver-ki-hilft-nvidias-gpu-beschraenkungen-auszuhebeln.100637/": {
+      "verdict": "rumor",
+      "note": "The project is real (NVDRIVER v0.1, reported by Phoronix and XDA), but the performance gains and unlocked features are the developer's own claims and haven't been tested independently.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Phoronix: AI generated, reverse engineered NVDRIVER v0.1 released",
+          "url": "https://phoronix.com/news/NVDRIVER-0.1"
+        },
+        {
+          "title": "XDA: Someone used AI to rewrite Nvidia's Linux driver in Rust",
+          "url": "https://www.xda-developers.com/nvidia-linux-driver-rewritten-in-rust-ai/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/smart-home/fritz-box-tausende-potenzielle-luecken-und-preiserhoehung-zum-januar.100641/": {
+      "verdict": "rumor",
+      "note": "Only one source found so far for the 'thousands of potential gaps' and a January price increase; FRITZ!'s own statement wasn't found.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/trollheim-gnomes-95k-spieler-im-playtest-und-ein-fester-termin-fuer-early-access.100640/": {
+      "verdict": "rumor",
+      "note": "The game is real (Steam page, Massively OP), but the 95K playtest figure and the Early Access date weren't found in a second source.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [
+        {
+          "title": "Steam: Trollheim: Gnomes",
+          "url": "https://store.steampowered.com/app/4139890"
+        },
+        {
+          "title": "Massively OP: Trollheim Gnomes",
+          "url": "https://massivelyop.com/2026/11/26/trollheim-gnomes-is-a-multiplayer-survival-sandbox-where-players-are-tiny-gnomes-in-a-dark-forest/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/cb-funk-podcast-195-ihr-wolltet-mehr-gaming-hier-ist-mehr-gaming.100638/": {
+      "verdict": "confirmed",
+      "note": "ComputerBase's own podcast; nothing to check.",
+      "checked": "2026-12-03",
+      "first": "2026-12-03",
+      "sources": [],
       "history": []
     }
   }
