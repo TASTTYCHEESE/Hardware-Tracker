@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:12:49Z",
+  "updated": "2026-12-04T00:12:38Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -616,8 +616,8 @@
       "history": []
     },
     "https://www.kitguru.net/components/graphic-cards/matthew-wilson/rumoured-nvidia-gpu-supply-cuts-appear-to-be-limited-to-china/": {
-      "verdict": "rumor",
-      "note": "Still one source: the report traces back to a single post on a Chinese distribution forum (via VideoCardz), which talks about allocations for China. Other sites repeat it; Nvidia hasn't commented.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. Still one source: the report traces back to a single post on a Chinese distribution forum (via VideoCardz), which talks about allocations for China. Other sites repeat it; Nvidia hasn't commented.",
       "sources": [
         {
           "title": "VideoCardz: Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
@@ -630,7 +630,13 @@
       ],
       "checked": "2026-12-03",
       "first": "2026-11-28",
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Still one source: the report traces back to a single post on a Chinese distribution forum (via VideoCardz), which talks about allocations for China. Other sites repeat it; Nvidia hasn't commented."
+        }
+      ]
     },
     "https://www.kitguru.net/components/cooling/matthew-wilson/asrock-combines-dual-pumps-and-loop-expansion-in-new-taichi-aqua-cooler/": {
       "verdict": "confirmed",
@@ -667,8 +673,8 @@
       "history": []
     },
     "https://www.kitguru.net/gaming/matthew-wilson/acer-cuts-100-off-predator-atlas-gaming-handhelds-for-black-friday/": {
-      "verdict": "rumor",
-      "note": "A shopping deal. Acer's UK offers page currently shows reward bundles, not a £100 cut; the retailer prices weren't checked, and deal prices change quickly.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. A shopping deal. Acer's UK offers page currently shows reward bundles, not a £100 cut; the retailer prices weren't checked, and deal prices change quickly.",
       "sources": [
         {
           "title": "Acer UK: Predator Atlas offers",
@@ -677,7 +683,13 @@
       ],
       "checked": "2026-12-03",
       "first": "2026-11-28",
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "A shopping deal. Acer's UK offers page currently shows reward bundles, not a £100 cut; the retailer prices weren't checked, and deal prices change quickly."
+        }
+      ]
     },
     "https://www.tomshardware.com/laptops/gaming-laptops/this-lenovo-loq-notebook-with-arc-b390-graphics-is-just-usd799-this-black-friday-get-a-gaming-ready-panther-lake-laptop-for-a-super-low-price": {
       "verdict": "confirmed",
@@ -699,20 +711,32 @@
       ]
     },
     "https://www.tomshardware.com/pc-components/get-a-perfect-alienware-4k-oled-32-display-with-rgb-subpixels-for-usd150-off-165-hz-refresh-rate-1000-nits-hdr-and-dolby-vision-support-with-the-aw3226q": {
-      "verdict": "rumor",
-      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. No other outlet found reporting this $150 AW3226Q discount.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. A shopping deal. The store price wasn't checked, and deal prices change quickly. No other outlet found reporting this $150 AW3226Q discount.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. No other outlet found reporting this $150 AW3226Q discount."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/sandisks-lightning-fast-optimus-gx-pro-8100-2tb-nvme-ssd-is-21-percent-off-and-usd0-18-cents-per-gb-usd349-for-a-pcie-5-0-m-2-ssd-is-about-as-good-as-it-gets-for-black-friday": {
-      "verdict": "rumor",
-      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. $349 for 2 TB works out to about 17.5 cents per GB.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. A shopping deal. The store price wasn't checked, and deal prices change quickly. $349 for 2 TB works out to about 17.5 cents per GB.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. $349 for 2 TB works out to about 17.5 cents per GB."
+        }
+      ]
     },
     "https://www.kitguru.net/gaming/matthew-wilson/ea-is-de-liveservicing-skate-with-major-progression-changes/": {
       "verdict": "confirmed",
@@ -791,8 +815,8 @@
       ]
     },
     "https://www.kitguru.net/gaming/matthew-wilson/new-radical-games-project-reportedly-cancelled-following-layoffs/": {
-      "verdict": "rumor",
-      "note": "A report, as the headline says. Kotaku, PC Gamer and Insider Gaming now report it too, but all rely on the same developer's post; the studio hasn't confirmed which project was cancelled.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. A report, as the headline says. Kotaku, PC Gamer and Insider Gaming now report it too, but all rely on the same developer's post; the studio hasn't confirmed which project was cancelled.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [
@@ -805,7 +829,13 @@
           "url": "https://kotaku.com/fans-worry-the-simpsons-hit-run-remake-may-have-been-killed-amid-studio-layoffs-2001001317"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "A report, as the headline says. Kotaku, PC Gamer and Insider Gaming now report it too, but all rely on the same developer's post; the studio hasn't confirmed which project was cancelled."
+        }
+      ]
     },
     "https://www.kitguru.net/gaming/mustafa-mahmoud/chief-strategy-officer-claims-2027-will-see-xbox-fix-its-weak-brand-image/": {
       "verdict": "confirmed",
@@ -831,8 +861,8 @@
       ]
     },
     "https://www.kitguru.net/gaming/mustafa-mahmoud/marvel-1943-rise-of-hydra-actor-calls-reports-of-its-one-button-gameplay-ridiculous/": {
-      "verdict": "rumor",
-      "note": "The earlier one-button gameplay claims came from one report (Insider Gaming). The actor's reply wasn't found in a second reliable source.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. The earlier one-button gameplay claims came from one report (Insider Gaming). The actor's reply wasn't found in a second reliable source.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [
@@ -841,19 +871,31 @@
           "url": "https://insider-gaming.com/marvel-1943-rise-of-hydra-reportedly-light-on-gameplay-uses-one-button/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "The earlier one-button gameplay claims came from one report (Insider Gaming). The actor's reply wasn't found in a second reliable source."
+        }
+      ]
     },
     "https://www.kitguru.net/gaming/mustafa-mahmoud/ea-motives-iron-man-may-finally-be-shown-off-at-the-game-awards/": {
-      "verdict": "rumor",
-      "note": "Speculation: EA has acknowledged a leaked Iron Man trailer, but neither EA nor The Game Awards has said the game will be shown there.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. Speculation: EA has acknowledged a leaked Iron Man trailer, but neither EA nor The Game Awards has said the game will be shown there.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Speculation: EA has acknowledged a leaked Iron Man trailer, but neither EA nor The Game Awards has said the game will be shown there."
+        }
+      ]
     },
     "https://wccftech.com/gigabyte-control-center-development-team-fired-ai-analysis-frame-pacing-nvidia-gpus/": {
-      "verdict": "rumor",
-      "note": "Unconfirmed: the claim that Gigabyte fired the team comes from posts on social media. TechPowerUp and TweakTown also report it, but say 'allegedly' and 'reportedly'. Gigabyte hasn't confirmed it.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. Unconfirmed: the claim that Gigabyte fired the team comes from posts on social media. TechPowerUp and TweakTown also report it, but say 'allegedly' and 'reportedly'. Gigabyte hasn't confirmed it.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [
@@ -866,11 +908,17 @@
           "url": "https://www.tweaktown.com/news/114950/gigabyte-reportedly-fires-its-control-center-team-after-rgb-lighting-is-blamed-for-geforce-stutters/index.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Unconfirmed: the claim that Gigabyte fired the team comes from posts on social media. TechPowerUp and TweakTown also report it, but say 'allegedly' and 'reportedly'. Gigabyte hasn't confirmed it."
+        }
+      ]
     },
     "https://wccftech.com/sk-hynix-employees-have-accrued-about-170000-each-in-bonuses-through-the-third-quarter-with-payouts-split-between-cash-and-company-stock/": {
-      "verdict": "rumor",
-      "note": "SK hynix's 2026 bonus deal (profit sharing, 60% paid in company stock) is confirmed by Korean and international press. The figure of about $170,000 per employee for Q3 comes from one report's calculation.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. SK hynix's 2026 bonus deal (profit sharing, 60% paid in company stock) is confirmed by Korean and international press. The figure of about $170,000 per employee for Q3 comes from one report's calculation.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [
@@ -879,7 +927,13 @@
           "url": "https://www.koreatimes.co.kr/business/companies/20260820/sk-hynix-labor-management-reach-tentative-agreement-for-2026-wages"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "SK hynix's 2026 bonus deal (profit sharing, 60% paid in company stock) is confirmed by Korean and international press. The figure of about $170,000 per employee for Q3 comes from one report's calculation."
+        }
+      ]
     },
     "https://wccftech.com/new-intel-driver-documentation-explicitly-mentions-raptor-lake-s-next/": {
       "verdict": "confirmed",
@@ -903,8 +957,8 @@
       "history": []
     },
     "https://wccftech.com/intel-razor-lake-ax-gpu-performance-comparable-to-rtx-5070-ti/": {
-      "verdict": "rumor",
-      "note": "Intel has put Razor Lake-AX on its roadmap for 2028, but the 'RTX 5070 Ti Laptop' performance and 192 GB memory figures are estimates from leaks, not Intel numbers.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. Intel has put Razor Lake-AX on its roadmap for 2028, but the 'RTX 5070 Ti Laptop' performance and 192 GB memory figures are estimates from leaks, not Intel numbers.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [
@@ -913,11 +967,17 @@
           "url": "https://notebookcheck.net/Intel-Razor-Lake-AX-gets-official-2028-roadmap-confirmation-after-months-of-leaks.1426885.0.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Intel has put Razor Lake-AX on its roadmap for 2028, but the 'RTX 5070 Ti Laptop' performance and 192 GB memory figures are estimates from leaks, not Intel numbers."
+        }
+      ]
     },
     "https://wccftech.com/supply-chain-source-confirms-msi-will-have-limited-inventory-for-rtx-50-series-cards-this-month/": {
-      "verdict": "rumor",
-      "note": "One unnamed supply chain source, about supply for Chinese distributors. TechPowerUp and TweakTown repeat the same report; MSI hasn't made a statement.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. One unnamed supply chain source, about supply for Chinese distributors. TechPowerUp and TweakTown repeat the same report; MSI hasn't made a statement.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [
@@ -926,19 +986,31 @@
           "url": "https://www.techpowerup.com/355278/msis-rtx-50-series-supply-in-china-reportedly-shrinks-further"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "One unnamed supply chain source, about supply for Chinese distributors. TechPowerUp and TweakTown repeat the same report; MSI hasn't made a statement."
+        }
+      ]
     },
     "https://wccftech.com/elon-musk-struggles-to-get-chips-as-teslas-first-ai5-chips-will-reportedly-go-to-optimus-humanoid-robots-with-scarce-tsmc-capacity-allocated-to-microsoft-and-google/": {
-      "verdict": "rumor",
-      "note": "A report, as the headline says. Tesla and TSMC haven't confirmed where the first AI5 chips go or how TSMC capacity is split.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. A report, as the headline says. Tesla and TSMC haven't confirmed where the first AI5 chips go or how TSMC capacity is split.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "A report, as the headline says. Tesla and TSMC haven't confirmed where the first AI5 chips go or how TSMC capacity is split."
+        }
+      ]
     },
     "https://wccftech.com/nvidia-dlss-5-red-dead-redemption-2-31-4k-performance-natural-lighting/": {
-      "verdict": "rumor",
-      "note": "One test. Another test (GameGPU, RTX 5070 Ti) found a bigger drop, 146 to 77 FPS at 4K, so the cost depends on the card and settings.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. One test. Another test (GameGPU, RTX 5070 Ti) found a bigger drop, 146 to 77 FPS at 4K, so the cost depends on the card and settings.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [
@@ -947,7 +1019,13 @@
           "url": "https://en.gamegpu.com/news/igry/dlss-5-snizil-proizvoditelnost-rtx-5070-ti-s-146-do-77-fps-v-red-dead-redemption-v-4k"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "One test. Another test (GameGPU, RTX 5070 Ti) found a bigger drop, 146 to 77 FPS at 4K, so the cost depends on the card and settings."
+        }
+      ]
     },
     "https://wccftech.com/this-pcie-5-0-expansion-card-turns-a-single-x16-slot-into-four-gpu-connections-opening-up-new-possibilities-for-local-ai-rigs/": {
       "verdict": "confirmed",
@@ -973,16 +1051,22 @@
       ]
     },
     "https://wccftech.com/chinese-researchers-develop-ray-tracing-algorithm-that-delivers-up-to-59-faster-rendering-with-less-than-1-additional-memory-usage/": {
-      "verdict": "rumor",
-      "note": "Only one report found; the research paper itself wasn't checked. The 59% figure is the researchers' own result, not an independent test.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. Only one report found; the research paper itself wasn't checked. The 59% figure is the researchers' own result, not an independent test.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Only one report found; the research paper itself wasn't checked. The 59% figure is the researchers' own result, not an independent test."
+        }
+      ]
     },
     "https://wccftech.com/intel-gaudi-chips-ai-optimizations-outperform-nvidia-h100/": {
-      "verdict": "rumor",
-      "note": "Based on one benchmark write-up (SAIL Research's work on Gaudi decode throughput); TweakTown repeats it and notes it is one inference test after software optimizations. Not reproduced independently.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. Based on one benchmark write-up (SAIL Research's work on Gaudi decode throughput); TweakTown repeats it and notes it is one inference test after software optimizations. Not reproduced independently.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [
@@ -991,15 +1075,27 @@
           "url": "https://www.tweaktown.com/news/114954/intels-four-year-old-gaudi2-beats-nvidias-h100-in-one-ai-inference-test-after-software-optimizations/index.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Based on one benchmark write-up (SAIL Research's work on Gaudi decode throughput); TweakTown repeats it and notes it is one inference test after software optimizations. Not reproduced independently."
+        }
+      ]
     },
     "https://wccftech.com/razer-audio-utility-wearing-down-ssds-3-2gb-io-write-bytes/": {
-      "verdict": "rumor",
-      "note": "One user's measurement. Razer hasn't commented and no outlet has reproduced it. 3.2 GB in two hours is a lot of logging, but not enough to wear out an SSD quickly.",
+      "verdict": "unverified",
+      "note": "Not confirmed by a second independent source within 5 days. One user's measurement. Razer hasn't commented and no outlet has reproduced it. 3.2 GB in two hours is a lot of logging, but not enough to wear out an SSD quickly.",
       "checked": "2026-12-03",
       "first": "2026-11-28",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "One user's measurement. Razer hasn't commented and no outlet has reproduced it. 3.2 GB in two hours is a lot of logging, but not enough to wear out an SSD quickly."
+        }
+      ]
     },
     "https://wccftech.com/asrock-launches-taichi-aqua-360-lcd/": {
       "verdict": "confirmed",
@@ -1072,7 +1168,7 @@
     "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits": {
       "verdict": "rumor",
       "note": "A leak, as the headline says. Other sites only repeat the same leak; AMD hasn't announced Zen 6 overclocking features.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -1114,7 +1210,7 @@
     "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana": {
       "verdict": "rumor",
       "note": "Iran has threatened data centers before (e.g. OpenAI's Stargate site in Abu Dhabi), but the claim that US residents are sending addresses of US facilities is only reported here; other sites just copy it.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1127,7 +1223,7 @@
     "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo": {
       "verdict": "rumor",
       "note": "A report, as the headline says. Washington Times and Yahoo Finance repeat it, but Nvidia hasn't confirmed that Kimberly Powell is on leave.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1140,7 +1236,7 @@
     "https://www.tomshardware.com/pc-components/case-fans/vibe-coded-ai-project-brings-native-corsair-icue-link-rgb-support-to-fan-control-no-background-apps-required-unifies-corsair-cooling-and-rgb-management": {
       "verdict": "rumor",
       "note": "Only one report found; the project itself wasn't checked. It's a hobby project, not a Corsair release.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -1292,7 +1388,7 @@
     "https://wccftech.com/fake-claude-code-plugins-are-stealing-passwords-from-windows-pcs-with-nearly-500-github-repositories-infected-and-even-security-scanners-fooled/": {
       "verdict": "rumor",
       "note": "Based on one security research report, repeated by several sites (about 487 repositories). The research report itself wasn't checked and no second independent analysis was found.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -1300,7 +1396,7 @@
     "https://wccftech.com/ai-assisted-open-source-nvidia-driver-aims-to-strip-away-gpu-software-restrictions-boosts-tesla-v100-memory-bandwidth-by-nearly-27/": {
       "verdict": "rumor",
       "note": "The project (a Rust Linux driver written with AI help) is real and XDA also reports it, but the bandwidth gain is the developer's own figure and hasn't been tested independently; other reports give different percentages.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1313,7 +1409,7 @@
     "https://wccftech.com/intel-reportedly-prepares-new-boxed-coolers-for-nova-lake-s-cpus/": {
       "verdict": "rumor",
       "note": "Unconfirmed for Nova Lake. Intel's change notice for the new RH3 and RM3 boxed coolers lists 14th-gen and Core 300 CPUs on LGA 1700 (Club386, Notebookcheck); Tom's Hardware only guesses they should also fit LGA 1954. Intel hasn't said which coolers will ship with Nova Lake-S.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1402,7 +1498,7 @@
     "https://wccftech.com/internal-records-13-3-billion-nvidia-ai-gpu-deals-megaspeed-alibaba/": {
       "verdict": "rumor",
       "note": "Based on one Reuters investigation of Megaspeed's internal records (a reliable outlet, but one source); other sites cite Reuters. Nvidia and Alibaba haven't confirmed the figures.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1415,7 +1511,7 @@
     "https://www.kitguru.net/components/apu-components/joao-silva/amd-may-be-preparing-new-ryzen-air-laptop-branding/": {
       "verdict": "rumor",
       "note": "A leak, as the headline says. TechPowerUp and TweakTown repeat one leaker's claim; AMD hasn't announced Ryzen AIR.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1428,7 +1524,7 @@
     "https://www.computerbase.de/news/prozessoren/amd-medusa-point-viele-neue-leaks-und-eine-ryzen-air-500-ueberraschung.100599/": {
       "verdict": "rumor",
       "note": "Leaks, as the headline says. The Ryzen AIR name comes from one leaker; AMD hasn't announced it.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1560,7 +1656,7 @@
     "https://www.computerbase.de/news/apps/github-und-hugging-face-5-000-falsche-cheat-angebote-locken-spieler-in-die-falle.100621/": {
       "verdict": "rumor",
       "note": "Based on one security research report (reportedly JFrog), repeated by several sites. The report itself wasn't checked.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1573,7 +1669,7 @@
     "https://www.computerbase.de/news/arbeitsspeicher/beste-zeit-fuer-ram-vorstellungen-biwin-und-adata-kuendigen-neue-ddr5-kits-an.100611/": {
       "verdict": "rumor",
       "note": "Only one other (small) site found; Biwin's and Adata's own announcements weren't checked.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -1581,7 +1677,7 @@
     "https://www.computerbase.de/news/smartphones/smartphone-soc-naechster-snapdragon-koennte-wieder-auf-lpddr6-verzichten.100609/": {
       "verdict": "rumor",
       "note": "A report, as the headline says: it traces back to one Notebookcheck exclusive, repeated by GSMArena and others. Qualcomm hasn't commented.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1628,7 +1724,7 @@
     "https://www.computerbase.de/news/grafikkarten/rtx-6000-fuer-geforce-mit-rubin-sollen-einige-zeitplaene-existieren.100602/": {
       "verdict": "rumor",
       "note": "One leaker's claim, repeated by TechSpot and PC Gamer. Nvidia hasn't announced Rubin GeForce cards or dates.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1854,7 +1950,7 @@
     "https://wccftech.com/intels-flagship-nova-lake-s-to-carry-dual-compute-tiles-with-52-cores/": {
       "verdict": "rumor",
       "note": "A leak. Earlier leaks also pointed to dual-tile Nova Lake-S chips with up to 52 cores and 288 MB bLLC, but the '4990X BFC' and '4980X BFC' names weren't found in another reliable source. Intel hasn't announced them.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1897,7 +1993,7 @@
     "https://wccftech.com/lenovo-legion-space-software-excessive-ssd-writes-bug/": {
       "verdict": "rumor",
       "note": "Only one report found for the Legion Space measurement (17.5 GB in 3 hours). Lenovo hasn't commented. Similar excessive-write bugs in AMD and Nvidia software have been reported before.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -1905,7 +2001,7 @@
     "https://wccftech.com/elon-musks-terafab-weighs-a-stunning-40-billion-asml-order-with-intel-on-standby/": {
       "verdict": "rumor",
       "note": "ASML's CEO has confirmed talks with Musk about Terafab (Tom's Hardware), but no second source was found for a $40 billion order. Neither company has announced one.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1926,7 +2022,7 @@
     "https://wccftech.com/amd-zen-6-reportedly-brings-a-separate-voltage-curve-for-each-chiplet/": {
       "verdict": "rumor",
       "note": "A leak, as the headline says: the same Zen 6 overclocking leak Tom's Hardware reported (per-chiplet control). AMD hasn't announced Zen 6 overclocking features.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1939,7 +2035,7 @@
     "https://wccftech.com/amd-zen-6-based-desktop-cpus-can-reportedly-hit-6-0-ghz/": {
       "verdict": "rumor",
       "note": "One leaker's claim, as the headline says. Earlier leaks also talked of 6 GHz or more (TechSpot, PC Gamer), but AMD hasn't announced Zen 6 desktop clocks.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2026,7 +2122,7 @@
     "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/": {
       "verdict": "rumor",
       "note": "Based on one analysis; the figures (2.75x, about 6,800 tokens/s, 40% of Blackwell's hourly revenue) weren't found in a second independent source. Huawei and DeepSeek haven't confirmed them.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -2084,7 +2180,7 @@
     "https://wccftech.com/jensen-huang-dodges-the-media-using-a-300k-decoy-car-after-his-testimony-lawmakers-say-he-entered-calling-nvidia-chip-smuggling-propaganda-and-left-admitting-diversion/": {
       "verdict": "rumor",
       "note": "Huang's testimony and lawmakers' claim that he admitted chips were diverted are confirmed (CNBC, CBS News). The $300K decoy car story wasn't found in a second reliable source.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2097,7 +2193,7 @@
     "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month": {
       "verdict": "rumor",
       "note": "Based on one report: Reuters' exclusive citing unnamed sources (others repeat it). US officials have warned before about Chinese anti-satellite work, but neither China nor the Pentagon has confirmed this test.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2148,7 +2244,7 @@
     "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust": {
       "verdict": "rumor",
       "note": "The project is real: an AI-assisted, reverse-engineered Rust driver (NVDRIVER v0.1), also reported by Phoronix and XDA. The 26% V100 bandwidth gain and the unlocked features are the developer's own claims and haven't been tested independently.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2419,7 +2515,7 @@
     "https://www.computerbase.de/news/wirtschaft/nvidia-affaere-chefjurist-teter-naehrt-zweifel-an-nvidias-und-huangs-handeln.100649/": {
       "verdict": "rumor",
       "note": "The Huang investigations are widely reported (The Next Web, Fortune), but what general counsel Tim Teter said wasn't found in a second source.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2513,7 +2609,7 @@
     "https://www.computerbase.de/news/grafikkarten/nvdriver-ki-hilft-nvidias-gpu-beschraenkungen-auszuhebeln.100637/": {
       "verdict": "rumor",
       "note": "The project is real (NVDRIVER v0.1, reported by Phoronix and XDA), but the performance gains and unlocked features are the developer's own claims and haven't been tested independently.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2615,7 +2711,7 @@
     "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more": {
       "verdict": "rumor",
       "note": "Huang's testimony to Congress and the committees' probe of Nvidia are widely reported (The Next Web, HotHardware), but the committee's 'secret agreement' claim wasn't found in a second source or on the committee's site. It is a claim by lawmakers, not a proven fact; Nvidia says it followed export laws.",
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2680,6 +2776,19 @@
         {
           "title": "Cloudflare blog: post-quantum roadmap (2029)",
           "url": "https://blog.cloudflare.com/post-quantum-roadmap"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks": {
+      "verdict": "rumor",
+      "note": "Only one report found for Rep. Gregory Meeks calling the GPU export fee deal illegal. Meeks has criticized the Trump administration's approval of Nvidia chip sales to China before (his own press releases), but this quote wasn't found in a second source.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "Rep. Meeks press release: criticizes decision to allow sale of advanced AI chips to China",
+          "url": "https://meeks.house.gov/media/press-releases/house-foreign-affairs-ranking-member-meeks-criticizes-trumps-decision-allow"
         }
       ],
       "history": []
