@@ -1,16 +1,7 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "entries": [
-    {
-      "date": "2026-12-03",
-      "title": "Senate Banking hearing on export controls with Jensen Huang",
-      "category": "Industry",
-      "maker": "NVIDIA",
-      "status": "event",
-      "note": "'Protecting America's AI Advantage: Oversight of U.S. Export Controls', 10:00 am ET. Jensen Huang is the only witness.",
-      "source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-    },
     {
       "date": "2026-12",
       "title": "GeForce RTX 50 Super series",
@@ -66,8 +57,17 @@
       "category": "CPU",
       "maker": "Intel",
       "status": "event",
-      "note": "Venetian, Las Vegas, 3:00-5:30 pm PT, livestreamed. A Core Ultra Series 4 (Nova Lake) reveal is expected.",
+      "note": "Venetian, Las Vegas, 3:00-5:30 pm PT, livestreamed. A Core Ultra Series 4 (Nova Lake) reveal is expected. ASUS and Gigabyte are teasing Z990 boards for the same day (Gigabyte's teaser: 5 January, 4 pm PT).",
       "source": "https://www.intel.com/content/www/us/en/events/ces.html"
+    },
+    {
+      "date": "2027-01-22",
+      "title": "Intel boxed LGA 1700 CPUs ship with new RH3/RM3 coolers",
+      "category": "CPU",
+      "maker": "Intel",
+      "status": "confirmed",
+      "note": "Intel PCN 933760: DVA-F (RH3) and DVA-G (RM3) replace the older boxed coolers on ten 65 W 14th-gen Core and Intel Processor 300 models.",
+      "source": "https://cdrdv2-public.intel.com/933760/PCN933760-00.pdf"
     },
     {
       "date": "2027-02",

@@ -1017,6 +1017,22 @@
    "boost_clock": 4.8,
    "graphics": "Radeon 740M (4 CU)",
    "tdp": 35
+  },
+  {
+   "id": "amd-ryzen-5-7525u",
+   "name": "AMD Ryzen 5 7525U",
+   "maker": "AMD",
+   "year": 2026,
+   "date": "2026-12-03",
+   "microarchitecture": "Zen 2",
+   "l3_cache": "4 MB",
+   "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7525u.html",
+   "cores": 4,
+   "threads": 8,
+   "base_clock": 2.8,
+   "boost_clock": 3.8,
+   "graphics": "AMD Radeon Graphics (RDNA 2, 8 cores, up to 1800 MHz)",
+   "tdp": 15
   }
  ]
 }

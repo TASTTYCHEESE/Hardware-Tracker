@@ -78,13 +78,22 @@
         {
           "headline": "AMD CTO: client PC market to decline across 'the entire set of SKUs' as memory prices bite",
           "detail": "At the UBS Global Technology and AI Conference, AMD CTO Mark Papermaster reportedly said AMD expects the client market to decline in units next year, across its whole consumer lineup. He said weaker consumer demand would free up memory supply for AMD's server business, and that AMD stays 'very committed' to client. In November, AMD reported a 40% drop in gaming revenue and forecast a double-digit PC market decline in 2027. We found only one report of these remarks.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "Tom's Hardware",
               "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/amd-cto-mark-papermaster-fewer-pc-purchases-free-up-memory-server/"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-04",
+            "from": "rumor",
+            "note": "Wccftech also reported Papermaster's UBS remarks with the same quotes ('a decline in this market across the really, the entire set of SKUs'; 'a sequential decline and a unit decline next year'), so two outlets now report them."
+          }
         }
       ]
     }

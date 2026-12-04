@@ -101,14 +101,27 @@
         },
         {
           "headline": "Intel reportedly readies two new boxed coolers for Nova Lake-S",
-          "detail": "Images shared by leaker momomo_us show two coolers: the DVA-F, which replaces the DVA-A and adds three heat pipes, and the DVA-G, a slightly taller version of the entry-level DVA-E. Both would ship with non-K chips. LGA 1954 keeps LGA 1851's cooler mounting, so current coolers should fit. Noctua and MSI have said this already.",
-          "status": "rumor",
+          "detail": "Images shared by leaker momomo_us show two coolers: the DVA-F, which replaces the DVA-A and adds three heat pipes, and the DVA-G, a slightly taller version of the entry-level DVA-E. Intel's product change notice confirms both (as RH3 and RM3) for boxed 65 W 14th-gen Core and Intel Processor 300 chips from late January 2027; whether they also ship with Nova Lake-S is unconfirmed. LGA 1954 keeps LGA 1851's cooler mounting, so current coolers should fit. Noctua and MSI have said this already.",
+          "status": "corrected",
           "sources": [
             {
               "title": "Wccftech",
               "url": "https://wccftech.com/intel-reportedly-prepares-new-boxed-coolers-for-nova-lake-s-cpus/"
+            },
+            {
+              "title": "Intel PCN 933760",
+              "url": "https://cdrdv2-public.intel.com/933760/PCN933760-00.pdf"
+            },
+            {
+              "title": "BornCity",
+              "url": "https://borncity.com/news/intel-kuehlerwechsel-rh3-und-rm3-kommen-ab-januar-2027-in-boxed-cpus/"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-04",
+            "from": "rumor",
+            "note": "The DVA-F and DVA-G coolers are real, but Intel's product change notice (30 Nov) puts them on ten current LGA 1700 boxed CPUs from 22 January 2027. The link to Nova Lake-S comes only from the leaker."
+          }
         },
         {
           "headline": "Zen 6 laptop leaks: 'Ryzen AIR' low-power names and first Radeon 960M/940M benchmarks",
@@ -200,13 +213,26 @@
         {
           "headline": "Gigabyte says a Blackwell server found in Shanghai was shipped to a Malaysian customer",
           "detail": "At a 30 November press conference, Gigabyte said the Nvidia Blackwell server that Bloomberg traced to a Shanghai data center was a sample shipped to a Malaysian customer in late 2025. Gigabyte said it 'should never have reached China' and that it will stop shipments if the customer broke its no-diversion agreement. We read this only in Wccftech's account, which cites Reuters and UDN.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "Wccftech",
               "url": "https://wccftech.com/gigabyte-says-banned-nvidia-blackwell-server-found-in-shanghai-data-center-was-shipped-to-a-malaysian-customer-in-december-2025/"
+            },
+            {
+              "title": "Focus Taiwan",
+              "url": "https://focustaiwan.tw/business/202611300010"
+            },
+            {
+              "title": "TweakTown",
+              "url": "https://www.tweaktown.com/news/114985/gigabyte-traces-nvidia-rack-found-in-shanghai-to-a-malaysian-customer-says-it-doesnt-know-how-it-got-there/index.html"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-04",
+            "from": "rumor",
+            "note": "Gigabyte's statement is also reported by Focus Taiwan, TweakTown and Reuters (via TimesLive)."
+          }
         }
       ]
     },
