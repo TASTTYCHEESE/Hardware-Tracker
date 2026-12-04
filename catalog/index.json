@@ -1,19 +1,19 @@
 {
- "version": "2026-12-03T0600",
- "updated": "2026-12-03T06:00Z",
+ "version": "2026-12-04T0552",
+ "updated": "2026-12-04T05:52Z",
  "categories": [
   {
    "id": "cpu",
    "name": "Processors (CPUs)",
    "group": "hardware",
    "description": "Desktop, laptop and server processors, from early chips to the newest releases.",
-   "count": 1173,
+   "count": 1174,
    "makers": 30,
    "years": [
     1971,
     2026
    ],
-   "bytes": 503555,
+   "bytes": 503936,
    "file": "cpu.json"
   },
   {
