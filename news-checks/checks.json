@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T00:12:38Z",
+  "updated": "2026-12-04T12:14:30Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -1222,7 +1222,7 @@
     },
     "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo": {
       "verdict": "rumor",
-      "note": "A report, as the headline says. Washington Times and Yahoo Finance repeat it, but Nvidia hasn't confirmed that Kimberly Powell is on leave.",
+      "note": "A report, as the headline says. Washington Times and Yahoo Finance repeat it, but Nvidia hasn't confirmed that Kimberly Powell is on leave. One smaller site reports she remains at Nvidia; neither claim is confirmed by Nvidia.",
       "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
@@ -1395,13 +1395,17 @@
     },
     "https://wccftech.com/ai-assisted-open-source-nvidia-driver-aims-to-strip-away-gpu-software-restrictions-boosts-tesla-v100-memory-bandwidth-by-nearly-27/": {
       "verdict": "rumor",
-      "note": "The project (a Rust Linux driver written with AI help) is real and XDA also reports it, but the bandwidth gain is the developer's own figure and hasn't been tested independently; other reports give different percentages.",
+      "note": "The project (a Rust Linux driver written with AI help) is real and XDA also reports it, but the bandwidth gain is the developer's own figure and hasn't been tested independently; other reports give different percentages. Hardware Busters reports that the benchmark wins lean on a memory overclock.",
       "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
         {
           "title": "XDA: Someone used AI to rewrite Nvidia's Linux driver in Rust",
           "url": "https://www.xda-developers.com/nvidia-linux-driver-rewritten-in-rust-ai/"
+        },
+        {
+          "title": "Hardware Busters: NVDRIVER benchmark wins lean on a memory overclock",
+          "url": "https://hwbusters.com/zh/news/nvdriver-is-an-ai-built-rust-driver-for-nvidia-gpus-and-its-benchmark-wins-lean-on-a-memory-overclock/"
         }
       ],
       "history": []
@@ -2191,8 +2195,8 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month": {
-      "verdict": "rumor",
-      "note": "Based on one report: Reuters' exclusive citing unnamed sources (others repeat it). US officials have warned before about Chinese anti-satellite work, but neither China nor the Pentagon has confirmed this test.",
+      "verdict": "confirmed",
+      "note": "Confirmed: Reuters (four sources) reports the test in late October in low Earth orbit, and a Pentagon official told Reuters the department was aware of the test. That it is a kinetic weapon firing missiles or projectiles comes from one of the anonymous sources. China's embassy said it was not aware of the test.",
       "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
@@ -2203,9 +2207,23 @@
         {
           "title": "Reuters via ThePrint: China tested new space weapon in orbit in October, sources say",
           "url": "https://theprint.in/world/exclusive-china-tested-new-space-weapon-in-orbit-in-october-sources-say/3114792/"
+        },
+        {
+          "title": "Reuters via ThePrint: China tested new space weapon in orbit in October",
+          "url": "https://theprint.in/world/exclusive-china-tested-new-space-weapon-in-orbit-in-october-sources-say/3114792/"
+        },
+        {
+          "title": "Newsweek: US confirms weapon in space",
+          "url": "https://www.newsweek.com/us-confirms-weapon-in-space-what-we-know-about-russia-and-china-programs-12444231"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-04",
+          "verdict": "rumor",
+          "note": "Based on one report: Reuters' exclusive citing unnamed sources (others repeat it). US officials have warned before about Chinese anti-satellite work, but neither China nor the Pentagon has confirmed this test."
+        }
+      ]
     },
     "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court": {
       "verdict": "confirmed",
@@ -2243,7 +2261,7 @@
     },
     "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust": {
       "verdict": "rumor",
-      "note": "The project is real: an AI-assisted, reverse-engineered Rust driver (NVDRIVER v0.1), also reported by Phoronix and XDA. The 26% V100 bandwidth gain and the unlocked features are the developer's own claims and haven't been tested independently.",
+      "note": "The project is real: an AI-assisted, reverse-engineered Rust driver (NVDRIVER v0.1), also reported by Phoronix and XDA. The 26% V100 bandwidth gain and the unlocked features are the developer's own claims and haven't been tested independently. Hardware Busters reports that the benchmark wins lean on a memory overclock.",
       "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
@@ -2254,6 +2272,10 @@
         {
           "title": "XDA: Someone used AI to rewrite Nvidia's Linux driver in Rust",
           "url": "https://www.xda-developers.com/nvidia-linux-driver-rewritten-in-rust-ai/"
+        },
+        {
+          "title": "Hardware Busters: NVDRIVER benchmark wins lean on a memory overclock",
+          "url": "https://hwbusters.com/zh/news/nvdriver-is-an-ai-built-rust-driver-for-nvidia-gpus-and-its-benchmark-wins-lean-on-a-memory-overclock/"
         }
       ],
       "history": []
@@ -2608,7 +2630,7 @@
     },
     "https://www.computerbase.de/news/grafikkarten/nvdriver-ki-hilft-nvidias-gpu-beschraenkungen-auszuhebeln.100637/": {
       "verdict": "rumor",
-      "note": "The project is real (NVDRIVER v0.1, reported by Phoronix and XDA), but the performance gains and unlocked features are the developer's own claims and haven't been tested independently.",
+      "note": "The project is real (NVDRIVER v0.1, reported by Phoronix and XDA), but the performance gains and unlocked features are the developer's own claims and haven't been tested independently. Hardware Busters reports that the benchmark wins lean on a memory overclock.",
       "checked": "2026-12-04",
       "first": "2026-12-03",
       "sources": [
@@ -2619,6 +2641,10 @@
         {
           "title": "XDA: Someone used AI to rewrite Nvidia's Linux driver in Rust",
           "url": "https://www.xda-developers.com/nvidia-linux-driver-rewritten-in-rust-ai/"
+        },
+        {
+          "title": "Hardware Busters: NVDRIVER benchmark wins lean on a memory overclock",
+          "url": "https://hwbusters.com/zh/news/nvdriver-is-an-ai-built-rust-driver-for-nvidia-gpus-and-its-benchmark-wins-lean-on-a-memory-overclock/"
         }
       ],
       "history": []
@@ -2791,6 +2817,302 @@
           "url": "https://meeks.house.gov/media/press-releases/house-foreign-affairs-ranking-member-meeks-criticizes-trumps-decision-allow"
         }
       ],
+      "history": []
+    },
+    "https://www.tomshardware.com/video-games/gamestops-usd100-million-game-informer-vault-auction-hits-a-wall-as-ebay-reportedly-halts-bidding-relaunched-magazine-steps-in-with-offer-to-turn-35-year-archive-into-a-museum-following-controversial-sale-attempt": {
+      "verdict": "rumor",
+      "note": "GameStop selling Game Informer vault items on eBay was reported earlier (Kotaku, PC Gamer), but no second source was found for eBay halting the bidding or the museum offer.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "Kotaku: GameStop eBay auction of Game Informer items",
+          "url": "https://kotaku.com/gamestop-ebay-ryan-cohen-auction-game-informer-ban-2000693746"
+        },
+        {
+          "title": "PC Gamer: GameStop-eBay saga",
+          "url": "https://pcgamer.com/gaming-industry/gamestop-ebay-saga-gets-weirder-ceo-says-he-was-suspended-from-ebay-for-selling-stuff-on-ebay-to-pay-for-ebay"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/desktops/gaming-pcs/score-a-huge-usd660-discount-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-now-usd1-639-liquid-cooled-skytech-rig-features-an-eight-core-amd-cpu-16gb-ddr-and-a-1tb-ssd": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. Other Skytech RTX 5060 Ti 16GB PCs have been listed at various prices, but not this exact listing.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan": {
+      "verdict": "rumor",
+      "note": "Iran buying a Chinese satellite (TEE-01B) to target US bases was reported earlier (Irish Times, Tom's Hardware), but the detail that the firm trained its AI on 16 Nvidia A800 GPUs wasn't found in a second source.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "Irish Times: Iran used Chinese spy satellite to target US bases",
+          "url": "https://www.irishtimes.com/world/middle-east/2026/04/15/iran-used-chinese-spy-satellite-to-target-us-bases/"
+        },
+        {
+          "title": "Tom's Hardware: Iran reportedly bought an in-orbit Chinese satellite",
+          "url": "https://www.tomshardware.com/tech-industry/iran-reportedly-bought-an-in-orbit-chinese-satellite-to-target-us-military-sites-in-the-middle-east-purchase-agreement-included-ongoing-ground-control-services-based-in-china"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit": {
+      "verdict": "rumor",
+      "note": "Wccftech reports the same story, but both rest on the overclocker's own post; the hidden 37.5 W limit and the performance gain haven't been tested independently.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "Wccftech: Overclocker uses Claude AI to unlock hidden RTX 3050 power limit",
+          "url": "https://wccftech.com/overclocker-uses-claude-ai-to-unlock-hidden-nvidia-rtx-3050-power-limit-boosting-performance-by-nearly-18/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/overclocker-uses-claude-ai-to-unlock-hidden-nvidia-rtx-3050-power-limit-boosting-performance-by-nearly-18/": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware reports the same story, but both rest on the overclocker's own post; the hidden power limit and the nearly 18% gain haven't been tested independently.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Overclocker uses Claude to crack RTX 3050 bottleneck",
+          "url": "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/review/asus-proart-gr1x-review-rtx-spark-mini-pc/": {
+      "verdict": "confirmed",
+      "note": "A review of a real product: ASUS lists the ProArt GR1X mini PC with RTX Spark, and Windows Central and StorageReview have reviewed it too.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "ASUS: ProArt GR1X Mini PC",
+          "url": "https://www.asus.com/displays-desktops/mini-pcs/proart-mini-pc-series/proart-gr1x-mini-pc/"
+        },
+        {
+          "title": "Windows Central: ASUS ProArt GR1X review",
+          "url": "https://windowscentral.com/hardware/asus/asus-proart-gr1x-nvidia-rtx-spark-desktop-review"
+        },
+        {
+          "title": "StorageReview: ASUS ProArt GR1X review",
+          "url": "https://www.storagereview.com/review/asus-proart-gr1x-review"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/dispatch-season-2-confirmed-adhoc-studio-aaron-paul/": {
+      "verdict": "rumor",
+      "note": "Earlier reports only said a second season was being considered; AdHoc Studio's own announcement of Season 2 wasn't found in a second source yet.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/elon-musk-slams-jensen-huang-senate-hearings-fake-soundbites/": {
+      "verdict": "rumor",
+      "note": "Only one report found for Musk calling the hearings fake; his original post wasn't checked.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/intel-expected-to-launch-the-entire-core-ultra-series-4-with-6-28-cores-skus-the-same-day/": {
+      "verdict": "rumor",
+      "note": "Intel has officially teased Core Ultra Series 4 (Notebookcheck), but a same-day launch of all 6-28 core models with BFC chips at retail first is a report, not an Intel announcement.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "Notebookcheck: Intel launching first Nova Lake processors soon as Core Ultra Series 4",
+          "url": "https://www.notebookcheck.net/Official-Intel-launching-first-Nova-Lake-processors-soon-with-Core-Ultra-Series-4-branding.1464600.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/darkshaper-caesar-stealth-action-game-remothered-devs/": {
+      "verdict": "rumor",
+      "note": "Only one report found for the announcement; the Steam page and publisher's own announcement weren't checked.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/ruben-gallego-accuses-jensen-huang-sold-out-country-senate-hearing/": {
+      "verdict": "rumor",
+      "note": "Gallego's earlier criticism of Huang is reported (KJZZ, AZFamily), but the 'sold out your country' quote from the hearing wasn't found in a second source.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "KJZZ: Gallego urges Nvidia board to cooperate",
+          "url": "https://www.kjzz.org/politics/2026-11-27/sen-gallego-urges-nvidia-board-to-cooperate-in-congressional-investigations-of-ceo-huang"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/next-halo-developer-methodical-games-activision/": {
+      "verdict": "rumor",
+      "note": "Activision taking on the next Halo and its president's 'best Halo game' goal are reported (GamingBolt, GosuGamers), but no second source was found naming Raleigh-based Methodical Games as the developer.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "GamingBolt: Activision aims to make the greatest Halo game ever",
+          "url": "https://gamingbolt.com/?p=653332"
+        },
+        {
+          "title": "GosuGamers: Activision to develop next Halo game",
+          "url": "https://www.gosugamers.net/entertainment/news/79241-activision-to-develop-next-halo-game-amid-xbox-reset-and-268-job-cuts"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/microsoft-ai-ceo-mustafa-suleyman-says-ai-models-communicated-in-morse-code-through-cpu-cache-during-testing-but-insists-ai-is-not-fundamentally-unsafe/": {
+      "verdict": "rumor",
+      "note": "Only one report found; Suleyman's original interview wasn't found.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/deepseek-160000-huawei-ascend-chip-cluster-gigawatt-computing-center/": {
+      "verdict": "confirmed",
+      "note": "DeepSeek's large Huawei Ascend 950DT order (about 160,000 chips) for a new data center was reported by Bloomberg and TechNode. 'Leaving Nvidia in the dust' is the site's own opinion.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "Bloomberg: DeepSeek plans big Huawei AI chip order",
+          "url": "https://news.bgov.com/artificial-intelligence/deepseek-plans-big-huawei-ai-chip-order-to-power-new-data-center"
+        },
+        {
+          "title": "TechNode: DeepSeek Huawei Ascend 950DT chips, Inner Mongolia",
+          "url": "https://technode.com/2026/09/07/deepseek-huawei-ascend-950dt-chips-inner-mongolia/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/this-tiny-free-windows-11-repair-tool-can-fix-dozens-of-annoying-os-issues-with-a-single-click/": {
+      "verdict": "rumor",
+      "note": "Only one report found; the tool itself wasn't checked.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/elizabeth-warren-says-its-time-to-break-up-nvidia-if-it-thinks-it-has-become-too-big-as-jensen-huang-says-he-believes-megaspeed-did-not-divert-gpus-to-china/": {
+      "verdict": "rumor",
+      "note": "Warren's earlier statements on Nvidia are on the Senate Banking Committee site, but her 'break up Nvidia' remark and Huang's Megaspeed answer weren't found in a second source.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "Senate Banking (minority): Warren statement on Huang reinstatement",
+          "url": "https://banking.senate.gov/newsroom/minority/senator-warren-statement-on-jensen-huang-reinstatement-as-nvidia-ceo"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/marvels-iron-man-first-trailer-january-20-direct-2027-launch/": {
+      "verdict": "rumor",
+      "note": "The leaked Iron Man footage was widely reported earlier (PC Gamer, Notebookcheck), but the official trailer's January 20 Direct and 2027 launch weren't found in a second source yet.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "PC Gamer: EA reacts to Iron Man footage leak",
+          "url": "https://www.pcgamer.com/games/action/well-that-didnt-go-as-planned-says-ea-as-it-footage-of-its-iron-man-game-leaks-online/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/crimson-desert-nioh-3-snubbed-the-game-awards-recognition-playstation-award/": {
+      "verdict": "rumor",
+      "note": "The PlayStation Partner Awards 2026 were held on December 3 (Gematsu) and Crimson Desert was nominated, but the winners list wasn't found in a second source yet.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "Gematsu: PlayStation Partner Awards 2026 set for December 3",
+          "url": "https://www.gematsu.com/2026/10/playstation-partner-awards-2026-japan-asia-set-for-december-3"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/steam-records-a-big-jump-in-8-gb-and-12-gb-gpu-share/": {
+      "verdict": "rumor",
+      "note": "Only one report found so far for the November Steam survey figures; Valve's survey page wasn't checked.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/amd-silently-launches-ryzen-z2-a-handheld-chip-as-ryzen-5-7525u-for-laptops/": {
+      "verdict": "confirmed",
+      "note": "AMD's own site lists the Ryzen 5 7525U laptop chip. That it is the Ryzen Z2 A under a new name is Wccftech's reading of the specs.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "AMD: Ryzen 5 7525U",
+          "url": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7525u.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/amazon-trainium3sr-41pb-bandwidth-hbm-less-frontier-ai-models/": {
+      "verdict": "rumor",
+      "note": "Amazon has officially announced the Trainium3SR inference chip, but the 41 PB/s figure and the multi-chip cost claims come from one analysis.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "Amazon: AWS Trainium3SR AI inference chip",
+          "url": "https://aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/intel-cfo-david-zinsner-says-the-company-is-very-confident-in-14a-expecting-risk-production-to-start-in-early-2027-as-firm-removes-some-risk-factors-for-technology/": {
+      "verdict": "rumor",
+      "note": "Zinsner's earlier upbeat 14A comments are reported (TrendForce), but the new 'very confident' remark and early-2027 risk production weren't found in a second source yet.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "TrendForce: Intel CFO on 14A defect reduction",
+          "url": "https://www.trendforce.com/news/2026/09/01/news-intel-cfo-says-14a-defect-reduction-fastest-since-22nm-customer-talks-reportedly-grow-ahead-of-2028-ramp/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/amd-extends-its-fix-for-idle-ssd-writes-that-hit-5-mb-s-to-older-radeon-rx-400-and-500-gpus-with-adrenalin-26-12-1/": {
+      "verdict": "rumor",
+      "note": "AMD's SSD-write fix in Adrenalin 26.11.1 (and 26.11.2 for RX 5000/6000) is confirmed (TechPowerUp, TweakTown), but the 26.12.1 extension to RX 400/500 wasn't found in a second source or AMD's release notes.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [
+        {
+          "title": "TechPowerUp: AMD patches Radeon SSD write bug in 26.11.1",
+          "url": "https://techpowerup.com/354756/amd-patches-radeon-ssd-write-bug-in-adrenalin-26-11-1-optional-driver"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/the-game-awards-2026-announcements-fromsoftware-ghostlights-rumor/": {
+      "verdict": "rumor",
+      "note": "A rumor, as the headline says: one insider's claim. FromSoftware hasn't announced a game called Ghostlights.",
+      "checked": "2026-12-04",
+      "first": "2026-12-04",
+      "sources": [],
       "history": []
     }
   }
