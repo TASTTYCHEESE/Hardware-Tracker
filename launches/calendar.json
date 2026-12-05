@@ -1,6 +1,6 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "entries": [
     {
       "date": "2026-12",
@@ -48,7 +48,7 @@
       "category": "CPU",
       "maker": "Intel",
       "status": "rumor",
-      "note": "Intel confirmed the Core Ultra Series 4 name on 1 December and says the chips are 'arriving soon'. The reveal is expected at its CES event on 5 January. The launch date is not official yet.",
+      "note": "Intel confirmed the Core Ultra Series 4 name on 1 December and says the chips are 'arriving soon'. The reveal is expected at its CES event on 5 January. The launch date is not official yet. ASUS, Gigabyte, MSI, ASRock and Maxsun have teased Z990 boards; Noctua, MSI and ASRock say LGA 1851/1700 coolers fit LGA 1954 (4 Dec).",
       "source": "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january"
     },
     {

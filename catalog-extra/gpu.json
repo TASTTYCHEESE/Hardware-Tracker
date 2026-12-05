@@ -1,0 +1,23 @@
+{
+ "items": [
+  {
+   "id": "intel-arc-pro-b65-super",
+   "name": "Arc Pro B65 Super",
+   "maker": "Intel",
+   "date": "2026-12-03",
+   "year": 2026,
+   "generation": "Battlemage (Pro Series)",
+   "architecture": "Xe2",
+   "xe_cores": 20,
+   "xmx_engines": 160,
+   "boost_clock": "2.75 GHz",
+   "memory": "32 GB",
+   "memory_type": "GDDR6",
+   "memory_bus": 256,
+   "bandwidth": "608 GB/s",
+   "board_power": "up to 260 W (partner designs)",
+   "notes": "Higher-clocked Arc Pro B65 for workstations; sold through add-in-board partners, price varies by model.",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html"
+  }
+ ]
+}
