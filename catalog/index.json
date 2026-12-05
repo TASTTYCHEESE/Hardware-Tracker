@@ -1,6 +1,6 @@
 {
- "version": "2026-12-04T0552",
- "updated": "2026-12-04T05:52Z",
+ "version": "2026-12-05T0552",
+ "updated": "2026-12-05T05:52Z",
  "categories": [
   {
    "id": "cpu",
@@ -21,13 +21,13 @@
    "name": "Graphics cards (GPUs)",
    "group": "hardware",
    "description": "Every graphics chip since 1986 with full specifications, plus retail cards from MSI, Asus, Gigabyte, Sapphire and the other board partners.",
-   "count": 9371,
+   "count": 9372,
    "makers": 46,
    "years": [
     1986,
-    2025
+    2026
    ],
-   "bytes": 5419532,
+   "bytes": 5420217,
    "file": "gpu.json"
   },
   {
