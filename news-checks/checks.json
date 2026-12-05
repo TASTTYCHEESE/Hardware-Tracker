@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:10:00Z",
+  "updated": "2026-12-05T12:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -2238,8 +2238,8 @@
     },
     "https://wccftech.com/but-can-it-run-crysis-again-the-legendary-2007-pc-gaming-benchmark-is-getting-full-path-tracing-thanks-to-nvidia-rtx-remix/": {
       "verdict": "rumor",
-      "note": "Only one report found so far for an RTX Remix path tracing project for Crysis.",
-      "checked": "2026-12-03",
+      "note": "Only one report found so far for an RTX Remix path tracing project for Crysis. Searched again: no second report found.",
+      "checked": "2026-12-05",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -2393,16 +2393,16 @@
     },
     "https://wccftech.com/fromsoftware-elden-ring-disappointing-ray-tracing-path-tracing-mod/": {
       "verdict": "rumor",
-      "note": "Only one report found for this Elden Ring path tracing mod in the works; the modder's own page wasn't checked.",
-      "checked": "2026-12-03",
+      "note": "Only one report found for this Elden Ring path tracing mod in the works; the modder's own page wasn't checked. Searched again: no second report for this specific mod.",
+      "checked": "2026-12-05",
       "first": "2026-12-03",
       "sources": [],
       "history": []
     },
     "https://wccftech.com/stripped-down-windows-11-900mb-iso-3-6gb-installed-463mb-ram/": {
       "verdict": "rumor",
-      "note": "Only one report found for this 900 MB build and its 463 MB idle RAM figure. Similar stripped-down Windows 11 builds (tiny11, nano11) have been reported before, but this one wasn't found elsewhere.",
-      "checked": "2026-12-03",
+      "note": "Only one report found for this 900 MB build and its 463 MB idle RAM figure. Similar stripped-down Windows 11 builds (tiny11, nano11) have been reported before, but this one wasn't found elsewhere. Searched again: still no second source for this build's figures.",
+      "checked": "2026-12-05",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2444,8 +2444,8 @@
     },
     "https://www.kitguru.net/tech-news/mustafa-mahmoud/insider-claims-halo-studios-will-fully-shut-down-following-halo-fest/": {
       "verdict": "rumor",
-      "note": "One insider's claim, as the headline says. Xboxygen repeats it; Microsoft hasn't announced a closure. Earlier layoffs at Halo Studios are confirmed (Windows Central).",
-      "checked": "2026-12-03",
+      "note": "One insider's claim, as the headline says. Xboxygen repeats it; Microsoft hasn't announced a closure. Earlier layoffs at Halo Studios are confirmed (Windows Central). Other sites (Twisted Voxel, LevelUp) repeat the closure report, apparently from the same insider; Microsoft hasn't announced it.",
+      "checked": "2026-12-05",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2455,6 +2455,10 @@
         {
           "title": "Windows Central: Halo Studios hit by layoffs",
           "url": "https://windowscentral.com/gaming/halo/halo-studios-is-the-latest-xbox-games-studio-to-be-hit-by-layoffs-just-days-after-campaign-evolved-launch-as-reports-reveal-troubled-development"
+        },
+        {
+          "title": "Twisted Voxel: Halo Studios reportedly facing closure after Halo Fest",
+          "url": "https://twistedvoxel.com/halo-studios-staff-retention-closure-report/"
         }
       ],
       "history": []
@@ -2526,13 +2530,17 @@
     },
     "https://www.kitguru.net/gaming/matthew-wilson/arkane-has-reportedly-found-a-buyer-to-avoid-shutdown/": {
       "verdict": "rumor",
-      "note": "A report, as the headline says. Earlier reports named possible bidders (including Ubisoft), but no sale has been announced by Microsoft or a buyer.",
-      "checked": "2026-12-03",
+      "note": "A report, as the headline says. Earlier reports named possible bidders (including Ubisoft), but no sale has been announced by Microsoft or a buyer. Game Developer also writes about the report of a buyer, but it appears to be the same original report; nothing announced by Microsoft or a buyer.",
+      "checked": "2026-12-05",
       "first": "2026-12-03",
       "sources": [
         {
           "title": "Wccftech: Ubisoft bid for Arkane Lyon (Schreier report)",
           "url": "https://wccftech.com/ubisoft-bid-arkane-lyon-schreier-report/"
+        },
+        {
+          "title": "Game Developer: Report: a mysterious buyer is set to acquire Arkane Lyon",
+          "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox"
         }
       ],
       "history": []
@@ -2681,8 +2689,8 @@
     },
     "https://www.computerbase.de/news/betriebssysteme/windows-11-27h2-microsoft-will-das-design-endlich-vereinheitlichen.100635/": {
       "verdict": "rumor",
-      "note": "Windows 11 27H2 as a big 2027 platform update is reported by Windows Central, Windows Latest and PCWorld, but the unified design comes from reports; Microsoft hasn't detailed it.",
-      "checked": "2026-12-03",
+      "note": "Windows 11 27H2 as a big 2027 platform update is reported by Windows Central, Windows Latest and PCWorld, but the unified design comes from reports; Microsoft hasn't detailed it. Windows Central also writes that 27H2 could bring a visual refresh, but only as speculation; Microsoft hasn't announced a unified design.",
+      "checked": "2026-12-05",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2692,6 +2700,10 @@
         {
           "title": "Windows Central: Windows 11 version 27H2 FAQ",
           "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-version-27h2-faq"
+        },
+        {
+          "title": "Windows Central: The next version of Windows is starting to take shape with 27H2",
+          "url": "https://www.windowscentral.com/microsoft/windows-11/the-next-version-of-windows-is-starting-to-take-shape-with-27h2-could-a-visual-refresh-set-the-stage-for-windows-12"
         }
       ],
       "history": []
@@ -2742,8 +2754,8 @@
     },
     "https://www.computerbase.de/news/smart-home/fritz-box-tausende-potenzielle-luecken-und-preiserhoehung-zum-januar.100641/": {
       "verdict": "rumor",
-      "note": "Partly checked: inside-digital also reports that FRITZ!Box models get more expensive. The 'thousands of potential gaps' claim and FRITZ!'s own statement weren't found in a second source.",
-      "checked": "2026-12-03",
+      "note": "Partly checked: inside-digital also reports that FRITZ!Box models get more expensive. The 'thousands of potential gaps' claim and FRITZ!'s own statement weren't found in a second source. Searched again: still no second source for the 'thousands of potential gaps' claim.",
+      "checked": "2026-12-05",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2844,8 +2856,8 @@
     },
     "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income": {
       "verdict": "rumor",
-      "note": "The RCMP has warned about North Korean IT workers before, and US raids on laptop farms are well documented, but no second report of this Canadian raid was found.",
-      "checked": "2026-12-03",
+      "note": "The RCMP has warned about North Korean IT workers before, and US raids on laptop farms are well documented, but no second report of this Canadian raid was found. Searched again: still no second report of this Canadian raid.",
+      "checked": "2026-12-05",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2922,8 +2934,8 @@
     },
     "https://www.tomshardware.com/video-games/gamestops-usd100-million-game-informer-vault-auction-hits-a-wall-as-ebay-reportedly-halts-bidding-relaunched-magazine-steps-in-with-offer-to-turn-35-year-archive-into-a-museum-following-controversial-sale-attempt": {
       "verdict": "rumor",
-      "note": "GameStop selling Game Informer vault items on eBay was reported earlier (Kotaku, PC Gamer), but no second source was found for eBay halting the bidding or the museum offer.",
-      "checked": "2026-12-04",
+      "note": "GameStop selling Game Informer vault items on eBay was reported earlier (Kotaku, PC Gamer), but no second source was found for eBay halting the bidding or the museum offer. Searched again: still no second source for eBay halting the bidding.",
+      "checked": "2026-12-05",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3030,8 +3042,8 @@
     },
     "https://wccftech.com/elon-musk-slams-jensen-huang-senate-hearings-fake-soundbites/": {
       "verdict": "rumor",
-      "note": "Only one report found for Musk calling the hearings fake; his original post wasn't checked.",
-      "checked": "2026-12-04",
+      "note": "Only one report found for Musk calling the hearings fake; his original post wasn't checked. Searched again: no second report found.",
+      "checked": "2026-12-05",
       "first": "2026-12-04",
       "sources": [],
       "history": []
@@ -3376,6 +3388,144 @@
         }
       ],
       "history": []
+    },
+    "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6": {
+      "verdict": "confirmed",
+      "note": "Micron's exit from mobile NAND is reported by several sources (SCMP, TrendForce, Digitimes), though it was first reported in August 2025, before the Crucial retail exit was announced in December 2025.",
+      "checked": "2026-12-05",
+      "first": "2026-12-05",
+      "sources": [
+        {
+          "title": "SCMP: Micron starts layoffs in China as it retreats from mobile NAND",
+          "url": "https://www.scmp.com/tech/big-tech/article/3321613/micron-starts-lay-offs-china-us-memory-chipmaker-retreats-mobile-nand-market"
+        },
+        {
+          "title": "TrendForce: Micron stops future mobile NAND development",
+          "url": "https://www.trendforce.com/research/download/RP250819PV"
+        },
+        {
+          "title": "The Register: Micron cuts Crucial",
+          "url": "https://www.theregister.com/2025/12/03/micron_cuts_crucial/"
+        }
+      ]
+    },
+    "https://wccftech.com/huawei-ascend-960dt-980-roadmap-q1-2027-outpace-nvidia-rubin/": {
+      "verdict": "confirmed",
+      "note": "Huawei's roadmap with the Ascend 960DT pulled forward to Q1 2027 is reported by TrendForce, TechCrunch and Tom's Hardware. The exact memory and bandwidth figures and the comparison with Rubin weren't checked.",
+      "checked": "2026-12-05",
+      "first": "2026-12-05",
+      "sources": [
+        {
+          "title": "TrendForce: Huawei pulls Ascend 960DT forward to 1Q27",
+          "url": "https://www.trendforce.com/news/2026-09-17/news-huawei-speeds-up-ai-chip-roadmap-reportedly-pulls-ascend-960dt-forward-three-quarters-to-1q27/"
+        },
+        {
+          "title": "TechCrunch: Huawei plans Q1 2027 launch of new AI chip",
+          "url": "https://techcrunch.com/2026/09/17/huawei-plans-q1-2027-launch-of-new-ai-chip-as-it-takes-on-nvidia/"
+        },
+        {
+          "title": "Tom's Hardware: Huawei details AI accelerator roadmap",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huawei-details-ai-accelerator-roadmap-pulls-in-next-generation-ascend-npus-by-quarters-fp4-performance-of-the-ascend-960pr-doubles-expectations"
+        }
+      ]
+    },
+    "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/": {
+      "verdict": "rumor",
+      "note": "A report, as the headline says. TSMC's 1nm plans are known (TechNode), but no second source was found for the cut from 28 to 22 months.",
+      "checked": "2026-12-05",
+      "first": "2026-12-05",
+      "sources": [
+        {
+          "title": "TechNode: TSMC plans 1nm chip roadmap",
+          "url": "https://technode.com/2026/05/19/tsmc-plans-1nm-chip-roadmap-and-up-to-12-new-fabs/"
+        }
+      ]
+    },
+    "https://wccftech.com/intel-launches-arc-pro-b65-super/": {
+      "verdict": "rumor",
+      "note": "Only one report found for the B65 Super and its 2.75 GHz / 260 W specs. The regular Arc Pro B65 (32 GB) is a real Intel product.",
+      "checked": "2026-12-05",
+      "first": "2026-12-05",
+      "sources": [
+        {
+          "title": "Intel: Arc Pro B65 specifications",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245796/intel-arc-pro-b65-graphics/specifications.html"
+        }
+      ]
+    },
+    "https://wccftech.com/amd-reaffirms-its-neural-rendering-ambitions-promises-to-bring-fsr-to-more-older-next-gen-gpus-we-did-it-for-love/": {
+      "verdict": "confirmed",
+      "note": "AMD bringing FSR 4.1 to older GPUs (Radeon RX 6000 and others) is reported by Tom's Hardware, heise and Engadget. The quote itself wasn't checked.",
+      "checked": "2026-12-05",
+      "first": "2026-12-05",
+      "sources": [
+        {
+          "title": "Tom's Hardware: FSR 4.1 now works on Radeon RX 6000 GPUs",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-fsr-4-1-now-works-on-radeon-rx-6000-gpus-xbox-series-x-and-s-and-ryzen-ai-max-ai-9-and-z2-socs-new-release-brings-cutting-edge-tech-to-older-hardware-with-a-small-performance-cost"
+        },
+        {
+          "title": "heise: AMD brings FSR 4.1 to older graphics cards",
+          "url": "https://heise.de/-11295174"
+        },
+        {
+          "title": "Engadget: AMD will bring FSR 4.1 to older GPUs",
+          "url": "https://engadget.com/2173003/amd-will-bring-its-next-generation-fsr-41-upscaling-tech-to-older-gpus"
+        }
+      ]
+    },
+    "https://wccftech.com/intel-becomes-the-only-foundry-able-to-mass-produce-9x-reticle-packages-spanning-120-x-120-mm-with-240-x-240-mm-quarter-panel-designs-in-development/": {
+      "verdict": "confirmed",
+      "note": "Intel's own newsroom describes its large multi-reticle packaging, and Tom's Hardware covers the EMIB roadmap. 'The only foundry' is Intel's own claim.",
+      "checked": "2026-12-05",
+      "first": "2026-12-05",
+      "sources": [
+        {
+          "title": "Intel Newsroom: Intel's U.S. advanced packaging enables next-generation AI semiconductors",
+          "url": "https://newsroom.intel.com/intel-foundry/intels-us-advanced-packaging-enables-next-generation-ai-semiconductors"
+        },
+        {
+          "title": "Tom's Hardware: Analyzing Intel's EMIB and Foveros roadmaps",
+          "url": "https://tomshardware.com/tech-industry/semiconductors/analyzing-intels-emib-and-foveros-advanced-packaging-roadmaps-how-intel-plans-to-scale-chips-in-every-direction"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge": {
+      "verdict": "rumor",
+      "note": "Only one report found for this gas release. Earlier pollution complaints about Colossus 2's gas turbines are well reported.",
+      "checked": "2026-12-05",
+      "first": "2026-12-05",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Colossus 2 installed 59 gas turbines without permission",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-colossus-2-data-center-installed-59-natural-gas-turbines-without-permission-report-claims-thousands-of-tons-of-pollutants-reportedly-impact-black-communities-in-mississippi-already-suffering-from-elevated-lung-disease-rates"
+        }
+      ]
+    },
+    "https://wccftech.com/tsmc-ceo-c-c-wei-jokes-every-meeting-with-trump-costs-another-100-billion-as-trump-says-first-advanced-1-4-nanometer-chips-will-be-made-in-us/": {
+      "verdict": "rumor",
+      "note": "Only one report found for the joke and Trump's 1.4nm claim. TSMC's earlier $100 billion US pledge (March 2025) is well documented.",
+      "checked": "2026-12-05",
+      "first": "2026-12-05",
+      "sources": [
+        {
+          "title": "TechCrunch: TSMC pledges to spend $100B on US chip facilities",
+          "url": "https://techcrunch.com/2025/03/03/tsmc-pledges-to-spend-100b-on-us-chip-facilities/"
+        }
+      ]
+    },
+    "https://wccftech.com/best-buy-accused-stealing-4tb-ssd-1100-gaming-laptop-service/": {
+      "verdict": "rumor",
+      "note": "One customer's accusation, as the headline says. No second report or Best Buy statement was found.",
+      "checked": "2026-12-05",
+      "first": "2026-12-05",
+      "sources": []
+    },
+    "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class": {
+      "verdict": "rumor",
+      "note": "Only one report found; the overclocker's own result page wasn't checked.",
+      "checked": "2026-12-05",
+      "first": "2026-12-05",
+      "sources": []
     }
   }
 }
