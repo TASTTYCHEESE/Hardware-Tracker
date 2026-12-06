@@ -144,6 +144,14 @@
    "category": "CPU"
   },
   {
+   "model": "Ryzen 7 5700X",
+   "category": "CPU"
+  },
+  {
+   "model": "Ryzen 7 5800X",
+   "category": "CPU"
+  },
+  {
    "model": "Core Ultra 9 285K",
    "category": "CPU",
    "core": true
@@ -222,6 +230,10 @@
   },
   {
    "model": "DDR4-3200 2x32GB",
+   "category": "RAM"
+  },
+  {
+   "model": "DDR4-2666 2x16GB",
    "category": "RAM"
   },
   {

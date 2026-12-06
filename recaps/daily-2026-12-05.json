@@ -32,13 +32,26 @@
         {
           "headline": "AMD's Jack Huynh promises FSR for more older and next-gen Radeon GPUs: 'we did it for love'",
           "detail": "In an interview with Geoff Keighley, Huynh repeated AMD's neural-rendering plans and said bringing the ML-based FSR upscaler to RDNA 2 and RDNA 3 cards was done 'because they already bought the product'. FSR SDK 2.4 already brought FSR Upscaling 4.1.2 to RX 6000 cards, but several ML features stay RDNA 4 and newer. No new dates or features were given.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "Wccftech",
               "url": "https://wccftech.com/amd-reaffirms-its-neural-rendering-ambitions-promises-to-bring-fsr-to-more-older-next-gen-gpus-we-did-it-for-love/"
+            },
+            {
+              "title": "Tom's Hardware: FSR 4.1 now works on Radeon RX 6000 GPUs",
+              "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-fsr-4-1-now-works-on-radeon-rx-6000-gpus-xbox-series-x-and-s-and-ryzen-ai-max-ai-9-and-z2-socs-new-release-brings-cutting-edge-tech-to-older-hardware-with-a-small-performance-cost"
+            },
+            {
+              "title": "heise: AMD brings FSR 4.1 to older graphics cards",
+              "url": "https://heise.de/-11295174"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-06",
+            "from": "rumor",
+            "note": "Now confirmed: Tom's Hardware, heise and Engadget also report AMD bringing FSR 4.1 to older Radeon GPUs. The 'we did it for love' quote itself was not checked separately."
+          }
         },
         {
           "headline": "Users report SSD write loops, crashes and flicker on GeForce driver 621.47",
@@ -117,24 +130,46 @@
         {
           "headline": "Intel CFO at UBS: 'we do not need to raise money', but foundry customers are weighing equity stakes and prepayments",
           "detail": "David Zinsner said Intel has over $50B in cash plus a $15B credit line (about $70B of liquidity). Some foundry customers have shown interest in prepayments or equity investments, which Intel could accept under the right structure. 14A capacity will only be built once customers commit.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "Tom's Hardware",
               "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered"
+            },
+            {
+              "title": "Placera (news wire): Intel sees investment interest from foundry customers",
+              "url": "https://www.placera.se/telegram/intel-intel-ser-investeringsintresse-fran-kunder-inom-kontraktstillverkning-20261204"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-06",
+            "from": "rumor",
+            "note": "Now confirmed: a separate news-wire report (Placera, 4 December) also says Intel sees interest from foundry customers in investing in the company."
+          }
         },
         {
           "headline": "Report: Chinese satellite firm trained its AI on 16 Nvidia A800s before selling a satellite to Iran",
           "detail": "CNBC reported on 3 December that Iran used imagery from a Chang Guang Satellite Technology satellite for strikes on US bases in Saudi Arabia and Jordan in March; a 2025 paper shows the firm trained its CGEarthEye models on 16 A800 GPUs. Tom's Hardware notes the CNBC report does not show the satellite used AI. It adds to pressure on Nvidia over China after this week's hearings.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "Tom's Hardware",
               "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan"
+            },
+            {
+              "title": "Business Today: how Nvidia's AI chips aided Iranian targeting (CNBC report)",
+              "url": "https://www.businesstoday.in/world/story/from-silicon-valley-to-orbit-how-nvidias-ai-chips-aided-iranian-targeting-of-us-forces-571164-2026-12-04"
+            },
+            {
+              "title": "Stock Analysis (CNBC): Nvidia A800 chips trained Chinese satellite firm's AI",
+              "url": "https://stockanalysis.com/news/nvidia-chips-trained-chinese-satellite-ai-iran/"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-06",
+            "from": "rumor",
+            "note": "Now confirmed: CNBC's own report, carried by Business Today and Stock Analysis, says the firm trained its models on 16 Nvidia A800s. As Tom's Hardware noted, it does not show the satellite used AI in the strikes."
+          }
         }
       ]
     }
