@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:10:00Z",
+  "updated": "2026-12-06T12:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -1743,8 +1743,8 @@
     },
     "https://www.computerbase.de/news/arbeitsspeicher/beste-zeit-fuer-ram-vorstellungen-biwin-und-adata-kuendigen-neue-ddr5-kits-an.100611/": {
       "verdict": "rumor",
-      "note": "Only one other (small) site found; Biwin's and Adata's own announcements weren't checked.",
-      "checked": "2026-12-05",
+      "note": "Only one other (small) site found; Biwin's and Adata's own announcements weren't checked. Searched again (Dec 6): no second source found.",
+      "checked": "2026-12-06",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -2129,12 +2129,23 @@
       "history": []
     },
     "https://wccftech.com/elon-musk-fears-losing-kids-and-his-mind-the-most-warning-that-anyone-convinced-they-arent-insane-might-be-a-goner/": {
-      "verdict": "rumor",
-      "note": "A quote from Musk; the original interview or a second report wasn't found.",
-      "checked": "2026-12-03",
+      "verdict": "confirmed",
+      "note": "IBTimes UK also reports Musk saying he fears losing his kids and his mind the most.",
+      "checked": "2026-12-06",
       "first": "2026-12-03",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "IBTimes UK: Elon Musk fears losing kids and his mind most",
+          "url": "https://www.ibtimes.co.uk/elon-musk-fears-losing-kids-his-mind-most-warning-anyone-convinced-sanity-might-goner-1836466"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "A quote from Musk; the original interview or a second report wasn't found."
+        }
+      ]
     },
     "https://wccftech.com/amd-zen-6-reportedly-brings-a-separate-voltage-curve-for-each-chiplet/": {
       "verdict": "rumor",
@@ -2360,17 +2371,27 @@
       "history": []
     },
     "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd": {
-      "verdict": "rumor",
-      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. Notebookcheck reported a similar RTX 5070 Ti PC deal ($720 off), but not this exact listing.",
-      "checked": "2026-12-03",
+      "verdict": "confirmed",
+      "note": "A shopping deal. Mixed News also reports the CyberPowerPC RTX 5070 Ti PC (24-core Core Ultra 9, 2TB SSD) at $730 off at Walmart. Deal prices change quickly.",
+      "checked": "2026-12-06",
       "first": "2026-12-03",
       "sources": [
         {
           "title": "Notebookcheck: RTX 5070 Ti gaming PC with 32GB DDR5 and 2TB SSD scores $720 discount",
           "url": "https://www.notebookcheck.net/RTX-5070-Ti-gaming-PC-with-32GB-of-DDR5-RAM-and-a-2TB-SSD-scores-720-discount.1445195.0.html"
+        },
+        {
+          "title": "Mixed News: CyberPowerPC RTX 5070 Ti gaming PC drops $730 at Walmart",
+          "url": "https://mixed-news.com/en/cyberpowerpc-rtx-5070-ti-core-ultra-9-285-2tb-walmart-730-off/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. Notebookcheck reported a similar RTX 5070 Ti PC deal ($720 off), but not this exact listing."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust": {
       "verdict": "confirmed",
@@ -2863,8 +2884,8 @@
     },
     "https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig": {
       "verdict": "rumor",
-      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. Similar Newegg 5800X3D + Asus TUF B550 bundles have been listed between about $529 and $594 (HotHardware, Slickdeals), but no other outlet was found for this $578 combo.",
-      "checked": "2026-12-03",
+      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. Similar Newegg 5800X3D + Asus TUF B550 bundles have been listed between about $539 and $594 (Slickdeals, HotHardware), but this exact $578 price wasn't found in a second source. Searched again (Dec 6).",
+      "checked": "2026-12-06",
       "first": "2026-12-03",
       "sources": [
         {
@@ -3271,12 +3292,23 @@
       "history": []
     },
     "https://wccftech.com/steam-records-a-big-jump-in-8-gb-and-12-gb-gpu-share/": {
-      "verdict": "rumor",
-      "note": "Only one report found so far for the November Steam survey figures; Valve's survey page wasn't checked.",
-      "checked": "2026-12-05",
+      "verdict": "confirmed",
+      "note": "TheFPSReview reports the same jump in Valve's November survey table (8 GB 35.01%, +8.09 points; 12 GB 20.81%, +7.90 points), but thinks it is likely a VRAM detection or reporting bug, since the GPU list shows mostly 16 GB cards gaining.",
+      "checked": "2026-12-06",
       "first": "2026-12-04",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "TheFPSReview: November Steam Survey",
+          "url": "https://www.thefpsreview.com/?p=157952"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "Only one report found so far for the November Steam survey figures; Valve's survey page wasn't checked."
+        }
+      ]
     },
     "https://wccftech.com/amd-silently-launches-ryzen-z2-a-handheld-chip-as-ryzen-5-7525u-for-laptops/": {
       "verdict": "confirmed",
@@ -3316,8 +3348,8 @@
     },
     "https://wccftech.com/intel-cfo-david-zinsner-says-the-company-is-very-confident-in-14a-expecting-risk-production-to-start-in-early-2027-as-firm-removes-some-risk-factors-for-technology/": {
       "verdict": "rumor",
-      "note": "Zinsner's earlier upbeat 14A comments are reported (TrendForce), but the new 'very confident' remark and early-2027 risk production weren't found in a second source yet.",
-      "checked": "2026-12-05",
+      "note": "Zinsner's earlier upbeat 14A comments are reported (TrendForce), but the new 'very confident' remark and early-2027 risk production weren't found in a second source yet. Searched again (Dec 6): no second source found.",
+      "checked": "2026-12-06",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3328,17 +3360,27 @@
       "history": []
     },
     "https://wccftech.com/amd-extends-its-fix-for-idle-ssd-writes-that-hit-5-mb-s-to-older-radeon-rx-400-and-500-gpus-with-adrenalin-26-12-1/": {
-      "verdict": "rumor",
-      "note": "AMD's SSD-write fix in Adrenalin 26.11.1 (and 26.11.2 for RX 5000/6000) is confirmed (TechPowerUp, TweakTown), but the 26.12.1 extension to RX 400/500 wasn't found in a second source or AMD's release notes.",
-      "checked": "2026-12-05",
+      "verdict": "confirmed",
+      "note": "ComputerBase also reports that Adrenalin 26.12.1 extends AMD's SSD-write fix to older Radeon cards.",
+      "checked": "2026-12-06",
       "first": "2026-12-04",
       "sources": [
         {
           "title": "TechPowerUp: AMD patches Radeon SSD write bug in 26.11.1",
           "url": "https://techpowerup.com/354756/amd-patches-radeon-ssd-write-bug-in-adrenalin-26-11-1-optional-driver"
+        },
+        {
+          "title": "ComputerBase: Adrenalin 26.12.1 fixes SSD write bug on old graphics cards",
+          "url": "https://www.computerbase.de/news/grafikkarten/adrenalin-26-12-1-amd-fixt-ssd-schreibbug-jetzt-auch-auf-alten-grafikkarten.100656/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "AMD's SSD-write fix in Adrenalin 26.11.1 (and 26.11.2 for RX 5000/6000) is confirmed (TechPowerUp, TweakTown), but the 26.12.1 extension to RX 400/500 wasn't found in a second source or AMD's release notes."
+        }
+      ]
     },
     "https://wccftech.com/the-game-awards-2026-announcements-fromsoftware-ghostlights-rumor/": {
       "verdict": "rumor",
@@ -3408,12 +3450,23 @@
       "history": []
     },
     "https://www.kitguru.net/peripherals/monitors/joao-silva/msi-launches-mag-272qex24-240hz-qd-oled-gaming-monitor/": {
-      "verdict": "rumor",
-      "note": "No MSI product page or second report for the MAG 272QEX24 found yet.",
-      "checked": "2026-12-05",
+      "verdict": "confirmed",
+      "note": "Confirmed: MSI has a product page and datasheet for the MAG OLED 272QEX24.",
+      "checked": "2026-12-06",
       "first": "2026-12-05",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "MSI: MAG OLED 272QEX24",
+          "url": "https://www.msi.com/Monitor/MAG-OLED-272QEX24/Overview"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "No MSI product page or second report for the MAG 272QEX24 found yet."
+        }
+      ]
     },
     "https://www.kitguru.net/components/apu-components/joao-silva/new-ryzen-5-7525u-appears-with-specs-matching-the-ryzen-z2-a/": {
       "verdict": "confirmed",
@@ -3530,8 +3583,8 @@
     },
     "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/": {
       "verdict": "rumor",
-      "note": "A report, as the headline says. TSMC's 1nm plans are known (TechNode), but no second source was found for the cut from 28 to 22 months.",
-      "checked": "2026-12-05",
+      "note": "A report, as the headline says. TSMC's 1nm plans are known (TechNode), but no second source was found for the cut from 28 to 22 months. Searched again (Dec 6): no second source found.",
+      "checked": "2026-12-06",
       "first": "2026-12-05",
       "sources": [
         {
@@ -3541,14 +3594,29 @@
       ]
     },
     "https://wccftech.com/intel-launches-arc-pro-b65-super/": {
-      "verdict": "rumor",
-      "note": "Only one report found for the B65 Super and its 2.75 GHz / 260 W specs. The regular Arc Pro B65 (32 GB) is a real Intel product.",
-      "checked": "2026-12-05",
+      "verdict": "confirmed",
+      "note": "Confirmed: Intel's own newsroom announces the Arc Pro B65 Super; Hardware Busters reports the 2.75 GHz clock and 260 W power.",
+      "checked": "2026-12-06",
       "first": "2026-12-05",
       "sources": [
         {
           "title": "Intel: Arc Pro B65 specifications",
           "url": "https://www.intel.com/content/www/us/en/products/sku/245796/intel-arc-pro-b65-graphics/specifications.html"
+        },
+        {
+          "title": "Intel newsroom: Arc Pro B65 Super workstation graphics",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html"
+        },
+        {
+          "title": "Hardware Busters: Arc Pro B65 Super raises clocks to 2.75 GHz and power to 260 W",
+          "url": "https://hwbusters.com/news/intel-arc-pro-b65-super-raises-clocks-to-2-75-ghz-and-power-to-260-w-with-the-same-20-xe2-cores/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "Only one report found for the B65 Super and its 2.75 GHz / 260 W specs. The regular Arc Pro B65 (32 GB) is a real Intel product."
         }
       ]
     },
@@ -3714,6 +3782,150 @@
       "checked": "2026-12-06",
       "first": "2026-12-06",
       "sources": []
+    },
+    "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations": {
+      "verdict": "rumor",
+      "note": "The AI-built open-source NVDRIVER for Nvidia GPUs is real and reported for Linux (Phoronix, Notebookcheck), but no second source was found yet for a Windows version.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [
+        {
+          "title": "Phoronix: NVDRIVER v0.2",
+          "url": "https://phoronix.com/news/NVDRIVER-0.2"
+        },
+        {
+          "title": "Notebookcheck: Open-source Nvidia driver for Linux brings up to 23% more performance",
+          "url": "https://www.notebookcheck.com/Open-Source-Nvidia-Treiber-fuer-Linux-bringt-bis-zu-23-mehr-Leistung.1463558.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen": {
+      "verdict": "confirmed",
+      "note": "TechSpot and Notebookcheck also report the researcher's finding that Hisense TVs send audio fingerprints of what you watch to the ad firm Nexxen, even with personalized ads off. The exact 2.7-second interval wasn't checked separately.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [
+        {
+          "title": "TechSpot: How to stop Hisense TVs spying on you",
+          "url": "https://techspot.com/news/114709-here-how-stop-hisense-tvs-spying-you.html"
+        },
+        {
+          "title": "Notebookcheck: Hisense TVs reportedly also send audio data to a third party",
+          "url": "https://notebookcheck.net/After-LG-TVs-Hisense-TVs-reportedly-also-spy-on-users-and-send-audio-data-to-third-party.1459676.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/qualcomm-ceo-cristiano-amon-100b-llm-phones-2028-sk-hynix-halts-24gb-lpddr5x/": {
+      "verdict": "rumor",
+      "note": "Only one report found for SK hynix halting 24 GB LPDDR5X production; SK hynix hasn't announced it.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/geforce-rtx-5090-price-drops-by-up-to-14-9-in-a-single-month-amazon/": {
+      "verdict": "confirmed",
+      "note": "Notebookcheck and TechPowerUp also report that RTX 5090 prices fell in November while most other GPUs got more expensive. The exact 14.9% and 22.7% figures come from Wccftech's own Amazon price tracking; the other reports give averages (about 4% down for the 5090).",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [
+        {
+          "title": "Notebookcheck: RTX 5090 prices finally drop, but other GPUs climb",
+          "url": "https://www.notebookcheck.net/RTX-5090-prices-finally-drop-but-other-GPUs-climb-another-7-worldwide.1462929.0.html"
+        },
+        {
+          "title": "TechPowerUp: GPU prices climbed another 6% in November, RTX 5090 got cheaper",
+          "url": "https://www.techpowerup.com/355336/gpu-prices-climbed-another-6-in-november-rtx-5090-got-cheaper"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/intel-discovers-hyper-threading-bug-that-affected-multiple-cpu-generations/": {
+      "verdict": "confirmed",
+      "note": "Notebookcheck also reports the Hyper-Threading bug across several Core generations with no planned fix; it is listed in Intel's errata documents.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [
+        {
+          "title": "Notebookcheck: Intel finds Hyper-Threading bug affecting multiple Core CPU generations",
+          "url": "https://notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html"
+        },
+        {
+          "title": "Intel specification update (errata)",
+          "url": "https://cdrdv2-public.intel.com/834774/834774_024.pdf"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/v-color-launches-128gb-ddr5-oc-rdimm-modules-with-up-to-8000-mt-s/": {
+      "verdict": "confirmed",
+      "note": "V-Color's announcement of 128 GB DDR5-8000 OC RDIMMs for Gigabyte's WRX90 AI TOP is also carried by TechPowerUp and others.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [
+        {
+          "title": "TechPowerUp: V-Color launches up to 128GB DDR5-8000 OC RDIMM",
+          "url": "https://www.techpowerup.com/355478/v-color-launches-exclusive-gbs-lighting-control-with-single-module-up-to-128gb-ddr5-8000-oc-rdimm-for-workstation"
+        },
+        {
+          "title": "XiaomiToday: V-Color launches 128GB DDR5 OC RDIMM modules",
+          "url": "https://xiaomitoday.com/?p=44657"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/": {
+      "verdict": "rumor",
+      "note": "Only one report found for the leaking Nautilus II coolers; Corsair hasn't commented.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/elon-musk-urgent-call-online-nvidia-gb300-clusters-grok-inference-colossus-2/": {
+      "verdict": "rumor",
+      "note": "Only one report found for Musk's call for GB300 compute; his original post wasn't checked. Earlier reports say SpaceX was renting out Colossus capacity (DCD).",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [
+        {
+          "title": "DCD: SpaceX xAI seeking more AI compute customers",
+          "url": "https://www.datacenterdynamics.com/en/news/musk-spacex-xai-is-actively-seeking-more-ai-compute-customers-following-anthropic-deal/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/new-jersey-residents-sue-microsoft-ai-datacenter-62-gas-generators-shake-walls/": {
+      "verdict": "confirmed",
+      "note": "The Vineland residents' lawsuit against Microsoft, Nebius and DataOne over data center generator noise is reported by New Jersey Monitor and the Philadelphia Inquirer. The count of 62 generators wasn't checked separately.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [
+        {
+          "title": "New Jersey Monitor: Vineland data center lawsuit",
+          "url": "https://newjerseymonitor.com/2026/12/03/vineland-data-center-lawsuit/"
+        },
+        {
+          "title": "Philadelphia Inquirer: Vineland data center lawsuit",
+          "url": "https://www.inquirer.com/south-jersey/dataone-microsoft-nebius-vineland-data-center-ai-lawsuit-20261202.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/netflixs-glownet-ai-turns-low-quality-8-bit-videos-into-stunning-16-bit-4k-hdr-footage/": {
+      "verdict": "confirmed",
+      "note": "ComputerBase also reports Netflix's GlowNet AI turning 8-bit video into 16-bit 4K HDR.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [
+        {
+          "title": "ComputerBase: Netflix GlowNet",
+          "url": "https://www.computerbase.de/news/audio-video-foto/netflix-glownet-ki-macht-aus-8-bit-videos-4k-hdr-material-mit-16-bit.100685/"
+        }
+      ],
+      "history": []
     }
   }
 }
