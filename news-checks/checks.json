@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:10:00Z",
+  "updated": "2026-12-06T00:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -1898,8 +1898,8 @@
     },
     "https://www.computerbase.de/news/smartphones/signature-27-motorola-bringt-kleinere-konfiguration-fuer-200-euro-weniger.100634/": {
       "verdict": "rumor",
-      "note": "Only one source for the new 256 GB version at 1,699 euros. Notebookcheck reported on November 24 that the 512 GB model sells for 1,649 euros at some retailers with a coupon, while Motorola lists it at 1,899 euros.",
-      "checked": "2026-12-03",
+      "note": "Only one source for the new 256 GB version at 1,699 euros. Notebookcheck reported on November 24 that the 512 GB model sells for 1,649 euros at some retailers with a coupon, while Motorola lists it at 1,899 euros. Searched again (Dec 6): still no second source for the 256 GB version.",
+      "checked": "2026-12-06",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1927,9 +1927,9 @@
       "history": []
     },
     "https://www.computerbase.de/news/apps/jahre-nach-apple-pay-google-pay-startet-bei-den-sparkassen.100633/": {
-      "verdict": "rumor",
-      "note": "In November, several German sites reported that the Sparkassen will support Google Pay soon. No second source for the actual start yet.",
-      "checked": "2026-12-03",
+      "verdict": "confirmed",
+      "note": "Google's own blog and several sites (mobiflip, Born City) report that Sparkassen now support Google Pay.",
+      "checked": "2026-12-06",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1939,22 +1939,50 @@
         {
           "title": "Mobiflip: Sparkasse opens up to Google Pay",
           "url": "https://www.mobiflip.de/nach-jahrelanger-verweigerung-sparkasse-oeffnet-sich-fuer-google-pay/"
+        },
+        {
+          "title": "Google Blog: Bezahlt über Google Pay ... mit der Sparkasse",
+          "url": "https://blog.google/intl/de-de/produkte/android-chrome-mehr/google-pay-sparkasse/"
+        },
+        {
+          "title": "mobiflip: Sparkassen starten Google Pay",
+          "url": "https://www.mobiflip.de/sparkassen-starten-google-pay-mit-girocard-und-google-wallet/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "In November, several German sites reported that the Sparkassen will support Google Pay soon. No second source for the actual start yet."
+        }
+      ]
     },
     "https://www.computerbase.de/news/gaming/steam-deck-launchbox-bringt-seine-spielebibliothek-nativ-auf-linux.100629/": {
-      "verdict": "rumor",
-      "note": "Only one source for the release so far. In August, GamingOnLinux reported that a Linux version was planned for 2027.",
-      "checked": "2026-12-03",
+      "verdict": "confirmed",
+      "note": "LaunchBox for Linux and Steam Deck is also reported by PC Guide (pre-orders open) and Steam Deck HQ.",
+      "checked": "2026-12-06",
       "first": "2026-12-03",
       "sources": [
         {
           "title": "GamingOnLinux: LaunchBox should get a Linux version in 2027 (August)",
           "url": "https://gamingonlinux.com/2026/08/game-launcher-launchbox-should-get-a-linux-version-in-2027"
+        },
+        {
+          "title": "PC Guide: LaunchBox is finally making its way to Steam Deck and Linux",
+          "url": "https://www.pcguide.com/news/launchbox-is-finally-making-its-way-to-steam-deck-and-linux-as-pre-orders-open-with-60-off/"
+        },
+        {
+          "title": "Steam Deck HQ: LaunchBox is coming to the Steam Deck and Linux",
+          "url": "https://steamdeckhq.com/news/launchbox-is-coming-to-the-steam-deck-and-linux/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Only one source for the release so far. In August, GamingOnLinux reported that a Linux version was planned for 2027."
+        }
+      ]
     },
     "https://www.computerbase.de/news/gaming/kickstarter-kampagne-gestartet-brickstation-macht-die-playstation-1-von-lego-spielbar.100626/": {
       "verdict": "confirmed",
@@ -2040,17 +2068,31 @@
       "history": []
     },
     "https://wccftech.com/marvels-iron-man-teaser-full-reveal-december-3-motive/": {
-      "verdict": "rumor",
-      "note": "Only one source found for the December 3 reveal date. EA has confirmed the leaked Iron Man footage was real, and earlier reports expected a reveal at The Game Awards.",
-      "checked": "2026-12-03",
+      "verdict": "confirmed",
+      "note": "The official reveal trailer came out as reported (Game Informer, Shacknews).",
+      "checked": "2026-12-06",
       "first": "2026-12-03",
       "sources": [
         {
           "title": "KitGuru: EA Motive's Iron Man may finally be shown off at The Game Awards",
           "url": "https://www.kitguru.net/gaming/mustafa-mahmoud/ea-motives-iron-man-may-finally-be-shown-off-at-the-game-awards/"
+        },
+        {
+          "title": "Game Informer: Marvel's Iron Man locks in 2027 release with first trailer",
+          "url": "https://gameinformer.com/2026/12/02/marvels-iron-man-locks-in-2027-release-with-first-trailer"
+        },
+        {
+          "title": "Shacknews: Marvel's Iron Man reveal trailer",
+          "url": "https://www.shacknews.com/article/151538/marvels-iron-man-reveal-trailer-shows-off-high-flying-gameplay-aerial-combat"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Only one source found for the December 3 reveal date. EA has confirmed the leaked Iron Man footage was real, and earlier reports expected a reveal at The Game Awards."
+        }
+      ]
     },
     "https://wccftech.com/state-of-decay-3-secret-mode-pc-early-access-march-2027/": {
       "verdict": "rumor",
@@ -2430,17 +2472,31 @@
       "history": []
     },
     "https://www.kitguru.net/tech-news/mustafa-mahmoud/ea-motives-iron-man-will-finally-be-officially-revealed-today/": {
-      "verdict": "rumor",
-      "note": "Wccftech also reports a December 3 reveal, but EA's own announcement of the reveal wasn't found. Earlier reports expected the game at The Game Awards.",
-      "checked": "2026-12-03",
+      "verdict": "confirmed",
+      "note": "The official reveal trailer came out as reported (Game Informer, Shacknews).",
+      "checked": "2026-12-06",
       "first": "2026-12-03",
       "sources": [
         {
           "title": "Wccftech: Iron Man teaser sets full reveal for December 3",
           "url": "https://wccftech.com/marvels-iron-man-teaser-full-reveal-december-3-motive/"
+        },
+        {
+          "title": "Game Informer: Marvel's Iron Man locks in 2027 release with first trailer",
+          "url": "https://gameinformer.com/2026/12/02/marvels-iron-man-locks-in-2027-release-with-first-trailer"
+        },
+        {
+          "title": "Shacknews: Marvel's Iron Man reveal trailer",
+          "url": "https://www.shacknews.com/article/151538/marvels-iron-man-reveal-trailer-shows-off-high-flying-gameplay-aerial-combat"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Wccftech also reports a December 3 reveal, but EA's own announcement of the reveal wasn't found. Earlier reports expected the game at The Game Awards."
+        }
+      ]
     },
     "https://www.kitguru.net/tech-news/mustafa-mahmoud/insider-claims-halo-studios-will-fully-shut-down-following-halo-fest/": {
       "verdict": "rumor",
@@ -2616,12 +2672,27 @@
       "history": []
     },
     "https://www.computerbase.de/news/mobilitaet/apple-music-im-auto-bmw-und-mini-integrieren-musikstreaming-dienst-nativ.100651/": {
-      "verdict": "rumor",
-      "note": "Only one source found so far; a BMW Group press release about native Apple Music wasn't found.",
-      "checked": "2026-12-03",
+      "verdict": "confirmed",
+      "note": "Native Apple Music in BMW and MINI cars is reported by MacRumors and InsideEVs.",
+      "checked": "2026-12-06",
       "first": "2026-12-03",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "MacRumors: Apple Music native app in BMW and MINI vehicles",
+          "url": "https://macrumors.com/2026/12/03/apple-music-native-app-bmw-mini-vehicles"
+        },
+        {
+          "title": "InsideEVs: BMW and MINI get native Apple Music app",
+          "url": "https://insideevs.com/news/817652/bmw-mini-native-apple-music-app/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "Only one source found so far; a BMW Group press release about native Apple Music wasn't found."
+        }
+      ]
     },
     "https://www.computerbase.de/news/wirtschaft/nvidia-affaere-chefjurist-teter-naehrt-zweifel-an-nvidias-und-huangs-handeln.100649/": {
       "verdict": "rumor",
@@ -2710,8 +2781,8 @@
     },
     "https://www.computerbase.de/news/gaming/half-life-3-leak-zeigt-mutmasslich-15-jahre-alten-prototyp.100642/": {
       "verdict": "rumor",
-      "note": "A leak, as the headline says ('mutmaßlich'). Valve material from the big Steam leak (incl. Half-Life 2: Episode Three) is widely reported, but this Half-Life 3 prototype wasn't found in a second source; Valve hasn't commented.",
-      "checked": "2026-12-03",
+      "note": "A leak, as the headline says ('mutmaßlich'). Valve material from the big Steam leak (incl. Half-Life 2: Episode Three) is widely reported, but this Half-Life 3 prototype wasn't found in a second source; Valve hasn't commented. Searched again (Dec 6): no second report on this prototype yet.",
+      "checked": "2026-12-06",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2804,9 +2875,9 @@
       "history": []
     },
     "https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead": {
-      "verdict": "rumor",
-      "note": "GameStop's eBay sales of items from the Game Informer vault were reported earlier this year (Kotaku, PC Gamer), but no second source was found for the 14,000-item auction reaching $100 million.",
-      "checked": "2026-12-03",
+      "verdict": "confirmed",
+      "note": "The $100 million bids and former staff asking for the vault to be donated are reported by Kotaku, CBS News and HotHardware.",
+      "checked": "2026-12-06",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2816,9 +2887,23 @@
         {
           "title": "PC Gamer: GameStop CEO suspended from eBay for selling items",
           "url": "https://pcgamer.com/gaming-industry/gamestop-ebay-saga-gets-weirder-ceo-says-he-was-suspended-from-ebay-for-selling-stuff-on-ebay-to-pay-for-ebay"
+        },
+        {
+          "title": "Kotaku: eBay caps Game Informer vault auction at $100 million as former staff speak up",
+          "url": "https://kotaku.com/ebay-caps-game-informer-vault-auction-at-100-million-as-former-staff-speak-up-donate-it-or-give-it-back-to-us-so-we-can-2001003272"
+        },
+        {
+          "title": "CBS News: GameStop Game Informer vault eBay auction",
+          "url": "https://cbsnews.com/news/gamestop-game-informer-vault-ebay-auction"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-03",
+          "verdict": "rumor",
+          "note": "GameStop's eBay sales of items from the Game Informer vault were reported earlier this year (Kotaku, PC Gamer), but no second source was found for the 14,000-item auction reaching $100 million."
+        }
+      ]
     },
     "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software": {
       "verdict": "confirmed",
@@ -3146,17 +3231,31 @@
       "history": []
     },
     "https://wccftech.com/marvels-iron-man-first-trailer-january-20-direct-2027-launch/": {
-      "verdict": "rumor",
-      "note": "The leaked Iron Man footage was widely reported earlier (PC Gamer, Notebookcheck), but the official trailer's January 20 Direct and 2027 launch weren't found in a second source yet.",
-      "checked": "2026-12-04",
+      "verdict": "confirmed",
+      "note": "The first trailer, the 2027 launch and a full gameplay reveal on January 20 are reported by Game Informer and GamingTrend.",
+      "checked": "2026-12-06",
       "first": "2026-12-04",
       "sources": [
         {
           "title": "PC Gamer: EA reacts to Iron Man footage leak",
           "url": "https://www.pcgamer.com/games/action/well-that-didnt-go-as-planned-says-ea-as-it-footage-of-its-iron-man-game-leaks-online/"
+        },
+        {
+          "title": "title",
+          "url": "url"
+        },
+        {
+          "title": "GamingTrend: Marvel's Iron Man officially announced, full gameplay reveal on Jan 20th",
+          "url": "https://gamingtrend.com/news/marvels-iron-man-officially-announced-full-gameplay-reveal-coming-on-jan-20th/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-04",
+          "verdict": "rumor",
+          "note": "The leaked Iron Man footage was widely reported earlier (PC Gamer, Notebookcheck), but the official trailer's January 20 Direct and 2027 launch weren't found in a second source yet."
+        }
+      ]
     },
     "https://wccftech.com/crimson-desert-nioh-3-snubbed-the-game-awards-recognition-playstation-award/": {
       "verdict": "rumor",
@@ -3243,8 +3342,8 @@
     },
     "https://wccftech.com/the-game-awards-2026-announcements-fromsoftware-ghostlights-rumor/": {
       "verdict": "rumor",
-      "note": "A rumor, as the headline says: one insider's claim. FromSoftware hasn't announced a game called Ghostlights.",
-      "checked": "2026-12-04",
+      "note": "A rumor, as the headline says: one insider's claim. FromSoftware hasn't announced a game called Ghostlights. Searched again (Dec 6): many sites (Vice, Notebookcheck) repeat the claim, but all trace back to the insider; FromSoftware hasn't announced it.",
+      "checked": "2026-12-06",
       "first": "2026-12-04",
       "sources": [],
       "history": []
@@ -3525,6 +3624,95 @@
       "note": "Only one report found; the overclocker's own result page wasn't checked.",
       "checked": "2026-12-05",
       "first": "2026-12-05",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/cyberangriff-auf-hoster-webgo-angreifer-sollen-zugriff-auf-kundendaten-erhalten-haben.100687/": {
+      "verdict": "rumor",
+      "note": "Only one report found for the webgo attack; webgo's own customer notice wasn't checked.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/apps/wireguard-v2-vpn-entwickler-will-der-ki-zuvorkommen.100686/": {
+      "verdict": "confirmed",
+      "note": "Jason Donenfeld's work on a post-quantum WireGuard v2 is reported by several sites.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [
+        {
+          "title": "Notebookcheck: WireGuard creator explores quantum-resistant VPN protocol",
+          "url": "https://notebookcheck.net/WireGuard-creator-explores-quantum-resistant-VPN-protocol.1466886.0.html"
+        },
+        {
+          "title": "Neowin: WireGuard's creator is already working on a post-quantum v2",
+          "url": "https://www.neowin.net/news/wireguards-creator-is-already-working-on-a-post-quantum-v2/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/audio-video-foto/netflix-glownet-ki-macht-aus-8-bit-videos-4k-hdr-material-mit-16-bit.100685/": {
+      "verdict": "confirmed",
+      "note": "Netflix's own tech blog post on GlowNet (8-bit SDR to 16-bit HDR) is reposted and reported by others.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [
+        {
+          "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet (Netflix tech blog repost)",
+          "url": "https://noise.getoto.net/2026/11/30/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet/"
+        },
+        {
+          "title": "StartupHub: Netflix GlowNet rebuilds the pixels your video lost",
+          "url": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/netflix-glownet-rebuilds-the-pixels-your-video-lost"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/gaming/im-kampf-gegen-gta-6-fuer-pc-take-two-laesst-inzwischen-fast-14-000-repos-sperren.100683/": {
+      "verdict": "rumor",
+      "note": "Take-Two's takedowns are confirmed, but other sites so far report 3,007 and then about 7,800-7,900 repos; no second source yet for almost 14,000.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [
+        {
+          "title": "Notebookcheck: 7,800 GitHub repos vanish after largest Take-Two DMCA takedown yet",
+          "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware": {
+      "verdict": "rumor",
+      "note": "One customer's accusation, as the headline says. Wccftech reports the same Reddit post; no Best Buy statement found.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [
+        {
+          "title": "Wccftech: Best Buy accused of stealing 4TB SSD from $1,100 gaming laptop",
+          "url": "https://wccftech.com/best-buy-accused-stealing-4tb-ssd-1100-gaming-laptop-service/"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": []
+    },
+    "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support": {
+      "verdict": "rumor",
+      "note": "Only one report found. The developer's GitHub has a related USB driver project (WINUSB), but the full list of new features wasn't checked.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
+      "sources": [
+        {
+          "title": "ages2001 WINUSB wiki (GitHub)",
+          "url": "https://github.com/ages2001/WINUSB/wiki"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets": {
+      "verdict": "rumor",
+      "note": "A report, as the headline says. No second report on the Shiyan-33 intercept attempt was found; China hasn't commented.",
+      "checked": "2026-12-06",
+      "first": "2026-12-06",
       "sources": []
     }
   }
