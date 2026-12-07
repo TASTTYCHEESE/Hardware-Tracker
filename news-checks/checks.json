@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:10:00Z",
+  "updated": "2026-12-07T12:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -1167,8 +1167,8 @@
     },
     "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits": {
       "verdict": "rumor",
-      "note": "A leak, as the headline says. Other sites only repeat the same leak; AMD hasn't announced Zen 6 overclocking features.",
-      "checked": "2026-12-05",
+      "note": "A leak, as the headline says. Other sites only repeat the same leak; AMD hasn't announced Zen 6 overclocking features. Searched again 2026-12-07: more sites (HotHardware, Club386) repeat the same leak; still one leaker, no AMD announcement.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -1236,8 +1236,8 @@
     },
     "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo": {
       "verdict": "rumor",
-      "note": "A report, as the headline says. Washington Times and Yahoo Finance repeat it, but Nvidia hasn't confirmed that Kimberly Powell is on leave. One smaller site reports she remains at Nvidia; neither claim is confirmed by Nvidia.",
-      "checked": "2026-12-05",
+      "note": "A report, as the headline says. Washington Times and Yahoo Finance repeat it, but Nvidia hasn't confirmed that Kimberly Powell is on leave. One smaller site reports she remains at Nvidia; neither claim is confirmed by Nvidia. Searched again 2026-12-07: The Daily Beast, TMZ and Korea JoongAng Daily repeat the report; Nvidia still hasn't confirmed it.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1571,8 +1571,8 @@
     },
     "https://www.kitguru.net/components/apu-components/joao-silva/amd-may-be-preparing-new-ryzen-air-laptop-branding/": {
       "verdict": "rumor",
-      "note": "A leak, as the headline says. TechPowerUp and TweakTown repeat one leaker's claim; AMD hasn't announced Ryzen AIR.",
-      "checked": "2026-12-05",
+      "note": "A leak, as the headline says. TechPowerUp and TweakTown repeat one leaker's claim; AMD hasn't announced Ryzen AIR. Searched again 2026-12-07: Notebookcheck, HotHardware and others repeat the same leaker; AMD hasn't announced it.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1584,8 +1584,8 @@
     },
     "https://www.computerbase.de/news/prozessoren/amd-medusa-point-viele-neue-leaks-und-eine-ryzen-air-500-ueberraschung.100599/": {
       "verdict": "rumor",
-      "note": "Leaks, as the headline says. The Ryzen AIR name comes from one leaker; AMD hasn't announced it.",
-      "checked": "2026-12-05",
+      "note": "Leaks, as the headline says. The Ryzen AIR name comes from one leaker; AMD hasn't announced it. Searched again 2026-12-07: Notebookcheck, HotHardware and others repeat the same leaker; AMD hasn't announced it.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1743,8 +1743,8 @@
     },
     "https://www.computerbase.de/news/arbeitsspeicher/beste-zeit-fuer-ram-vorstellungen-biwin-und-adata-kuendigen-neue-ddr5-kits-an.100611/": {
       "verdict": "rumor",
-      "note": "Only one other (small) site found; Biwin's and Adata's own announcements weren't checked. Searched again (Dec 6): no second source found.",
-      "checked": "2026-12-06",
+      "note": "Only one other (small) site found; Biwin's and Adata's own announcements weren't checked. Searched again (Dec 6): no second source found. Searched again 2026-12-07: no further report found.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -1798,8 +1798,8 @@
     },
     "https://www.computerbase.de/news/grafikkarten/rtx-6000-fuer-geforce-mit-rubin-sollen-einige-zeitplaene-existieren.100602/": {
       "verdict": "rumor",
-      "note": "One leaker's claim, repeated by TechSpot and PC Gamer. Nvidia hasn't announced Rubin GeForce cards or dates.",
-      "checked": "2026-12-05",
+      "note": "One leaker's claim, repeated by TechSpot and PC Gamer. Nvidia hasn't announced Rubin GeForce cards or dates. Searched again 2026-12-07: still one leaker's claim (TechSpot, PCWorld, HotHardware repeat it); Nvidia hasn't announced a schedule.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2109,8 +2109,8 @@
     },
     "https://wccftech.com/lenovo-legion-space-software-excessive-ssd-writes-bug/": {
       "verdict": "rumor",
-      "note": "Only one report found for the Legion Space measurement (17.5 GB in 3 hours). Lenovo hasn't commented. Similar excessive-write bugs in AMD and Nvidia software have been reported before.",
-      "checked": "2026-12-05",
+      "note": "Only one report found for the Legion Space measurement (17.5 GB in 3 hours). Lenovo hasn't commented. Similar excessive-write bugs in AMD and Nvidia software have been reported before. Searched again 2026-12-07: PetaPixel and others repeat the same user measurement; Lenovo still hasn't commented.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -2149,8 +2149,8 @@
     },
     "https://wccftech.com/amd-zen-6-reportedly-brings-a-separate-voltage-curve-for-each-chiplet/": {
       "verdict": "rumor",
-      "note": "A leak, as the headline says: the same Zen 6 overclocking leak Tom's Hardware reported (per-chiplet control). AMD hasn't announced Zen 6 overclocking features.",
-      "checked": "2026-12-05",
+      "note": "A leak, as the headline says: the same Zen 6 overclocking leak Tom's Hardware reported (per-chiplet control). AMD hasn't announced Zen 6 overclocking features. Searched again 2026-12-07: more sites (HotHardware, Club386) repeat the same leak; still one leaker, no AMD announcement.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2307,8 +2307,8 @@
     },
     "https://wccftech.com/jensen-huang-dodges-the-media-using-a-300k-decoy-car-after-his-testimony-lawmakers-say-he-entered-calling-nvidia-chip-smuggling-propaganda-and-left-admitting-diversion/": {
       "verdict": "rumor",
-      "note": "Huang's testimony and lawmakers' claim that he admitted chips were diverted are confirmed (CNBC, CBS News). The $300K decoy car story wasn't found in a second reliable source.",
-      "checked": "2026-12-05",
+      "note": "Huang's testimony and lawmakers' claim that he admitted chips were diverted are confirmed (CNBC, CBS News). The $300K decoy car story wasn't found in a second reliable source. Searched again 2026-12-07: the decoy car detail is still only in this report.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2944,9 +2944,9 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more": {
-      "verdict": "rumor",
-      "note": "Huang's testimony to Congress and the committees' probe of Nvidia are widely reported (The Next Web, HotHardware), but the committee's 'secret agreement' claim wasn't found in a second source or on the committee's site. It is a claim by lawmakers, not a proven fact; Nvidia says it followed export laws.",
-      "checked": "2026-12-05",
+      "verdict": "confirmed",
+      "note": "Confirmed as a lawmakers' claim: House China committee chair Moolenaar said Nvidia's lawyer disclosed a nonpublic agreement with Beijing tied to the Mellanox approval (The Next Web), and Huang confirmed a 'nonpublic' deal with China (Korea JoongAng Daily). Nvidia says it followed export laws.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2956,9 +2956,23 @@
         {
           "title": "HotHardware: What Nvidia CEO Huang told Congress",
           "url": "https://hothardware.com/news/what-nvidia-ceo-huang-told-congress-about-china-chips-and-spy-claims"
+        },
+        {
+          "title": "The Next Web: US lawmaker says Nvidia kept tech abroad to win China's Mellanox approval",
+          "url": "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker"
+        },
+        {
+          "title": "Korea JoongAng Daily: Huang confirms Nvidia's 'nonpublic' deal with China",
+          "url": "https://www.koreajoongangdaily.com/world/huang-confirms-nvidias-nonpublic-deal-with-china/13005870"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "Huang's testimony to Congress and the committees' probe of Nvidia are widely reported (The Next Web, HotHardware), but the committee's 'secret agreement' claim wasn't found in a second source or on the committee's site. It is a claim by lawmakers, not a proven fact; Nvidia says it followed export laws."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income": {
       "verdict": "rumor",
@@ -3065,8 +3079,8 @@
     },
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan": {
       "verdict": "rumor",
-      "note": "Iran buying a Chinese satellite (TEE-01B) to target US bases was reported earlier (Irish Times, Tom's Hardware), but the detail that the firm trained its AI on 16 Nvidia A800 GPUs wasn't found in a second source.",
-      "checked": "2026-12-05",
+      "note": "Iran buying a Chinese satellite (TEE-01B) to target US bases was reported earlier (Irish Times, Tom's Hardware), but the detail that the firm trained its AI on 16 Nvidia A800 GPUs wasn't found in a second source. Searched again 2026-12-07: the A800 detail traces back to a single CNBC report that other sites repeat; no independent second source.",
+      "checked": "2026-12-07",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3082,8 +3096,8 @@
     },
     "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit": {
       "verdict": "rumor",
-      "note": "Wccftech reports the same story, but both rest on the overclocker's own post; the hidden 37.5 W limit and the performance gain haven't been tested independently.",
-      "checked": "2026-12-05",
+      "note": "Wccftech reports the same story, but both rest on the overclocker's own post; the hidden 37.5 W limit and the performance gain haven't been tested independently. Searched again 2026-12-07: TweakTown and Club386 repeat it, still based only on the overclocker's own post.",
+      "checked": "2026-12-07",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3095,8 +3109,8 @@
     },
     "https://wccftech.com/overclocker-uses-claude-ai-to-unlock-hidden-nvidia-rtx-3050-power-limit-boosting-performance-by-nearly-18/": {
       "verdict": "rumor",
-      "note": "Tom's Hardware reports the same story, but both rest on the overclocker's own post; the hidden power limit and the nearly 18% gain haven't been tested independently.",
-      "checked": "2026-12-05",
+      "note": "Tom's Hardware reports the same story, but both rest on the overclocker's own post; the hidden power limit and the nearly 18% gain haven't been tested independently. Searched again 2026-12-07: TweakTown and Club386 repeat it, still based only on the overclocker's own post.",
+      "checked": "2026-12-07",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3147,12 +3161,27 @@
       ]
     },
     "https://wccftech.com/elon-musk-slams-jensen-huang-senate-hearings-fake-soundbites/": {
-      "verdict": "rumor",
-      "note": "Only one report found for Musk calling the hearings fake; his original post wasn't checked. Searched again: no second report found.",
-      "checked": "2026-12-05",
+      "verdict": "confirmed",
+      "note": "Confirmed: Business Today and IBTimes UK also report Musk calling Huang's Senate hearing 'fake' and politicians 'looking for soundbites'.",
+      "checked": "2026-12-07",
       "first": "2026-12-04",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Business Today: 'Just politicians looking for soundbites': Musk reacts to Huang's Senate grilling",
+          "url": "https://www.businesstoday.in/technology/news/story/just-politicians-looking-for-soundbites-elon-musk-reacts-to-jensen-huangs-3-hour-senate-grilling-571193-2026-12-04"
+        },
+        {
+          "title": "IBTimes UK: Musk slams Huang's Senate grilling as 'fake'",
+          "url": "https://www.ibtimes.co.uk/elon-musk-jensen-huang-senate-hearing-1836745"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "Only one report found for Musk calling the hearings fake; his original post wasn't checked. Searched again: no second report found."
+        }
+      ]
     },
     "https://wccftech.com/intel-expected-to-launch-the-entire-core-ultra-series-4-with-6-28-cores-skus-the-same-day/": {
       "verdict": "rumor",
@@ -3177,8 +3206,8 @@
     },
     "https://wccftech.com/ruben-gallego-accuses-jensen-huang-sold-out-country-senate-hearing/": {
       "verdict": "rumor",
-      "note": "Gallego's earlier criticism of Huang is reported (KJZZ, AZFamily), but the 'sold out your country' quote from the hearing wasn't found in a second source.",
-      "checked": "2026-12-05",
+      "note": "Gallego's earlier criticism of Huang is reported (KJZZ, AZFamily), but the 'sold out your country' quote from the hearing wasn't found in a second source. Searched again 2026-12-07: the quote still wasn't found elsewhere.",
+      "checked": "2026-12-07",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3239,17 +3268,27 @@
       "history": []
     },
     "https://wccftech.com/elizabeth-warren-says-its-time-to-break-up-nvidia-if-it-thinks-it-has-become-too-big-as-jensen-huang-says-he-believes-megaspeed-did-not-divert-gpus-to-china/": {
-      "verdict": "rumor",
-      "note": "Warren's earlier statements on Nvidia are on the Senate Banking Committee site, but her 'break up Nvidia' remark and Huang's Megaspeed answer weren't found in a second source.",
-      "checked": "2026-12-05",
+      "verdict": "confirmed",
+      "note": "Confirmed: PYMNTS also reports Warren questioning Nvidia's market power and calling for a breakup around Huang's Senate hearing.",
+      "checked": "2026-12-07",
       "first": "2026-12-04",
       "sources": [
         {
           "title": "Senate Banking (minority): Warren statement on Huang reinstatement",
           "url": "https://banking.senate.gov/newsroom/minority/senator-warren-statement-on-jensen-huang-reinstatement-as-nvidia-ceo"
+        },
+        {
+          "title": "PYMNTS: Warren questions Nvidia's market power, calls for breakup",
+          "url": "https://www.pymnts.com/cpi-posts/warren-questions-nvidias-market-power-calls-for-breakup/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "Warren's earlier statements on Nvidia are on the Senate Banking Committee site, but her 'break up Nvidia' remark and Huang's Megaspeed answer weren't found in a second source."
+        }
+      ]
     },
     "https://wccftech.com/marvels-iron-man-first-trailer-january-20-direct-2027-launch/": {
       "verdict": "confirmed",
@@ -3348,8 +3387,8 @@
     },
     "https://wccftech.com/intel-cfo-david-zinsner-says-the-company-is-very-confident-in-14a-expecting-risk-production-to-start-in-early-2027-as-firm-removes-some-risk-factors-for-technology/": {
       "verdict": "rumor",
-      "note": "Zinsner's earlier upbeat 14A comments are reported (TrendForce), but the new 'very confident' remark and early-2027 risk production weren't found in a second source yet. Searched again (Dec 6): no second source found.",
-      "checked": "2026-12-06",
+      "note": "Zinsner's earlier upbeat 14A comments are reported (TrendForce), but the new 'very confident' remark and early-2027 risk production weren't found in a second source yet. Searched again (Dec 6): no second source found. Searched again 2026-12-07: no second report of the new remark found.",
+      "checked": "2026-12-07",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3583,8 +3622,8 @@
     },
     "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/": {
       "verdict": "rumor",
-      "note": "A report, as the headline says. TSMC's 1nm plans are known (TechNode), but no second source was found for the cut from 28 to 22 months. Searched again (Dec 6): no second source found.",
-      "checked": "2026-12-06",
+      "note": "A report, as the headline says. TSMC's 1nm plans are known (TechNode), but no second source was found for the cut from 28 to 22 months. Searched again (Dec 6): no second source found. Searched again 2026-12-07: no second report found.",
+      "checked": "2026-12-07",
       "first": "2026-12-05",
       "sources": [
         {
@@ -3689,8 +3728,8 @@
     },
     "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class": {
       "verdict": "rumor",
-      "note": "Only one report found; the overclocker's own result page wasn't checked.",
-      "checked": "2026-12-05",
+      "note": "Only one report found; the overclocker's own result page wasn't checked. Searched again 2026-12-07: no HWBOT entry or second report found.",
+      "checked": "2026-12-07",
       "first": "2026-12-05",
       "sources": []
     },
@@ -3888,8 +3927,8 @@
     },
     "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/": {
       "verdict": "rumor",
-      "note": "Only one report found for the leaking Nautilus II coolers; Corsair hasn't commented.",
-      "checked": "2026-12-06",
+      "note": "Only one report found for the leaking Nautilus II coolers; Corsair hasn't commented. Searched again 2026-12-07: no second report found.",
+      "checked": "2026-12-07",
       "first": "2026-12-06",
       "sources": [],
       "history": []
@@ -4066,6 +4105,44 @@
           "url": "https://cyberinsider.com/?p=350021"
         }
       ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus": {
+      "verdict": "confirmed",
+      "note": "AMD has officially unveiled FSR Diamond (Wccftech, PC Gamer), and AMD has said neural rendering is in the works. 'Might compete with DLSS 5' is the article's own view, not an AMD claim.",
+      "sources": [
+        {
+          "title": "Wccftech: AMD officially unveils FSR Diamond",
+          "url": "https://wccftech.com/amd-officially-unveils-fsr-diamond-a-next-gen-upscaling-suite-built-alongside-project-helix-for-the-future-of-gaming/"
+        },
+        {
+          "title": "PC Gamer: AMD announces next-gen FSR Diamond",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-announces-next-gen-fsr-diamond-ai-enhanced-upscaling-for-future-xbox-consoles-but-the-question-is-whether-its-coming-to-pc-and-which-gpus-will-support-it"
+        }
+      ],
+      "checked": "2026-12-07",
+      "first": "2026-12-07",
+      "history": []
+    },
+    "https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster/": {
+      "verdict": "rumor",
+      "note": "Only one report found for the 20,000-GPU MTT S5000 delivery. The S5000 itself is on Moore Threads' site; its earlier 10,000-GPU cluster plans were widely reported.",
+      "sources": [
+        {
+          "title": "Moore Threads: MTT S5000 product page",
+          "url": "https://en.mthreads.com/product/S5000"
+        }
+      ],
+      "checked": "2026-12-07",
+      "first": "2026-12-07",
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media": {
+      "verdict": "rumor",
+      "note": "Only one report found; the researchers' own paper or press release wasn't found. Earlier Japanese HDD media research (JST, 2024) is a different study.",
+      "sources": [],
+      "checked": "2026-12-07",
+      "first": "2026-12-07",
       "history": []
     }
   }
