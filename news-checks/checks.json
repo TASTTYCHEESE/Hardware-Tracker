@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:10:00Z",
+  "updated": "2026-12-07T00:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -1455,8 +1455,8 @@
     },
     "https://wccftech.com/intel-reportedly-prepares-new-boxed-coolers-for-nova-lake-s-cpus/": {
       "verdict": "rumor",
-      "note": "Unconfirmed for Nova Lake. Intel's change notice for the new RH3 and RM3 boxed coolers lists 14th-gen and Core 300 CPUs on LGA 1700 (Club386, Notebookcheck); Tom's Hardware only guesses they should also fit LGA 1954. Intel hasn't said which coolers will ship with Nova Lake-S.",
-      "checked": "2026-12-05",
+      "note": "Unconfirmed for Nova Lake. Intel's change notice for the new RH3 and RM3 boxed coolers lists 14th-gen and Core 300 CPUs on LGA 1700 (Club386, Notebookcheck); Tom's Hardware only guesses they should also fit LGA 1954. Intel hasn't said which coolers will ship with Nova Lake-S. Searched again (Dec 7): TweakTown, Notebookcheck and Club386 still tie the RH3/RM3 coolers to 14th-gen and Core 300 CPUs only.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1751,8 +1751,8 @@
     },
     "https://www.computerbase.de/news/smartphones/smartphone-soc-naechster-snapdragon-koennte-wieder-auf-lpddr6-verzichten.100609/": {
       "verdict": "rumor",
-      "note": "A report, as the headline says: it traces back to one Notebookcheck exclusive, repeated by GSMArena and others. Qualcomm hasn't commented.",
-      "checked": "2026-12-05",
+      "note": "A report, as the headline says: it traces back to one Notebookcheck exclusive, repeated by GSMArena and others. Qualcomm hasn't commented. Searched again (Dec 7): Android Authority, Digital Trends and HotHardware still repeat the same report.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2052,8 +2052,8 @@
     },
     "https://wccftech.com/intels-flagship-nova-lake-s-to-carry-dual-compute-tiles-with-52-cores/": {
       "verdict": "rumor",
-      "note": "A leak. Earlier leaks also pointed to dual-tile Nova Lake-S chips with up to 52 cores and 288 MB bLLC, but the '4990X BFC' and '4980X BFC' names weren't found in another reliable source. Intel hasn't announced them.",
-      "checked": "2026-12-05",
+      "note": "A leak. Earlier leaks also pointed to dual-tile Nova Lake-S chips with up to 52 cores and 288 MB bLLC, but the '4990X BFC' and '4980X BFC' names weren't found in another reliable source. Intel hasn't announced them. Searched again (Dec 7): Club386 and TweakTown only repeat the same leaker.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2117,8 +2117,8 @@
     },
     "https://wccftech.com/elon-musks-terafab-weighs-a-stunning-40-billion-asml-order-with-intel-on-standby/": {
       "verdict": "rumor",
-      "note": "ASML's CEO has confirmed talks with Musk about Terafab (Tom's Hardware), but no second source was found for a $40 billion order. Neither company has announced one.",
-      "checked": "2026-12-05",
+      "note": "ASML's CEO has confirmed talks with Musk about Terafab (Tom's Hardware), but no second source was found for a $40 billion order. Neither company has announced one. Searched again (Dec 7): other sites only repeat the same report.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2162,8 +2162,8 @@
     },
     "https://wccftech.com/amd-zen-6-based-desktop-cpus-can-reportedly-hit-6-0-ghz/": {
       "verdict": "rumor",
-      "note": "One leaker's claim, as the headline says. Earlier leaks also talked of 6 GHz or more (TechSpot, PC Gamer), but AMD hasn't announced Zen 6 desktop clocks.",
-      "checked": "2026-12-05",
+      "note": "One leaker's claim, as the headline says. Earlier leaks also talked of 6 GHz or more (TechSpot, PC Gamer), but AMD hasn't announced Zen 6 desktop clocks. Searched again (Dec 7): TweakTown and Club386 repeat the same leaker.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2249,8 +2249,8 @@
     },
     "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/": {
       "verdict": "rumor",
-      "note": "Based on one analysis; the figures (2.75x, about 6,800 tokens/s, 40% of Blackwell's hourly revenue) weren't found in a second independent source. Huawei and DeepSeek haven't confirmed them.",
-      "checked": "2026-12-05",
+      "note": "Based on one analysis; the figures (2.75x, about 6,800 tokens/s, 40% of Blackwell's hourly revenue) weren't found in a second independent source. Huawei and DeepSeek haven't confirmed them. Searched again (Dec 7): HuaweiCentral, citing DeepSeek's table, gives about 37% of Nvidia's hourly revenue and doesn't name Blackwell; no second source for the 2.75x and 6,800 tokens/s.",
+      "checked": "2026-12-07",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -3027,8 +3027,8 @@
     },
     "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks": {
       "verdict": "rumor",
-      "note": "Only one report found for Rep. Gregory Meeks calling the GPU export fee deal illegal. Meeks has criticized the Trump administration's approval of Nvidia chip sales to China before (his own press releases), but this quote wasn't found in a second source.",
-      "checked": "2026-12-05",
+      "note": "Only one report found for Rep. Gregory Meeks calling the GPU export fee deal illegal. Meeks has criticized the Trump administration's approval of Nvidia chip sales to China before (his own press releases), but this quote wasn't found in a second source. Searched again (Dec 7): no second source.",
+      "checked": "2026-12-07",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3156,8 +3156,8 @@
     },
     "https://wccftech.com/intel-expected-to-launch-the-entire-core-ultra-series-4-with-6-28-cores-skus-the-same-day/": {
       "verdict": "rumor",
-      "note": "Intel has officially teased Core Ultra Series 4 (Notebookcheck), but a same-day launch of all 6-28 core models with BFC chips at retail first is a report, not an Intel announcement.",
-      "checked": "2026-12-05",
+      "note": "Intel has officially teased Core Ultra Series 4 (Notebookcheck), but a same-day launch of all 6-28 core models with BFC chips at retail first is a report, not an Intel announcement. Searched again (Dec 7): no second source.",
+      "checked": "2026-12-07",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3658,8 +3658,8 @@
     },
     "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge": {
       "verdict": "rumor",
-      "note": "Only one report found for this gas release. Earlier pollution complaints about Colossus 2's gas turbines are well reported.",
-      "checked": "2026-12-05",
+      "note": "Only one report found for this gas release. Earlier pollution complaints about Colossus 2's gas turbines are well reported. Searched again (Dec 7): Chinese site ifeng also mentions a 219-ton methane release, but appears to rely on the same report.",
+      "checked": "2026-12-07",
       "first": "2026-12-05",
       "sources": [
         {
@@ -3670,8 +3670,8 @@
     },
     "https://wccftech.com/tsmc-ceo-c-c-wei-jokes-every-meeting-with-trump-costs-another-100-billion-as-trump-says-first-advanced-1-4-nanometer-chips-will-be-made-in-us/": {
       "verdict": "rumor",
-      "note": "Only one report found for the joke and Trump's 1.4nm claim. TSMC's earlier $100 billion US pledge (March 2025) is well documented.",
-      "checked": "2026-12-05",
+      "note": "Only one report found for the joke and Trump's 1.4nm claim. TSMC's earlier $100 billion US pledge (March 2025) is well documented. Searched again (Dec 7): no second source.",
+      "checked": "2026-12-07",
       "first": "2026-12-05",
       "sources": [
         {
@@ -3784,9 +3784,9 @@
       "sources": []
     },
     "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations": {
-      "verdict": "rumor",
-      "note": "The AI-built open-source NVDRIVER for Nvidia GPUs is real and reported for Linux (Phoronix, Notebookcheck), but no second source was found yet for a Windows version.",
-      "checked": "2026-12-06",
+      "verdict": "confirmed",
+      "note": "ComputerBase also reports developer Eric Hartford's announced Windows version of NVDRIVER. The Linux driver is real (Phoronix, Notebookcheck). Performance claims for Windows haven't been tested.",
+      "checked": "2026-12-07",
       "first": "2026-12-06",
       "sources": [
         {
@@ -3796,9 +3796,19 @@
         {
           "title": "Notebookcheck: Open-source Nvidia driver for Linux brings up to 23% more performance",
           "url": "https://www.notebookcheck.com/Open-Source-Nvidia-Treiber-fuer-Linux-bringt-bis-zu-23-mehr-Leistung.1463558.0.html"
+        },
+        {
+          "title": "ComputerBase: Free Nvidia driver to bypass GPU restrictions on Windows too",
+          "url": "https://www.computerbase.de/news/grafikkarten/geforce-entfesselt-freier-nvidia-treiber-soll-gpu-beschraenkungen-auch-fuer-windows-aushebeln.100692/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-06",
+          "verdict": "rumor",
+          "note": "The AI-built open-source NVDRIVER for Nvidia GPUs is real and reported for Linux (Phoronix, Notebookcheck), but no second source was found yet for a Windows version."
+        }
+      ]
     },
     "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen": {
       "verdict": "confirmed",
@@ -3819,8 +3829,8 @@
     },
     "https://wccftech.com/qualcomm-ceo-cristiano-amon-100b-llm-phones-2028-sk-hynix-halts-24gb-lpddr5x/": {
       "verdict": "rumor",
-      "note": "Only one report found for SK hynix halting 24 GB LPDDR5X production; SK hynix hasn't announced it.",
-      "checked": "2026-12-06",
+      "note": "Only one report found for SK hynix halting 24 GB LPDDR5X production; SK hynix hasn't announced it. Searched again (Dec 7): no second source.",
+      "checked": "2026-12-07",
       "first": "2026-12-06",
       "sources": [],
       "history": []
@@ -3923,6 +3933,137 @@
         {
           "title": "ComputerBase: Netflix GlowNet",
           "url": "https://www.computerbase.de/news/audio-video-foto/netflix-glownet-ki-macht-aus-8-bit-videos-4k-hdr-material-mit-16-bit.100685/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage": {
+      "verdict": "rumor",
+      "note": "Based on one investigation (Yle), which wasn't found directly; no second report of the 300 companies and $108 million figures was found. Nvidia chips turning up in Russian drones was reported earlier (TweakTown).",
+      "checked": "2026-12-07",
+      "first": "2026-12-07",
+      "sources": [
+        {
+          "title": "TweakTown: Nvidia chips turned up in Russian drones",
+          "url": "https://www.tweaktown.com/news/114701/jensen-huang-said-hed-love-to-see-smuggling-then-nvidia-chips-turned-up-in-russian-drones/index.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training": {
+      "verdict": "confirmed",
+      "note": "The F.E. Warren purchase of DJI drones for counter-drone training was reported earlier by Stars and Stripes, Task & Purpose and Defense Daily.",
+      "checked": "2026-12-07",
+      "first": "2026-12-07",
+      "sources": [
+        {
+          "title": "Stars and Stripes: Air Force Chinese drone contract",
+          "url": "https://www.stripes.com/branches/air_force/2026-08-17/airforcechinesedronecontract-22578655.html"
+        },
+        {
+          "title": "Task & Purpose: Air Force DJI drones",
+          "url": "https://taskandpurpose.com/news/air-force-dji-drones/"
+        },
+        {
+          "title": "Defense Daily: 90th Missile Security Operations Squadron to buy DJI drones",
+          "url": "https://www.defensedaily.com/f-e-warrens-90th-missile-security-operations-squadron-to-buy-dji-drones-for-counter-drone-testing/air-force/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic": {
+      "verdict": "confirmed",
+      "note": "The game is on Steam (official store page) and also covered by Galaxus. The price wasn't checked.",
+      "checked": "2026-12-07",
+      "first": "2026-12-07",
+      "sources": [
+        {
+          "title": "Steam: IT THINKS! - Build Your Own GPU",
+          "url": "https://store.steampowered.com/app/5196330/"
+        },
+        {
+          "title": "Galaxus: Graphics card too expensive? Learn to develop one yourself",
+          "url": "https://www.galaxus.de/en/page/graphics-card-too-expensive-learn-to-develop-one-yourself-44493"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration": {
+      "verdict": "confirmed",
+      "note": "EpiPad is in NC State's own news release (EurekAlert) and reported by IEEE Spectrum and New Atlas. The exact accuracy figures weren't checked.",
+      "checked": "2026-12-07",
+      "first": "2026-12-07",
+      "sources": [
+        {
+          "title": "EurekAlert: NC State news release",
+          "url": "https://www.eurekalert.org/news-releases/1151308"
+        },
+        {
+          "title": "IEEE Spectrum: Smartwatch touchpad with wearable radar",
+          "url": "https://spectrum.ieee.org/smartwatch-touchpad-wearable-radar-array"
+        },
+        {
+          "title": "New Atlas: EpiPad forearm trackpad",
+          "url": "https://newatlas.com/electronics/epipad-forearm-trackpad/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/final-fantasy-vii-rebirth-path-tracing-mod-ray-reconstruction/": {
+      "verdict": "rumor",
+      "note": "Only one report found for this path tracing mod in the works; the YouTuber's own video wasn't checked. Other lighting mods for the game are widely reported.",
+      "checked": "2026-12-07",
+      "first": "2026-12-07",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/grafikkarten/geforce-entfesselt-freier-nvidia-treiber-soll-gpu-beschraenkungen-auch-fuer-windows-aushebeln.100692/": {
+      "verdict": "confirmed",
+      "note": "Tom's Hardware also reports the planned Windows version of the open-source NVDRIVER. The Linux driver is real (Phoronix, Notebookcheck). Performance claims for Windows haven't been tested.",
+      "checked": "2026-12-07",
+      "first": "2026-12-07",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Windows is getting the open-source Nvidia GPU driver",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations"
+        },
+        {
+          "title": "Phoronix: NVDRIVER v0.2",
+          "url": "https://phoronix.com/news/NVDRIVER-0.2"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/apps/kryptografie-beben-die-schwaeche-steckt-laut-anthropic-und-openai-in-der-mathematik.100693/": {
+      "verdict": "rumor",
+      "note": "Partly checked: Anthropic's own post on cryptographic weaknesses exists, and Tom's Hardware reports that RSA-2048 is left intact. OpenAI's independent findings weren't found in a second source.",
+      "checked": "2026-12-07",
+      "first": "2026-12-07",
+      "sources": [
+        {
+          "title": "Anthropic: Discovering cryptographic weaknesses",
+          "url": "https://www.anthropic.com/news/discovering-cryptographic-weaknesses"
+        },
+        {
+          "title": "Tom's Hardware: Anthropic paper leaves RSA encryption intact",
+          "url": "https://tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/apps/trojaner-statt-rgb-g-skills-eigene-website-wird-zur-malware-falle.100690/": {
+      "verdict": "confirmed",
+      "note": "BleepingComputer (via RuntimeWire) and CyberInsider also report that G.Skill's official download links delivered Windows malware.",
+      "checked": "2026-12-07",
+      "first": "2026-12-07",
+      "sources": [
+        {
+          "title": "RuntimeWire: BleepingComputer reports G.SKILL downloads sent Windows users to a backdoor",
+          "url": "https://runtimewire.com/article/g-skill-s-official-downloads-pointed-users-to-a-windows-backdoor"
+        },
+        {
+          "title": "CyberInsider",
+          "url": "https://cyberinsider.com/?p=350021"
         }
       ],
       "history": []
