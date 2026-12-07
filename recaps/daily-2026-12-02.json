@@ -17,7 +17,7 @@
         {
           "headline": "Leaker says Nvidia now has a release schedule for GeForce RTX 60 (Rubin)",
           "detail": "On 30 November kopite7kimi posted that Nvidia has set a release schedule for the RTX 60 series. He listed four chips: GR202, GR203, GR204 and GR206. There is no GR207, so no entry-level part replaces the RTX 5050's GB207. He gave no date and called his own outlook 'optimistic'. Earlier reports put the launch in 2028 because of memory shortages. All of this comes from one leaker.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "Wccftech",
@@ -27,7 +27,12 @@
               "title": "VideoCardz",
               "url": "https://videocardz.com/newz/nvidia-reportedly-has-a-release-schedule-for-geforce-rtx-60-rubin-gpus"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-07",
+            "from": "rumor",
+            "note": "Followed for 5 days and still found no second independent source or official confirmation, so we stopped following it. Many sites repeated kopite7kimi's post, but it all traces back to him; Nvidia has said nothing about RTX 60."
+          }
         }
       ]
     },
@@ -126,7 +131,7 @@
         {
           "headline": "Zen 6 laptop leaks: 'Ryzen AIR' low-power names and first Radeon 960M/940M benchmarks",
           "detail": "Leaker HXL posted that AMD may use 'Ryzen AIR' for low-power Medusa Point chips, for example the Ryzen AIR 9 575 and AIR 7 555, and keep 'Ryzen AI' for standard ones. Separately, momomo_us shared FurMark, Ashes and PassMark runs of engineering samples with Radeon 960M and 940M iGPUs, which are reportedly based on RDNA 4m. AMD has confirmed none of this.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "Wccftech (naming)",
@@ -140,7 +145,12 @@
               "title": "VideoCardz",
               "url": "https://videocardz.com/newz/amd-radeon-940m-and-radeon-960m-graphics-spotted-in-zen-6-medusa-point-benchmark-leaks"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-07",
+            "from": "rumor",
+            "note": "Followed for 5 days and still found no second independent source or official confirmation, so we stopped following it. The 'Ryzen AIR' name and Radeon 960M/940M results still come only from leakers; AMD has not commented."
+          }
         }
       ]
     },

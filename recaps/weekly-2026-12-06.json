@@ -70,7 +70,7 @@
         {
           "headline": "Leaker: Nvidia has a release schedule for GeForce RTX 60 (Rubin)",
           "detail": "kopite7kimi says Nvidia has set a schedule and lists four chips (GR202, GR203, GR204, GR206), with no entry-level GR207. No date was given. Many sites repeated it, but it all comes from one leaker.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "Wccftech",
@@ -80,7 +80,12 @@
               "title": "VideoCardz",
               "url": "https://videocardz.com/newz/nvidia-reportedly-has-a-release-schedule-for-geforce-rtx-60-rubin-gpus"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-07",
+            "from": "rumor",
+            "note": "Followed for 5 days and still found no second independent source or official confirmation, so we stopped following it. Many sites repeated kopite7kimi's post, but it all traces back to him; Nvidia has said nothing about RTX 60."
+          }
         }
       ]
     },
