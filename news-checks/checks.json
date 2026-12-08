@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:10:00Z",
+  "updated": "2026-12-08T00:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -1249,8 +1249,8 @@
     },
     "https://www.tomshardware.com/pc-components/case-fans/vibe-coded-ai-project-brings-native-corsair-icue-link-rgb-support-to-fan-control-no-background-apps-required-unifies-corsair-cooling-and-rgb-management": {
       "verdict": "rumor",
-      "note": "Only one report found; the project itself wasn't checked. It's a hobby project, not a Corsair release.",
-      "checked": "2026-12-05",
+      "note": "Only one report found; the project itself wasn't checked. It's a hobby project, not a Corsair release. Follow-up 12-08: still only one report.",
+      "checked": "2026-12-08",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -2717,8 +2717,8 @@
     },
     "https://www.computerbase.de/news/wirtschaft/nvidia-affaere-chefjurist-teter-naehrt-zweifel-an-nvidias-und-huangs-handeln.100649/": {
       "verdict": "rumor",
-      "note": "The Huang investigations are widely reported (The Next Web, Fortune), but what general counsel Tim Teter said wasn't found in a second source.",
-      "checked": "2026-12-05",
+      "note": "The Huang investigations are widely reported (The Next Web, Fortune), but what general counsel Tim Teter said wasn't found in a second source. Follow-up 12-08: still no second report on Teter's role (Bloomberg Law covers the board's handling in general).",
+      "checked": "2026-12-08",
       "first": "2026-12-03",
       "sources": [
         {
@@ -3721,8 +3721,8 @@
     },
     "https://wccftech.com/best-buy-accused-stealing-4tb-ssd-1100-gaming-laptop-service/": {
       "verdict": "rumor",
-      "note": "One customer's accusation, as the headline says. No second report or Best Buy statement was found.",
-      "checked": "2026-12-05",
+      "note": "One customer's accusation, as the headline says. No second report or Best Buy statement was found. Follow-up 12-08: only GameGPU repeats the story; still one customer's claim.",
+      "checked": "2026-12-08",
       "first": "2026-12-05",
       "sources": []
     },
@@ -3786,8 +3786,8 @@
     },
     "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware": {
       "verdict": "rumor",
-      "note": "One customer's accusation, as the headline says. Wccftech reports the same Reddit post; no Best Buy statement found.",
-      "checked": "2026-12-06",
+      "note": "One customer's accusation, as the headline says. Wccftech reports the same Reddit post; no Best Buy statement found. Follow-up 12-08: only GameGPU repeats the story; still one customer's claim.",
+      "checked": "2026-12-08",
       "first": "2026-12-06",
       "sources": [
         {
@@ -3935,8 +3935,8 @@
     },
     "https://wccftech.com/elon-musk-urgent-call-online-nvidia-gb300-clusters-grok-inference-colossus-2/": {
       "verdict": "rumor",
-      "note": "Only one report found for Musk's call for GB300 compute; his original post wasn't checked. Earlier reports say SpaceX was renting out Colossus capacity (DCD).",
-      "checked": "2026-12-06",
+      "note": "Only one report found for Musk's call for GB300 compute; his original post wasn't checked. Earlier reports say SpaceX was renting out Colossus capacity (DCD). Follow-up 12-08: still only one report; Musk's original post not found.",
+      "checked": "2026-12-08",
       "first": "2026-12-06",
       "sources": [
         {
@@ -4143,6 +4143,75 @@
       "sources": [],
       "checked": "2026-12-07",
       "first": "2026-12-07",
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges": {
+      "verdict": "rumor",
+      "note": "Only one report found for this new complaint over Huang's reinstatement. An earlier shareholder suit (November 10) over the affair is widely reported (Korea Times, ITV), but that is a different case.",
+      "checked": "2026-12-08",
+      "first": "2026-12-08",
+      "sources": [
+        {
+          "title": "Korea Times: Nvidia and Jensen Huang face shareholder lawsuit",
+          "url": "https://www.koreatimes.co.kr/world/20261111/nvidia-and-jensen-huang-face-shareholder-lawsuit-alleging-investors-were-misled-about-spy-affair"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips": {
+      "verdict": "rumor",
+      "note": "A leak, as the headline says. Raptor Lake Next with DDR4 support was leaked before (Club386, HotHardware), but this Core 2000 SKU list has one source and Intel hasn't announced it.",
+      "checked": "2026-12-08",
+      "first": "2026-12-08",
+      "sources": [
+        {
+          "title": "Club386: Raptor Lake Next as Core 2000HX with DDR4",
+          "url": "https://www.club386.com/intel-raptor-lake-next-core-2000hx/"
+        },
+        {
+          "title": "HotHardware: Raptor Lake Next rumor roundup",
+          "url": "https://hothardware.com/news/intel-raptor-lake-next-rumor-roundup"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise": {
+      "verdict": "rumor",
+      "note": "Only one report found for the 300 TB move to Azure because of server shortages. Docusign's earlier Azure moves are documented by Microsoft, but not this one.",
+      "checked": "2026-12-08",
+      "first": "2026-12-08",
+      "sources": [
+        {
+          "title": "Microsoft customer story: Docusign on Azure SQL Database",
+          "url": "https://www.microsoft.com/customers/story/27599-docusign-azure-sql-database"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/lg-energy-solution-cyberangriff-legt-weltweite-batterieproduktion-ueber-stunden-lahm.100700/": {
+      "verdict": "rumor",
+      "note": "Only one report found for this attack halting production worldwide. Search results only show LG Energy Solution's earlier ransomware incident, not this one.",
+      "checked": "2026-12-08",
+      "first": "2026-12-08",
+      "sources": [
+        {
+          "title": "The Record: earlier LG Energy Solution ransomware incident",
+          "url": "https://therecord.media/lg-energy-solution-ransomware-incident-battery-maker"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/kuehlung/corsair-nautilus-ii-auslieferungsstopp-wegen-undichter-wasserkuehlungen.100694/": {
+      "verdict": "rumor",
+      "note": "Only one report found for Corsair stopping Nautilus II shipments; no Corsair statement found. Wccftech reported leaking Nautilus II coolers earlier (also one source).",
+      "checked": "2026-12-08",
+      "first": "2026-12-08",
+      "sources": [
+        {
+          "title": "Wccftech: Corsair Nautilus II coolers leaked",
+          "url": "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/"
+        }
+      ],
       "history": []
     }
   }
