@@ -17,7 +17,7 @@
         {
           "headline": "Zen 6 'Olympic Ridge' leak: per-chiplet voltage curves, per-core clock floors and an NPU power limit",
           "detail": "Yuri Bubily (1usmus), who makes the HYDRA Ryzen tuning tool, posted details on Patreon that he says come from Zen 6 firmware and telemetry. Curve Shaper would get five separate grids (CCD0, CCD1, Classic, Dense and LP cores) instead of one. Other claims: per-chiplet boost offsets and a Core Power Limit Offset, FCLK changes without a reboot or memory retraining, a third 'PBO Nitro' tier that may not come to every chip, a separate PBO limit and telemetry for the NPU, and 'CPPC Performance Priority', which gives chosen cores a minimum clock. Tom's Hardware and Wccftech both reported it, but everything comes from the one leaker and AMD has not commented.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "Wccftech",
@@ -27,18 +27,28 @@
               "title": "Tom's Hardware",
               "url": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-08",
+            "from": "rumor",
+            "note": "Followed for 5 days and still found no second independent source; only the original leak. No longer followed."
+          }
         },
         {
           "headline": "Leaker: Zen 6 desktop chips pass 6 GHz, may be previewed at CES but sell in 2H 2027",
           "detail": "Chiphell user zhangzhonghao claims Zen 6 desktop CPUs can run above 6.0 GHz. The highest boost clock on Ryzen 9000 today is 5.7 GHz. He says AMD may show Olympic Ridge at CES 2027, with retail sales unlikely before the second half of 2027. Reports put the chips on TSMC's N2X node with up to 24 cores across two CCDs. AMD has not confirmed any of this.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "Wccftech",
               "url": "https://wccftech.com/amd-zen-6-based-desktop-cpus-can-reportedly-hit-6-0-ghz/"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-08",
+            "from": "rumor",
+            "note": "Followed for 5 days and still found no second independent source; only the original leak. No longer followed."
+          }
         }
       ]
     },
