@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:10:00Z",
+  "updated": "2026-12-08T12:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -1167,8 +1167,8 @@
     },
     "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits": {
       "verdict": "rumor",
-      "note": "A leak, as the headline says. Other sites only repeat the same leak; AMD hasn't announced Zen 6 overclocking features. Searched again 2026-12-07: more sites (HotHardware, Club386) repeat the same leak; still one leaker, no AMD announcement.",
-      "checked": "2026-12-07",
+      "note": "A leak, as the headline says. Other sites only repeat the same leak; AMD hasn't announced Zen 6 overclocking features. Searched again 2026-12-07: more sites (HotHardware, Club386) repeat the same leak; still one leaker, no AMD announcement. Searched again 2026-12-08: Other sites repeat it, but all trace back to the same leak; AMD hasn't confirmed.",
+      "checked": "2026-12-08",
       "first": "2026-12-03",
       "sources": [],
       "history": []
@@ -1455,8 +1455,8 @@
     },
     "https://wccftech.com/intel-reportedly-prepares-new-boxed-coolers-for-nova-lake-s-cpus/": {
       "verdict": "rumor",
-      "note": "Unconfirmed for Nova Lake. Intel's change notice for the new RH3 and RM3 boxed coolers lists 14th-gen and Core 300 CPUs on LGA 1700 (Club386, Notebookcheck); Tom's Hardware only guesses they should also fit LGA 1954. Intel hasn't said which coolers will ship with Nova Lake-S. Searched again (Dec 7): TweakTown, Notebookcheck and Club386 still tie the RH3/RM3 coolers to 14th-gen and Core 300 CPUs only.",
-      "checked": "2026-12-07",
+      "note": "Unconfirmed for Nova Lake. Intel's change notice for the new RH3 and RM3 boxed coolers lists 14th-gen and Core 300 CPUs on LGA 1700 (Club386, Notebookcheck); Tom's Hardware only guesses they should also fit LGA 1954. Intel hasn't said which coolers will ship with Nova Lake-S. Searched again (Dec 7): TweakTown, Notebookcheck and Club386 still tie the RH3/RM3 coolers to 14th-gen and Core 300 CPUs only. Searched again 2026-12-08: No second report found for Nova Lake-S boxed coolers (other reports are about 14th-gen cooler refreshes).",
+      "checked": "2026-12-08",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1571,8 +1571,8 @@
     },
     "https://www.kitguru.net/components/apu-components/joao-silva/amd-may-be-preparing-new-ryzen-air-laptop-branding/": {
       "verdict": "rumor",
-      "note": "A leak, as the headline says. TechPowerUp and TweakTown repeat one leaker's claim; AMD hasn't announced Ryzen AIR. Searched again 2026-12-07: Notebookcheck, HotHardware and others repeat the same leaker; AMD hasn't announced it.",
-      "checked": "2026-12-07",
+      "note": "A leak, as the headline says. TechPowerUp and TweakTown repeat one leaker's claim; AMD hasn't announced Ryzen AIR. Searched again 2026-12-07: Notebookcheck, HotHardware and others repeat the same leaker; AMD hasn't announced it. Searched again 2026-12-08: Other sites repeat the same leak; AMD hasn't confirmed the Ryzen AIR name.",
+      "checked": "2026-12-08",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1584,8 +1584,8 @@
     },
     "https://www.computerbase.de/news/prozessoren/amd-medusa-point-viele-neue-leaks-und-eine-ryzen-air-500-ueberraschung.100599/": {
       "verdict": "rumor",
-      "note": "Leaks, as the headline says. The Ryzen AIR name comes from one leaker; AMD hasn't announced it. Searched again 2026-12-07: Notebookcheck, HotHardware and others repeat the same leaker; AMD hasn't announced it.",
-      "checked": "2026-12-07",
+      "note": "Leaks, as the headline says. The Ryzen AIR name comes from one leaker; AMD hasn't announced it. Searched again 2026-12-07: Notebookcheck, HotHardware and others repeat the same leaker; AMD hasn't announced it. Searched again 2026-12-08: Other sites repeat the same leaks; AMD hasn't confirmed the Ryzen AIR name.",
+      "checked": "2026-12-08",
       "first": "2026-12-03",
       "sources": [
         {
@@ -1798,8 +1798,8 @@
     },
     "https://www.computerbase.de/news/grafikkarten/rtx-6000-fuer-geforce-mit-rubin-sollen-einige-zeitplaene-existieren.100602/": {
       "verdict": "rumor",
-      "note": "One leaker's claim, repeated by TechSpot and PC Gamer. Nvidia hasn't announced Rubin GeForce cards or dates. Searched again 2026-12-07: still one leaker's claim (TechSpot, PCWorld, HotHardware repeat it); Nvidia hasn't announced a schedule.",
-      "checked": "2026-12-07",
+      "note": "One leaker's claim, repeated by TechSpot and PC Gamer. Nvidia hasn't announced Rubin GeForce cards or dates. Searched again 2026-12-07: still one leaker's claim (TechSpot, PCWorld, HotHardware repeat it); Nvidia hasn't announced a schedule. Searched again 2026-12-08: Other sites repeat leaker claims; Nvidia hasn't confirmed any schedule.",
+      "checked": "2026-12-08",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2052,8 +2052,8 @@
     },
     "https://wccftech.com/intels-flagship-nova-lake-s-to-carry-dual-compute-tiles-with-52-cores/": {
       "verdict": "rumor",
-      "note": "A leak. Earlier leaks also pointed to dual-tile Nova Lake-S chips with up to 52 cores and 288 MB bLLC, but the '4990X BFC' and '4980X BFC' names weren't found in another reliable source. Intel hasn't announced them. Searched again (Dec 7): Club386 and TweakTown only repeat the same leaker.",
-      "checked": "2026-12-07",
+      "note": "A leak. Earlier leaks also pointed to dual-tile Nova Lake-S chips with up to 52 cores and 288 MB bLLC, but the '4990X BFC' and '4980X BFC' names weren't found in another reliable source. Intel hasn't announced them. Searched again (Dec 7): Club386 and TweakTown only repeat the same leaker. Searched again 2026-12-08: Many sites repeat 52-core Nova Lake-S leaks, but Intel hasn't confirmed the SKU.",
+      "checked": "2026-12-08",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2117,8 +2117,8 @@
     },
     "https://wccftech.com/elon-musks-terafab-weighs-a-stunning-40-billion-asml-order-with-intel-on-standby/": {
       "verdict": "rumor",
-      "note": "ASML's CEO has confirmed talks with Musk about Terafab (Tom's Hardware), but no second source was found for a $40 billion order. Neither company has announced one. Searched again (Dec 7): other sites only repeat the same report.",
-      "checked": "2026-12-07",
+      "note": "ASML's CEO has confirmed talks with Musk about Terafab (Tom's Hardware), but no second source was found for a $40 billion order. Neither company has announced one. Searched again (Dec 7): other sites only repeat the same report. Searched again 2026-12-08: Other sites repeat the same report; no statement from Terafab, ASML or Intel.",
+      "checked": "2026-12-08",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2149,8 +2149,8 @@
     },
     "https://wccftech.com/amd-zen-6-reportedly-brings-a-separate-voltage-curve-for-each-chiplet/": {
       "verdict": "rumor",
-      "note": "A leak, as the headline says: the same Zen 6 overclocking leak Tom's Hardware reported (per-chiplet control). AMD hasn't announced Zen 6 overclocking features. Searched again 2026-12-07: more sites (HotHardware, Club386) repeat the same leak; still one leaker, no AMD announcement.",
-      "checked": "2026-12-07",
+      "note": "A leak, as the headline says: the same Zen 6 overclocking leak Tom's Hardware reported (per-chiplet control). AMD hasn't announced Zen 6 overclocking features. Searched again 2026-12-07: more sites (HotHardware, Club386) repeat the same leak; still one leaker, no AMD announcement. Searched again 2026-12-08: Other sites repeat it, but all trace back to the same leak; AMD hasn't confirmed.",
+      "checked": "2026-12-08",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2162,8 +2162,8 @@
     },
     "https://wccftech.com/amd-zen-6-based-desktop-cpus-can-reportedly-hit-6-0-ghz/": {
       "verdict": "rumor",
-      "note": "One leaker's claim, as the headline says. Earlier leaks also talked of 6 GHz or more (TechSpot, PC Gamer), but AMD hasn't announced Zen 6 desktop clocks. Searched again (Dec 7): TweakTown and Club386 repeat the same leaker.",
-      "checked": "2026-12-07",
+      "note": "One leaker's claim, as the headline says. Earlier leaks also talked of 6 GHz or more (TechSpot, PC Gamer), but AMD hasn't announced Zen 6 desktop clocks. Searched again (Dec 7): TweakTown and Club386 repeat the same leaker. Searched again 2026-12-08: Other sites repeat it, but all trace back to the same leaker; AMD hasn't confirmed.",
+      "checked": "2026-12-08",
       "first": "2026-12-03",
       "sources": [
         {
@@ -2845,17 +2845,31 @@
       ]
     },
     "https://www.computerbase.de/news/smart-home/fritz-box-tausende-potenzielle-luecken-und-preiserhoehung-zum-januar.100641/": {
-      "verdict": "rumor",
-      "note": "Partly checked: inside-digital also reports that FRITZ!Box models get more expensive. The 'thousands of potential gaps' claim and FRITZ!'s own statement weren't found in a second source. Searched again: still no second source for the 'thousands of potential gaps' claim.",
-      "checked": "2026-12-05",
+      "verdict": "confirmed",
+      "note": "Confirmed: mobiflip and inside-digital also report the FRITZ! price rise from January, and mobiflip and ms-aktuell report the thousands of possible security gaps being checked.",
+      "checked": "2026-12-08",
       "first": "2026-12-03",
       "sources": [
         {
           "title": "inside-digital: FritzBox wird teurer",
           "url": "https://www.inside-digital.de/news/fritzbox-wird-teurer-hersteller-halbiert-den-speicher"
+        },
+        {
+          "title": "mobiflip: FRITZ! erhöht die Preise und kämpft mit Tausenden möglichen Sicherheitslücken",
+          "url": "https://www.mobiflip.de/?p=496651"
+        },
+        {
+          "title": "inside-digital: Fritz-Preisliste 2027",
+          "url": "https://www.inside-digital.de/news/fritz-preisliste-2027-was-wirklich-teurer-wird"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "Partly checked: inside-digital also reports that FRITZ!Box models get more expensive. The 'thousands of potential gaps' claim and FRITZ!'s own statement weren't found in a second source. Searched again: still no second source for the 'thousands of potential gaps' claim."
+        }
+      ]
     },
     "https://www.computerbase.de/news/gaming/trollheim-gnomes-95k-spieler-im-playtest-und-ein-fester-termin-fuer-early-access.100640/": {
       "verdict": "rumor",
@@ -3235,12 +3249,27 @@
       "history": []
     },
     "https://wccftech.com/microsoft-ai-ceo-mustafa-suleyman-says-ai-models-communicated-in-morse-code-through-cpu-cache-during-testing-but-insists-ai-is-not-fundamentally-unsafe/": {
-      "verdict": "rumor",
-      "note": "Only one report found; Suleyman's original interview wasn't found.",
-      "checked": "2026-12-05",
+      "verdict": "confirmed",
+      "note": "Confirmed that Suleyman said it: Neowin and Windows Report also report his remark that AI models signalled in Morse code through the CPU cache during testing. It is his account; the tests themselves aren't public.",
+      "checked": "2026-12-08",
       "first": "2026-12-04",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Neowin: Microsoft insists AI is safe after revealing it used CPU cache Morse code to communicate",
+          "url": "https://www.neowin.net/news/microsoft-insists-ai-is-safe-after-revealing-it-used-cpu-cache--morse-code-to-communicate/"
+        },
+        {
+          "title": "Windows Report: Microsoft AI CEO reveals AI models used CPU cache and Morse code",
+          "url": "https://windowsreport.com/?p=1518034"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "Only one report found; Suleyman's original interview wasn't found."
+        }
+      ]
     },
     "https://wccftech.com/deepseek-160000-huawei-ascend-chip-cluster-gigawatt-computing-center/": {
       "verdict": "confirmed",
@@ -3926,12 +3955,27 @@
       "history": []
     },
     "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/": {
-      "verdict": "rumor",
-      "note": "Only one report found for the leaking Nautilus II coolers; Corsair hasn't commented. Searched again 2026-12-07: no second report found.",
-      "checked": "2026-12-07",
+      "verdict": "confirmed",
+      "note": "Confirmed: Notebookcheck and ComputerBase report Corsair has halted Nautilus II shipments over coolant leaks. The count of 'at least seven' leaking coolers is Wccftech's own tally.",
+      "checked": "2026-12-08",
       "first": "2026-12-06",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Notebookcheck: Corsair halts NAUTILUS II shipments over coolant leaks",
+          "url": "https://notebookcheck.net/Corsair-halts-NAUTILUS-II-shipments-over-coolant-leaks.1470121.0.html"
+        },
+        {
+          "title": "ComputerBase: Corsair Nautilus II Auslieferungsstopp",
+          "url": "https://www.computerbase.de/news/kuehlung/corsair-nautilus-ii-auslieferungsstopp-wegen-undichter-wasserkuehlungen.100694/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "verdict": "rumor",
+          "note": "Only one report found for the leaking Nautilus II coolers; Corsair hasn't commented. Searched again 2026-12-07: no second report found."
+        }
+      ]
     },
     "https://wccftech.com/elon-musk-urgent-call-online-nvidia-gb300-clusters-grok-inference-colossus-2/": {
       "verdict": "rumor",
@@ -4212,6 +4256,89 @@
           "url": "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/"
         }
       ],
+      "history": []
+    },
+    "https://wccftech.com/modder-upgrades-nvidia-gtx-970-to-8gb-vram-using-clothes-iron/": {
+      "verdict": "confirmed",
+      "note": "Tom's Hardware also reports the Reddit user's GTX 970 upgrade to 8 GB using a clothes iron and one resistor. Both go back to the same Reddit post; the result wasn't tested independently.",
+      "checked": "2026-12-08",
+      "first": "2026-12-08",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Redditor doubles a $30 GTX 970 to 8GB of VRAM with a clothes iron",
+          "url": "https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile": {
+      "verdict": "confirmed",
+      "note": "Wccftech also reports the Reddit user's GTX 970 upgrade to 8 GB using a clothes iron and one resistor. Both go back to the same Reddit post; the result wasn't tested independently.",
+      "checked": "2026-12-08",
+      "first": "2026-12-08",
+      "sources": [
+        {
+          "title": "Wccftech: GTX 970 modded with 8GB VRAM using a clothes iron",
+          "url": "https://wccftech.com/modder-upgrades-nvidia-gtx-970-to-8gb-vram-using-clothes-iron/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/gunnir-launches-arc-pro-b65-super-card/": {
+      "verdict": "rumor",
+      "note": "Only one report found for a 'B65 Super' with 260 W; eTeknix reports a GUNNIR 32 GB Arc Pro B65 in China, but its page couldn't be read to compare the specs.",
+      "checked": "2026-12-08",
+      "first": "2026-12-08",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/asus-lists-nova-lake-h-zenbook-14-laptop/": {
+      "verdict": "rumor",
+      "note": "Only one report found for the Nova Lake-H Zenbook 14 listing and its $1,846 price; no ASUS page found.",
+      "checked": "2026-12-08",
+      "first": "2026-12-08",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/over-220000-android-devices-infected-with-preinstalled-malware-that-even-a-factory-reset-cannot-remove/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: Kaspersky's research on the Keenadu backdoor found preinstalled on over 220,000 Android devices is also reported by Neowin and Help Net Security.",
+      "checked": "2026-12-08",
+      "first": "2026-12-08",
+      "sources": [
+        {
+          "title": "Neowin: Backdoor malware found preinstalled on 220,000 Android devices",
+          "url": "https://www.neowin.net/news/backdoor-malware-found-preinstalled-on-220000-android-devices-study-finds/"
+        },
+        {
+          "title": "Help Net Security: Preinstalled Keenadu malware turns up on 220,000+ Android devices",
+          "url": "https://www.helpnetsecurity.com/?p=392426"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/gpus/chinese-technician-rescues-usd9-862-gold-plated-rtx-5090-dhahab-edition-that-was-dropped-and-broken-before-rendering-a-single-frame-donor-pcb-transplant-saves-middle-east-exclusive-card-in-export-controlled-china": {
+      "verdict": "rumor",
+      "note": "Only one report found for this repair. The ROG Astral RTX 5090 Dhahab Edition itself is a real, Middle East-only card.",
+      "checked": "2026-12-08",
+      "first": "2026-12-08",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/ddr5/score-32gb-ddr5-at-its-lowest-price-in-months-and-save-usd160-now-usd419-price-cut-on-fast-v-color-ram-with-customizable-rgb-and-speeds-of-6-400-mt-s": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly.",
+      "checked": "2026-12-08",
+      "first": "2026-12-08",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion": {
+      "verdict": "rumor",
+      "note": "Only one report found for this owner's attack; other reports cover earlier Synology ransomware and patches, not this case.",
+      "checked": "2026-12-08",
+      "first": "2026-12-08",
+      "sources": [],
       "history": []
     }
   }
