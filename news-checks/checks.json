@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:10:00Z",
+  "updated": "2026-12-09T12:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -3303,8 +3303,8 @@
     },
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan": {
       "verdict": "rumor",
-      "note": "Iran buying a Chinese satellite (TEE-01B) to target US bases was reported earlier (Irish Times, Tom's Hardware), but the detail that the firm trained its AI on 16 Nvidia A800 GPUs wasn't found in a second source. Searched again 2026-12-07: the A800 detail traces back to a single CNBC report that other sites repeat; no independent second source.",
-      "checked": "2026-12-07",
+      "note": "Reported by CNBC and repeated by many sites; no independent second original report found. Still one original source.",
+      "checked": "2026-12-09",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3429,17 +3429,35 @@
       "history": []
     },
     "https://wccftech.com/ruben-gallego-accuses-jensen-huang-sold-out-country-senate-hearing/": {
-      "verdict": "rumor",
-      "note": "Gallego's earlier criticism of Huang is reported (KJZZ, AZFamily), but the 'sold out your country' quote from the hearing wasn't found in a second source. Searched again 2026-12-07: the quote still wasn't found elsewhere.",
-      "checked": "2026-12-07",
+      "verdict": "confirmed",
+      "note": "Confirmed: the hearing took place Dec 3 and Gallego's \"sold out your country\" remark is reported by KJZZ and TechCrunch, and appears in the hearing transcript.",
+      "checked": "2026-12-09",
       "first": "2026-12-04",
       "sources": [
         {
           "title": "KJZZ: Gallego urges Nvidia board to cooperate",
           "url": "https://www.kjzz.org/politics/2026-11-27/sen-gallego-urges-nvidia-board-to-cooperate-in-congressional-investigations-of-ceo-huang"
+        },
+        {
+          "title": "KJZZ: \"You sold out your country\"",
+          "url": "https://www.kjzz.org/politics/2026-12-03/you-sold-out-your-country-arizona-sen-gallego-grills-nvidia-ceo-huang-in-hearing"
+        },
+        {
+          "title": "TechCrunch: Huang's credibility takes a beating in the Senate",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+        },
+        {
+          "title": "Tech Policy Press: hearing transcript",
+          "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-07",
+          "verdict": "rumor",
+          "note": "Gallego's earlier criticism of Huang is reported (KJZZ, AZFamily), but the 'sold out your country' quote from the hearing wasn't found in a second source. Searched again 2026-12-07: the quote still wasn't found elsewhere."
+        }
+      ]
     },
     "https://wccftech.com/next-halo-developer-methodical-games-activision/": {
       "verdict": "rumor",
@@ -3936,8 +3954,8 @@
     },
     "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge": {
       "verdict": "rumor",
-      "note": "Only one report found for this gas release. Earlier pollution complaints about Colossus 2's gas turbines are well reported. Searched again (Dec 7): Chinese site ifeng also mentions a 219-ton methane release, but appears to rely on the same report.",
-      "checked": "2026-12-07",
+      "note": "Searched again 2026-12-09: only a Russian-language repost found for the 219-ton vent; earlier turbine complaints are well documented.",
+      "checked": "2026-12-09",
       "first": "2026-12-05",
       "sources": [
         {
@@ -3948,8 +3966,8 @@
     },
     "https://wccftech.com/tsmc-ceo-c-c-wei-jokes-every-meeting-with-trump-costs-another-100-billion-as-trump-says-first-advanced-1-4-nanometer-chips-will-be-made-in-us/": {
       "verdict": "rumor",
-      "note": "Only one report found for the joke and Trump's 1.4nm claim. TSMC's earlier $100 billion US pledge (March 2025) is well documented. Searched again (Dec 7): no second source.",
-      "checked": "2026-12-07",
+      "note": "Searched again 2026-12-09: still only Wccftech for the joke and the 1.4nm claim.",
+      "checked": "2026-12-09",
       "first": "2026-12-05",
       "sources": [
         {
@@ -3967,8 +3985,8 @@
     },
     "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class": {
       "verdict": "rumor",
-      "note": "Only one report found; the overclocker's own result page wasn't checked. Searched again 2026-12-07: no HWBOT entry or second report found.",
-      "checked": "2026-12-07",
+      "note": "Searched again 2026-12-09: no outlet or HWBOT entry found for the 5.4 GHz kiddie pool result.",
+      "checked": "2026-12-09",
       "first": "2026-12-05",
       "sources": []
     },
@@ -4166,8 +4184,8 @@
     },
     "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/": {
       "verdict": "confirmed",
-      "note": "Confirmed: Notebookcheck and ComputerBase report Corsair has halted Nautilus II shipments over coolant leaks. The count of 'at least seven' leaking coolers is Wccftech's own tally.",
-      "checked": "2026-12-08",
+      "note": "Confirmed: Corsair paused Nautilus II shipments after confirming coolant leak reports; Notebookcheck and GameGPU both report it, and Wccftech earlier counted leaked units.",
+      "checked": "2026-12-09",
       "first": "2026-12-06",
       "sources": [
         {
@@ -4232,8 +4250,8 @@
     },
     "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage": {
       "verdict": "rumor",
-      "note": "Based on one investigation (Yle), which wasn't found directly; no second report of the 300 companies and $108 million figures was found. Nvidia chips turning up in Russian drones was reported earlier (TweakTown).",
-      "checked": "2026-12-07",
+      "note": "Searched again 2026-12-09: Novaya Gazeta Europe, TechSpot and IBTimes all carry the same Yle-based investigation; no separate original reporting.",
+      "checked": "2026-12-09",
       "first": "2026-12-07",
       "sources": [
         {
@@ -4414,8 +4432,8 @@
     },
     "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips": {
       "verdict": "rumor",
-      "note": "A leak, as the headline says. Raptor Lake Next with DDR4 support was leaked before (Club386, HotHardware), but this Core 2000 SKU list has one source and Intel hasn't announced it.",
-      "checked": "2026-12-08",
+      "note": "Searched again 2026-12-09: Club386, Guru3D, TweakTown and others report the same leak; leaks only, no Intel confirmation.",
+      "checked": "2026-12-09",
       "first": "2026-12-08",
       "sources": [
         {
@@ -4496,16 +4514,16 @@
     },
     "https://wccftech.com/gunnir-launches-arc-pro-b65-super-card/": {
       "verdict": "rumor",
-      "note": "Only one report found for a 'B65 Super' with 260 W; eTeknix reports a GUNNIR 32 GB Arc Pro B65 in China, but its page couldn't be read to compare the specs.",
-      "checked": "2026-12-08",
+      "note": "Searched again 2026-12-09: Guru3D and eTeknix report a GUNNIR 32 GB Arc Pro B65 in China, but the \"Super\" 260 W spec is only confirmed by GUNNIR-sourced posts.",
+      "checked": "2026-12-09",
       "first": "2026-12-08",
       "sources": [],
       "history": []
     },
     "https://wccftech.com/asus-lists-nova-lake-h-zenbook-14-laptop/": {
       "verdict": "rumor",
-      "note": "Only one report found for the Nova Lake-H Zenbook 14 listing and its $1,846 price; no ASUS page found.",
-      "checked": "2026-12-08",
+      "note": "Searched again 2026-12-09: Notebookcheck, Digital Trends and others report the same Amazon listing; a retailer listing, not an ASUS announcement.",
+      "checked": "2026-12-09",
       "first": "2026-12-08",
       "sources": [],
       "history": []
@@ -4590,6 +4608,75 @@
       "checked": "2026-12-09",
       "first": "2026-12-09",
       "sources": []
+    },
+    "https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench/": {
+      "verdict": "rumor",
+      "note": "A leak, as the headline says: one Geekbench listing. Other outlets (TweakTown, TechSpot, Club386) report the same listing; Intel has not announced the chip.",
+      "checked": "2026-12-09",
+      "first": "2026-12-09",
+      "sources": [
+        {
+          "title": "TweakTown: Core Ultra 9 4950K leaked as Nova Lake-S flagship",
+          "url": "https://www.tweaktown.com/news/113166/intel-core-ultra-9-4950k-leaked-as-nova-lake-s-flagship-with-28-cores/index.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/ex-samsung-researchers-7-year-prison-sentence-in-18nm-dram-theft-case-cut-to-5-years-after-he-testified-against-former-cxmt-colleagues/": {
+      "verdict": "rumor",
+      "note": "Korea JoongAng Daily reports the appeal cut; no second independent report of the 5-year sentence found yet.",
+      "checked": "2026-12-09",
+      "first": "2026-12-09",
+      "sources": [
+        {
+          "title": "Korea JoongAng Daily: ex-Samsung employee's chip leak sentence cut on appeal",
+          "url": "https://www.koreajoongangdaily.com/business/exsamsung-employees-chip-leak-sentence-cut-on-appeal/12934022"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/channel/generaltech/joao-silva/idc-warns-consumers-face-years-of-higher-smartphone-and-pc-prices/": {
+      "verdict": "confirmed",
+      "note": "Confirmed by IDC's own forecast post (Dec 2) and reported by GHacks and Notebookcheck.",
+      "checked": "2026-12-09",
+      "first": "2026-12-09",
+      "sources": [
+        {
+          "title": "IDC: smartphones and PCs forecast to drop by double digits in 2027",
+          "url": "https://idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027"
+        },
+        {
+          "title": "GHacks: IDC says PC and phone prices will keep rising until late 2028",
+          "url": "https://ghacks.net/2026/12/04/idc-says-pc-and-phone-prices-will-keep-rising-until-at-least-late-2028-as-ai-eats-memory-supply/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/alibabas-free-qwen4-ai-now-runs-at-a-blistering-710-tokens-per-second-on-an-rtx-5090-while-even-the-rtx-3060-manages-77/": {
+      "verdict": "rumor",
+      "note": "Only one report found for the 710 tokens per second figure; HWBusters has separate Qwen4 RTX 5090 tests but not this number.",
+      "checked": "2026-12-09",
+      "first": "2026-12-09",
+      "sources": [
+        {
+          "title": "HWBusters: Qwen4 benchmarks on RTX 5090",
+          "url": "https://hwbusters.com/systems/qwen4-benchmarks-dgx-spark-rtx-5090/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/smic-co-founder-says-china-chip-industry-will-match-us-by-2032/": {
+      "verdict": "rumor",
+      "note": "Only one report found; this is a prediction by one person, and no other outlet was found carrying the 2032 claim.",
+      "checked": "2026-12-09",
+      "first": "2026-12-09",
+      "sources": [
+        {
+          "title": "SCMP: SMIC founder optimistic China can catch up (older, similar view)",
+          "url": "https://www.scmp.com/tech/big-tech/article/3096152/chip-maker-smics-founder-says-optimistic-china-can-catch-us"
+        }
+      ],
+      "history": []
     }
   }
 }
