@@ -83,6 +83,8 @@ export default function App() {
   const [sub, setSub] = useState<Record<Section, string>>(HOME_SUB);
   // Bumped to reset a page to its starting state (clicking the menu you're already on).
   const [nonce, setNonce] = useState(0);
+  // On a phone the tab row scrolls sideways: keep the open tab in view (e.g. "Buy or wait?").
+  const topbarRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
   const nav = (next: Partial<Loc>) => {
     const h = histRef.current;
@@ -274,6 +276,16 @@ export default function App() {
   }
 
   const current = loc.sub;
+  useEffect(() => {
+    const bar = topbarRef.current;
+    const on = bar?.querySelector<HTMLElement>('.seg-btn.on');
+    // Scroll only the tab row (it or its .seg may be the scroller), never the page.
+    for (const box of [on?.parentElement, bar]) {
+      if (!box || !on || box.scrollWidth <= box.clientWidth) continue;
+      const left = on.getBoundingClientRect().left - box.getBoundingClientRect().left + box.scrollLeft;
+      if (left < box.scrollLeft || left + on.offsetWidth > box.scrollLeft + box.clientWidth) box.scrollLeft = left - (box.clientWidth - on.offsetWidth) / 2;
+    }
+  }, [section, current]);
   const tabs = SUBTABS[section];
 
   return (
@@ -302,7 +314,7 @@ export default function App() {
         ))}
         <div className="sidebar-foot muted small">
           <OfflineBadge />
-          Daily recap 8:00 · Weekly recap Mon 8:00
+          Daily recap 8:00 · Weekly recap Sun 15:00
           <br />
           (Sofia time)
           {version && (
@@ -315,7 +327,10 @@ export default function App() {
       <main className="main">
         {reading && <Reader url={reading} onClose={() => setReading(null)} onNavigate={setReading} translate={data.settings.translateNews !== false} />}
         <OfflineBadge phone />
-        <div className={tabs.length ? 'topbar' : 'topbar no-tabs'}>
+        <div
+          className={tabs.length ? 'topbar' : 'topbar no-tabs'}
+          ref={topbarRef}
+        >
           {tabs.length > 0 && (
             <div className="seg">
               {tabs.map((t) => (

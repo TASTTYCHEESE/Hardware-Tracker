@@ -362,7 +362,7 @@ export function Prices({ data }: { data: AppData }) {
       )}
       {missing.length > 0 && (
         <p className="muted small fx-note">
-          No prices yet for {missing.map((r) => REGION_LABEL[r]).join(', ')}. They'll start appearing with the next weekly recap (Monday 8:00).
+          No prices yet for {missing.map((r) => REGION_LABEL[r]).join(', ')}. They'll start appearing with the next weekly recap (Sunday 15:00).
         </p>
       )}
       <div ref={tableRef} className="export-box">
@@ -463,7 +463,7 @@ export function Prices({ data }: { data: AppData }) {
                   ) : null;
                 })()}
                 {weekly?.some((w) => pkey(w.model) === pkey(p.model))
-                  ? 'On the weekly price list: the first price arrives with the next weekly recap (Monday 8:00).'
+                  ? 'On the weekly price list: the first price arrives with the next weekly recap (Sunday 15:00).'
                   : 'Not on the weekly price list yet. Use "+ Add products", then "Request prices", to add it.'}
               </td>
             </tr>

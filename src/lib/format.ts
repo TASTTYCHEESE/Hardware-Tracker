@@ -26,7 +26,9 @@ export function pct(from: number, to: number): number {
 }
 
 export function fmtPct(p: number): string {
-  return `${p > 0 ? '+' : ''}${p.toFixed(1)}%`;
+  // Tiny moves round to 0.0%: show them without a sign (not "-0.0%").
+  const r = Math.round(p * 10) / 10;
+  return r === 0 ? '0.0%' : `${r > 0 ? '+' : ''}${r.toFixed(1)}%`;
 }
 
 export function fmtDate(d: string | number): string {

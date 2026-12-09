@@ -52,7 +52,7 @@ export function Today({ data, go, offset = 0 }: { data: AppData; go: (v: string)
           <h3>{offset === 0 ? "Today's recap isn't here yet" : 'No recap for this day'}</h3>
           <p className="muted">
             {offset === 0
-              ? 'The daily recap is written every morning at about 7:50 (Sofia time); on Mondays it is the weekly recap with price trends.'
+              ? 'The daily recap is written every morning at about 7:50 (Sofia time), Monday to Saturday. The weekly recap with price trends comes out on Sunday afternoon.'
               : 'Recaps start from November 24, 2026, the day the tracker was set up.'}
             {offset === 0 && latest ? (
               <>

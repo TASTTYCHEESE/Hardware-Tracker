@@ -41,10 +41,12 @@ function signalsFor(data: AppData, cat: CatalogCategory, item: CatalogItem, laun
       const msrp = last.msrp ?? (last.currency === 'USD' ? perf?.msrp : undefined);
       if (pts.length > 1 && last.price <= low * 1.03) out.push({ tone: 'buy', text: `At the lowest price we've recorded in ${REGION_LABEL[region]}: ${money(last.price, last.currency)}.` });
       else if (pts.length > 1) out.push({ tone: 'wait', text: `${money(last.price, last.currency)} now, but it was ${money(low, last.currency)} before in ${REGION_LABEL[region]}.` });
+      // With only one recorded price, say what it is (the launch-price line below needs it).
+      const nowTxt = pts.length === 1 ? `${money(last.price, last.currency)} now: ` : '';
       if (msrp) {
         const over = Math.round((last.price / msrp - 1) * 100);
-        if (over >= 20) out.push({ tone: 'wait', text: `${over}% above its launch price (${money(msrp, last.currency)}).` });
-        else if (over <= 0) out.push({ tone: 'buy', text: `At or below its launch price (${money(msrp, last.currency)}).` });
+        if (over >= 20) out.push({ tone: 'wait', text: `${nowTxt}${over}% above its launch price (${money(msrp, last.currency)}).` });
+        else if (over <= 0) out.push({ tone: 'buy', text: `${nowTxt}${nowTxt ? 'at' : 'At'} or below its launch price (${money(msrp, last.currency)}).` });
       }
       if (prev && last.price < prev.price * 0.97) out.push({ tone: 'wait', text: `The price is falling (${Math.round((last.price / prev.price - 1) * 100)}% since ${prev.date}); it may keep dropping.` });
       if (prev && last.price > prev.price * 1.03) out.push({ tone: 'buy', text: `The price went up ${Math.round((last.price / prev.price - 1) * 100)}% since ${prev.date}; waiting may cost more.` });
@@ -58,10 +60,10 @@ function signalsFor(data: AppData, cat: CatalogCategory, item: CatalogItem, laun
     const recap = data.recaps.find((r) => r.trends?.some((t) => t.category === pc));
     const t = recap?.trends?.find((x) => x.category === pc && x.region === region) ?? recap?.trends?.find((x) => x.category === pc && (x.region === 'Global' || x.region === 'US'));
     if (t) {
-      const where = REGION_LABEL[t.region as Region] ?? t.region;
-      if (t.direction === 'up') out.push({ tone: 'buy', text: `${pc === 'RAM' ? 'Memory' : `${pc}`} prices are rising in ${where}${t.change ? ` (${t.change})` : ''}.` });
-      if (t.direction === 'down') out.push({ tone: 'wait', text: `${pc === 'RAM' ? 'Memory' : `${pc}`} prices are falling in ${where}${t.change ? ` (${t.change})` : ''}.` });
-      if (t.direction === 'flat') out.push({ tone: 'info', text: `${pc === 'RAM' ? 'Memory' : `${pc}`} prices are flat in ${where}.` });
+      const where = t.region === 'Global' ? 'worldwide' : `in ${REGION_LABEL[t.region as Region] ?? t.region}`;
+      if (t.direction === 'up') out.push({ tone: 'buy', text: `${pc === 'RAM' ? 'Memory' : `${pc}`} prices are rising ${where}${t.change ? ` (${t.change})` : ''}.` });
+      if (t.direction === 'down') out.push({ tone: 'wait', text: `${pc === 'RAM' ? 'Memory' : `${pc}`} prices are falling ${where}${t.change ? ` (${t.change})` : ''}.` });
+      if (t.direction === 'flat') out.push({ tone: 'info', text: `${pc === 'RAM' ? 'Memory' : `${pc}`} prices are flat ${where}.` });
     }
   }
 

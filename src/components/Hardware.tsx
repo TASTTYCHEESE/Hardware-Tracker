@@ -252,7 +252,10 @@ function CategoryView({
         const hay = `${name} ${it.maker} ${Object.values(it).filter((x) => typeof x === 'string').join(' ')}`.toLowerCase();
         if (!words.every((w) => hay.includes(w)) && !simplify(hay).includes(q1)) continue;
       }
-      score.set(it, sname === q1 ? 0 : sname.startsWith(q1) || name.startsWith(words[0]) ? 1 : inName ? 2 : 3);
+      // "rtx 4090" should put "GeForce RTX 4090" (name ends with the query) ahead of "RTX 4090 D" and laptop variants.
+      const qn = words.join(' ');
+      const exact = sname === q1 || simplify(`${it.maker} ${it.name}`) === q1 || (qn.length >= 4 && (name.endsWith(` ${qn}`)));
+      score.set(it, exact ? 0 : sname.startsWith(q1) || name.startsWith(words[0]) ? 1 : inName ? 2 : 3);
     }
     return score;
   }, [cat, query]);

@@ -56,7 +56,7 @@ export function Tracking({ data }: { data: AppData }) {
                   <div className="watch-now">{last ? money(last.price, last.currency) : '—'}</div>
                 </div>
                 <div>
-                  <div className="muted small">Your target</div>
+                  <div className="muted small nowrap">Your target</div>
                   <div className="watch-target">{money(w.target, w.currency)}</div>
                 </div>
                 <Sparkline values={h.map((p) => p.price)} w={110} h={34} />
@@ -69,7 +69,7 @@ export function Tracking({ data }: { data: AppData }) {
                     {money(gap, last.currency)} to go (needs a {Math.abs(pct(last.price, w.target)).toFixed(0)}% drop)
                   </span>
                 )}
-                {prev && last && <DirBadge d={last.price < prev.price ? 'down' : last.price > prev.price ? 'up' : 'flat'} text={fmtPct(pct(prev.price, last.price))} />}
+                {prev && last && (() => { const ch = pct(prev.price, last.price); return <DirBadge d={ch <= -0.05 ? 'down' : ch >= 0.05 ? 'up' : 'flat'} text={fmtPct(ch)} />; })()}
               </div>
             </div>
           );
