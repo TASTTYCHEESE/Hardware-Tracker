@@ -158,6 +158,11 @@ export default function App() {
         swipeLock = now + 200; // still the same gesture coasting out: one page per swipe
         return;
       }
+      // A mouse wheel tilted sideways also sends horizontal wheel events. Those come in whole
+      // notches (wheelDeltaX a multiple of 120, or line/page mode), while touchpads send small
+      // uneven steps, so notched events are left alone to scroll as usual.
+      const wdx = (e as WheelEvent & { wheelDeltaX?: number }).wheelDeltaX ?? 0;
+      if (e.deltaMode !== 0 || (wdx !== 0 && wdx % 120 === 0)) return;
       if (now - swipeEnd > 300) swipeX = 0; // a new gesture
       swipeEnd = now;
       if (e.ctrlKey || Math.abs(e.deltaX) <= Math.abs(e.deltaY) * 1.5 || canScrollX(e.target as Element, e.deltaX)) {
