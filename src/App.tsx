@@ -64,7 +64,7 @@ const SUBTABS: Record<Section, { id: string; label: string }[]> = {
 
 const HOME_SUB: Record<Section, string> = { today: '0', overview: 'overview', prices: 'prices', hardware: 'hardware', settings: '', updates: '' };
 
-/** One place in the app. Back / forward (mouse buttons 4 and 5, Alt+←/→) move through these. */
+/** One place in the app. Back / forward (mouse buttons 4 and 5, Alt+←/→, touchpad swipe) move through these. */
 interface Loc {
   section: Section;
   sub: string;
@@ -136,9 +136,45 @@ export default function App() {
       e.preventDefault();
       fire(e.key === 'ArrowLeft' ? -1 : 1);
     };
+    // Two-finger sideways swipe on a laptop touchpad (arrives as horizontal wheel events): swipe
+    // right goes back, swipe left goes forward, like a browser. Ignored over anything that can still
+    // scroll sideways in that direction (wide tables, chip rows), so those keep scrolling.
+    let swipeX = 0;
+    let swipeEnd = 0;
+    let swipeLock = 0;
+    const canScrollX = (el: Element | null, dx: number) => {
+      for (; el && el !== document.body; el = el.parentElement) {
+        const h = el as HTMLElement;
+        if (h.scrollWidth <= h.clientWidth + 1) continue;
+        const ox = getComputedStyle(h).overflowX;
+        if (ox !== 'auto' && ox !== 'scroll') continue;
+        if (dx > 0 ? h.scrollLeft + h.clientWidth < h.scrollWidth - 1 : h.scrollLeft > 0) return true;
+      }
+      return false;
+    };
+    const onWheel = (e: WheelEvent) => {
+      const now = Date.now();
+      if (now < swipeLock) {
+        swipeLock = now + 200; // still the same gesture coasting out: one page per swipe
+        return;
+      }
+      if (now - swipeEnd > 300) swipeX = 0; // a new gesture
+      swipeEnd = now;
+      if (e.ctrlKey || Math.abs(e.deltaX) <= Math.abs(e.deltaY) * 1.5 || canScrollX(e.target as Element, e.deltaX)) {
+        if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) swipeX = 0;
+        return;
+      }
+      swipeX += e.deltaX;
+      if (Math.abs(swipeX) > 160) {
+        fire(swipeX < 0 ? -1 : 1);
+        swipeX = 0;
+        swipeLock = now + 400;
+      }
+    };
     window.addEventListener('mousedown', onMouse);
     window.addEventListener('mouseup', onMouse);
     window.addEventListener('keydown', onKey);
+    window.addEventListener('wheel', onWheel, { passive: true });
     const off = window.hwt?.onHistory?.((d: number) => fire(d < 0 ? -1 : 1));
     // Android back button (MainActivity.java): go back like mouse button 4. Returns false when
     // there's nothing to go back to, and then the app closes as usual.
@@ -152,6 +188,7 @@ export default function App() {
       window.removeEventListener('mousedown', onMouse);
       window.removeEventListener('mouseup', onMouse);
       window.removeEventListener('keydown', onKey);
+      window.removeEventListener('wheel', onWheel);
       delete w.__hwtBack;
       off?.();
     };

@@ -155,6 +155,11 @@ function createWindow() {
     if (cmd === 'browser-backward') win.webContents.send('history', -1);
     if (cmd === 'browser-forward') win.webContents.send('history', 1);
   });
+  // macOS trackpad swipe (when the system swipe-between-pages gesture is on).
+  win.on('swipe', (_e, dir) => {
+    if (dir === 'right') win.webContents.send('history', -1);
+    if (dir === 'left') win.webContents.send('history', 1);
+  });
   win.on('close', (e) => {
     if (quitting || readSettings().closeToTray === false) return;
     if (!readSettings().trayHintShown && Notification.isSupported()) {
