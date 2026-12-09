@@ -1,0 +1,164 @@
+{
+  "id": "daily-2026-12-04",
+  "type": "daily",
+  "date": "2026-12-04",
+  "title": "Huang grilled by the Senate; DRAM makers' revenue jumps 24.5% as contract prices keep rising",
+  "summary": "Jensen Huang answered the Senate Banking Committee in public on 3 December. He repeated that he believes Megaspeed did not divert Nvidia chips to China, and Senator Warren raised breaking Nvidia up. TrendForce says DRAM makers' revenue rose 24.5% in Q3 and expects contract prices to climb another 15-20% this quarter. ASUS and Gigabyte started teasing Z990 boards for Nova Lake-S ahead of Intel's 5 January CES event, and AMD quietly relaunched its Ryzen Z2 A handheld chip as a laptop part. No watchlist price moved in a way we could verify.",
+  "takeaways": [
+    "Memory is still getting more expensive at the contract level (TrendForce: +15-20% in Q4 including HBM). Retail DDR5 prices are unlikely to fall before 2027.",
+    "Nova Lake-S boards are being teased for 5 January. If you want a new high-end Intel desktop, waiting a month to see Core Ultra Series 4 and Z990 pricing makes sense.",
+    "The RTX 5070 in Bulgaria is still 749.99 EUR on Pazaruvaj. We could not confirm fresh prices for the other watchlist items today.",
+    "A 'Ryzen 5 7525U' laptop is a 4-core Zen 2 chip (a renamed Ryzen Z2 A). Treat it as an entry-level part despite the 7000-series name."
+  ],
+  "sections": [
+    {
+      "category": "CPU",
+      "items": [
+        {
+          "headline": "ASUS and Gigabyte tease Z990 motherboards for Nova Lake-S ahead of 5 January",
+          "detail": "An ASUS marketing account posted 'Get Ready for the Next Generation of ASUS Z990 Motherboards' on r/ASUSROG, showing a ROG Maximus Hero with three 8-pin EPS connectors, and said 900-series boards are coming under ROG, ROG Strix, TUF Gaming and Prime. Gigabyte's AORUS teaser shows a Z990 Master DUO X with an LGA 1954 socket and is dated 5 January 2027, 4 pm PT, the day of Intel's CES event.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "ASUS ROG on Reddit (official)",
+              "url": "https://www.reddit.com/r/ASUSROG/comments/1ybkws3/get_ready_for_the_next_generation_of_asus_z990/"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/asus-and-gigabyte-tease-intel-z990-motherboards/"
+            }
+          ]
+        },
+        {
+          "headline": "AMD relaunches the Ryzen Z2 A handheld chip as the Ryzen 5 7525U for laptops",
+          "detail": "AMD's product page lists the Ryzen 5 7525U as a 4-core, 8-thread Zen 2 chip at 2.8-3.8 GHz with 2 MB L2 and 4 MB L3, a 15 W TDP (6-20 W configurable) and an 8-core RDNA 2 iGPU at up to 1,800 MHz, released in Q3 2026. The specs match the Ryzen Z2 A handheld chip; the product IDs differ only by a suffix.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "AMD product page",
+              "url": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7525u.html"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/amd-silently-launches-ryzen-z2-a-handheld-chip-as-ryzen-5-7525u-for-laptops/"
+            }
+          ]
+        },
+        {
+          "headline": "Intel swaps the boxed coolers on ten LGA 1700 CPUs from late January",
+          "detail": "An Intel product change notice dated 30 November replaces the DVA-A/DVA-D (RH1/RH-2) coolers with the DVA-F (RH3) and the DVA-E (RM2) with the DVA-G (RM3) on boxed 65 W Core i3/i5/i7/i9 14th-gen chips and the Intel Processor 300. The first boxed CPUs with the new coolers are due from 22 January 2027. A leaker had linked these coolers to Nova Lake-S; the notice covers only current LGA 1700 chips.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Intel PCN 933760",
+              "url": "https://cdrdv2-public.intel.com/933760/PCN933760-00.pdf"
+            },
+            {
+              "title": "BornCity",
+              "url": "https://borncity.com/news/intel-kuehlerwechsel-rh3-und-rm3-kommen-ab-januar-2027-in-boxed-cpus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "RAM",
+      "items": [
+        {
+          "headline": "TrendForce: DRAM revenue up 24.5% in Q3 to $192.6B; contract prices to rise 15-20% in Q4",
+          "detail": "TrendForce says DRAM industry revenue rose 24.5% quarter on quarter in Q3 2026 to over $192.6 billion, driven by higher contract prices and extra RDIMM orders from North American cloud providers. Samsung led with $72.8B (37.8% share), SK hynix grew 43.4% to $55.3B (28.7%), and Micron grew 10.4% to $39.75B (20.6%). For Q4 it expects conventional DRAM contract prices to rise 10-15% and overall prices including HBM 15-20%, and warns PC and phone makers are near the limit of the costs they can absorb.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TrendForce press release",
+              "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html"
+            },
+            {
+              "title": "TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/north-american-csp-additional-orders-drive-3q26-dram-industry-revenue-increase-24-5-qoq/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Huang testifies to the Senate: still believes Megaspeed did not divert chips; Warren raises breaking up Nvidia",
+          "detail": "At the Senate Banking Committee's export-control hearing on 3 December, Jensen Huang repeated that he believes Megaspeed did not divert Nvidia GPUs to China, and said Nvidia now reports sales by shipping destination, buyer and where systems end up. Chairman Tim Scott told Nvidia to preserve all related documents. Ranking member Elizabeth Warren said it may be time to break up Nvidia if it is too big to follow the law, and asked about Huang's political donations. The hearing and Huang's written testimony are on the committee's site; the quotes come from Wccftech's live coverage.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Senate Banking Committee: hearing page and testimony",
+              "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/elizabeth-warren-says-its-time-to-break-up-nvidia-if-it-thinks-it-has-become-too-big-as-jensen-huang-says-he-believes-megaspeed-did-not-divert-gpus-to-china/"
+            },
+            {
+              "title": "RealClearPolitics (live video)",
+              "url": "https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03"
+            }
+          ]
+        },
+        {
+          "headline": "Intel CFO: 'very confident' in 14A, risk production expected in early 2027",
+          "detail": "At the UBS Global Technology and AI Conference, CFO David Zinsner reportedly said Intel is very confident in 14A because of defect density and SRAM yields, that it removed some 14A risk factors from its SEC filings, and that risk production should start in early 2027 with external foundry customers to follow. We found only one report of the remarks.",
+          "status": "unverified",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/intel-cfo-david-zinsner-says-the-company-is-very-confident-in-14a-expecting-risk-production-to-start-in-early-2027-as-firm-removes-some-risk-factors-for-technology/"
+            }
+          ],
+          "update": {
+            "date": "2026-12-09",
+            "from": "rumor",
+            "note": "Still only one report (Wccftech) after 5 days; no longer followed."
+          }
+        }
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "category": "GPU",
+      "region": "BG",
+      "direction": "flat",
+      "change": "0% vs 3 Dec",
+      "note": "The cheapest RTX 5070 on Pazaruvaj is still 749.99 EUR (MSI Ventus 3X OC at Plasico)."
+    }
+  ],
+  "alerts": [],
+  "prices": [
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "BG",
+      "currency": "EUR",
+      "price": 749.99,
+      "date": "2026-12-04",
+      "source": "pazaruvaj.com (Plasico, MSI Ventus 3X OC)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wccftech",
+      "url": "https://wccftech.com/"
+    },
+    {
+      "title": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html"
+    },
+    {
+      "title": "Senate Banking Committee",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    },
+    {
+      "title": "Pazaruvaj",
+      "url": "https://www.pazaruvaj.com/p/msi-geforce-rtx-5070-ventus-3x-oc-12gb-gddr7-192bit-geforce-rtx-5070-12g-ventus-3x-oc-pP1186016392"
+    }
+  ]
+}

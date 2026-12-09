@@ -1,0 +1,693 @@
+{
+  "id": "weekly-2026-12-06",
+  "type": "weekly",
+  "date": "2026-12-06",
+  "title": "Week of 30 Nov: Nova Lake dated for CES, Huang before Congress, prices stuck high",
+  "summary": "Intel officially teased Core Ultra Series 4 (Nova Lake) for a 5 January CES event, and five board makers showed Z990 motherboards. Jensen Huang spent the week answering Congress over chips diverted to China. TrendForce expects DRAM contract prices to rise another 15-20% this quarter, and German DDR5 retail prices rose 8.6% in November. GPU prices barely moved this week: Cyber Monday brought no real discounts, and only the RTX 5090 got slightly cheaper over November.",
+  "takeaways": [
+    "GPU prices are flat week on week but still 50-230% above MSRP; there is no sign of a holiday drop, so buy only if you need a card now.",
+    "Memory keeps getting more expensive: 32GB DDR5-6000 costs about $440-460 in the US and 525 EUR in Germany, and contract prices are set to rise again this quarter.",
+    "If you plan an Intel build, wait for Nova Lake details on 5 January; your current LGA 1851/1700 cooler will fit, but you will need a new Z990 board.",
+    "Zen 6 desktop chips are unlikely in shops before the second half of 2027, so AM5 buyers should not wait for them."
+  ],
+  "sections": [
+    {
+      "category": "GPU",
+      "items": [
+        {
+          "headline": "Intel launches the Arc Pro B65 Super workstation card",
+          "detail": "Same 20 Xe2 cores and 32GB of memory as the Arc Pro B65, but clocks rise to 2.75 GHz and board power to 260 W. Intel announced it on 4-5 December; it is a workstation card, not a gaming one.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Intel newsroom: Arc Pro B65 Super",
+              "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html"
+            },
+            {
+              "title": "Hardware Busters: B65 Super at 2.75 GHz and 260 W",
+              "url": "https://hwbusters.com/news/intel-arc-pro-b65-super-raises-clocks-to-2-75-ghz-and-power-to-260-w-with-the-same-20-xe2-cores/"
+            }
+          ]
+        },
+        {
+          "headline": "RTX 5090 was the only big GPU that got cheaper in November; the rest rose about 6-7%",
+          "detail": "Hardware Unboxed's survey of the lowest in-stock prices in 10 countries (reported by Notebookcheck and TechPowerUp) found average GPU prices up 6% in November and 44% since July. The RTX 5090 fell about 4% on average, but still costs around $6,700-6,800 in the US, more than three times its $1,999 MSRP. RX 9070 (+15%) and RX 9070 XT (+10%) rose the most.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Notebookcheck: RTX 5090 prices finally drop, other GPUs climb",
+              "url": "https://www.notebookcheck.net/RTX-5090-prices-finally-drop-but-prices-of-other-GPUs-rise-another-7-worldwide.1462929.0.html"
+            },
+            {
+              "title": "TechPowerUp: GPU prices climbed another 6% in November",
+              "url": "https://www.techpowerup.com/355336/gpu-prices-climbed-another-6-in-november-rtx-5090-got-cheaper"
+            },
+            {
+              "title": "Wccftech: RTX 5090 price drops on Amazon",
+              "url": "https://wccftech.com/geforce-rtx-5090-price-drops-by-up-to-14-9-in-a-single-month-amazon/"
+            }
+          ]
+        },
+        {
+          "headline": "AMD brings FSR 4.1 upscaling to more older Radeon GPUs",
+          "detail": "AMD's Jack Huynh said ML-based FSR comes to RDNA 2 and RDNA 3 cards 'because they already bought the product'. FSR 4.1 already runs on Radeon RX 6000 cards, though several ML features stay on RDNA 4 and newer. No new dates were given.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware: FSR 4.1 now works on RX 6000",
+              "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-fsr-4-1-now-works-on-radeon-rx-6000-gpus-xbox-series-x-and-s-and-ryzen-ai-max-ai-9-and-z2-socs-new-release-brings-cutting-edge-tech-to-older-hardware-with-a-small-performance-cost"
+            },
+            {
+              "title": "heise: AMD brings FSR 4.1 to older cards",
+              "url": "https://heise.de/-11295174"
+            },
+            {
+              "title": "Wccftech: Huynh interview",
+              "url": "https://wccftech.com/amd-reaffirms-its-neural-rendering-ambitions-promises-to-bring-fsr-to-more-older-next-gen-gpus-we-did-it-for-love/"
+            }
+          ]
+        },
+        {
+          "headline": "Leaker: Nvidia has a release schedule for GeForce RTX 60 (Rubin)",
+          "detail": "kopite7kimi says Nvidia has set a schedule and lists four chips (GR202, GR203, GR204, GR206), with no entry-level GR207. No date was given. Many sites repeated it, but it all comes from one leaker.",
+          "status": "unverified",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/nvidia-starts-preparing-next-gen-geforce-rtx-60-rubin-gpus/"
+            },
+            {
+              "title": "VideoCardz",
+              "url": "https://videocardz.com/newz/nvidia-reportedly-has-a-release-schedule-for-geforce-rtx-60-rubin-gpus"
+            }
+          ],
+          "update": {
+            "date": "2026-12-07",
+            "from": "rumor",
+            "note": "Followed for 5 days and still found no second independent source or official confirmation, so we stopped following it. Many sites repeated kopite7kimi's post, but it all traces back to him; Nvidia has said nothing about RTX 60."
+          }
+        }
+      ]
+    },
+    {
+      "category": "CPU",
+      "items": [
+        {
+          "headline": "Intel teases Core Ultra Series 4 (Nova Lake) as 'arriving soon'; CES event on 5 January",
+          "detail": "Intel officially teased the desktop Nova Lake chips and lists a CES keynote for 5 January 2027.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Intel on X",
+              "url": "https://x.com/intel/status/2127823507362885694"
+            },
+            {
+              "title": "Intel at CES (event page)",
+              "url": "https://www.intel.com/content/www/us/en/events/ces.html"
+            },
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january"
+            }
+          ]
+        },
+        {
+          "headline": "Nova Lake platform takes shape: Z990 boards from five makers, and old coolers still fit",
+          "detail": "MSI, ASUS, Gigabyte, ASRock and Maxsun all teased Z990 motherboards this week. Nova Lake needs a new LGA 1954 board, but cooler makers confirm LGA 1851 and LGA 1700 coolers fit.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support"
+            },
+            {
+              "title": "Tom's Hardware (Noctua statement)",
+              "url": "https://www.tomshardware.com/pc-components/air-cooling/noctua-confirms-that-intels-nova-lake-wont-need-new-cpu-coolers-coolers-for-lga1851-and-lga1700-are-compatible-with-the-upcoming-lga1954-socket"
+            },
+            {
+              "title": "ASUS ROG on Reddit (official)",
+              "url": "https://www.reddit.com/r/ASUSROG/comments/1ybkws3/get_ready_for_the_next_generation_of_asus_z990/"
+            },
+            {
+              "title": "ASRock on X (official)",
+              "url": "https://x.com/ASRockInfo/status/2128783874679284158"
+            }
+          ]
+        },
+        {
+          "headline": "AMD quietly adds seven Zen 4 Ryzen 8000 desktop chips for AM5",
+          "detail": "Several of the new chips have an NPU. AMD also relaunched the Ryzen Z2 A handheld chip as the Ryzen 5 7525U for laptops.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "AMD: Ryzen 7 8695G",
+              "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8695g.html"
+            },
+            {
+              "title": "AMD: Ryzen 5 8395F",
+              "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8395f.html"
+            },
+            {
+              "title": "AMD product page",
+              "url": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7525u.html"
+            }
+          ]
+        },
+        {
+          "headline": "Intel lists a Hyper-Threading bug across several Core generations, with no fix planned",
+          "detail": "The bug appears in Intel's errata (specification update) documents and affects multiple Core generations. Intel does not plan a fix.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Notebookcheck: Intel finds Hyper-Threading bug",
+              "url": "https://notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html"
+            },
+            {
+              "title": "Intel specification update (errata)",
+              "url": "https://cdrdv2-public.intel.com/834774/834774_024.pdf"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/intel-discovers-hyper-threading-bug-that-affected-multiple-cpu-generations/"
+            }
+          ]
+        },
+        {
+          "headline": "Zen 6 leaks: above 6 GHz, per-chiplet tuning, CES preview but sales in 2H 2027",
+          "detail": "One leaker says Zen 6 desktop chips pass 6 GHz and may be shown at CES, with retail sales unlikely before the second half of 2027. Another (1usmus) describes per-chiplet voltage curves and per-core clock floors. Laptop leaks mention 'Ryzen AIR' names and Radeon 960M/940M iGPUs. AMD has confirmed none of it.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/amd-zen-6-based-desktop-cpus-can-reportedly-hit-6-0-ghz/"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/amd-zen-6-reportedly-brings-a-separate-voltage-curve-for-each-chiplet/"
+            },
+            {
+              "title": "HotHardware: Zen 6 rumors clash over 6 GHz",
+              "url": "https://hothardware.com/news/amd-zen-6-rumors-clash-6ghz-tsmc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "RAM",
+      "items": [
+        {
+          "headline": "TrendForce: DRAM revenue up 24.5% in Q3; contract prices to rise another 15-20% in Q4",
+          "detail": "DRAM makers took in $192.6B in Q3. TrendForce expects contract prices to keep climbing this quarter, so retail memory is unlikely to get cheaper soon.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TrendForce press release",
+              "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html"
+            },
+            {
+              "title": "TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/north-american-csp-additional-orders-drive-3q26-dram-industry-revenue-increase-24-5-qoq/"
+            }
+          ]
+        },
+        {
+          "headline": "Micron samples the first 64GB DDR5 CUDIMM and CSODIMM modules",
+          "detail": "The modules are built on Micron's 1-gamma node and target AI PCs. Separately, Micron confirmed it is leaving mobile NAND to put more output into data center SSDs.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Micron press release",
+              "url": "https://www.micron.com/about/press/news/micron-expands-ai-pc-memory-portfolio"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/microns-1%ce%b3-ddr5-modules-sampling-64-gb-cudimm-csodimm-memory-9200-mtps/"
+            },
+            {
+              "title": "Tom's Hardware: Micron exits mobile NAND",
+              "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6"
+            }
+          ]
+        },
+        {
+          "headline": "V-Color launches 128GB DDR5-8000 OC RDIMMs for workstations",
+          "detail": "The overclocked registered modules are aimed at Gigabyte's WRX90 AI TOP Threadripper boards.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TechPowerUp: V-Color 128GB DDR5-8000 OC RDIMM",
+              "url": "https://www.techpowerup.com/355478/v-color-launches-exclusive-gbs-lighting-control-with-single-module-up-to-128gb-ddr5-8000-oc-rdimm-for-workstation"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/v-color-launches-128gb-ddr5-oc-rdimm-modules-with-up-to-8000-mt-s/"
+            }
+          ]
+        },
+        {
+          "headline": "Report: SK hynix halts 24GB LPDDR5X production",
+          "detail": "One report (6 December) says SK hynix stopped making 24GB LPDDR5X packages. SK hynix has not announced it and no second source was found.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/qualcomm-ceo-cristiano-amon-100b-llm-phones-2028-sk-hynix-halts-24gb-lpddr5x/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Jensen Huang questioned by Congress over chips diverted to China",
+          "detail": "Huang spent about 12 hours with House committees, then testified in public before the Senate Banking Committee on 3 December. House lawmakers accused him of 'willful blindness'; he repeated that he believes Megaspeed did not divert chips, and Senator Warren raised breaking up Nvidia.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Senate Banking Committee: hearing page and testimony",
+              "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/elizabeth-warren-says-its-time-to-break-up-nvidia-if-it-thinks-it-has-become-too-big-as-jensen-huang-says-he-believes-megaspeed-did-not-divert-gpus-to-china/"
+            },
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang"
+            }
+          ]
+        },
+        {
+          "headline": "AMD's CTO expects the client PC market to shrink across all its products because of memory prices",
+          "detail": "AMD says high RAM prices will push more memory to servers while desktop and laptop demand falls.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/amd-cto-mark-papermaster-fewer-pc-purchases-free-up-memory-server/"
+            }
+          ]
+        },
+        {
+          "headline": "Intel CFO: no need to raise money, but foundry customers weigh equity stakes and prepayments",
+          "detail": "At UBS's conference David Zinsner said Intel has about $70B of liquidity; 14A capacity will only be built once customers commit. Intel also says it mass-produces very large 9x-reticle packages.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered"
+            },
+            {
+              "title": "Placera (news wire)",
+              "url": "https://www.placera.se/telegram/intel-intel-ser-investeringsintresse-fran-kunder-inom-kontraktstillverkning-20261204"
+            },
+            {
+              "title": "ZDNet Korea",
+              "url": "https://zdnet.co.kr/view/?no=20261204143035"
+            }
+          ]
+        },
+        {
+          "headline": "CNBC: Chinese satellite firm that helped Iran trained its AI on 16 Nvidia A800s",
+          "detail": "Iran reportedly used imagery from a Chang Guang satellite for strikes on US bases. The report does not show the satellite itself used AI, but it adds to pressure on Nvidia over China.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan"
+            },
+            {
+              "title": "Business Today (CNBC report)",
+              "url": "https://www.businesstoday.in/world/story/from-silicon-valley-to-orbit-how-nvidias-ai-chips-aided-iranian-targeting-of-us-forces-571164-2026-12-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "headline": "AMD extends its idle SSD-write fix to old Radeon RX 400 and 500 cards",
+          "detail": "Adrenalin 26.12.1 brings the fix for background SSD writes of up to 5 MB/s to older Polaris cards.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "ComputerBase: Adrenalin 26.12.1",
+              "url": "https://www.computerbase.de/news/grafikkarten/adrenalin-26-12-1-amd-fixt-ssd-schreibbug-jetzt-auch-auf-alten-grafikkarten.100656/"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/amd-extends-its-fix-for-idle-ssd-writes-that-hit-5-mb-s-to-older-radeon-rx-400-and-500-gpus-with-adrenalin-26-12-1/"
+            }
+          ]
+        },
+        {
+          "headline": "Users report SSD writes, crashes and flicker on GeForce driver 621.47",
+          "detail": "Forum posts blame the 1 December driver; Nvidia has not listed the issues and some users roll back. Only one report so far.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/nvidia-geforce-driver-621-47-bugs-ssd-writes-crashes-screen-flicker/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "category": "GPU",
+      "region": "US",
+      "direction": "flat",
+      "change": "~0-3% WoW",
+      "note": "Most cards are within a few percent of last week on Tom's Hardware's tracker (3 Dec): RTX 5090 $6,499, RTX 5080 $2,149 (+3%), RX 9070 XT $999 (+2%). The lowest live listings were RTX 5070 Ti $1,399 (Amazon) and RTX 5080 $2,120 (Walmart). Tom's tracker shows the RTX 5070 at $799 (-11%), but PC Gamer sees $950, so it is not an alert."
+    },
+    {
+      "category": "GPU",
+      "region": "DE",
+      "direction": "flat",
+      "change": "+0.5% WoW",
+      "note": "Cheapest RTX 5080 on Geizhals (via hardwaredealz) is 1,863.46 EUR (Zotac Solid Core OC), up from 1,853.44 EUR."
+    },
+    {
+      "category": "GPU",
+      "region": "UK",
+      "direction": "flat",
+      "change": "0% since 1 Dec",
+      "note": "PC Gamer's price watch: RTX 5090 £6,300, RTX 5080 £1,640, RTX 5070 Ti £1,318, RTX 5070 £770, RX 9070 XT £890. No newer listing data was found."
+    },
+    {
+      "category": "GPU",
+      "region": "JP",
+      "direction": "flat",
+      "change": "0% WoW",
+      "note": "Cheapest RTX 5070 is still ¥150,482 (MSI Ventus 2X OC, Amazon Japan, 6 Dec), close to its 3-month median of ¥149,474 but far above the 12-month low of ¥97,955."
+    },
+    {
+      "category": "GPU",
+      "region": "BG",
+      "direction": "flat",
+      "change": "0% WoW",
+      "note": "The cheapest RTX 5070 on Pazaruvaj stayed at 749.99 EUR (MSI Ventus 3X OC at Plasico) all week."
+    },
+    {
+      "category": "GPU",
+      "region": "Global",
+      "direction": "up",
+      "change": "+6% in November",
+      "note": "Hardware Unboxed's 10-country survey: GPU prices up 6% in November and 44% since July; only the RTX 5090 fell (-4%)."
+    },
+    {
+      "category": "RAM",
+      "region": "US",
+      "direction": "flat",
+      "change": "~$440-460",
+      "note": "The cheapest 32GB DDR5-6000 kit is about $439 on Tom's Hardware's index (1 Dec) and $459.99 on the cheapest listing we saw (Patriot Viper Venom CL36, Newegg, 3 Dec). 64GB DDR5-6000 costs $999.99, DDR4-3200 32GB $249.99."
+    },
+    {
+      "category": "RAM",
+      "region": "DE",
+      "direction": "up",
+      "change": "+8.6% in November",
+      "note": "German DDR5 retail prices rose another 8.6% in November (3DCenter index, 607% of July 2025). The cheapest 32GB DDR5-6000 kit was 525.99 EUR on Amazon.de on 2 Dec; most kits cost 525-620 EUR."
+    },
+    {
+      "category": "RAM",
+      "region": "Global",
+      "direction": "up",
+      "change": "Q4 contract +15-20%",
+      "note": "TrendForce expects DRAM contract prices to rise another 15-20% this quarter, so retail kits are unlikely to get cheaper soon."
+    },
+    {
+      "category": "CPU",
+      "region": "Global",
+      "direction": "flat",
+      "change": "no verified change",
+      "note": "No CPU price moves were reported this week and we found no fresh live listings to compare. CPUs are the one part not hit by the memory shortage directly."
+    }
+  ],
+  "alerts": [],
+  "prices": [
+    {
+      "model": "RTX 5090",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 6499.99,
+      "date": "2026-12-03",
+      "source": "Newegg (Gigabyte Gaming), via Tom's Hardware GPU tracker",
+      "msrp": 1999
+    },
+    {
+      "model": "RTX 5080",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 2120,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Walmart)",
+      "msrp": 999
+    },
+    {
+      "model": "RTX 5070 Ti",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 1399,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Amazon)",
+      "msrp": 749
+    },
+    {
+      "model": "RTX 5060 Ti 16GB",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 780,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Newegg)",
+      "msrp": 429
+    },
+    {
+      "model": "RX 9070 XT",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 980,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Newegg)",
+      "msrp": 599
+    },
+    {
+      "model": "RX 9070",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 900,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Amazon)",
+      "msrp": 549
+    },
+    {
+      "model": "RX 9060 XT 16GB",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 710,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Walmart)",
+      "msrp": 349
+    },
+    {
+      "model": "DDR5-6000 2x16GB (cheapest)",
+      "category": "RAM",
+      "region": "US",
+      "currency": "USD",
+      "price": 459.99,
+      "date": "2026-12-03",
+      "source": "Tom's Hardware RAM deals (Patriot Viper Venom CL36 at Newegg)"
+    },
+    {
+      "model": "DDR5 2x32GB (cheapest)",
+      "category": "RAM",
+      "region": "US",
+      "currency": "USD",
+      "price": 999.99,
+      "date": "2026-12-03",
+      "source": "Tom's Hardware RAM deals (Corsair Vengeance DDR5-6000 at Newegg)"
+    },
+    {
+      "model": "DDR4-3200 2x16GB",
+      "category": "RAM",
+      "region": "US",
+      "currency": "USD",
+      "price": 249.99,
+      "date": "2026-12-03",
+      "source": "Tom's Hardware RAM deals (G.Skill Ripjaws V at Newegg)"
+    },
+    {
+      "model": "RTX 5080",
+      "category": "GPU",
+      "region": "DE",
+      "currency": "EUR",
+      "price": 1863.46,
+      "date": "2026-12-06",
+      "source": "hardwaredealz.com / Geizhals (Zotac Solid Core OC)"
+    },
+    {
+      "model": "DDR5-6000 2x16GB (cheapest)",
+      "category": "RAM",
+      "region": "DE",
+      "currency": "EUR",
+      "price": 525.99,
+      "date": "2026-12-02",
+      "source": "Amazon.de (Patriot Viper Venom CL36), via drohnen.de"
+    },
+    {
+      "model": "RTX 5090",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 6300,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Overclockers UK)"
+    },
+    {
+      "model": "RTX 5080",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 1640,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (CCL)"
+    },
+    {
+      "model": "RTX 5070 Ti",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 1318,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Currys)"
+    },
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 770,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Overclockers UK)"
+    },
+    {
+      "model": "RTX 5060 Ti 16GB",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 729,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Currys)"
+    },
+    {
+      "model": "RX 9070 XT",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 890,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Scan)"
+    },
+    {
+      "model": "RX 9070",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 876,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Scan)"
+    },
+    {
+      "model": "RX 9060 XT 16GB",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 650,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Scan)"
+    },
+    {
+      "model": "Arc B580",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 500,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Overclockers UK)"
+    },
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 150482,
+      "date": "2026-12-06",
+      "source": "gpuprix.com (MSI Ventus 2X OC at Amazon Japan)"
+    },
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "BG",
+      "currency": "EUR",
+      "price": 749.99,
+      "date": "2026-12-06",
+      "source": "pazaruvaj.com (Plasico, MSI Ventus 3X OC)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tom's Hardware: lowest GPU prices (3 Dec)",
+      "url": "https://www.tomshardware.com/news/lowest-gpu-prices"
+    },
+    {
+      "title": "PC Gamer: graphics card price watch (1 Dec)",
+      "url": "https://www.pcgamer.com/best-graphics-card-deals-today"
+    },
+    {
+      "title": "Tom's Hardware: RAM deals (3 Dec)",
+      "url": "https://tomshardware.com/pc-components/ram/best-ram-memory-deals-ddr5-ddr4-2026-discount"
+    },
+    {
+      "title": "Tom's Hardware: RAM price index",
+      "url": "https://www.tomshardware.com/pc-components/ram/ram-price-index-2026-lowest-price-on-ddr5-and-ddr4-memory-of-all-capacities"
+    },
+    {
+      "title": "hardwaredealz: RTX 5080 prices",
+      "url": "https://www.hardwaredealz.com/hardware/gpu/nvidia-geforce-rtx-5080-16gb"
+    },
+    {
+      "title": "drohnen.de: RAM prices December 2026",
+      "url": "https://www.drohnen.de/104981/ram-preise-dezember-2026/"
+    },
+    {
+      "title": "gpuprix: RTX 5070 Japan",
+      "url": "https://gpuprix.com/japan/gpus/geforce-rtx-5070"
+    },
+    {
+      "title": "pazaruvaj.com: MSI RTX 5070 Ventus 3X OC",
+      "url": "https://www.pazaruvaj.com/p/msi-geforce-rtx-5070-ventus-3x-oc-12gb-gddr7-192bit-geforce-rtx-5070-12g-ventus-3x-oc-pP1186016392"
+    },
+    {
+      "title": "Notebookcheck: November GPU prices",
+      "url": "https://www.notebookcheck.net/RTX-5090-prices-finally-drop-but-prices-of-other-GPUs-rise-another-7-worldwide.1462929.0.html"
+    }
+  ]
+}

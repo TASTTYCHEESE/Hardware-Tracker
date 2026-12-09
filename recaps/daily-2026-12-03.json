@@ -1,0 +1,372 @@
+{
+  "id": "daily-2026-12-03",
+  "type": "daily",
+  "date": "2026-12-03",
+  "title": "Jensen Huang faces the Senate today; Zen 6 overclocking and 6 GHz leaks",
+  "summary": "A quiet day for launches. Jensen Huang testifies in public before the Senate Banking Committee today (3 December) on export controls, after House lawmakers accused him of 'willful blindness' following his closed-door testimony. Two new Zen 6 desktop leaks describe per-chiplet overclocking controls and clocks above 6 GHz, with a possible CES preview but retail sales only in the second half of 2027. AMD's CTO reportedly expects the PC market to shrink across AMD's whole client range because of memory prices. GPU and RAM prices did not move in a way we could verify.",
+  "takeaways": [
+    "No Zen 6 desktop chips are coming soon. Even if AMD shows them at CES, the leaker expects retail sales in the second half of 2027, so the leaks are not a reason to hold off an AM5 upgrade for months.",
+    "AMD expects client PC demand to fall next year because of memory prices. Do not expect DDR5 or prebuilt PC prices to ease soon.",
+    "Our watchlist cards did not drop 10% or more anywhere we could confirm on a live listing. The RTX 5070 in Bulgaria is still 749.99 EUR and the RTX 5070 Ti in the US is about $1,399.",
+    "If you use the Nvidia App and worry about SSD wear: Nvidia's official fix for the excessive background writes is Game Ready driver 621.40 or newer (see the correction to yesterday's item)."
+  ],
+  "sections": [
+    {
+      "category": "CPU",
+      "items": [
+        {
+          "headline": "Zen 6 'Olympic Ridge' leak: per-chiplet voltage curves, per-core clock floors and an NPU power limit",
+          "detail": "Yuri Bubily (1usmus), who makes the HYDRA Ryzen tuning tool, posted details on Patreon that he says come from Zen 6 firmware and telemetry. Curve Shaper would get five separate grids (CCD0, CCD1, Classic, Dense and LP cores) instead of one. Other claims: per-chiplet boost offsets and a Core Power Limit Offset, FCLK changes without a reboot or memory retraining, a third 'PBO Nitro' tier that may not come to every chip, a separate PBO limit and telemetry for the NPU, and 'CPPC Performance Priority', which gives chosen cores a minimum clock. Tom's Hardware and Wccftech both reported it, but everything comes from the one leaker and AMD has not commented.",
+          "status": "unverified",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/amd-zen-6-reportedly-brings-a-separate-voltage-curve-for-each-chiplet/"
+            },
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits"
+            }
+          ],
+          "update": {
+            "date": "2026-12-08",
+            "from": "rumor",
+            "note": "Followed for 5 days and still found no second independent source; only the original leak. No longer followed."
+          }
+        },
+        {
+          "headline": "Leaker: Zen 6 desktop chips pass 6 GHz, may be previewed at CES but sell in 2H 2027",
+          "detail": "Chiphell user zhangzhonghao claims Zen 6 desktop CPUs can run above 6.0 GHz. The highest boost clock on Ryzen 9000 today is 5.7 GHz. He says AMD may show Olympic Ridge at CES 2027, with retail sales unlikely before the second half of 2027. Reports put the chips on TSMC's N2X node with up to 24 cores across two CCDs. AMD has not confirmed any of this.",
+          "status": "unverified",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/amd-zen-6-based-desktop-cpus-can-reportedly-hit-6-0-ghz/"
+            }
+          ],
+          "update": {
+            "date": "2026-12-08",
+            "from": "rumor",
+            "note": "Followed for 5 days and still found no second independent source; only the original leak. No longer followed."
+          }
+        }
+      ]
+    },
+    {
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Jensen Huang testifies in public before the Senate Banking Committee today",
+          "detail": "The committee's hearing 'Protecting America's AI Advantage: Oversight of U.S. Export Controls' is on Thursday, 3 December 2026, at 10:00 am ET. The only listed witness is Jensen Huang, President and CEO of Nvidia. It follows his closed-door House testimony on 1 December about Megaspeed and chip diversion to China.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Senate Banking Committee: hearing page",
+              "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+            },
+            {
+              "title": "Fortune",
+              "url": "https://fortune.com/2026/11/13/senate-banking-committee-nvidia-jensen-huang-howard-lutnick/"
+            }
+          ]
+        },
+        {
+          "headline": "House lawmakers accuse Huang of 'willful blindness' after he acknowledged chips were diverted to China",
+          "detail": "After the 1 December closed-door session with the House China and Foreign Affairs committees, lawmakers said Huang could not recall key details about the Megaspeed affair, and that he acknowledged Nvidia chips had been diverted to China. Some accused him of 'willful blindness'. Nvidia's position is still that Megaspeed broke no law, and Huang denies any role in smuggling.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/jensen-huang-dodges-the-media-using-a-300k-decoy-car-after-his-testimony-lawmakers-say-he-entered-calling-nvidia-chip-smuggling-propaganda-and-left-admitting-diversion/"
+            }
+          ]
+        },
+        {
+          "headline": "AMD CTO: client PC market to decline across 'the entire set of SKUs' as memory prices bite",
+          "detail": "At the UBS Global Technology and AI Conference, AMD CTO Mark Papermaster reportedly said AMD expects the client market to decline in units next year, across its whole consumer lineup. He said weaker consumer demand would free up memory supply for AMD's server business, and that AMD stays 'very committed' to client. In November, AMD reported a 40% drop in gaming revenue and forecast a double-digit PC market decline in 2027. We found only one report of these remarks.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/amd-cto-mark-papermaster-fewer-pc-purchases-free-up-memory-server/"
+            }
+          ],
+          "update": {
+            "date": "2026-12-04",
+            "from": "rumor",
+            "note": "Wccftech also reported Papermaster's UBS remarks with the same quotes ('a decline in this market across the really, the entire set of SKUs'; 'a sequential decline and a unit decline next year'), so two outlets now report them."
+          }
+        }
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "category": "GPU",
+      "region": "US",
+      "direction": "flat",
+      "change": "~0% vs 30 Nov",
+      "note": "Cyber Monday prices mostly held on 1 December. PC Gamer lists the RTX 5070 Ti at $1,399 (Amazon), the RTX 5080 at $2,120 (Walmart) and the RTX 5090 at $6,500 (Newegg). Trackers disagree on the RTX 5070: Tom's Hardware shows $799 and PC Gamer $950, so we did not record a price."
+    },
+    {
+      "category": "GPU",
+      "region": "DE",
+      "direction": "flat",
+      "change": "0% vs 27 Nov",
+      "note": "The cheapest RTX 5080 on Geizhals (via hardwaredealz) is still about 1,853 EUR. gpuprix shows an MSI Ventus 3X OC Black at 1,597 EUR on Amazon.de (1 Dec), but no second source confirms it, so it is not an alert."
+    },
+    {
+      "category": "GPU",
+      "region": "BG",
+      "direction": "flat",
+      "change": "0% vs 2 Dec",
+      "note": "The cheapest RTX 5070 is still 749.99 EUR (MSI Ventus 3X OC at Plasico)."
+    },
+    {
+      "category": "RAM",
+      "region": "US",
+      "direction": "flat",
+      "change": "0% vs 27 Nov",
+      "note": "The cheapest 32GB DDR5-6000 kit is still $439 on Tom's Hardware's RAM tracker (1 Dec). A 32GB DDR5-6000 kit cost about $100-200 in October 2025."
+    }
+  ],
+  "alerts": [],
+  "prices": [
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "BG",
+      "currency": "EUR",
+      "price": 749.99,
+      "date": "2026-12-03",
+      "source": "pazaruvaj.com (Plasico, MSI Ventus 3X OC)"
+    },
+    {
+      "model": "RTX 5070 Ti",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 1399,
+      "msrp": 749,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Amazon); Tom's Hardware deals $1,399.99 (MSI Ventus 3X OC at Amazon)"
+    },
+    {
+      "model": "RTX 5090",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 6499,
+      "msrp": 1999,
+      "date": "2026-12-01",
+      "source": "Tom's Hardware GPU tracker (Gigabyte Gaming at Newegg); PC Gamer $6,500"
+    },
+    {
+      "model": "RTX 5080",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 2120,
+      "msrp": 999,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Walmart); Tom's Hardware tracker $2,149"
+    },
+    {
+      "model": "RTX 5060 Ti 16GB",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 780,
+      "msrp": 429,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Newegg); Tom's Hardware tracker $799"
+    },
+    {
+      "model": "RX 9070 XT",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 980,
+      "msrp": 599,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Newegg); Tom's Hardware deals $979.99"
+    },
+    {
+      "model": "RX 9070",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 900,
+      "msrp": 549,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Amazon); Tom's Hardware tracker $919"
+    },
+    {
+      "model": "RX 9060 XT 16GB",
+      "category": "GPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 710,
+      "msrp": 349,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Walmart); Tom's Hardware tracker $739"
+    },
+    {
+      "model": "DDR5-6000 2x16GB (cheapest)",
+      "category": "RAM",
+      "region": "US",
+      "currency": "USD",
+      "price": 439,
+      "date": "2026-12-01",
+      "source": "Tom's Hardware RAM price index"
+    },
+    {
+      "model": "RTX 5080",
+      "category": "GPU",
+      "region": "DE",
+      "currency": "EUR",
+      "price": 1853.44,
+      "date": "2026-12-03",
+      "source": "hardwaredealz.com / Geizhals (Zotac Solid OC White)"
+    },
+    {
+      "model": "RTX 5090",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 6300,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Overclockers UK)"
+    },
+    {
+      "model": "RTX 5080",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 1640,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (CCL)"
+    },
+    {
+      "model": "RTX 5070 Ti",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 1318,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Currys)"
+    },
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 770,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Overclockers UK)"
+    },
+    {
+      "model": "RTX 5060 Ti 16GB",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 729,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Currys)"
+    },
+    {
+      "model": "RX 9070 XT",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 890,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Scan)"
+    },
+    {
+      "model": "RX 9070",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 876,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Scan)"
+    },
+    {
+      "model": "RX 9060 XT 16GB",
+      "category": "GPU",
+      "region": "UK",
+      "currency": "GBP",
+      "price": 650,
+      "date": "2026-12-01",
+      "source": "PC Gamer price watch (Scan)"
+    },
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 150482,
+      "date": "2026-12-02",
+      "source": "gpuprix.com (MSI Ventus 2X OC at Amazon Japan)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Senate Banking Committee: hearing page",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    },
+    {
+      "title": "Tom's Hardware: Huang 'willful blindness'",
+      "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang"
+    },
+    {
+      "title": "Tom's Hardware: AMD CTO on memory and PC demand",
+      "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage"
+    },
+    {
+      "title": "Wccftech: Zen 6 overclocking leak",
+      "url": "https://wccftech.com/amd-zen-6-reportedly-brings-a-separate-voltage-curve-for-each-chiplet/"
+    },
+    {
+      "title": "Wccftech: Zen 6 above 6 GHz",
+      "url": "https://wccftech.com/amd-zen-6-based-desktop-cpus-can-reportedly-hit-6-0-ghz/"
+    },
+    {
+      "title": "PC Gamer: graphics card price watch (1 Dec)",
+      "url": "https://www.pcgamer.com/best-graphics-card-deals-today"
+    },
+    {
+      "title": "Tom's Hardware: GPU price tracker (1 Dec)",
+      "url": "https://www.tomshardware.com/news/lowest-gpu-prices"
+    },
+    {
+      "title": "Tom's Hardware: RAM price index (1 Dec)",
+      "url": "https://www.tomshardware.com/pc-components/ram/ram-price-index-2026-lowest-price-on-ddr5-and-ddr4-memory-of-all-capacities"
+    },
+    {
+      "title": "pazaruvaj.com: MSI RTX 5070 Ventus 3X OC",
+      "url": "https://www.pazaruvaj.com/p/msi-geforce-rtx-5070-ventus-3x-oc-12gb-gddr7-192bit-geforce-rtx-5070-12g-ventus-3x-oc-pP1186016392"
+    },
+    {
+      "title": "hardwaredealz: RTX 5080 prices",
+      "url": "https://www.hardwaredealz.com/hardware/gpu/nvidia-geforce-rtx-5080-16gb"
+    },
+    {
+      "title": "gpuprix: RTX 5080 Germany",
+      "url": "https://gpuprix.com/de/germany/gpus/geforce-rtx-5080"
+    },
+    {
+      "title": "gpuprix: RTX 5070 Japan",
+      "url": "https://gpuprix.com/japan/gpus/geforce-rtx-5070"
+    }
+  ]
+}

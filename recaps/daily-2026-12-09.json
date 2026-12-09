@@ -1,0 +1,111 @@
+{
+  "id": "daily-2026-12-09",
+  "type": "daily",
+  "date": "2026-12-09",
+  "title": "Nova Lake 28-core chip shows up in Geekbench; GeForce 621.47 driver complaints grow",
+  "summary": "A 28-core Core Ultra 9 4950K engineering sample appeared in Geekbench, giving the first rough look at Nova Lake-S performance ahead of CES on 5 January. Complaints about Nvidia's GeForce 621.47 driver keep piling up, and Intel's Arc Pro B65 Super is now confirmed through partner launches. No watchlist price drop could be verified on a live listing.",
+  "takeaways": [
+    "Nova Lake-S looks about 10% faster single-core than the Core Ultra 9 285K in this leak, but the chip is a pre-release sample on old Geekbench versions; treat it as a rough hint.",
+    "If you are on GeForce 621.47 and see black screens or crashes, rolling back to 617.42 is what affected users report; Nvidia has not acknowledged the problems yet.",
+    "Chinese wholesale RTX 5080 prices fell this week, but these are untaxed channel prices, not something you can buy at that price elsewhere.",
+    "No watchlist price fell 10% or hit a new low on a live listing we could check today."
+  ],
+  "sections": [
+    {
+      "category": "GPU",
+      "items": [
+        {
+          "headline": "GeForce driver 621.47 draws black-screen, crash and stutter reports across RTX 3060 to RTX 5090",
+          "detail": "Users on Nvidia's own 621.47 feedback thread report black screens with DLSS on an RTX 5090, dual-monitor blackouts on an RTX 4090 and Unreal Engine 5 shader crashes on an RTX 5060 Ti. Some roll back to 617.42 with a clean install. Nvidia has not acknowledged these issues and no hotfix is known. These are user reports, and at least one was traced to a loose power cable.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Notebookcheck",
+              "url": "https://www.notebookcheck.net/Nvidia-s-latest-GeForce-driver-triggers-black-screens-crashes-and-stutters-on-flagship-RTX-GPUs-in-Unreal-Engine-5-titles.1471375.0.html"
+            }
+          ]
+        },
+        {
+          "headline": "GALAX RTX 5080 HOF wholesale price in China falls 12.3% in one day",
+          "detail": "A Chinese price tracker (Diannaobaojia) recorded the GALAX RTX 5080 HOF Pro Black Soul OC dropping from 17,100 to 15,000 yuan, with smaller cuts on other RTX 5080 and RTX 5060 models. These are untaxed wholesale reference prices, not retail.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/galax-rtx-5080-hof-pro-black-soul-oc-price-drops-by-12-3-in-china/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "CPU",
+      "items": [
+        {
+          "headline": "Core Ultra 9 4950K, a 28-core Nova Lake-S sample, appears in Geekbench",
+          "detail": "The leaked chip has 8 P-cores, 16 E-cores and 4 low-power E-cores with 36 MB L3. Geekbench 5 scores of about 2,643 single and 28,588 multi are roughly 10% and 9% above the Core Ultra 9 285K. Results come from old Geekbench versions on pre-release hardware with unknown power limits, so they are not a final verdict. Intel is expected to detail Core Ultra Series 4 at CES.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Notebookcheck",
+              "url": "https://www.notebookcheck.net/Intel-Core-Ultra-9-4950K-Nova-Lake-processor-shows-up-on-Geekbench-with-promising-CPU-performance.1472057.0.html"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "RAM",
+      "items": [
+        {
+          "headline": "SK hynix reportedly studies putting AI inference math inside the HBM base die",
+          "detail": "SK hynix is said to be looking at HBM whose base die handles simple inference operations to cut data movement, power and heat, with a target around 2030. It is a research direction, not a product, and it is aimed at AI accelerators rather than PC memory.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/sk-hynix-handle-ai-inference-math-inside-hbm-base-die-by-2030/"
+            },
+            {
+              "title": "Notebookcheck",
+              "url": "https://www.notebookcheck.net/SK-hynix-wants-its-HBM-to-share-the-GPU-s-AI-workload.1471888.0.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Ex-Samsung researcher's sentence in 18nm DRAM theft case cut from 7 to 5 years",
+          "detail": "The sentence was reduced after he testified against former CXMT colleagues, in the case over stolen Samsung 18nm DRAM technology.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/ex-samsung-researchers-7-year-prison-sentence-in-18nm-dram-theft-case-cut-to-5-years-after-he-testified-against-former-cxmt-colleagues/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "alerts": [],
+  "prices": [],
+  "sources": [
+    {
+      "title": "Wccftech",
+      "url": "https://wccftech.com/"
+    },
+    {
+      "title": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Topics.92152.0.html"
+    }
+  ]
+}

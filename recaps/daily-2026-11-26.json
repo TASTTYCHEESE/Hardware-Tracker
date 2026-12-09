@@ -31,24 +31,34 @@
     {
      "headline": "Nvidia reportedly cuts gaming GPU supply to partners by 20-30%",
      "detail": "Board partners were reportedly told of a 20-30% cut in GeForce supply for Q4, which would push prices up further. Earlier cuts of up to 20% were reported in January.",
-     "status": "rumor",
+     "status": "unverified",
      "sources": [
       {
        "title": "Wccftech",
        "url": "https://wccftech.com/nvidia-notifies-board-partners-of-20-30-reduction-in-gaming-gpu-supply/"
       }
-     ]
+     ],
+     "update": {
+      "date": "2026-12-02",
+      "from": "rumor",
+      "note": "Followed for 5 days and still found no second independent source or official confirmation, so we stopped following it. Nvidia has not commented. US prices for the cards stayed flat through Cyber Monday."
+     }
     },
     {
      "headline": "Cheapest RTX 5070 in Japan up 44% in four months",
      "detail": "The lowest RTX 5070 listing in Japan reportedly rose from about $651 to $940; most models sell for over $1,100.",
-     "status": "rumor",
+     "status": "unverified",
      "sources": [
       {
        "title": "Wccftech",
        "url": "https://wccftech.com/nvidia-rtx-5070s-cheapest-listing-in-japan-climbs-44-in-four-months/"
       }
-     ]
+     ],
+     "update": {
+      "date": "2026-12-02",
+      "from": "rumor",
+      "note": "Followed for 5 days and still found no second independent source or official confirmation, so we stopped following it. On 1 December gpuprix listed the cheapest RTX 5070 in Japan at ¥150,482, close to its 3-month median of ¥149,473."
+     }
     }
    ]
   },
@@ -58,7 +68,7 @@
     {
      "headline": "Nova Lake: Core Ultra 9 4970K BFC reportedly boosts to 5.5 GHz",
      "detail": "A new leak gives the flagship Nova Lake-S chip with big cache (BFC, up to 144 MB) a 5.5 GHz turbo and lists more SKUs. The 28-core 4970K BFC first leaked in October (Tom's Hardware, TechPowerUp).",
-     "status": "rumor",
+     "status": "unverified",
      "sources": [
       {
        "title": "Wccftech",
@@ -68,7 +78,12 @@
        "title": "Tom's Hardware (October leak)",
        "url": "https://www.tomshardware.com/pc-components/cpus/rumored-intel-nova-lake-table-lists-three-bfc-chips-with-up-to-144mb-of-l3-next-gen-cpu-lineup-takes-shape-with-up-to-28-cores-in-core-ultra-9-4970k-bfc"
       }
-     ]
+     ],
+     "update": {
+      "date": "2026-12-02",
+      "from": "rumor",
+      "note": "Followed for 5 days and still found no second independent source or official confirmation, so we stopped following it. Intel confirmed the Core Ultra Series 4 name on 1 December but gave no SKUs or clocks."
+     }
     }
    ]
   },
@@ -78,24 +93,34 @@
     {
      "headline": "TSMC filings point to a $22.6B 2nm fab in Texas",
      "detail": "Texas Comptroller filings reportedly describe a 2nm fab in Brazos County, built 2027-2031 with about 2,099 jobs. TSMC hasn't announced it, and other reports name different sites and amounts.",
-     "status": "rumor",
+     "status": "unverified",
      "sources": [
       {
        "title": "Wccftech",
        "url": "https://wccftech.com/tsmc-plans-22-6-billion-chip-fab-with-2nm-tech-in-brazos-county-texas-with-construction-from-2027-to-2031-and-2099-jobs-filings-show/"
       }
-     ]
+     ],
+     "update": {
+      "date": "2026-12-02",
+      "from": "rumor",
+      "note": "Followed for 5 days and still found no second independent source or official confirmation, so we stopped following it."
+     }
     },
     {
      "headline": "Nvidia B300 lead times reportedly up to 40 weeks",
      "detail": "China Times, citing supply-chain sources: new B300 orders wait up to 40 weeks, GB300 14-26 weeks; it also says RTX 60 production could be delayed.",
-     "status": "rumor",
+     "status": "unverified",
      "sources": [
       {
        "title": "Wccftech (citing China Times)",
        "url": "https://wccftech.com/nvidia-faces-booming-demand-despite-woes-as-b300-lead-times-reportedly-stretch-to-40-weeks-for-new-orders-gb300-buyers-now-face-14-to-26-weeks-says-report/"
       }
-     ]
+     ],
+     "update": {
+      "date": "2026-12-02",
+      "from": "rumor",
+      "note": "Followed for 5 days and still found no second independent source or official confirmation, so we stopped following it."
+     }
     }
    ]
   },
@@ -135,13 +160,18 @@
     {
      "headline": "Adobe Acrobat Chrome extension blamed for heavy SSD writes",
      "detail": "A user measured over 300GB of writes in three days on an idle PC from the extension. One report so far.",
-     "status": "rumor",
+     "status": "unverified",
      "sources": [
       {
        "title": "Wccftech",
        "url": "https://wccftech.com/your-chrome-extensions-could-be-silently-wearing-out-your-ssd-adobe-acrobat-extension-implicated-in-over-300gb-of-write-activity-in-just-three-days/"
       }
-     ]
+     ],
+     "update": {
+      "date": "2026-12-02",
+      "from": "rumor",
+      "note": "Followed for 5 days and still found no second independent source or official confirmation, so we stopped following it."
+     }
     }
    ]
   }

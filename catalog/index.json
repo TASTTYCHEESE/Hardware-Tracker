@@ -1,19 +1,19 @@
 {
- "version": "2026-11-26T0449",
- "updated": "2026-11-26T04:49Z",
+ "version": "2026-12-07T0504",
+ "updated": "2026-12-07T05:04Z",
  "categories": [
   {
    "id": "cpu",
    "name": "Processors (CPUs)",
    "group": "hardware",
    "description": "Desktop, laptop and server processors, from early chips to the newest releases.",
-   "count": 1166,
+   "count": 1174,
    "makers": 30,
    "years": [
     1971,
-    2025
+    2026
    ],
-   "bytes": 500106,
+   "bytes": 503936,
    "file": "cpu.json"
   },
   {
@@ -21,13 +21,13 @@
    "name": "Graphics cards (GPUs)",
    "group": "hardware",
    "description": "Every graphics chip since 1986 with full specifications, plus retail cards from MSI, Asus, Gigabyte, Sapphire and the other board partners.",
-   "count": 9371,
+   "count": 9372,
    "makers": 46,
    "years": [
     1986,
-    2025
+    2026
    ],
-   "bytes": 5419509,
+   "bytes": 5420217,
    "file": "gpu.json"
   },
   {
@@ -319,7 +319,7 @@
     2013,
     2026
    ],
-   "bytes": 14923,
+   "bytes": 14921,
    "file": "vr-headset.json"
   },
   {

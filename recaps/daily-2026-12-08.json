@@ -1,0 +1,263 @@
+{
+  "id": "daily-2026-12-08",
+  "type": "daily",
+  "date": "2026-12-08",
+  "title": "AMD unveils FSR Diamond; DDR4 Raptor Lake Next leaks as a cheap Nova Lake alternative",
+  "summary": "AMD officially announced FSR Diamond, its next upscaling suite with neural rendering on the way. On CPUs, a Core 2000 'Raptor Lake Next' leak points to cheap DDR4-compatible chips, and an ASUS listing shows a Nova Lake-H Zenbook 14 ahead of CES. Nvidia faces another investor suit over Huang's reinstatement, and TSMC blames tool shortages for tight wafer supply. No notable price drops on the watchlist.",
+  "takeaways": [
+    "DDR4-compatible Raptor Lake Next could become the budget way around high DDR5 prices, but it is only a leak and not expected before 2027.",
+    "FSR Diamond is official, but nobody knows yet which Radeon cards will run it; do not buy a GPU for it.",
+    "Nova Lake laptops and desktops are coming into view for CES on 5 January; if you can wait a month, wait.",
+    "No real price relief today: no watchlist price fell 10% or hit a new low on a live listing we could check."
+  ],
+  "sections": [
+    {
+      "category": "GPU",
+      "items": [
+        {
+          "headline": "AMD unveils FSR Diamond, its next upscaling suite with neural rendering in the works",
+          "detail": "AMD has officially announced FSR Diamond, built alongside Project Helix, and says neural rendering is coming. Which PC GPUs will support it, and whether older Radeon cards get it, is not settled yet. Comparisons with Nvidia's DLSS 5 are the press's view, not AMD's claim.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/amd-officially-unveils-fsr-diamond-a-next-gen-upscaling-suite-built-alongside-project-helix-for-the-future-of-gaming/"
+            },
+            {
+              "title": "PC Gamer",
+              "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-announces-next-gen-fsr-diamond-ai-enhanced-upscaling-for-future-xbox-consoles-but-the-question-is-whether-its-coming-to-pc-and-which-gpus-will-support-it"
+            },
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus"
+            }
+          ]
+        },
+        {
+          "headline": "GUNNIR lists an Arc Pro B65 Super with a blower cooler and a single 16-pin connector",
+          "detail": "GUNNIR's Arc Pro B65 Super TF-S 32G uses Intel's new workstation chip: 20 Xe2 cores, 32GB GDDR6 with ECC on a 256-bit bus, up to 2.75 GHz and 260 W board power through one 16-pin connector. No price or availability yet. Reported by one outlet (citing VideoCardz).",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/gunnir-launches-arc-pro-b65-super-card/"
+            },
+            {
+              "title": "TweakTown (ASUS B65 Super)",
+              "url": "https://www.tweaktown.com/news/115106/asus-launches-a-faster-32gb-intel-arc-pro-b65-super-delivering-up-to-91-percent-of-the-b70s-ai-performance/index.html"
+            },
+            {
+              "title": "Intel newsroom",
+              "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html"
+            }
+          ],
+          "update": {
+            "date": "2026-12-09",
+            "from": "rumor",
+            "note": "Now confirmed: Intel's Arc Pro B65 Super is official and partners including GUNNIR and ASUS have launched cards (Intel, TweakTown, GUNNIR release)."
+          }
+        }
+      ]
+    },
+    {
+      "category": "CPU",
+      "items": [
+        {
+          "headline": "Leak: Intel 'Core 2000' Raptor Lake Next chips look almost identical to today's Raptor Lake, with DDR4 support",
+          "detail": "A leaked list of Core 2000 desktop and mobile SKUs shows specs very close to current 13th/14th-gen parts. They are pitched as cheap, DDR4-compatible alternatives to Nova Lake, which matters while DDR5 costs about $440 for 32GB. Earlier leaks pointed to LGA 1700 and the first half of 2027. Intel has not announced them.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/intel-raptor-lake-next-core-2000-desktop-mobile-cpu-family-leak/"
+            }
+          ]
+        },
+        {
+          "headline": "ASUS listing shows a Zenbook 14 with Nova Lake-H and a 45 TOPS NPU",
+          "detail": "An ASUS listing points to a Zenbook 14 built on Intel's Nova Lake-H laptop chips, with an NPU rated at 45 TOPS. Intel is expected to reveal Core Ultra Series 4 at CES on 5 January.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/asus-lists-nova-lake-h-zenbook-14-laptop/"
+            }
+          ]
+        },
+        {
+          "headline": "Report: Intel could bring Hyper-Threading back with Hammer Lake",
+          "detail": "A report says Intel may reintroduce Hyper-Threading in its later Hammer Lake CPUs, after dropping it from Lunar Lake and Arrow Lake. This is far off and unconfirmed.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/intel-could-bring-back-hyper-threading-for-hammer-lake-cpus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "RAM",
+      "items": [
+        {
+          "headline": "China's draft export rule could block Samsung and SK hynix's reported NAND patent deals with YMTC",
+          "detail": "Under a draft Chinese rule, exporting 3D NAND wafer-bonding technology would need Beijing's approval. That could hit the reported deals in which Samsung and SK hynix license YMTC's bonding patents. It is a draft and the licensing deals themselves are reports.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval"
+            }
+          ]
+        },
+        {
+          "headline": "Micron Taiwan union leaders start an indefinite hunger strike",
+          "detail": "Union leaders at Micron's Taiwan fabs began a hunger strike at Taoyuan City Hall because the city has not recognised their new cross-site union, despite a profit-sharing deal with workers. Micron's Taiwan sites make much of its DRAM and HBM, but there is no report of an effect on output. The earlier bonus dispute and strike were widely reported.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers"
+            },
+            {
+              "title": "Focus Taiwan (earlier strike background)",
+              "url": "https://focustaiwan.tw/business/202610220016"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Investor reportedly sues Nvidia over Huang's reinstatement, alleging he misled the board",
+          "detail": "A new complaint reportedly says Jensen Huang lied to the board for a year and that the board acts at his direction. It adds to earlier shareholder suits over the affair, which were widely reported. This one comes a day after Nvidia missed its 10-Q deadline.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges"
+            },
+            {
+              "title": "Korea Times (earlier suit)",
+              "url": "https://www.koreatimes.co.kr/world/20261111/nvidia-and-jensen-huang-face-shareholder-lawsuit-alleging-investors-were-misled-about-spy-affair"
+            }
+          ]
+        },
+        {
+          "headline": "TSMC's leader blames chip-tool shortages for maxed-out wafer supply, calling out ASML, Lam and Applied",
+          "detail": "TSMC's leader reportedly put the CEOs of ASML, Lam Research and Applied Materials on the spot, saying shortages of fab tools are the root cause of the compute shortage. For buyers this means tight supply of GPUs and memory is not just a demand problem.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply"
+            }
+          ]
+        },
+        {
+          "headline": "Report: Google and MediaTek interested in Intel's EMIB-T packaging alongside TSMC",
+          "detail": "A report says Google and MediaTek are looking at Intel Foundry's EMIB-T packaging as well as TSMC's. Intel said last week that EMIB-T has its first customer tape-out, without naming the customer.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/google-mediatek-rumored-to-be-interested-in-using-tsmcs-packaging-along-with-intels-emib-t-due-to-several-factors-says-report/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "headline": "Docusign reportedly moved 300 TB to Azure because it could not get server hardware",
+          "detail": "A report says Docusign moved about 300 TB of contract data to Microsoft Azure because server shortages made buying its own hardware hard. It is an example of the memory and server squeeze reaching ordinary companies.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "alerts": [],
+  "prices": [],
+  "sources": [
+    {
+      "title": "Wccftech",
+      "url": "https://wccftech.com/amd-officially-unveils-fsr-diamond-a-next-gen-upscaling-suite-built-alongside-project-helix-for-the-future-of-gaming/"
+    },
+    {
+      "title": "PC Gamer",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-announces-next-gen-fsr-diamond-ai-enhanced-upscaling-for-future-xbox-consoles-but-the-question-is-whether-its-coming-to-pc-and-which-gpus-will-support-it"
+    },
+    {
+      "title": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus"
+    },
+    {
+      "title": "Wccftech",
+      "url": "https://wccftech.com/gunnir-launches-arc-pro-b65-super-card/"
+    },
+    {
+      "title": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips"
+    },
+    {
+      "title": "Wccftech",
+      "url": "https://wccftech.com/intel-raptor-lake-next-core-2000-desktop-mobile-cpu-family-leak/"
+    },
+    {
+      "title": "Wccftech",
+      "url": "https://wccftech.com/asus-lists-nova-lake-h-zenbook-14-laptop/"
+    },
+    {
+      "title": "Wccftech",
+      "url": "https://wccftech.com/intel-could-bring-back-hyper-threading-for-hammer-lake-cpus/"
+    },
+    {
+      "title": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval"
+    },
+    {
+      "title": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers"
+    },
+    {
+      "title": "Focus Taiwan (earlier strike background)",
+      "url": "https://focustaiwan.tw/business/202610220016"
+    },
+    {
+      "title": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges"
+    },
+    {
+      "title": "Korea Times (earlier suit)",
+      "url": "https://www.koreatimes.co.kr/world/20261111/nvidia-and-jensen-huang-face-shareholder-lawsuit-alleging-investors-were-misled-about-spy-affair"
+    },
+    {
+      "title": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply"
+    },
+    {
+      "title": "Wccftech",
+      "url": "https://wccftech.com/google-mediatek-rumored-to-be-interested-in-using-tsmcs-packaging-along-with-intels-emib-t-due-to-several-factors-says-report/"
+    },
+    {
+      "title": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise"
+    }
+  ]
+}
