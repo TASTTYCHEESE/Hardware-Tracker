@@ -146,7 +146,7 @@ def build_gpus():
         it = {
             "id": slug(f"{g['manufacturer']}-{g['name']}-{g.get('tpu_id') or ''}"),
             "name": g["name"], "maker": g["manufacturer"], "date": date, "year": int(date[:4]) if date else None,
-            "generation": g.get("generation"), "architecture": g.get("architecture"), "gpu_chip": g.get("gpu_name"),
+            "generation": re.sub(r"(?<=[A-Za-z0-9])\(", " (", g.get("generation") or "") or None, "architecture": g.get("architecture"), "gpu_chip": g.get("gpu_name"),
             "foundry": g.get("foundry"), "process_nm": g.get("process_size_nm"),
             "transistors_m": num(g.get("transistor_count_m")), "die_mm2": num(g.get("die_size_mm2")),
             "bus": g.get("bus_interface"),

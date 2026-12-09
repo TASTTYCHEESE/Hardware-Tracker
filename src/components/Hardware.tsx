@@ -368,6 +368,9 @@ function CategoryView({
       </select>
     );
   const filtersOn = !!(q || maker || from || to || Object.values(extra).some(Boolean));
+  // On a phone the filter dropdowns fold away behind one button, so the list starts near the top of the screen.
+  const [showFilters, setShowFilters] = useState(false);
+  const activeFilters = [maker, from, to, ...Object.values(extra)].filter(Boolean).length;
 
   return (
     <div className="page hw-page">
@@ -404,7 +407,11 @@ function CategoryView({
             ← All categories
           </button>
           <div className="hw-filters">
-            <input className="search" placeholder={`Search ${info.count.toLocaleString()} ${midSentence(info.name)}…`} value={q} onChange={(e) => setQ(e.target.value)} autoFocus />
+            <input className="search" placeholder={`Search ${info.count.toLocaleString()} ${midSentence(info.name)}…`} value={q} onChange={(e) => setQ(e.target.value)} autoFocus={!matchMedia('(pointer: coarse)').matches} />
+            <button className={showFilters ? 'btn small hw-ftoggle on' : 'btn small ghost hw-ftoggle'} onClick={() => setShowFilters((v) => !v)}>
+              {showFilters ? 'Hide filters' : activeFilters ? `Filters (${activeFilters})` : 'Filters & sort'}
+            </button>
+            <div className={showFilters ? 'hw-extra open' : 'hw-extra'}>
             {options.kind && extraSelect('kind', options.kind)}
             {options.maker && (
               <select className="select" value={maker} onChange={(e) => setMaker(e.target.value)}>
@@ -469,6 +476,7 @@ function CategoryView({
                 Clear filters
               </button>
             )}
+            </div>
           </div>
           <div className="muted small hw-count">
             {filtered.length.toLocaleString()} {filtered.length === 1 ? 'result' : 'results'}

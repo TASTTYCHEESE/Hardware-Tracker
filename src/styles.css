@@ -690,3 +690,19 @@ textarea {
 .sort-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
 .sort-arrow { font-size: 9px; opacity: 0.45; }
 .sort-th.on .sort-arrow { opacity: 1; }
+
+/* Hardware filters: inline on desktop, folded behind one button on a phone. */
+.hw-extra { display: contents; }
+.hw-ftoggle { display: none; }
+@media (max-width: 760px) {
+  .hw-filters .search { flex: 1 1 0; min-width: 0; }
+  .hw-ftoggle { display: inline-flex; flex: none; }
+  .hw-extra { display: none; }
+  .hw-extra.open { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }
+  .hw-extra .select { max-width: 100%; flex: 1 1 140px; }
+  .st-inner .hw-table td.hw-name, .hw-table td.hw-name { max-width: none; }
+  .hw-table td.hw-name > div { min-width: 44vw; }
+}
+/* Build slots: long option names (coolers, cases) must not push the dropdown past the card on a phone. */
+.build-slot > * { min-width: 0; }
+.build-slot select { width: 100%; max-width: 100%; }
