@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { AppData } from '../lib/useData';
-import { androidUpdateStatus, api, openAndroidInstallSettings } from '../lib/platform';
+import { androidUpdateStatus, api, DEV_BUILD, openAndroidInstallSettings } from '../lib/platform';
 import { DEFAULT_FEEDS } from '../lib/feeds';
 import { LanguagePicker } from './LanguagePicker';
 import { HeadlineHistory } from './HeadlineHistory';
@@ -241,7 +241,7 @@ export function SettingsPage({ data }: { data: AppData }) {
       </section>
 
       <p className="app-version-line">
-        <span translate="no">Hardware Tracker</span> <strong>version {info?.version ?? ''}</strong>
+        <span translate="no">Hardware Tracker</span> <strong>version {info?.version ?? ''}</strong>{DEV_BUILD && <span className="dev-build inline" translate="no">Dev build</span>}
         <span className="muted"> · {api.platform === 'android' ? 'Android app' : api.platform === 'web' ? 'web app' : 'desktop app'}</span>
       </p>
     </div>

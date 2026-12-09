@@ -32,6 +32,11 @@ android {
         }
     }
     buildTypes {
+        // Dev builds for the owner's testing: a separate app ("HT Dev") that installs next to the real one.
+        debug {
+            applicationIdSuffix ".dev"
+            versionNameSuffix "-dev"
+        }
         release {
             if (System.getenv("HWT_KEYSTORE")) signingConfig signingConfigs.release
             minifyEnabled false

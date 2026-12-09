@@ -8,6 +8,8 @@ const CATALOG_URL = 'https://raw.githubusercontent.com/TASTTYCHEESE/Hardware-Tra
 // Dev builds (VITE_BUNDLED_CATALOG=1) read the catalog shipped inside the app first, so unreleased
 // catalog changes can be tried before they're published.
 const BUNDLED_FIRST = import.meta.env.VITE_BUNDLED_CATALOG === '1';
+/** Test builds made for the owner (built with VITE_BUNDLED_CATALOG=1) say "Dev build" under the version. Public releases never set it. */
+export const DEV_BUILD = BUNDLED_FIRST;
 
 interface Settings {
   dataDir?: string;

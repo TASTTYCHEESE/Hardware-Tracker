@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Reader } from './components/Reader';
-import { api } from './lib/platform';
+import { api, DEV_BUILD } from './lib/platform';
 import { useData } from './lib/useData';
 import { Overview } from './components/Overview';
 import { News } from './components/News';
@@ -320,6 +320,7 @@ export default function App() {
           {version && (
             <button className="app-version" onClick={() => nav({ section: 'updates', sub: '', cat: null, item: null })} title="What's new">
               Version {version}
+              {DEV_BUILD && <span className="dev-build" translate="no">Dev build</span>}
             </button>
           )}
         </div>
