@@ -1,3 +1,4 @@
+import { SortTh } from './SortTh';
 import { uiLocale } from '../lib/locale';
 import { keepCatalogNames } from '../lib/i18n';
 import { useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
@@ -479,6 +480,7 @@ function CategoryView({
                       const d = sort === `col:${c.k}:1` ? 1 : sort === `col:${c.k}:-1` ? -1 : 0;
                       return <SortTh key={c.k} label={c.label} dir={d} onClick={() => setSort(`col:${c.k}:${d === 1 ? -1 : 1}`)} />;
                     })}
+                    <th className="hw-fill" aria-hidden="true" />
                   </tr>
                 </thead>
                 <tbody>
@@ -509,6 +511,7 @@ function CategoryView({
                           {it[c.k] === undefined ? <span className="muted">–</span> : formatValue(it[c.k], c.unit)}
                         </td>
                       ))}
+                      <td className="hw-fill" aria-hidden="true" />
                     </tr>
                   ))}
                 </tbody>
@@ -743,14 +746,3 @@ function Detail({
   );
 }
 
-/** Clickable column header: click to sort by it, click again to reverse. Arrow shows the direction. */
-function SortTh({ label, dir, onClick }: { label: string; dir: 0 | 1 | -1; onClick: () => void }) {
-  return (
-    <th className={dir ? 'sort-th on' : 'sort-th'} aria-sort={dir === 1 ? 'ascending' : dir === -1 ? 'descending' : 'none'}>
-      <button type="button" className="sort-btn" onClick={onClick} title={`Sort by ${label}`}>
-        {label}
-        <span className="sort-arrow" aria-hidden="true">{dir === 1 ? '▲' : dir === -1 ? '▼' : '↕'}</span>
-      </button>
-    </th>
-  );
-}

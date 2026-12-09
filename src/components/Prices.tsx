@@ -1,3 +1,4 @@
+import { SortTh } from './SortTh';
 import { uiLocale } from '../lib/locale';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { convert, loadRates, type Currency, type Rates } from '../lib/fx';
@@ -35,8 +36,10 @@ const shortDate = (d: string) =>
 const CAT_ORDER = ['GPU', 'CPU', 'RAM', 'Other'];
 const ORDER = COUNTRY_CODES as string[];
 
-type PSort = 'product' | 'high' | 'low' | 'recent' | 'past' | 'msrp' | 'value';
-const PSORTS: [PSort, string][] = [
+type BaseSort = 'product' | 'high' | 'low' | 'recent' | 'past' | 'msrp' | 'value';
+/** A preset from the dropdown, or a clicked column header (`col:<key>:<1 up | -1 down>`). */
+type PSort = BaseSort | `col:${string}:${1 | -1}`;
+const PSORTS: [BaseSort, string][] = [
   ['product', 'Product (A–Z)'],
   ['high', 'Highest change (biggest rise)'],
   ['low', 'Lowest change (biggest drop)'],
@@ -164,7 +167,39 @@ export function Prices({ data }: { data: AppData }) {
       CAT_ORDER.indexOf(a.last.category) - CAT_ORDER.indexOf(b.last.category) ||
       a.last.model.localeCompare(b.last.model) ||
       ORDER.indexOf(a.last.region) - ORDER.indexOf(b.last.region);
-    const cmp: Record<PSort, (a: Row, b: Row) => number> = {
+    // Money columns compare in the currency shown, so mixed countries sort sensibly.
+    const conv = (v: number | undefined, cur: string) => (v === undefined ? undefined : shown(v, cur) ?? v);
+    const colVal: Record<string, (r: Row) => number | string | undefined> = {
+      product: (r) => r.last.model,
+      market: (r) => REGION_LABEL[r.last.region],
+      latest: (r) => conv(r.last.price, r.last.currency),
+      msrp: (r) => conv(r.msrp, r.last.currency),
+      vsmsrp: (r) => r.vsMsrp,
+      change: (r) => r.ch,
+      total: (r) => r.total,
+      lowhigh: (r) => (r.s.length > 1 ? conv(r.low, r.last.currency) : undefined),
+      value: (r) => conv(r.value, r.last.currency),
+      points: (r) => r.s.length,
+      changed: (r) => r.changed,
+      asof: (r) => r.last.date,
+    };
+    const m = /^col:(\w+):(-?1)$/.exec(sort);
+    if (m && colVal[m[1]]) {
+      const get = colVal[m[1]], dir = Number(m[2]);
+      const grouped = m[1] === 'value'; // value is per point or per GB, only comparable within a category
+      return list.sort((a, b) => {
+        if (grouped) {
+          const g = CAT_ORDER.indexOf(a.last.category) - CAT_ORDER.indexOf(b.last.category);
+          if (g) return g;
+        }
+        const x = get(a), y = get(b);
+        const miss = missingLast(x, y);
+        if (miss) return miss;
+        const c = typeof x === 'number' && typeof y === 'number' ? x - y : String(x).localeCompare(String(y), undefined, { numeric: true });
+        return c * dir || byName(a, b);
+      });
+    }
+    const cmp: Record<BaseSort, (a: Row, b: Row) => number> = {
       product: byName,
       high: (a, b) => missingLast(a.ch, b.ch) || (b.ch ?? 0) - (a.ch ?? 0) || byName(a, b),
       low: (a, b) => missingLast(a.ch, b.ch) || (a.ch ?? 0) - (b.ch ?? 0) || byName(a, b),
@@ -174,9 +209,11 @@ export function Prices({ data }: { data: AppData }) {
       // Value is only comparable within a category (per point vs per GB), so group by category first.
       value: (a, b) => CAT_ORDER.indexOf(a.last.category) - CAT_ORDER.indexOf(b.last.category) || missingLast(a.value, b.value) || (a.value ?? 0) - (b.value ?? 0) || byName(a, b),
     };
-    return list.sort(cmp[sort] ?? byName);
+    return list.sort(cmp[sort as BaseSort] ?? byName);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [all, cat, q, sort, onlyMine, ramType, ramSize, ramSpeed, mine.length]);
+  }, [all, cat, q, sort, onlyMine, ramType, ramSize, ramSpeed, mine.length, fx, target]);
+  const colDir = (k: string): 0 | 1 | -1 => (sort === `col:${k}:1` ? 1 : sort === `col:${k}:-1` ? -1 : 0);
+  const colSort = (k: string) => setSort(`col:${k}:${colDir(k) === 1 ? -1 : 1}`);
   const waitingShown = waiting.filter((p) => (cat === 'All' || p.category === cat) && matches(p.model, p.category));
 
   // Best price-to-performance per category and currency among the rows shown.
@@ -224,6 +261,7 @@ export function Prices({ data }: { data: AppData }) {
         <div className="tabs">
           <span className="tab-label muted small">Sort</span>
           <select className="select" value={sort} onChange={(e) => setSort(e.target.value as PSort)}>
+            {sort.startsWith('col:') && <option value={sort}>Sorted by column</option>}
             {PSORTS.map(([v, l]) => (
               <option key={v} value={v}>
                 {l}
@@ -342,18 +380,18 @@ export function Prices({ data }: { data: AppData }) {
       <table className="ptable">
         <thead>
           <tr>
-            <th>Product</th>
-            {regions.length > 1 && <th>Market</th>}
-            <th>Latest</th>
-            <th>MSRP</th>
-            <th>vs MSRP</th>
-            <th>Change</th>
-            <th>Since first</th>
-            <th>Low / High</th>
-            <th title={PERF_NOTE}>Price / perf.</th>
-            <th>History</th>
-            <th>Last change</th>
-            <th>As of</th>
+            <SortTh label="Product" dir={sort === 'product' ? 1 : colDir('product')} onClick={() => setSort(sort === 'product' ? 'col:product:-1' : 'product')} />
+            {regions.length > 1 && <SortTh label="Market" dir={colDir('market')} onClick={() => colSort('market')} />}
+            <SortTh label="Latest" dir={colDir('latest')} onClick={() => colSort('latest')} />
+            <SortTh label="MSRP" dir={colDir('msrp')} onClick={() => colSort('msrp')} />
+            <SortTh label="vs MSRP" dir={colDir('vsmsrp')} onClick={() => colSort('vsmsrp')} />
+            <SortTh label="Change" dir={colDir('change')} onClick={() => colSort('change')} />
+            <SortTh label="Since first" dir={colDir('total')} onClick={() => colSort('total')} />
+            <SortTh label="Low / High" dir={colDir('lowhigh')} onClick={() => colSort('lowhigh')} />
+            <SortTh label="Price / perf." title={PERF_NOTE} dir={colDir('value')} onClick={() => colSort('value')} />
+            <SortTh label="History" dir={colDir('points')} onClick={() => colSort('points')} />
+            <SortTh label="Last change" dir={colDir('changed')} onClick={() => colSort('changed')} />
+            <SortTh label="As of" dir={colDir('asof')} onClick={() => colSort('asof')} />
           </tr>
         </thead>
         <tbody>

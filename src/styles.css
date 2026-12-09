@@ -325,6 +325,11 @@ textarea {
 .hw-table { width: 100%; }
 .hw-table th, .hw-table td { padding: 9px 14px; }
 .hw-table td.hw-name { min-width: 220px; white-space: normal; }
+/* Columns hug their content and the spare width goes to an empty last column, so sorting
+   (which changes which rows are shown) doesn't shift columns around or open gaps. */
+.hw-table th, .hw-table td { width: 1%; }
+.hw-table td.hw-name { min-width: 280px; }
+.hw-table th.hw-fill, .hw-table td.hw-fill { width: auto; padding: 0; }
 .hw-row { cursor: pointer; }
 .hw-row:hover td { background: var(--panel-2); }
 .hw-row.on td { background: rgba(90, 169, 255, .12); }
