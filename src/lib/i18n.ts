@@ -250,10 +250,34 @@ function scheduleFlush() {
   flushTimer = setTimeout(flush, 250);
 }
 
+/**
+ * Hardware terms Google Translate gets wrong without context ("wafer supply" -> waffles). Before a
+ * text goes to the translator each term becomes a placeholder, and the placeholder is replaced with
+ * the right word for the language afterwards. Add terms here as they turn up.
+ */
+const GLOSSARY: { re: RegExp; t: Record<string, string> }[] = [
+  {
+    re: /\bwafers\b/gi,
+    t: { bg: 'силициеви пластини', ru: 'кремниевые пластины', uk: 'кремнієві пластини', pl: 'wafle krzemowe', de: 'Wafer', fr: 'wafers', es: 'obleas', it: 'wafer', nl: 'wafers', pt: 'wafers', ja: 'ウェハー', 'zh-CN': '晶圆', ko: '웨이퍼', tr: 'yonga plakaları', vi: 'tấm wafer', id: 'wafer', hi: 'वेफर' },
+  },
+  {
+    re: /\bwafer\b/gi,
+    t: { bg: 'силициеви пластини', ru: 'кремниевых пластин', uk: 'кремнієвих пластин', pl: 'wafli krzemowych', de: 'Wafer', fr: 'wafers', es: 'obleas', it: 'wafer', nl: 'wafer', pt: 'wafers', ja: 'ウェハー', 'zh-CN': '晶圆', ko: '웨이퍼', tr: 'yonga plakası', vi: 'tấm wafer', id: 'wafer', hi: 'वेफर' },
+  },
+];
+
 async function gt(text: string, to: string): Promise<string> {
-  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=${to}&dt=t&q=${encodeURIComponent(text)}`;
+  const subs: string[] = [];
+  let q = text;
+  for (const g of GLOSSARY) {
+    const word = g.t[to];
+    if (!word) continue;
+    q = q.replace(g.re, () => `ZQX${subs.push(word) - 1}Q`);
+  }
+  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=${to}&dt=t&q=${encodeURIComponent(q)}`;
   const j = JSON.parse(await api.fetchText(url));
-  return (j[0] as [string][]).map((p) => p[0]).join('');
+  const out = (j[0] as [string][]).map((p) => p[0]).join('');
+  return subs.length ? out.replace(/ZQX\s*(\d+)\s*Q/gi, (m, n) => subs[Number(n)] ?? m) : out;
 }
 
 /** Translate the queued texts in batches (one line each) and re-apply them to the page. */
