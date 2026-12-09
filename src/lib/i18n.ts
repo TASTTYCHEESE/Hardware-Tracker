@@ -251,28 +251,38 @@ function scheduleFlush() {
 }
 
 /**
- * Hardware terms Google Translate gets wrong without context ("wafer supply" -> waffles). Before a
- * text goes to the translator each term becomes a placeholder, and the placeholder is replaced with
- * the right word for the language afterwards. Add terms here as they turn up.
+ * Hardware terms Google Translate gets wrong without context ("wafer supply" -> waffles, "fab" ->
+ * fabulous, "CPU cooler" -> "colder"). Before a text goes to the translator each term becomes a
+ * placeholder, and afterwards the placeholder becomes the right word for the language. `keep` terms
+ * stay in English in every language, as tech press writes them (chiplet, tape-out, binning).
+ * Words with an everyday meaning (die, cooler) are only matched next to a hardware word.
  */
-const GLOSSARY: { re: RegExp; t: Record<string, string> }[] = [
-  {
-    re: /\bwafers\b/gi,
-    t: { bg: 'силициеви пластини', ru: 'кремниевые пластины', uk: 'кремнієві пластини', pl: 'wafle krzemowe', de: 'Wafer', fr: 'wafers', es: 'obleas', it: 'wafer', nl: 'wafers', pt: 'wafers', ja: 'ウェハー', 'zh-CN': '晶圆', ko: '웨이퍼', tr: 'yonga plakaları', vi: 'tấm wafer', id: 'wafer', hi: 'वेफर' },
-  },
-  {
-    re: /\bwafer\b/gi,
-    t: { bg: 'силициеви пластини', ru: 'кремниевых пластин', uk: 'кремнієвих пластин', pl: 'wafli krzemowych', de: 'Wafer', fr: 'wafers', es: 'obleas', it: 'wafer', nl: 'wafer', pt: 'wafers', ja: 'ウェハー', 'zh-CN': '晶圆', ko: '웨이퍼', tr: 'yonga plakası', vi: 'tấm wafer', id: 'wafer', hi: 'वेफर' },
-  },
+type Term = { re: RegExp; t?: Record<string, string>; keep?: boolean };
+const L = (bg: string, ru: string, uk: string, pl: string, de: string, fr: string, es: string, it: string, nl: string, pt: string, ja: string, zh: string, ko: string, tr: string, vi: string, id: string, hi: string) =>
+  ({ bg, ru, uk, pl, de, fr, es, it, nl, pt, ja, 'zh-CN': zh, ko, tr, vi, id, hi });
+const HW = String.raw`(?:CPU|GPU|APU|NPU|SoC|I\/O|IO|compute|base|graphics|memory|cache|silicon|HBM|logic)`;
+const COOL = String.raw`(?:CPU|AIO|air|liquid|water|tower|stock|boxed|low-profile|single-tower|dual-tower)`;
+const GLOSSARY: Term[] = [
+  { re: /\bwafers\b/gi, t: L('силициеви пластини', 'кремниевые пластины', 'кремнієві пластини', 'wafle krzemowe', 'Wafer', 'wafers', 'obleas', 'wafer', 'wafers', 'wafers', 'ウェハー', '晶圆', '웨이퍼', 'yonga plakaları', 'tấm wafer', 'wafer', 'वेफर') },
+  { re: /\bwafer\b/gi, t: L('силициеви пластини', 'кремниевых пластин', 'кремнієвих пластин', 'wafli krzemowych', 'Wafer', 'wafers', 'obleas', 'wafer', 'wafer', 'wafers', 'ウェハー', '晶圆', '웨이퍼', 'yonga plakası', 'tấm wafer', 'wafer', 'वेफर') },
+  { re: /\bfabs\b/gi, t: L('фабрики', 'фабрики', 'фабрики', 'fabryki', 'Fabs', 'usines', 'fábricas', 'fabbriche', 'fabs', 'fábricas', '工場', '晶圆厂', '팹', 'fabrikalar', 'nhà máy', 'pabrik', 'फ़ैब') },
+  { re: /\bfab\b(?![-\w])/gi, t: L('фабрика', 'фабрика', 'фабрика', 'fabryka', 'Fab', 'usine', 'fábrica', 'fabbrica', 'fab', 'fábrica', '工場', '晶圆厂', '팹', 'fabrika', 'nhà máy', 'pabrik', 'फ़ैब') },
+  { re: new RegExp(String.raw`(?<=\b${HW}[- ])dies\b|\bdies(?=[- ](?:sizes?|shots?|areas?)\b)`, 'gi'), t: L('кристали', 'кристаллы', 'кристали', 'die', 'Dies', 'dies', 'dies', 'die', 'dies', 'dies', 'ダイ', '芯片裸片', '다이', 'die', 'die', 'die', 'डाई') },
+  { re: new RegExp(String.raw`(?<=\b${HW}[- ])die\b|\bdie(?=[- ](?:sizes?|shots?|areas?)\b)`, 'gi'), t: L('кристал', 'кристалл', 'кристал', 'die', 'Die', 'die', 'die', 'die', 'die', 'die', 'ダイ', '芯片裸片', '다이', 'die', 'die', 'die', 'डाई') },
+  { re: new RegExp(String.raw`(?<=\b${COOL}[- ])coolers\b`, 'gi'), t: L('охладители', 'кулеры', 'кулери', 'chłodzenia', 'Kühler', 'refroidisseurs', 'disipadores', 'dissipatori', 'koelers', 'coolers', 'クーラー', '散热器', '쿨러', 'soğutucular', 'tản nhiệt', 'pendingin', 'कूलर') },
+  { re: new RegExp(String.raw`(?<=\b${COOL}[- ])cooler\b`, 'gi'), t: L('охладител', 'кулер', 'кулер', 'chłodzenie', 'Kühler', 'refroidisseur', 'disipador', 'dissipatore', 'koeler', 'cooler', 'クーラー', '散热器', '쿨러', 'soğutucu', 'tản nhiệt', 'pendingin', 'कूलर') },
+  { re: /\bchiplets?\b/gi, keep: true },
+  { re: /\btap(?:e|ed|es|ing)[- ]outs?\b|\btape[- ]?outs?\b/gi, keep: true },
+  { re: /\bbinning\b|\bbinned\b/gi, keep: true },
 ];
 
 async function gt(text: string, to: string): Promise<string> {
   const subs: string[] = [];
   let q = text;
   for (const g of GLOSSARY) {
-    const word = g.t[to];
-    if (!word) continue;
-    q = q.replace(g.re, () => `ZQX${subs.push(word) - 1}Q`);
+    const word = g.t?.[to];
+    if (!word && !g.keep) continue;
+    q = q.replace(g.re, (m) => `ZQX${subs.push(word ?? m) - 1}Q`);
   }
   const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=${to}&dt=t&q=${encodeURIComponent(q)}`;
   const j = JSON.parse(await api.fetchText(url));
