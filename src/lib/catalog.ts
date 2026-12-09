@@ -87,8 +87,29 @@ export function labelFor(cat: CatalogCategory, key: string): string {
   return cat.fields.find((f) => f.k === key)?.label ?? PRETTY[key] ?? key.replace(/_/g, ' ').replace(/^\w/, (c) => c.toUpperCase());
 }
 
+const SIZE_UNITS = ['KB', 'MB', 'GB', 'TB'];
+
+/** Moves a size to the unit that reads best: 0.096 MB -> 96 KB, 0.5 GB -> 512 MB, 2048 GB -> 2 TB, 5000 GB -> 5 TB. */
+export function scaleSize(v: number, unit: string): [number, string] {
+  let i = SIZE_UNITS.indexOf(unit);
+  if (i < 0 || v <= 0) return [v, unit];
+  while (v < 1 && i > 0) {
+    // Source data writes small sizes as decimal fractions (0.25 MB, 0.064 MB); land on the binary size they stand for.
+    const k = v * 1000;
+    const p = 2 ** Math.round(Math.log2(k));
+    v = Math.abs(p - k) / p < 0.03 ? p : Math.round(k * 1000) / 1000;
+    i--;
+  }
+  while (v >= 1000 && i < SIZE_UNITS.length - 1 && (v % 1024 === 0 || v % 1000 === 0)) {
+    v = v % 1024 === 0 ? v / 1024 : v / 1000;
+    i++;
+  }
+  return [v, SIZE_UNITS[i]];
+}
+
 export function formatValue(v: unknown, unit?: string): string {
   if (v === null || v === undefined || v === '') return '–';
+  if (typeof v === 'number' && unit && SIZE_UNITS.includes(unit)) [v, unit] = scaleSize(v, unit);
   if (typeof v === 'number') {
     const s = Number.isInteger(v) ? v.toLocaleString() : v.toLocaleString(uiLocale(), { maximumFractionDigits: 3 });
     return unit ? (unit === '"' || unit === '°' || unit === 'x' ? `${s}${unit}` : `${s} ${unit}`) : s;

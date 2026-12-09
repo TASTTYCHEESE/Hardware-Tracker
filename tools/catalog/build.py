@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import dataclasses
 import datetime as dt
+import math
 import json
 import os
 import re
@@ -130,7 +131,14 @@ def build_gpus():
         mem = g.get("memory_size_gb")
         mem_s = None
         if mem:
-            mem_s = f"{round(mem * 1024)} MB" if mem < 1 else f"{num(round(mem, 1))} GB"
+            if mem >= 1:
+                mem_s = f"{num(round(mem, 1))} GB"
+            elif mem >= 0.001:
+                mem_s = f"{round(mem * 1024)} MB"
+            else:  # under 1 MB (1980s-90s cards): the source writes 256 KB as 0.00025 GB
+                kb = mem * 1e6
+                p2 = 2 ** round(math.log2(kb))
+                mem_s = f"{p2 if abs(p2 - kb) / p2 < 0.03 else round(kb)} KB"
         it = {
             "id": slug(f"{g['manufacturer']}-{g['name']}-{g.get('tpu_id') or ''}"),
             "name": g["name"], "maker": g["manufacturer"], "date": date, "year": int(date[:4]) if date else None,
