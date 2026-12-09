@@ -36,13 +36,26 @@
         {
           "headline": "GUNNIR lists an Arc Pro B65 Super with a blower cooler and a single 16-pin connector",
           "detail": "GUNNIR's Arc Pro B65 Super TF-S 32G uses Intel's new workstation chip: 20 Xe2 cores, 32GB GDDR6 with ECC on a 256-bit bus, up to 2.75 GHz and 260 W board power through one 16-pin connector. No price or availability yet. Reported by one outlet (citing VideoCardz).",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "Wccftech",
               "url": "https://wccftech.com/gunnir-launches-arc-pro-b65-super-card/"
+            },
+            {
+              "title": "TweakTown (ASUS B65 Super)",
+              "url": "https://www.tweaktown.com/news/115106/asus-launches-a-faster-32gb-intel-arc-pro-b65-super-delivering-up-to-91-percent-of-the-b70s-ai-performance/index.html"
+            },
+            {
+              "title": "Intel newsroom",
+              "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-09",
+            "from": "rumor",
+            "note": "Now confirmed: Intel's Arc Pro B65 Super is official and partners including GUNNIR and ASUS have launched cards (Intel, TweakTown, GUNNIR release)."
+          }
         }
       ]
     },

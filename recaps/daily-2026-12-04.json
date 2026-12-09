@@ -106,13 +106,18 @@
         {
           "headline": "Intel CFO: 'very confident' in 14A, risk production expected in early 2027",
           "detail": "At the UBS Global Technology and AI Conference, CFO David Zinsner reportedly said Intel is very confident in 14A because of defect density and SRAM yields, that it removed some 14A risk factors from its SEC filings, and that risk production should start in early 2027 with external foundry customers to follow. We found only one report of the remarks.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "Wccftech",
               "url": "https://wccftech.com/intel-cfo-david-zinsner-says-the-company-is-very-confident-in-14a-expecting-risk-production-to-start-in-early-2027-as-firm-removes-some-risk-factors-for-technology/"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-09",
+            "from": "rumor",
+            "note": "Still only one report (Wccftech) after 5 days; no longer followed."
+          }
         }
       ]
     }
