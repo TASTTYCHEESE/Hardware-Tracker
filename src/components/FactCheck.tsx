@@ -1,5 +1,5 @@
 import { VERDICT_LABEL, type NewsCheck } from '../lib/factcheck';
-import { fmtDate } from '../lib/format';
+import { fmtDate, safeUrl } from '../lib/format';
 import type { NewsItem } from '../lib/types';
 
 const ICON = { confirmed: '✓', rumor: '⚠', corrected: '⚠', false: '✗', unverified: '?' } as const;
@@ -51,7 +51,7 @@ export function FactCheckNote({ check, compact, links }: { check?: NewsCheck; co
             <span key={s.url}>
               {i > 0 && ', '}
               {links ? (
-                <a href={s.url} target="_blank" rel="noreferrer">
+                <a href={safeUrl(s.url)} target="_blank" rel="noreferrer">
                   {s.title}
                 </a>
               ) : (
