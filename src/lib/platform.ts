@@ -4,9 +4,10 @@
 import type { FeedArticle, Recap } from './types';
 import type { CatalogCategory, CatalogIndex } from './catalog';
 
-// Dev builds (VITE_BUNDLED_CATALOG=1) read the catalog shipped inside the app, so unreleased
+const CATALOG_URL = 'https://raw.githubusercontent.com/TASTTYCHEESE/Hardware-Tracker/main/catalog/';
+// Dev builds (VITE_BUNDLED_CATALOG=1) read the catalog shipped inside the app first, so unreleased
 // catalog changes can be tried before they're published.
-const CATALOG_URL = import.meta.env.VITE_BUNDLED_CATALOG === '1' ? 'offline-catalog/' : 'https://raw.githubusercontent.com/TASTTYCHEESE/Hardware-Tracker/main/catalog/';
+const BUNDLED_FIRST = import.meta.env.VITE_BUNDLED_CATALOG === '1';
 
 interface Settings {
   dataDir?: string;
@@ -170,6 +171,10 @@ async function openCache(): Promise<Cache | null> {
 }
 /** Network first; the last saved copy, then the copy bundled with the app, when offline. */
 async function offlineFirstText(url: string, bundled?: string, init?: RequestInit): Promise<{ text: string; offline: boolean }> {
+  if (BUNDLED_FIRST && bundled) {
+    const t = await readBundled(bundled);
+    if (t !== null) return { text: t, offline: false };
+  }
   try {
     const r = await fetch(url, init);
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
@@ -180,11 +185,28 @@ async function offlineFirstText(url: string, bundled?: string, init?: RequestIni
     const hit = await (await openCache())?.match(cacheKey(url)).catch(() => undefined);
     if (hit) return { text: await hit.text(), offline: true };
     if (bundled) {
-      const b = await fetch(bundled).catch(() => null);
-      if (b?.ok) return { text: await b.text(), offline: true };
+      const t = await readBundled(bundled);
+      if (t !== null) return { text: t, offline: true };
     }
     throw e;
   }
+}
+
+/** A file shipped inside the app. fetch() can't always read file:// pages' neighbours, XHR can. */
+async function readBundled(path: string): Promise<string | null> {
+  const b = await fetch(path).catch(() => null);
+  if (b?.ok) return b.text();
+  return new Promise((res) => {
+    try {
+      const x = new XMLHttpRequest();
+      x.open('GET', path);
+      x.onload = () => res(x.status === 0 || x.status === 200 ? x.responseText : null);
+      x.onerror = () => res(null);
+      x.send();
+    } catch {
+      res(null);
+    }
+  });
 }
 
 const newer = (a: string, b: string) => {
