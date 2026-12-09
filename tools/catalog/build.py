@@ -134,7 +134,11 @@ def build_gpus():
             if mem >= 1:
                 mem_s = f"{num(round(mem, 1))} GB"
             elif mem >= 0.001:
-                mem_s = f"{round(mem * 1024)} MB"
+                # The source mixes binary and decimal fractions (0.5 GB = 512 MB, but 0.128 GB = 128 MB):
+                # use whichever reading lands on a whole number of MB.
+                b, d = mem * 1024, mem * 1000
+                mb = round(b) if abs(b - round(b)) < 0.05 else round(d) if abs(d - round(d)) < 0.05 else round(b)
+                mem_s = f"{mb} MB"
             else:  # under 1 MB (1980s-90s cards): the source writes 256 KB as 0.00025 GB
                 kb = mem * 1e6
                 p2 = 2 ** round(math.log2(kb))

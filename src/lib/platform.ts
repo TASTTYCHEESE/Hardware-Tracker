@@ -4,7 +4,9 @@
 import type { FeedArticle, Recap } from './types';
 import type { CatalogCategory, CatalogIndex } from './catalog';
 
-const CATALOG_URL = 'https://raw.githubusercontent.com/TASTTYCHEESE/Hardware-Tracker/main/catalog/';
+// Dev builds (VITE_BUNDLED_CATALOG=1) read the catalog shipped inside the app, so unreleased
+// catalog changes can be tried before they're published.
+const CATALOG_URL = import.meta.env.VITE_BUNDLED_CATALOG === '1' ? 'offline-catalog/' : 'https://raw.githubusercontent.com/TASTTYCHEESE/Hardware-Tracker/main/catalog/';
 
 interface Settings {
   dataDir?: string;
