@@ -6,6 +6,7 @@ import { META_KEYS, formatValue, isFullSpecs, type CatalogCategory, type Catalog
 import { perfFor } from '../lib/perf';
 import { saveElementAsImage } from '../lib/image';
 import { modelName } from './PriceProducts';
+import { StickyTable } from './Common';
 import { midSentence, money, safeUrl } from '../lib/format';
 import { COMMON_NAMES, commonName, commonValue } from '../lib/specAlias';
 
@@ -218,6 +219,7 @@ export function Compare({ data }: { data: AppData }) {
       )}
       {cat && picked.length > 0 && (
         <div className="cmp-box" ref={boxRef}>
+          <StickyTable>
           <table className="ptable cmp-table">
             <thead>
               <tr>
@@ -281,6 +283,7 @@ export function Compare({ data }: { data: AppData }) {
               {wdRows.length > 0 && <FullGroup title="More details (Wikidata)" rows={wdRows} />}
             </tbody>
           </table>
+          </StickyTable>
           {picked.some((p) => isFullSpecs(p.full)) && (
             <p className="muted small">
               The grouped rows are every spec the makers list{new Set(picked.filter((p) => isFullSpecs(p.full)).map((p) => p.full!.src)).size > 1 ? ' (specs both makers list, under different names, are lined up under "Side by side")' : ''}, from{' '}

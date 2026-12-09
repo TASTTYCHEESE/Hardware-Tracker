@@ -61,7 +61,7 @@ export function Sparkline({ values, w = 140, h = 36 }: { values: number[]; w?: n
   const pts = values.map((v, i) => `${(i / (values.length - 1)) * (w - 6) + 3},${h - 3 - ((v - min) / span) * (h - 6)}`);
   const down = values[values.length - 1] < values[values.length - 2];
   return (
-    <svg width={w} height={h} className={`spark ${down ? 'spark-down' : 'spark-up'}`} aria-hidden>
+    <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="none" className={`spark ${down ? 'spark-down' : 'spark-up'}`} aria-hidden>
       <polyline points={pts.join(' ')} fill="none" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
       <circle cx={pts[pts.length - 1].split(',')[0]} cy={pts[pts.length - 1].split(',')[1]} r="3" />
     </svg>
