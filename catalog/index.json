@@ -1,6 +1,6 @@
 {
- "version": "2026-12-07T0504",
- "updated": "2026-12-07T05:04Z",
+ "version": "2026-12-09T2348",
+ "updated": "2026-12-09T23:48Z",
  "categories": [
   {
    "id": "cpu",
@@ -13,7 +13,7 @@
     1971,
     2026
    ],
-   "bytes": 503936,
+   "bytes": 2516749,
    "file": "cpu.json"
   },
   {
@@ -27,7 +27,7 @@
     1986,
     2026
    ],
-   "bytes": 5420217,
+   "bytes": 5697283,
    "file": "gpu.json"
   },
   {
@@ -38,7 +38,7 @@
    "count": 4972,
    "makers": 17,
    "years": null,
-   "bytes": 1129527,
+   "bytes": 1857803,
    "file": "motherboard.json"
   },
   {
@@ -49,7 +49,7 @@
    "count": 12158,
    "makers": 54,
    "years": null,
-   "bytes": 3187210,
+   "bytes": 3190370,
    "file": "memory.json"
   },
   {
@@ -60,7 +60,7 @@
    "count": 4226,
    "makers": 93,
    "years": null,
-   "bytes": 786834,
+   "bytes": 1007438,
    "file": "ssd.json"
   },
   {
@@ -71,7 +71,7 @@
    "count": 1436,
    "makers": 14,
    "years": null,
-   "bytes": 293224,
+   "bytes": 344735,
    "file": "hdd.json"
   },
   {
@@ -82,7 +82,7 @@
    "count": 3364,
    "makers": 106,
    "years": null,
-   "bytes": 602212,
+   "bytes": 703663,
    "file": "power-supply.json"
   },
   {
@@ -93,7 +93,7 @@
    "count": 1284,
    "makers": 70,
    "years": null,
-   "bytes": 233137,
+   "bytes": 461467,
    "file": "aio.json"
   },
   {
@@ -104,7 +104,7 @@
    "count": 2825,
    "makers": 107,
    "years": null,
-   "bytes": 495396,
+   "bytes": 696044,
    "file": "cpu-cooler.json"
   },
   {
@@ -115,7 +115,7 @@
    "count": 6428,
    "makers": 160,
    "years": null,
-   "bytes": 1287425,
+   "bytes": 1501598,
    "file": "case.json"
   },
   {
@@ -126,7 +126,7 @@
    "count": 2537,
    "makers": 99,
    "years": null,
-   "bytes": 505503,
+   "bytes": 635912,
    "file": "case-fan.json"
   },
   {
@@ -239,7 +239,7 @@
     2026,
     2026
    ],
-   "bytes": 1149677,
+   "bytes": 1701871,
    "file": "monitor.json"
   },
   {
@@ -250,7 +250,7 @@
    "count": 3711,
    "makers": 194,
    "years": null,
-   "bytes": 824256,
+   "bytes": 859649,
    "file": "keyboard.json"
   },
   {
@@ -261,7 +261,7 @@
    "count": 2738,
    "makers": 159,
    "years": null,
-   "bytes": 578394,
+   "bytes": 698366,
    "file": "mouse.json"
   },
   {
@@ -272,7 +272,7 @@
    "count": 2894,
    "makers": 154,
    "years": null,
-   "bytes": 660401,
+   "bytes": 746572,
    "file": "headphones.json"
   },
   {
