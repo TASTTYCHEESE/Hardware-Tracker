@@ -35,6 +35,10 @@ const colKey = (v: unknown, unit?: string): number | string | undefined => {
   const s = String(v).trim();
   const m = /^([\d.,]+)\s*(KB|MB|GB|TB)\b/i.exec(s);
   if (m) return parseFloat(m[1].replace(/,/g, '')) * 1024 ** SIZE_POW[m[2].toUpperCase()];
+  // Ranges like "600–2000 RPM" sort by their top value; other text that starts with a number by that number.
+  // Frequency ranges ("20 Hz – 20 kHz") use the unit's prefix.
+  const r = /^(-?[\d.,]+)\s*(?:[kMG]?Hz)?\s*[–-]\s*([\d.,]+)\s*([kMG]?)/.exec(s);
+  if (r) return parseFloat(r[2].replace(/,/g, '')) * ({ k: 1e3, M: 1e6, G: 1e9 }[r[3]] ?? 1);
   if (/^-?[\d.,]+(\s|$)/.test(s)) return parseFloat(s.replace(/,/g, ''));
   return s;
 };
@@ -321,8 +325,10 @@ function CategoryView({
       cmp = (a, b) => {
         const x = colKey(a[k], unit), y = colKey(b[k], unit);
         if (x === undefined || y === undefined) return x === y ? a.name.localeCompare(b.name) : x === undefined ? 1 : -1;
-        const c = typeof x === 'number' && typeof y === 'number' ? x - y : String(x).localeCompare(String(y), undefined, { numeric: true, sensitivity: 'base' });
-        return dir * c || a.name.localeCompare(b.name);
+        const c = typeof x === 'number' && typeof y === 'number' ? x - y
+          : typeof x === 'number' ? -1 : typeof y === 'number' ? 1 // numbers before text in both directions
+          : String(x).localeCompare(String(y), undefined, { numeric: true, sensitivity: 'base' });
+        return (typeof x === typeof y ? dir * c : c) || a.name.localeCompare(b.name);
       };
     }
     const pin = (i: CatalogItem) => (favMode === 'top' && favs.has(i.id) ? 0 : 1);

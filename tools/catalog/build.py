@@ -700,11 +700,13 @@ def build_pcpp_categories(gpu_by_norm):
     items = []
     for r in rows:
         sp, mo = r.get("speed"), r.get("modules")
+        # A few old kits list module size in MB (2 x 512 = 1 GB kit), not GB.
+        mb = isinstance(mo, list) and mo[1] >= 256 and mo[0] * mo[1] / 1024 <= 4
         items.append(mk(r["name"], {
             "type": f"DDR{sp[0]}" if isinstance(sp, list) and sp[0] else None,
             "speed": f"DDR{sp[0]}-{sp[1]}" if isinstance(sp, list) and sp[0] else None,
-            "kit": f"{mo[0]} × {num(mo[1])} GB" if isinstance(mo, list) else None,
-            "capacity": num(mo[0] * mo[1]) if isinstance(mo, list) else None,
+            "kit": f"{mo[0]} × {num(mo[1])} {'MB' if mb else 'GB'}" if isinstance(mo, list) else None,
+            "capacity": num(mo[0] * mo[1] / (1024 if mb else 1)) if isinstance(mo, list) else None,
             "cas_latency": r.get("cas_latency"), "first_word_latency": r.get("first_word_latency"), "color": r.get("color"),
         }))
     category("memory", "Memory (RAM)", "hardware", "Desktop memory kits, DDR to DDR5.",
@@ -980,12 +982,16 @@ def main():
         disambiguate(c)
         c["items"].sort(key=lambda i: (-(i.get("year") or 0), i["name"].lower()))
         # Make ids unique inside a category.
-        seen: dict[str, int] = {}
+        # A suffixed id can clash with another product's own id ("x" twice gives "x-2", but a
+        # product may already be called "x 2"), so keep counting until the id is free.
+        taken: set[str] = set()
         for i in c["items"]:
-            n = seen.get(i["id"], 0)
-            seen[i["id"]] = n + 1
-            if n:
-                i["id"] = f"{i['id']}-{n + 1}"
+            base, n, new = i["id"], 1, i["id"]
+            while new in taken:
+                n += 1
+                new = f"{base}-{n}"
+            i["id"] = new
+            taken.add(new)
         body = json.dumps({k: c[k] for k in ("id", "name", "group", "description", "fields", "filters", "sorts", "sources", "note", "items")},
                           ensure_ascii=False, separators=(",", ":"))
         with open(os.path.join(OUT, f"{c['id']}.json"), "w", encoding="utf-8") as f:
