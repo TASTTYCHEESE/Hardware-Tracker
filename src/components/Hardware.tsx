@@ -19,10 +19,24 @@ import {
 } from '../lib/catalog';
 
 type Group = 'hardware' | 'peripherals';
-type Sort = 'new' | 'old' | 'name' | 'maker' | 'popular' | 'unpopular' | 'used' | 'unused';
+type BaseSort = 'new' | 'old' | 'name' | 'namedesc' | 'maker' | 'popular' | 'unpopular' | 'used' | 'unused';
+/** A base sort, or a click on a column header: `col:<key>:1` (low to high, A–Z) or `col:<key>:-1`. */
+type Sort = BaseSort | `col:${string}:${1 | -1}`;
 
 const simplify = (x: string) => x.toLowerCase().replace(/[^a-z0-9]+/g, '');
 const num = (v: unknown) => (typeof v === 'number' ? v : undefined);
+const SIZE_POW: Record<string, number> = { KB: 1, MB: 2, GB: 3, TB: 4 };
+/** Sort key for a column value: numbers as numbers, sizes like "512 MB" / "2 GB" in bytes, other text as text. */
+const colKey = (v: unknown, unit?: string): number | string | undefined => {
+  if (v === undefined || v === null || v === '') return undefined;
+  if (typeof v === 'number') return unit && SIZE_POW[unit] ? v * 1024 ** SIZE_POW[unit] : v;
+  if (typeof v === 'boolean') return v ? 1 : 0;
+  const s = String(v).trim();
+  const m = /^([\d.,]+)\s*(KB|MB|GB|TB)\b/i.exec(s);
+  if (m) return parseFloat(m[1].replace(/,/g, '')) * 1024 ** SIZE_POW[m[2].toUpperCase()];
+  if (/^-?[\d.,]+(\s|$)/.test(s)) return parseFloat(s.replace(/,/g, ''));
+  return s;
+};
 /** Usage = latest Steam share, falling back to the all-time peak. */
 const usage = (i: CatalogItem) => num(i.steam_share) ?? (num(i.steam_peak) !== undefined ? (num(i.steam_peak) as number) / 1000 : undefined);
 const PAGE = 100;
@@ -290,13 +304,26 @@ function CategoryView({
       new: (a, b) => (b.date ?? String(b.year ?? '')).localeCompare(a.date ?? String(a.year ?? '')) || a.name.localeCompare(b.name),
       old: (a, b) => (a.year ?? 9999) - (b.year ?? 9999) || (a.date ?? '').localeCompare(b.date ?? '') || a.name.localeCompare(b.name),
       name: (a, b) => a.name.localeCompare(b.name),
+      namedesc: (a, b) => b.name.localeCompare(a.name),
       maker: (a, b) => a.maker.localeCompare(b.maker) || a.name.localeCompare(b.name),
       popular: ranked((i) => num(i.pop_rank), 1),
       unpopular: ranked((i) => num(i.pop_rank), -1),
       used: ranked(usage, -1),
       unused: ranked(usage, 1),
     };
-    const cmp = by[sort];
+    let cmp = by[sort as BaseSort] ?? by.name;
+    if (sort.startsWith('col:')) {
+      const [, k, d] = sort.split(':');
+      const dir = Number(d) === -1 ? -1 : 1;
+      const unit = cat.fields.find((f) => f.k === k)?.unit;
+      // Items without a value go last in both directions.
+      cmp = (a, b) => {
+        const x = colKey(a[k], unit), y = colKey(b[k], unit);
+        if (x === undefined || y === undefined) return x === y ? a.name.localeCompare(b.name) : x === undefined ? 1 : -1;
+        const c = typeof x === 'number' && typeof y === 'number' ? x - y : String(x).localeCompare(String(y), undefined, { numeric: true, sensitivity: 'base' });
+        return dir * c || a.name.localeCompare(b.name);
+      };
+    }
     const pin = (i: CatalogItem) => (favMode === 'top' && favs.has(i.id) ? 0 : 1);
     return list.sort((a, b) => pin(a) - pin(b) || (score.get(a) ?? 0) - (score.get(b) ?? 0) || cmp(a, b));
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -408,6 +435,7 @@ function CategoryView({
               <option value="off">Don't pin favorites</option>
             </select>
             <select className="select" value={sort} onChange={(e) => setSort(e.target.value as Sort)} title="Sort">
+              {(sort.startsWith('col:') || sort === 'namedesc') && <option value={sort}>Sorted by column</option>}
               {years.length > 0 && <option value="new">Newest first</option>}
               {years.length > 0 && <option value="old">Oldest first</option>}
               <option value="name">Name A–Z</option>
@@ -445,11 +473,12 @@ function CategoryView({
 <table className="ptable hw-table">
                 <thead>
                   <tr>
-                    <th>Name</th>
-                    {years.length > 0 && <th>Year</th>}
-                    {cols.map((c) => (
-                      <th key={c.k}>{c.label}</th>
-                    ))}
+                    <SortTh label="Name" dir={sort === 'name' ? 1 : sort === 'namedesc' ? -1 : 0} onClick={() => setSort(sort === 'name' ? 'namedesc' : 'name')} />
+                    {years.length > 0 && <SortTh label="Year" dir={sort === 'old' ? 1 : sort === 'new' ? -1 : 0} onClick={() => setSort(sort === 'new' ? 'old' : 'new')} />}
+                    {cols.map((c) => {
+                      const d = sort === `col:${c.k}:1` ? 1 : sort === `col:${c.k}:-1` ? -1 : 0;
+                      return <SortTh key={c.k} label={c.label} dir={d} onClick={() => setSort(`col:${c.k}:${d === 1 ? -1 : 1}`)} />;
+                    })}
                   </tr>
                 </thead>
                 <tbody>
@@ -711,5 +740,17 @@ function Detail({
         </p>
       )}
     </aside>
+  );
+}
+
+/** Clickable column header: click to sort by it, click again to reverse. Arrow shows the direction. */
+function SortTh({ label, dir, onClick }: { label: string; dir: 0 | 1 | -1; onClick: () => void }) {
+  return (
+    <th className={dir ? 'sort-th on' : 'sort-th'} aria-sort={dir === 1 ? 'ascending' : dir === -1 ? 'descending' : 'none'}>
+      <button type="button" className="sort-btn" onClick={onClick} title={`Sort by ${label}`}>
+        {label}
+        <span className="sort-arrow" aria-hidden="true">{dir === 1 ? '▲' : dir === -1 ? '▼' : '↕'}</span>
+      </button>
+    </th>
   );
 }

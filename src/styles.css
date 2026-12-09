@@ -678,3 +678,10 @@ textarea {
 .hw-full { margin: 4px 0; }
 .hw-full > summary { cursor: pointer; font-weight: 600; padding: 6px 0 2px; }
 .cmp-table tr.cmp-group th { color: var(--fg, inherit); font-weight: 700; font-size: 14px; padding-top: 14px; background: transparent; }
+
+/* Sortable column headers (Hardware tables). */
+.sort-btn { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.sort-btn:hover, .sort-th.on .sort-btn { color: var(--text); }
+.sort-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+.sort-arrow { font-size: 9px; opacity: 0.45; }
+.sort-th.on .sort-arrow { opacity: 1; }
