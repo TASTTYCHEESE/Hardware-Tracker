@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:10:00Z",
+  "updated": "2026-12-10T12:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -3877,17 +3877,31 @@
       "history": []
     },
     "https://www.kitguru.net/gaming/mustafa-mahmoud/activision-confirms-methodical-games-will-take-over-the-halo-franchise-moving-forward/": {
-      "verdict": "rumor",
-      "note": "Activision taking over Halo is widely reported, but the 'Methodical Games' studio name was not found outside KitGuru/Wccftech.",
-      "checked": "2026-12-05",
+      "verdict": "confirmed",
+      "note": "Now confirmed: PC Gamer, GamesRadar and Digital Trends all report Activision handing Halo to the newly acquired Methodical Games.",
+      "checked": "2026-12-10",
       "first": "2026-12-05",
       "sources": [
         {
           "title": "Kotaku: Activision taking over Halo franchise",
           "url": "https://kotaku.com/activision-taking-over-halo-franchise-and-what-remains-of-halo-studios-will-now-be-a-support-team-2000736427"
+        },
+        {
+          "title": "PC Gamer: Activision's Halo will be made by newly-acquired Methodical Games",
+          "url": "https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/"
+        },
+        {
+          "title": "GamesRadar: Activision puts a new studio in charge of Halo",
+          "url": "https://gamesradar.com/games/halo/activision-puts-a-new-studio-in-charge-of-halo-led-by-veterans-of-titanfall-destiny-call-of-duty-and-other-fps-greats"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "Activision taking over Halo is widely reported, but the 'Methodical Games' studio name was not found outside KitGuru/Wccftech."
+        }
+      ]
     },
     "https://www.kitguru.net/gaming/matthew-wilson/dispatch-season-2-officially-announced-aaron-paul-returning/": {
       "verdict": "confirmed",
@@ -3903,17 +3917,31 @@
       "history": []
     },
     "https://www.kitguru.net/gaming/matthew-wilson/the-witcher-4-will-be-at-the-game-awards-next-week/": {
-      "verdict": "rumor",
-      "note": "Only a secondary report (GameGPU) of a CD Projekt showing at The Game Awards found; no official confirmation seen.",
-      "checked": "2026-12-05",
+      "verdict": "confirmed",
+      "note": "Now confirmed: KeenGamer and GamesRadar both report that CD Projekt Red and Geoff Keighley teased a Witcher 4 appearance at The Game Awards 2026. CDPR has said not to expect big surprises.",
+      "checked": "2026-12-10",
       "first": "2026-12-05",
       "sources": [
         {
           "title": "GameGPU: CD Projekt Red preparing Witcher 4 showing",
           "url": "https://en.gamegpu.com/news/igry/cd-projekt-red-gotovit-bolshuyu-demonstratsiyu-the-witcher-4-na-dekabrskom-shou"
+        },
+        {
+          "title": "GamesRadar: Witcher 4 expected at The Game Awards as CDPR and Keighley tease an appearance",
+          "url": "https://gamesradar.com/games/the-witcher/the-witcher-4-expected-at-the-game-awards-as-cd-projekt-red-and-geoff-keighley-tease-an-appearance-from-the-r"
+        },
+        {
+          "title": "KeenGamer: The Witcher 4 confirmed to be at The Game Awards",
+          "url": "https://www.keengamer.com/articles/news/the-witcher-4-confirmed-to-be-at-the-game-awards/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "Only a secondary report (GameGPU) of a CD Projekt showing at The Game Awards found; no official confirmation seen."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6": {
       "verdict": "confirmed",
@@ -3957,8 +3985,8 @@
     },
     "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/": {
       "verdict": "rumor",
-      "note": "Searched again: other sites (PhoneArena, others) repeat the same report; no independent original source or TSMC statement.",
-      "checked": "2026-12-09",
+      "note": "Searched again: other sites (PhoneArena, others) repeat the same report; no independent original source or TSMC statement. Searched again 2026-12-10: Digital Today (Korea) appears to be the origin, PhoneArena and others repeat it; no TSMC statement.",
+      "checked": "2026-12-10",
       "first": "2026-12-05",
       "sources": [
         {
@@ -4109,8 +4137,8 @@
     },
     "https://www.computerbase.de/news/gaming/im-kampf-gegen-gta-6-fuer-pc-take-two-laesst-inzwischen-fast-14-000-repos-sperren.100683/": {
       "verdict": "rumor",
-      "note": "Take-Two's takedowns are confirmed, but other sites so far report 3,007 and then about 7,800-7,900 repos; no second source yet for almost 14,000.",
-      "checked": "2026-12-06",
+      "note": "Take-Two's takedowns are confirmed, but other sites so far report 3,007 and then about 7,800-7,900 repos; no second source yet for almost 14,000. Searched again 2026-12-10: only Instant Gaming carries the ~14,000 figure; TweakTown, ThinkComputers and GameGPU report 3,007 and about 7,800-7,900 repos.",
+      "checked": "2026-12-10",
       "first": "2026-12-06",
       "sources": [
         {
@@ -4744,8 +4772,8 @@
     },
     "https://wccftech.com/ex-samsung-researchers-7-year-prison-sentence-in-18nm-dram-theft-case-cut-to-5-years-after-he-testified-against-former-cxmt-colleagues/": {
       "verdict": "rumor",
-      "note": "Korea JoongAng Daily reports the appeal cut; no second independent report of the 5-year sentence found yet.",
-      "checked": "2026-12-09",
+      "note": "Korea JoongAng Daily reports the appeal cut; no second independent report of the 5-year sentence found yet. Searched again 2026-12-10: only Korea JoongAng Daily (and a repost) report the 5-year appeal sentence.",
+      "checked": "2026-12-10",
       "first": "2026-12-09",
       "sources": [
         {
@@ -5148,6 +5176,74 @@
           "url": "https://www.kitguru.net/components/cases/leo-waldock/fractal-design-torrent-2-review-big-changes/"
         }
       ]
+    },
+    "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement": {
+      "verdict": "confirmed",
+      "note": "Nvidia announced Reflex 2 with Frame Warp for The Finals in January 2025; Tom's Guide also reports hands-on play with it in The Finals.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "NVIDIA: Reflex 2 with Frame Warp",
+          "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-even-lower-latency-gameplay-with-frame-warp"
+        },
+        {
+          "title": "Tom's Guide: I just used Nvidia Reflex 2 playing The Finals",
+          "url": "https://www.tomsguide.com/computing/i-just-used-nvidia-reflex-2-playing-the-finals-heres-what-the-latency-drop-actually-feels-like"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/sony-confirms-its-cut-off-date-for-physical-playstation-game-disc-submissions/": {
+      "verdict": "confirmed",
+      "note": "Sony's physical disc cut-off and its reprint rules for games released before 2028 are reported by Engadget, VGC and TweakTown.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Engadget: Sony will make physical discs after 2028 if the game came out before then",
+          "url": "https://engadget.com/2208083/sony-will-make-physical-discs-after-2028-if-game-came-out-before-then"
+        },
+        {
+          "title": "VGC: Sony tells developers they'll still be able to make discs",
+          "url": "https://videogameschronicle.com/news/sony-tells-developers-theyll-still-be-able-to-make-discs-but-only-for-older-games/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware found for a Rapidus-Nvidia team-up. Rapidus has said it wants Nvidia as a customer (EE Times Japan, SEMICON Japan 2025), but no announcement of a partnership turned up.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "EE Times Japan: Rapidus eyes Nvidia contract work (SEMICON Japan 2025)",
+          "url": "https://eetimes.itmedia.co.jp/ee/articles/2512/22/news042_2.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/big-tech/nvidia-creates-in-house-intelligence-team-to-try-to-beat-investigative-reporters-to-the-punch-general-counsel-tim-teter-hopes-gins-will-interdict-and-intercept-future-stories": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware found for the new in-house intelligence team; Teter is Nvidia's general counsel, but no Nvidia statement or second report turned up.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/injustice-3-leak-points-to-imminent-announcement/": {
+      "verdict": "rumor",
+      "note": "A leak, as the headline says. Injustice 3 leaks and a possible Game Awards reveal are widely reported by fan-news sites, but nothing official; Ed Boon has denied some earlier rumors.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Beebom: Ed Boon shoots down Injustice 3 testing rumors",
+          "url": "https://beebom.com/ed-boon-shoots-down-injustice-3-testing-rumors-as-another-leak-surfaces/"
+        }
+      ],
+      "history": []
     }
   }
 }
