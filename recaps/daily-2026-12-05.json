@@ -1,276 +1,281 @@
 {
-  "id": "daily-2026-12-05",
-  "type": "daily",
-  "date": "2026-12-05",
-  "title": "Intel launches the Arc Pro B65 Super; Nova Lake keeps today's coolers",
-  "summary": "Intel put out a faster Arc Pro B65 Super workstation card (2.75 GHz, 260 W, still 32GB) and said it is already mass-producing very large 9x-reticle packages. Cooler makers confirmed that LGA 1851 and LGA 1700 coolers fit Nova Lake's LGA 1954 socket, and ASRock and Maxsun joined the Z990 teasers. A quiet Friday otherwise: no watchlist price moved in a way we could verify.",
-  "takeaways": [
-    "Building an Intel system in January? Your current LGA 1700/1851 cooler should carry over to Nova Lake, but you will need a new Z990/900-series board.",
-    "The Arc Pro B65 Super is a workstation/AI card, not a gaming card, and Intel has not given a price.",
-    "If you use GeForce driver 621.47 and see crashes or constant SSD activity, rolling back to 617.42 is what affected users report helps.",
-    "Watchlist prices are unchanged: RTX 5070 at 749.99 EUR in Bulgaria, RTX 5090 at $6,499 in the US, 32GB DDR5-6000 at about $439 in the US."
-  ],
-  "sections": [
+ "id": "daily-2026-12-05",
+ "type": "daily",
+ "date": "2026-12-05",
+ "title": "Intel launches the Arc Pro B65 Super; Nova Lake keeps today's coolers",
+ "summary": "Intel put out a faster Arc Pro B65 Super workstation card (2.75 GHz, 260 W, still 32GB) and said it is already mass-producing very large 9x-reticle packages. Cooler makers confirmed that LGA 1851 and LGA 1700 coolers fit Nova Lake's LGA 1954 socket, and ASRock and Maxsun joined the Z990 teasers. A quiet Friday otherwise: no watchlist price moved in a way we could verify.",
+ "takeaways": [
+  "Building an Intel system in January? Your current LGA 1700/1851 cooler should carry over to Nova Lake, but you will need a new Z990/900-series board.",
+  "The Arc Pro B65 Super is a workstation/AI card, not a gaming card, and Intel has not given a price.",
+  "If you use GeForce driver 621.47 and see crashes or constant SSD activity, rolling back to 617.42 is what affected users report helps.",
+  "Watchlist prices are unchanged: RTX 5070 at 749.99 EUR in Bulgaria, RTX 5090 at $6,499 in the US, 32GB DDR5-6000 at about $439 in the US."
+ ],
+ "sections": [
+  {
+   "category": "GPU",
+   "items": [
     {
-      "category": "GPU",
-      "items": [
-        {
-          "headline": "Intel launches the Arc Pro B65 Super: same 20 Xe2 cores and 32GB, higher clocks and power",
-          "detail": "Intel's workstation card raises the boost clock from 2.4 to 2.75 GHz and partner board power from 200 W to 260 W. Cores (20 Xe2, 160 XMX engines), 32GB GDDR6 on a 256-bit bus and 608 GB/s are unchanged from the Arc Pro B65. Intel claims up to 91% of the Arc Pro B70's AI inference performance in its own tests. Partner cards (ASUS showed a blower model) are available from 3 December; Intel gave no price.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "Intel Newsroom (official)",
-              "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html"
-            },
-            {
-              "title": "Wccftech",
-              "url": "https://wccftech.com/intel-launches-arc-pro-b65-super/"
-            }
-          ]
-        },
-        {
-          "headline": "AMD's Jack Huynh promises FSR for more older and next-gen Radeon GPUs: 'we did it for love'",
-          "detail": "In an interview with Geoff Keighley, Huynh repeated AMD's neural-rendering plans and said bringing the ML-based FSR upscaler to RDNA 2 and RDNA 3 cards was done 'because they already bought the product'. FSR SDK 2.4 already brought FSR Upscaling 4.1.2 to RX 6000 cards, but several ML features stay RDNA 4 and newer. No new dates or features were given.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "Wccftech",
-              "url": "https://wccftech.com/amd-reaffirms-its-neural-rendering-ambitions-promises-to-bring-fsr-to-more-older-next-gen-gpus-we-did-it-for-love/"
-            },
-            {
-              "title": "Tom's Hardware: FSR 4.1 now works on Radeon RX 6000 GPUs",
-              "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-fsr-4-1-now-works-on-radeon-rx-6000-gpus-xbox-series-x-and-s-and-ryzen-ai-max-ai-9-and-z2-socs-new-release-brings-cutting-edge-tech-to-older-hardware-with-a-small-performance-cost"
-            },
-            {
-              "title": "heise: AMD brings FSR 4.1 to older graphics cards",
-              "url": "https://heise.de/-11295174"
-            }
-          ],
-          "update": {
-            "date": "2026-12-06",
-            "from": "rumor",
-            "note": "Now confirmed: Tom's Hardware, heise and Engadget also report AMD bringing FSR 4.1 to older Radeon GPUs. The 'we did it for love' quote itself was not checked separately."
-          }
-        },
-        {
-          "headline": "Users report SSD write loops, crashes and flicker on GeForce driver 621.47",
-          "detail": "Posts on Nvidia's GeForce feedback forum blame the 1 December driver for background SSD writes from the Nvidia App process, ray tracing crashes, black screens with DLSS and flicker. Nvidia has not listed them as known issues; some users roll back to 617.42.",
-          "status": "rumor",
-          "sources": [
-            {
-              "title": "Wccftech",
-              "url": "https://wccftech.com/nvidia-geforce-driver-621-47-bugs-ssd-writes-crashes-screen-flicker/"
-            }
-          ]
-        }
-      ]
+     "headline": "Intel launches the Arc Pro B65 Super: same 20 Xe2 cores and 32GB, higher clocks and power",
+     "detail": "Intel's workstation card raises the boost clock from 2.4 to 2.75 GHz and partner board power from 200 W to 260 W. Cores (20 Xe2, 160 XMX engines), 32GB GDDR6 on a 256-bit bus and 608 GB/s are unchanged from the Arc Pro B65. Intel claims up to 91% of the Arc Pro B70's AI inference performance in its own tests. Partner cards (ASUS showed a blower model) are available from 3 December; Intel gave no price.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Intel Newsroom (official)",
+       "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html"
+      },
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/intel-launches-arc-pro-b65-super/"
+      }
+     ]
     },
     {
-      "category": "CPU",
-      "items": [
-        {
-          "headline": "Nova Lake needs a new board but not a new cooler: LGA 1851 and LGA 1700 coolers fit LGA 1954",
-          "detail": "Core Ultra Series 4 (Nova Lake-S) uses the new LGA 1954 socket and 900-series boards, but Noctua, MSI, ASRock and ID-Cooling say their LGA 1851/1700 mounting hardware works unchanged. Intel has not published full thermal specs yet, so not every cooler will suit the top chips.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "Tom's Hardware",
-              "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support"
-            },
-            {
-              "title": "Tom's Hardware (Noctua statement)",
-              "url": "https://www.tomshardware.com/pc-components/air-cooling/noctua-confirms-that-intels-nova-lake-wont-need-new-cpu-coolers-coolers-for-lga1851-and-lga1700-are-compatible-with-the-upcoming-lga1954-socket"
-            },
-            {
-              "title": "MSI on X (official)",
-              "url": "https://x.com/msigaming/status/2127749561762578678"
-            },
-            {
-              "title": "ASRock (official)",
-              "url": "https://www.asrock.com/news/index.asp?iD=5867"
-            }
-          ]
-        },
-        {
-          "headline": "ASRock teases the Phantom Gaming Z990 Nova WiFi; Maxsun readies a Terminator Z990",
-          "detail": "ASRock posted a short teaser on 4 December (no specs; four DDR5 slots and at least two PCIe x16 slots are visible). Maxsun showed its Terminator Z990 in a Bilibili video. Both are expected at CES alongside Intel's 5 January event, with retail sales later. This adds to the ASUS, Gigabyte and MSI teasers covered earlier this week.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "ASRock on X (official)",
-              "url": "https://x.com/ASRockInfo/status/2128783874679284158"
-            },
-            {
-              "title": "Wccftech",
-              "url": "https://wccftech.com/asrock-teases-z990-nova-wifi-while-maxsun-readies-terminator-z990-motherboard/"
-            }
-          ]
-        }
-      ]
+     "headline": "AMD's Jack Huynh promises FSR for more older and next-gen Radeon GPUs: 'we did it for love'",
+     "detail": "In an interview with Geoff Keighley, Huynh repeated AMD's neural-rendering plans and said bringing the ML-based FSR upscaler to RDNA 2 and RDNA 3 cards was done 'because they already bought the product'. FSR SDK 2.4 already brought FSR Upscaling 4.1.2 to RX 6000 cards, but several ML features stay RDNA 4 and newer. No new dates or features were given.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/amd-reaffirms-its-neural-rendering-ambitions-promises-to-bring-fsr-to-more-older-next-gen-gpus-we-did-it-for-love/"
+      },
+      {
+       "title": "Tom's Hardware: FSR 4.1 now works on Radeon RX 6000 GPUs",
+       "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-fsr-4-1-now-works-on-radeon-rx-6000-gpus-xbox-series-x-and-s-and-ryzen-ai-max-ai-9-and-z2-socs-new-release-brings-cutting-edge-tech-to-older-hardware-with-a-small-performance-cost"
+      },
+      {
+       "title": "heise: AMD brings FSR 4.1 to older graphics cards",
+       "url": "https://heise.de/-11295174"
+      }
+     ],
+     "update": {
+      "date": "2026-12-06",
+      "from": "rumor",
+      "note": "Now confirmed: Tom's Hardware, heise and Engadget also report AMD bringing FSR 4.1 to older Radeon GPUs. The 'we did it for love' quote itself was not checked separately."
+     }
     },
     {
-      "category": "Industry",
-      "items": [
-        {
-          "headline": "Intel Foundry says it is mass-producing 9x-reticle packages; EMIB-T has its first customer tape-out",
-          "detail": "At an advanced-packaging roundtable, Intel Foundry executives said initial volume production of 9x reticle-size (about 120 x 120 mm) packages has begun and the first customer EMIB-T design has taped out ahead of a 2027 ramp. 240 x 240 mm quarter-panel designs are in development (that detail comes from a social post, not an Intel statement).",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "ZDNet Korea",
-              "url": "https://zdnet.co.kr/view/?no=20261204143035"
-            },
-            {
-              "title": "Wccftech",
-              "url": "https://wccftech.com/intel-becomes-the-only-foundry-able-to-mass-produce-9x-reticle-packages-spanning-120-x-120-mm-with-240-x-240-mm-quarter-panel-designs-in-development/"
-            }
-          ]
-        },
-        {
-          "headline": "Intel CFO at UBS: 'we do not need to raise money', but foundry customers are weighing equity stakes and prepayments",
-          "detail": "David Zinsner said Intel has over $50B in cash plus a $15B credit line (about $70B of liquidity). Some foundry customers have shown interest in prepayments or equity investments, which Intel could accept under the right structure. 14A capacity will only be built once customers commit.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "Tom's Hardware",
-              "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered"
-            },
-            {
-              "title": "Placera (news wire): Intel sees investment interest from foundry customers",
-              "url": "https://www.placera.se/telegram/intel-intel-ser-investeringsintresse-fran-kunder-inom-kontraktstillverkning-20261204"
-            }
-          ],
-          "update": {
-            "date": "2026-12-06",
-            "from": "rumor",
-            "note": "Now confirmed: a separate news-wire report (Placera, 4 December) also says Intel sees interest from foundry customers in investing in the company."
-          }
-        },
-        {
-          "headline": "Report: Chinese satellite firm trained its AI on 16 Nvidia A800s before selling a satellite to Iran",
-          "detail": "CNBC reported on 3 December that Iran used imagery from a Chang Guang Satellite Technology satellite for strikes on US bases in Saudi Arabia and Jordan in March; a 2025 paper shows the firm trained its CGEarthEye models on 16 A800 GPUs. Tom's Hardware notes the CNBC report does not show the satellite used AI. It adds to pressure on Nvidia over China after this week's hearings.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "Tom's Hardware",
-              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan"
-            },
-            {
-              "title": "Business Today: how Nvidia's AI chips aided Iranian targeting (CNBC report)",
-              "url": "https://www.businesstoday.in/world/story/from-silicon-valley-to-orbit-how-nvidias-ai-chips-aided-iranian-targeting-of-us-forces-571164-2026-12-04"
-            },
-            {
-              "title": "Stock Analysis (CNBC): Nvidia A800 chips trained Chinese satellite firm's AI",
-              "url": "https://stockanalysis.com/news/nvidia-chips-trained-chinese-satellite-ai-iran/"
-            }
-          ],
-          "update": {
-            "date": "2026-12-06",
-            "from": "rumor",
-            "note": "Now confirmed: CNBC's own report, carried by Business Today and Stock Analysis, says the firm trained its models on 16 Nvidia A800s. As Tom's Hardware noted, it does not show the satellite used AI in the strikes."
-          }
-        }
-      ]
+     "headline": "Users report SSD write loops, crashes and flicker on GeForce driver 621.47",
+     "detail": "Posts on Nvidia's GeForce feedback forum blame the 1 December driver for ray tracing crashes, black screens with DLSS and flicker; Notebookcheck later reported similar crashes and black screens on RTX 3060 to RTX 5090. Excessive SSD writes were tied to earlier drivers, not 621.47. Nvidia has not listed these as known issues; some users roll back to 617.42.",
+     "status": "corrected",
+     "sources": [
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/nvidia-geforce-driver-621-47-bugs-ssd-writes-crashes-screen-flicker/"
+      }
+     ],
+     "update": {
+      "date": "2026-12-10",
+      "from": "rumor",
+      "note": "Crash and black-screen reports are corroborated by Notebookcheck (9 Dec). The SSD-write claim looks wrong for 621.47: Wccftech's 8 Dec follow-up says the excessive writes were tied to earlier drivers (621.14/621.24) and some users say 621.47 fixed them."
+     }
     }
-  ],
-  "trends": [
+   ]
+  },
+  {
+   "category": "CPU",
+   "items": [
     {
-      "category": "GPU",
-      "region": "BG",
-      "direction": "flat",
-      "change": "0% vs 4 Dec",
-      "note": "The RTX 5070 on Pazaruvaj is still 749.99 EUR (MSI Ventus 3X OC at Plasico)."
+     "headline": "Nova Lake needs a new board but not a new cooler: LGA 1851 and LGA 1700 coolers fit LGA 1954",
+     "detail": "Core Ultra Series 4 (Nova Lake-S) uses the new LGA 1954 socket and 900-series boards, but Noctua, MSI, ASRock and ID-Cooling say their LGA 1851/1700 mounting hardware works unchanged. Intel has not published full thermal specs yet, so not every cooler will suit the top chips.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support"
+      },
+      {
+       "title": "Tom's Hardware (Noctua statement)",
+       "url": "https://www.tomshardware.com/pc-components/air-cooling/noctua-confirms-that-intels-nova-lake-wont-need-new-cpu-coolers-coolers-for-lga1851-and-lga1700-are-compatible-with-the-upcoming-lga1954-socket"
+      },
+      {
+       "title": "MSI on X (official)",
+       "url": "https://x.com/msigaming/status/2127749561762578678"
+      },
+      {
+       "title": "ASRock (official)",
+       "url": "https://www.asrock.com/news/index.asp?iD=5867"
+      }
+     ]
     },
     {
-      "category": "RAM",
-      "region": "US",
-      "direction": "flat",
-      "change": "0% vs 3 Dec",
-      "note": "Cheapest 32GB DDR5-6000 still about $439 on Tom's Hardware's index."
+     "headline": "ASRock teases the Phantom Gaming Z990 Nova WiFi; Maxsun readies a Terminator Z990",
+     "detail": "ASRock posted a short teaser on 4 December (no specs; four DDR5 slots and at least two PCIe x16 slots are visible). Maxsun showed its Terminator Z990 in a Bilibili video. Both are expected at CES alongside Intel's 5 January event, with retail sales later. This adds to the ASUS, Gigabyte and MSI teasers covered earlier this week.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "ASRock on X (official)",
+       "url": "https://x.com/ASRockInfo/status/2128783874679284158"
+      },
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/asrock-teases-z990-nova-wifi-while-maxsun-readies-terminator-z990-motherboard/"
+      }
+     ]
     }
-  ],
-  "alerts": [],
-  "prices": [
+   ]
+  },
+  {
+   "category": "Industry",
+   "items": [
     {
-      "model": "RTX 5070",
-      "category": "GPU",
-      "region": "BG",
-      "currency": "EUR",
-      "price": 749.99,
-      "date": "2026-12-05",
-      "source": "pazaruvaj.com (Plasico, MSI Ventus 3X OC)"
+     "headline": "Intel Foundry says it is mass-producing 9x-reticle packages; EMIB-T has its first customer tape-out",
+     "detail": "At an advanced-packaging roundtable, Intel Foundry executives said initial volume production of 9x reticle-size (about 120 x 120 mm) packages has begun and the first customer EMIB-T design has taped out ahead of a 2027 ramp. 240 x 240 mm quarter-panel designs are in development (that detail comes from a social post, not an Intel statement).",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "ZDNet Korea",
+       "url": "https://zdnet.co.kr/view/?no=20261204143035"
+      },
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/intel-becomes-the-only-foundry-able-to-mass-produce-9x-reticle-packages-spanning-120-x-120-mm-with-240-x-240-mm-quarter-panel-designs-in-development/"
+      }
+     ]
     },
     {
-      "model": "RTX 5090",
-      "category": "GPU",
-      "region": "US",
-      "currency": "USD",
-      "price": 6499,
-      "date": "2026-12-03",
-      "source": "Tom's Hardware GPU tracker (Gigabyte Gaming at Newegg)"
+     "headline": "Intel CFO at UBS: 'we do not need to raise money', but foundry customers are weighing equity stakes and prepayments",
+     "detail": "David Zinsner said Intel has over $50B in cash plus a $15B credit line (about $70B of liquidity). Some foundry customers have shown interest in prepayments or equity investments, which Intel could accept under the right structure. 14A capacity will only be built once customers commit.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered"
+      },
+      {
+       "title": "Placera (news wire): Intel sees investment interest from foundry customers",
+       "url": "https://www.placera.se/telegram/intel-intel-ser-investeringsintresse-fran-kunder-inom-kontraktstillverkning-20261204"
+      }
+     ],
+     "update": {
+      "date": "2026-12-06",
+      "from": "rumor",
+      "note": "Now confirmed: a separate news-wire report (Placera, 4 December) also says Intel sees interest from foundry customers in investing in the company."
+     }
+    },
+    {
+     "headline": "Report: Chinese satellite firm trained its AI on 16 Nvidia A800s before selling a satellite to Iran",
+     "detail": "CNBC reported on 3 December that Iran used imagery from a Chang Guang Satellite Technology satellite for strikes on US bases in Saudi Arabia and Jordan in March; a 2025 paper shows the firm trained its CGEarthEye models on 16 A800 GPUs. Tom's Hardware notes the CNBC report does not show the satellite used AI. It adds to pressure on Nvidia over China after this week's hearings.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan"
+      },
+      {
+       "title": "Business Today: how Nvidia's AI chips aided Iranian targeting (CNBC report)",
+       "url": "https://www.businesstoday.in/world/story/from-silicon-valley-to-orbit-how-nvidias-ai-chips-aided-iranian-targeting-of-us-forces-571164-2026-12-04"
+      },
+      {
+       "title": "Stock Analysis (CNBC): Nvidia A800 chips trained Chinese satellite firm's AI",
+       "url": "https://stockanalysis.com/news/nvidia-chips-trained-chinese-satellite-ai-iran/"
+      }
+     ],
+     "update": {
+      "date": "2026-12-06",
+      "from": "rumor",
+      "note": "Now confirmed: CNBC's own report, carried by Business Today and Stock Analysis, says the firm trained its models on 16 Nvidia A800s. As Tom's Hardware noted, it does not show the satellite used AI in the strikes."
+     }
     }
-  ],
-  "sources": [
-    {
-      "title": "Intel Newsroom (official)",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html"
-    },
-    {
-      "title": "Wccftech",
-      "url": "https://wccftech.com/intel-launches-arc-pro-b65-super/"
-    },
-    {
-      "title": "Wccftech",
-      "url": "https://wccftech.com/amd-reaffirms-its-neural-rendering-ambitions-promises-to-bring-fsr-to-more-older-next-gen-gpus-we-did-it-for-love/"
-    },
-    {
-      "title": "Wccftech",
-      "url": "https://wccftech.com/nvidia-geforce-driver-621-47-bugs-ssd-writes-crashes-screen-flicker/"
-    },
-    {
-      "title": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support"
-    },
-    {
-      "title": "Tom's Hardware (Noctua statement)",
-      "url": "https://www.tomshardware.com/pc-components/air-cooling/noctua-confirms-that-intels-nova-lake-wont-need-new-cpu-coolers-coolers-for-lga1851-and-lga1700-are-compatible-with-the-upcoming-lga1954-socket"
-    },
-    {
-      "title": "Wccftech",
-      "url": "https://wccftech.com/asrock-teases-z990-nova-wifi-while-maxsun-readies-terminator-z990-motherboard/"
-    },
-    {
-      "title": "ASRock on X (official)",
-      "url": "https://x.com/ASRockInfo/status/2128783874679284158"
-    },
-    {
-      "title": "ZDNet Korea",
-      "url": "https://zdnet.co.kr/view/?no=20261204143035"
-    },
-    {
-      "title": "Wccftech",
-      "url": "https://wccftech.com/intel-becomes-the-only-foundry-able-to-mass-produce-9x-reticle-packages-spanning-120-x-120-mm-with-240-x-240-mm-quarter-panel-designs-in-development/"
-    },
-    {
-      "title": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered"
-    },
-    {
-      "title": "Tom's Hardware",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan"
-    },
-    {
-      "title": "Tom's Hardware GPU price tracker",
-      "url": "https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking"
-    },
-    {
-      "title": "Tom's Hardware RAM price index",
-      "url": "https://www.tomshardware.com/pc-components/ram/ram-price-index-2026-lowest-price-on-ddr5-and-ddr4-memory-of-all-capacities"
-    },
-    {
-      "title": "Pazaruvaj (MSI RTX 5070 Ventus 3X OC)",
-      "url": "https://www.pazaruvaj.com/p/msi-geforce-rtx-5070-ventus-3x-oc-12gb-gddr7-192bit-geforce-rtx-5070-12g-ventus-3x-oc-pP1186016392"
-    }
-  ]
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "category": "GPU",
+   "region": "BG",
+   "direction": "flat",
+   "change": "0% vs 4 Dec",
+   "note": "The RTX 5070 on Pazaruvaj is still 749.99 EUR (MSI Ventus 3X OC at Plasico)."
+  },
+  {
+   "category": "RAM",
+   "region": "US",
+   "direction": "flat",
+   "change": "0% vs 3 Dec",
+   "note": "Cheapest 32GB DDR5-6000 still about $439 on Tom's Hardware's index."
+  }
+ ],
+ "alerts": [],
+ "prices": [
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 749.99,
+   "date": "2026-12-05",
+   "source": "pazaruvaj.com (Plasico, MSI Ventus 3X OC)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 6499,
+   "date": "2026-12-03",
+   "source": "Tom's Hardware GPU tracker (Gigabyte Gaming at Newegg)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Intel Newsroom (official)",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/intel-launches-arc-pro-b65-super/"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/amd-reaffirms-its-neural-rendering-ambitions-promises-to-bring-fsr-to-more-older-next-gen-gpus-we-did-it-for-love/"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/nvidia-geforce-driver-621-47-bugs-ssd-writes-crashes-screen-flicker/"
+  },
+  {
+   "title": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support"
+  },
+  {
+   "title": "Tom's Hardware (Noctua statement)",
+   "url": "https://www.tomshardware.com/pc-components/air-cooling/noctua-confirms-that-intels-nova-lake-wont-need-new-cpu-coolers-coolers-for-lga1851-and-lga1700-are-compatible-with-the-upcoming-lga1954-socket"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/asrock-teases-z990-nova-wifi-while-maxsun-readies-terminator-z990-motherboard/"
+  },
+  {
+   "title": "ASRock on X (official)",
+   "url": "https://x.com/ASRockInfo/status/2128783874679284158"
+  },
+  {
+   "title": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261204143035"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/intel-becomes-the-only-foundry-able-to-mass-produce-9x-reticle-packages-spanning-120-x-120-mm-with-240-x-240-mm-quarter-panel-designs-in-development/"
+  },
+  {
+   "title": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered"
+  },
+  {
+   "title": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan"
+  },
+  {
+   "title": "Tom's Hardware GPU price tracker",
+   "url": "https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking"
+  },
+  {
+   "title": "Tom's Hardware RAM price index",
+   "url": "https://www.tomshardware.com/pc-components/ram/ram-price-index-2026-lowest-price-on-ddr5-and-ddr4-memory-of-all-capacities"
+  },
+  {
+   "title": "Pazaruvaj (MSI RTX 5070 Ventus 3X OC)",
+   "url": "https://www.pazaruvaj.com/p/msi-geforce-rtx-5070-ventus-3x-oc-12gb-gddr7-192bit-geforce-rtx-5070-12g-ventus-3x-oc-pP1186016392"
+  }
+ ]
 }
