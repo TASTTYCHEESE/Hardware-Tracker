@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:10:00Z",
+  "updated": "2026-12-10T00:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -3264,9 +3264,9 @@
       ]
     },
     "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks": {
-      "verdict": "rumor",
-      "note": "Searched again: Meeks' earlier criticism of the chip sales is documented (his office), but no second report of the 'illegal export fee' remark.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Searched again: Meeks' earlier criticism of the chip sales is documented (his office), but no second report of the 'illegal export fee' remark. Still only one source after 5 days of follow-up, so marked unverified.",
+      "checked": "2026-12-10",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3274,12 +3274,18 @@
           "url": "https://meeks.house.gov/media/press-releases/house-foreign-affairs-ranking-member-meeks-criticizes-trumps-decision-allow"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Searched again: Meeks' earlier criticism of the chip sales is documented (his office), but no second report of the 'illegal export fee' remark."
+        }
+      ]
     },
     "https://www.tomshardware.com/video-games/gamestops-usd100-million-game-informer-vault-auction-hits-a-wall-as-ebay-reportedly-halts-bidding-relaunched-magazine-steps-in-with-offer-to-turn-35-year-archive-into-a-museum-following-controversial-sale-attempt": {
-      "verdict": "rumor",
-      "note": "GameStop selling Game Informer vault items on eBay was reported earlier (Kotaku, PC Gamer), but no second source was found for eBay halting the bidding or the museum offer. Searched again: still no second source for eBay halting the bidding.",
-      "checked": "2026-12-05",
+      "verdict": "unverified",
+      "note": "GameStop selling Game Informer vault items on eBay was reported earlier (Kotaku, PC Gamer), but no second source was found for eBay halting the bidding or the museum offer. Searched again: still no second source for eBay halting the bidding. Still only one source after 5 days of follow-up, so marked unverified.",
+      "checked": "2026-12-10",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3291,20 +3297,32 @@
           "url": "https://pcgamer.com/gaming-industry/gamestop-ebay-saga-gets-weirder-ceo-says-he-was-suspended-from-ebay-for-selling-stuff-on-ebay-to-pay-for-ebay"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "GameStop selling Game Informer vault items on eBay was reported earlier (Kotaku, PC Gamer), but no second source was found for eBay halting the bidding or the museum offer. Searched again: still no second source for eBay halting the bidding."
+        }
+      ]
     },
     "https://www.tomshardware.com/desktops/gaming-pcs/score-a-huge-usd660-discount-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-now-usd1-639-liquid-cooled-skytech-rig-features-an-eight-core-amd-cpu-16gb-ddr-and-a-1tb-ssd": {
-      "verdict": "rumor",
-      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. Other Skytech RTX 5060 Ti 16GB PCs have been listed at various prices, but not this exact listing.",
-      "checked": "2026-12-04",
+      "verdict": "unverified",
+      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. Other Skytech RTX 5060 Ti 16GB PCs have been listed at various prices, but not this exact listing. Still only one source after 5 days of follow-up, so marked unverified.",
+      "checked": "2026-12-10",
       "first": "2026-12-04",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-04",
+          "verdict": "rumor",
+          "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly. Other Skytech RTX 5060 Ti 16GB PCs have been listed at various prices, but not this exact listing."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan": {
-      "verdict": "rumor",
-      "note": "Reported by CNBC and repeated by many sites; no independent second original report found. Still one original source.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Reported by CNBC and repeated by many sites; no independent second original report found. Still one original source. Still only one source after 5 days of follow-up, so marked unverified.",
+      "checked": "2026-12-10",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3316,12 +3334,18 @@
           "url": "https://www.tomshardware.com/tech-industry/iran-reportedly-bought-an-in-orbit-chinese-satellite-to-target-us-military-sites-in-the-middle-east-purchase-agreement-included-ongoing-ground-control-services-based-in-china"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Reported by CNBC and repeated by many sites; no independent second original report found. Still one original source."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit": {
-      "verdict": "rumor",
-      "note": "Searched again: TweakTown, Club386 and others repeat it, but all rest on the overclocker's own post and tool; the gain is quoted as 18% or 23% depending on the site, and no independent test was found.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Searched again: TweakTown, Club386 and others repeat it, but all rest on the overclocker's own post and tool; the gain is quoted as 18% or 23% depending on the site, and no independent test was found. Still only one source after 5 days of follow-up, so marked unverified.",
+      "checked": "2026-12-10",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3329,12 +3353,18 @@
           "url": "https://wccftech.com/overclocker-uses-claude-ai-to-unlock-hidden-nvidia-rtx-3050-power-limit-boosting-performance-by-nearly-18/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Searched again: TweakTown, Club386 and others repeat it, but all rest on the overclocker's own post and tool; the gain is quoted as 18% or 23% depending on the site, and no independent test was found."
+        }
+      ]
     },
     "https://wccftech.com/overclocker-uses-claude-ai-to-unlock-hidden-nvidia-rtx-3050-power-limit-boosting-performance-by-nearly-18/": {
-      "verdict": "rumor",
-      "note": "Searched again: TweakTown, Club386 and others repeat it, but all rest on the overclocker's own post and tool; the gain is quoted as 18% or 23% depending on the site, and no independent test was found.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Searched again: TweakTown, Club386 and others repeat it, but all rest on the overclocker's own post and tool; the gain is quoted as 18% or 23% depending on the site, and no independent test was found. Still only one source after 5 days of follow-up, so marked unverified.",
+      "checked": "2026-12-10",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3342,7 +3372,13 @@
           "url": "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Searched again: TweakTown, Club386 and others repeat it, but all rest on the overclocker's own post and tool; the gain is quoted as 18% or 23% depending on the site, and no independent test was found."
+        }
+      ]
     },
     "https://wccftech.com/review/asus-proart-gr1x-review-rtx-spark-mini-pc/": {
       "verdict": "confirmed",
@@ -3408,9 +3444,9 @@
       ]
     },
     "https://wccftech.com/intel-expected-to-launch-the-entire-core-ultra-series-4-with-6-28-cores-skus-the-same-day/": {
-      "verdict": "rumor",
-      "note": "Searched again: still only Wccftech's report of a same-day launch for all Series 4 chips. Intel's official teaser says only 'arriving soon' and more at CES 2027.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Searched again: still only Wccftech's report of a same-day launch for all Series 4 chips. Intel's official teaser says only 'arriving soon' and more at CES 2027. Still only one source after 5 days of follow-up, so marked unverified.",
+      "checked": "2026-12-10",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3418,15 +3454,27 @@
           "url": "https://www.notebookcheck.net/Official-Intel-launching-first-Nova-Lake-processors-soon-with-Core-Ultra-Series-4-branding.1464600.0.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Searched again: still only Wccftech's report of a same-day launch for all Series 4 chips. Intel's official teaser says only 'arriving soon' and more at CES 2027."
+        }
+      ]
     },
     "https://wccftech.com/darkshaper-caesar-stealth-action-game-remothered-devs/": {
-      "verdict": "rumor",
-      "note": "Only one report found for the announcement; the Steam page and publisher's own announcement weren't checked.",
-      "checked": "2026-12-04",
+      "verdict": "unverified",
+      "note": "Only one report found for the announcement; the Steam page and publisher's own announcement weren't checked. Still only one source after 5 days of follow-up, so marked unverified.",
+      "checked": "2026-12-10",
       "first": "2026-12-04",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-04",
+          "verdict": "rumor",
+          "note": "Only one report found for the announcement; the Steam page and publisher's own announcement weren't checked."
+        }
+      ]
     },
     "https://wccftech.com/ruben-gallego-accuses-jensen-huang-sold-out-country-senate-hearing/": {
       "verdict": "confirmed",
@@ -3460,9 +3508,9 @@
       ]
     },
     "https://wccftech.com/next-halo-developer-methodical-games-activision/": {
-      "verdict": "rumor",
-      "note": "Activision taking on the next Halo and its president's 'best Halo game' goal are reported (GamingBolt, GosuGamers), but no second source was found naming Raleigh-based Methodical Games as the developer.",
-      "checked": "2026-12-05",
+      "verdict": "unverified",
+      "note": "Activision taking on the next Halo and its president's 'best Halo game' goal are reported (GamingBolt, GosuGamers), but no second source was found naming Raleigh-based Methodical Games as the developer. Still only one source after 5 days of follow-up, so marked unverified.",
+      "checked": "2026-12-10",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3474,7 +3522,13 @@
           "url": "https://www.gosugamers.net/entertainment/news/79241-activision-to-develop-next-halo-game-amid-xbox-reset-and-268-job-cuts"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "Activision taking on the next Halo and its president's 'best Halo game' goal are reported (GamingBolt, GosuGamers), but no second source was found naming Raleigh-based Methodical Games as the developer."
+        }
+      ]
     },
     "https://wccftech.com/microsoft-ai-ceo-mustafa-suleyman-says-ai-models-communicated-in-morse-code-through-cpu-cache-during-testing-but-insists-ai-is-not-fundamentally-unsafe/": {
       "verdict": "confirmed",
@@ -3517,12 +3571,18 @@
       "history": []
     },
     "https://wccftech.com/this-tiny-free-windows-11-repair-tool-can-fix-dozens-of-annoying-os-issues-with-a-single-click/": {
-      "verdict": "rumor",
-      "note": "Only one report found; the tool itself wasn't checked.",
-      "checked": "2026-12-04",
+      "verdict": "unverified",
+      "note": "Only one report found; the tool itself wasn't checked. Still only one source after 5 days of follow-up, so marked unverified.",
+      "checked": "2026-12-10",
       "first": "2026-12-04",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-04",
+          "verdict": "rumor",
+          "note": "Only one report found; the tool itself wasn't checked."
+        }
+      ]
     },
     "https://wccftech.com/elizabeth-warren-says-its-time-to-break-up-nvidia-if-it-thinks-it-has-become-too-big-as-jensen-huang-says-he-believes-megaspeed-did-not-divert-gpus-to-china/": {
       "verdict": "confirmed",
@@ -3575,9 +3635,9 @@
       ]
     },
     "https://wccftech.com/crimson-desert-nioh-3-snubbed-the-game-awards-recognition-playstation-award/": {
-      "verdict": "rumor",
-      "note": "The PlayStation Partner Awards 2026 were held on December 3 (Gematsu) and Crimson Desert was nominated, but the winners list wasn't found in a second source yet.",
-      "checked": "2026-12-04",
+      "verdict": "unverified",
+      "note": "The PlayStation Partner Awards 2026 were held on December 3 (Gematsu) and Crimson Desert was nominated, but the winners list wasn't found in a second source yet. Still only one source after 5 days of follow-up, so marked unverified.",
+      "checked": "2026-12-10",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3585,7 +3645,13 @@
           "url": "https://www.gematsu.com/2026/10/playstation-partner-awards-2026-japan-asia-set-for-december-3"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-04",
+          "verdict": "rumor",
+          "note": "The PlayStation Partner Awards 2026 were held on December 3 (Gematsu) and Crimson Desert was nominated, but the winners list wasn't found in a second source yet."
+        }
+      ]
     },
     "https://wccftech.com/steam-records-a-big-jump-in-8-gb-and-12-gb-gpu-share/": {
       "verdict": "confirmed",
@@ -3643,9 +3709,9 @@
       ]
     },
     "https://wccftech.com/intel-cfo-david-zinsner-says-the-company-is-very-confident-in-14a-expecting-risk-production-to-start-in-early-2027-as-firm-removes-some-risk-factors-for-technology/": {
-      "verdict": "rumor",
-      "note": "Searched again: only Wccftech has the new Zinsner remarks; earlier Wccftech and Tom's Hardware pieces cover Intel's 14A schedule but not this statement.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Searched again: only Wccftech has the new Zinsner remarks; earlier Wccftech and Tom's Hardware pieces cover Intel's 14A schedule but not this statement. Still only one source after 5 days of follow-up, so marked unverified.",
+      "checked": "2026-12-10",
       "first": "2026-12-04",
       "sources": [
         {
@@ -3653,7 +3719,13 @@
           "url": "https://www.trendforce.com/news/2026/09/01/news-intel-cfo-says-14a-defect-reduction-fastest-since-22nm-customer-talks-reportedly-grow-ahead-of-2028-ramp/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Searched again: only Wccftech has the new Zinsner remarks; earlier Wccftech and Tom's Hardware pieces cover Intel's 14A schedule but not this statement."
+        }
+      ]
     },
     "https://wccftech.com/amd-extends-its-fix-for-idle-ssd-writes-that-hit-5-mb-s-to-older-radeon-rx-400-and-500-gpus-with-adrenalin-26-12-1/": {
       "verdict": "confirmed",
@@ -3679,12 +3751,18 @@
       ]
     },
     "https://wccftech.com/the-game-awards-2026-announcements-fromsoftware-ghostlights-rumor/": {
-      "verdict": "rumor",
-      "note": "A rumor, as the headline says: one insider's claim. FromSoftware hasn't announced a game called Ghostlights. Searched again (Dec 6): many sites (Vice, Notebookcheck) repeat the claim, but all trace back to the insider; FromSoftware hasn't announced it.",
-      "checked": "2026-12-06",
+      "verdict": "unverified",
+      "note": "A rumor, as the headline says: one insider's claim. FromSoftware hasn't announced a game called Ghostlights. Searched again (Dec 6): many sites (Vice, Notebookcheck) repeat the claim, but all trace back to the insider; FromSoftware hasn't announced it. Still only one source after 5 days of follow-up, so marked unverified.",
+      "checked": "2026-12-10",
       "first": "2026-12-04",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-06",
+          "verdict": "rumor",
+          "note": "A rumor, as the headline says: one insider's claim. FromSoftware hasn't announced a game called Ghostlights. Searched again (Dec 6): many sites (Vice, Notebookcheck) repeat the claim, but all trace back to the insider; FromSoftware hasn't announced it."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support": {
       "verdict": "confirmed",
@@ -4418,17 +4496,31 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges": {
-      "verdict": "rumor",
-      "note": "Only one report found for this new complaint over Huang's reinstatement. An earlier shareholder suit (November 10) over the affair is widely reported (Korea Times, ITV), but that is a different case.",
-      "checked": "2026-12-08",
+      "verdict": "confirmed",
+      "note": "Bloomberg Law and The Next Web report the shareholder derivative suit over Huang's reinstatement; the complaint itself (D&O Diary) is public. Allegations are the plaintiff's.",
+      "checked": "2026-12-10",
       "first": "2026-12-08",
       "sources": [
         {
           "title": "Korea Times: Nvidia and Jensen Huang face shareholder lawsuit",
           "url": "https://www.koreatimes.co.kr/world/20261111/nvidia-and-jensen-huang-face-shareholder-lawsuit-alleging-investors-were-misled-about-spy-affair"
+        },
+        {
+          "title": "Bloomberg Law: Nvidia board sued by investor for rehiring Huang",
+          "url": "https://news.bloomberglaw.com/litigation/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs"
+        },
+        {
+          "title": "The Next Web: Nvidia investor sues board",
+          "url": "https://thenextweb.com/news/nvidia-investor-sues-board-reinstating-jensen-huang-delaware"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-08",
+          "verdict": "rumor",
+          "note": "Only one report found for this new complaint over Huang's reinstatement. An earlier shareholder suit (November 10) over the affair is widely reported (Korea Times, ITV), but that is a different case."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips": {
       "verdict": "rumor",
@@ -4461,30 +4553,58 @@
       "history": []
     },
     "https://www.computerbase.de/news/wirtschaft/lg-energy-solution-cyberangriff-legt-weltweite-batterieproduktion-ueber-stunden-lahm.100700/": {
-      "verdict": "rumor",
-      "note": "Only one report found for this attack halting production worldwide. Search results only show LG Energy Solution's earlier ransomware incident, not this one.",
-      "checked": "2026-12-08",
+      "verdict": "confirmed",
+      "note": "Now reported by BleepingComputer, Al Jazeera and Korea JoongAng Daily: LG Energy Solution halted production worldwide after a cyberattack.",
+      "checked": "2026-12-10",
       "first": "2026-12-08",
       "sources": [
         {
           "title": "The Record: earlier LG Energy Solution ransomware incident",
           "url": "https://therecord.media/lg-energy-solution-ransomware-incident-battery-maker"
+        },
+        {
+          "title": "BleepingComputer: LG Energy Solution cyberattack disrupts global production",
+          "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+        },
+        {
+          "title": "Al Jazeera: LG battery plants hit by cyberattack",
+          "url": "https://aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know"
+        },
+        {
+          "title": "Korea JoongAng Daily: LG Energy Solution halts all production",
+          "url": "https://www.koreajoongangdaily.com/business/lg-energy-solution-halts-all-production-after-cyberattack/13009305"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-08",
+          "verdict": "rumor",
+          "note": "Only one report found for this attack halting production worldwide. Search results only show LG Energy Solution's earlier ransomware incident, not this one."
+        }
+      ]
     },
     "https://www.computerbase.de/news/kuehlung/corsair-nautilus-ii-auslieferungsstopp-wegen-undichter-wasserkuehlungen.100694/": {
-      "verdict": "rumor",
-      "note": "Only one report found for Corsair stopping Nautilus II shipments; no Corsair statement found. Wccftech reported leaking Nautilus II coolers earlier (also one source).",
-      "checked": "2026-12-08",
+      "verdict": "confirmed",
+      "note": "KitGuru also reports Corsair pausing Nautilus II AIO shipments and offering free replacement mounting brackets.",
+      "checked": "2026-12-10",
       "first": "2026-12-08",
       "sources": [
         {
           "title": "Wccftech: Corsair Nautilus II coolers leaked",
           "url": "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/"
+        },
+        {
+          "title": "KitGuru: Corsair pauses Nautilus II AIO shipments",
+          "url": "https://www.kitguru.net/components/cooling/joao-silva/corsair-pauses-nautilus-ii-aio-shipments-and-offers-free-replacement-mounting-brackets-to-all-owners/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-08",
+          "verdict": "rumor",
+          "note": "Only one report found for Corsair stopping Nautilus II shipments; no Corsair statement found. Wccftech reported leaking Nautilus II coolers earlier (also one source)."
+        }
+      ]
     },
     "https://wccftech.com/modder-upgrades-nvidia-gtx-970-to-8gb-vram-using-clothes-iron/": {
       "verdict": "rumor",
@@ -4677,6 +4797,357 @@
         }
       ],
       "history": []
+    },
+    "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware found with the 19% drop in 2025 retail SSD shipments. Earlier TrendForce data (14% fall in 2024) and Silicon Motion comments about a shrinking retail SSD market fit the trend, but the 19% figure has no second source yet.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "TrendForce / iConnect007: channel SSD shipments fall 14% in 2024",
+          "url": "https://iconnect007.com/article/147609/global-channel-ssd-shipments-fall-14-in-2024-market-becomes-more-consolidated/147606/ein"
+        },
+        {
+          "title": "Tom's Hardware: retail SSD market has almost disappeared",
+          "url": "https://www.tomshardware.com/pc-components/ssds/the-retail-ssd-market-has-almost-disappeared-says-silicon-motion-exec-pc-oems-are-buying-third-party-drives-as-direct-nand-supply-dries-up"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware found for the new ASML warning and the 16% revenue figure. NL Times reports analysts estimating about 10% revenue at risk from the US Match Act, a different number.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "NL Times: analysts, ASML revenue could fall 10 percent due to US Match Act",
+          "url": "https://nltimes.nl/2026/11/30/analysts-asml-revenue-fall-10-percent-due-us-match-act"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting": {
+      "verdict": "confirmed",
+      "note": "The delayed Nvidia quarterly filing, material weaknesses in internal controls and the probe of Ajay Puri's ties to a Super Micro executive are reported by several outlets.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Fortune: Nvidia investigation Puri, Super Micro",
+          "url": "https://fortune.com/2026/12/04/nvidia-investigation-jay-puri-cenly-chen-jensen-alice-super-micro-computer/"
+        },
+        {
+          "title": "The Next Web: Nvidia misses 10-Q deadline, material weaknesses",
+          "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation"
+        },
+        {
+          "title": "AP via NY1: Nvidia misses an SEC deadline",
+          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/04/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs"
+        }
+      ]
+    },
+    "https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks/": {
+      "verdict": "confirmed",
+      "note": "Microsoft's DirectX blog describes cross-vendor neural rendering support (cooperative vectors, Shader Model 6.10) and noobfeed reports the same; an earlier Wccftech piece cited about 10x in the Evolve benchmark.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Microsoft DirectX blog: Cooperative Vector",
+          "url": "https://devblogs.microsoft.com/directx/cooperative-vector/"
+        },
+        {
+          "title": "noobfeed: DirectX 12 cross-vendor neural rendering, Shader Model 6.10",
+          "url": "https://www.noobfeed.com/hardware/directx-12-neural-rendering-shader-model-6-10"
+        }
+      ]
+    },
+    "https://wccftech.com/spacex-cfo-brett-johnsen-says-orbital-compute-will-become-cheaper-than-compute-on-earth-with-enormous-amount-of-space-compute-meaningfully-starting-in-2029/": {
+      "verdict": "confirmed",
+      "note": "The SpaceX CFO's orbital compute remarks are covered by Benzinga, BGR and others.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "BGR: SpaceX orbital data centers sooner than expected",
+          "url": "https://bgr.com/2274086/spacex-reveals-orbital-data-center-faster-expected/"
+        },
+        {
+          "title": "Benzinga: SpaceX CFO on orbital compute",
+          "url": "https://www.benzinga.com/node/63545158"
+        },
+        {
+          "title": "Webull: SpaceX exec Bret Johnsen, operating cost in space is zero",
+          "url": "https://www.webull.com/news/15974107771814912"
+        }
+      ]
+    },
+    "https://wccftech.com/why-a-25-performance-jump-from-a0-to-b0-has-a-chip-veteran-doubting-openais-jalapeno-spin/": {
+      "verdict": "rumor",
+      "note": "OpenAI's Jalapeño chip and its published first results exist, but this is one analyst's opinion on the A0 to B0 25% gain; no second source found for that claim.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "OpenAI: Jalapeño first results",
+          "url": "https://openai.com/index/jalapeno-first-results/"
+        },
+        {
+          "title": "TechRadar: OpenAI lifts the lid on Jalapeño",
+          "url": "https://techradar.com/pro/openai-lifts-the-lid-on-its-in-house-jalapeno-chip-with-benchmarks-claiming-it-beats-nvidias-gb300"
+        }
+      ]
+    },
+    "https://wccftech.com/amd-takes-over-nvidia-in-both-gpu-share-and-revenue/": {
+      "verdict": "rumor",
+      "note": "Only Wccftech found for AMD passing Nvidia in GPU revenue. Earlier reports about RX 9070 XT outselling Nvidia concern single retailers (Mindfactory) and a recent Wccftech piece says Nvidia retook Germany's crown.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "TechSpot: RDNA 4 dominating sales charts",
+          "url": "https://www.techspot.com/news/113765-rdna-4-dominating-sales-charts-everywhere.html"
+        },
+        {
+          "title": "Wccftech: Nvidia retakes Germany's GPU crown",
+          "url": "https://wccftech.com/nvidia-retakes-germanys-gpu-crown-with-8-more-sales-yet-amds-rx-9070-xt-still-outsells-every-single-card/"
+        }
+      ]
+    },
+    "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027/": {
+      "verdict": "confirmed",
+      "note": "NAND spot prices falling about 20% in short periods is reported by TrendForce, TweakTown and Overclock3D (some say over two weeks rather than one).",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "TrendForce: NAND spot prices reverse course, sliding 20% in 2 weeks",
+          "url": "https://www.trendforce.com/news/2026-11-17/news-nand-spot-prices-reverse-course-sliding-20-in-2-weeks-amid-weak-consumer-demand-ymtc-competition/"
+        },
+        {
+          "title": "TweakTown: NAND flash spot prices fall 20%",
+          "url": "https://www.tweaktown.com/news/114766/nand-flash-spot-prices-fall-20-percent-raising-hopes-of-cheaper-consumer-ssds-in-2027/index.html"
+        },
+        {
+          "title": "TrendForce: 512Gb TLC wafer spot prices fall 8-18%",
+          "url": "https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/"
+        }
+      ]
+    },
+    "https://wccftech.com/hwinfo-adds-early-nvidia-rubin-gpu-support/": {
+      "verdict": "rumor",
+      "note": "Only Wccftech found for HWiNFO adding early Rubin (RTX 60) support. Earlier HWiNFO releases that mention unreleased Nvidia GPUs exist, but no second report of this release.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "PC Gamer: Nvidia next-gen GPUs show up in HWiNFO release notes",
+          "url": "https://pcgamer.com/nvidias-next-gen-gpus-show-up-in-hwinfos-release-notes"
+        }
+      ]
+    },
+    "https://wccftech.com/msi-hit-by-another-security-scare-as-customer-accounts-may-have-been-compromised-one-user-reports-unauthorized-login-from-russia/": {
+      "verdict": "rumor",
+      "note": "A single user's report, as the headline says; no second report or MSI statement found.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": []
+    },
+    "https://wccftech.com/intel-core-ultra-9-4950k-obtains-up-to-13-percent-lead-over-285k-9950x/": {
+      "verdict": "rumor",
+      "note": "A leaked Geekbench result for an engineering sample, as the headline implies; no independent confirmation of the 13% figure.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": []
+    },
+    "https://wccftech.com/asrock-launches-34-inch-400-hz-and-27-inch-240-hz-monitors/": {
+      "verdict": "confirmed",
+      "note": "ASRock lists the PG34QSR on its own Phantom Gaming monitor site and on Newegg. The 'fastest 34-inch' claim itself wasn't verified.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "ASRock PG34QSR product page",
+          "url": "https://pg.asrock.com/Monitors/PG34QSR/index.asp"
+        },
+        {
+          "title": "Newegg PG34QSR listing",
+          "url": "https://www.newegg.com/p/N82E16824028010"
+        }
+      ]
+    },
+    "https://wccftech.com/asrock-brings-support-for-raptor-lake-next-s-to-z790/": {
+      "verdict": "rumor",
+      "note": "Only Wccftech found for the Z790 BIOS support for Raptor Lake Next-S; no ASRock BIOS notes found.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": []
+    },
+    "https://wccftech.com/chinas-deepseek-and-minimax-are-now-holding-back-their-most-powerful-ai-capabilities-over-fears-they-could-compromise-internet-security/": {
+      "verdict": "confirmed",
+      "note": "Multiple outlets report DeepSeek and other Chinese AI labs limiting open releases and cyber capabilities.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "SCMP: MiniMax safety head on restricted, closed-source AI",
+          "url": "https://scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+        },
+        {
+          "title": "The Standard (HK): DeepSeek sets limits on open source models",
+          "url": "https://www.thestandard.com.hk/innovation/article/350501/Chinas-DeepSeek-sets-limits-on-open-source-models-as-global-AI-safety-fears-mount"
+        },
+        {
+          "title": "The Star: China's top AI firms limit cyber capabilities",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/11/17/chinas-top-ai-firms-limit-cyber-capabilities-in-latest-models"
+        }
+      ]
+    },
+    "https://wccftech.com/playstation-discs-ending-january-2028-reorders-caveat/": {
+      "verdict": "confirmed",
+      "note": "Sony's disc policy (new-game submissions end, reprints of earlier games continue) is reported by Engadget, TweakTown and KitGuru.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Engadget: Sony will make physical discs after 2028 for games released before then",
+          "url": "https://engadget.com/2208083/sony-will-make-physical-discs-after-2028-if-game-came-out-before-then"
+        },
+        {
+          "title": "TweakTown: PlayStation games out before 2028 can still get disc reprints",
+          "url": "https://www.tweaktown.com/news/112473/playstation-games-out-before-2028-can-still-get-disc-reprints/index.html"
+        },
+        {
+          "title": "KitGuru: Sony confirms cut-off date for physical discs",
+          "url": "https://www.kitguru.net/tech-news/mustafa-mahmoud/sony-confirms-its-cut-off-date-for-physical-playstation-game-disc-submissions/"
+        }
+      ]
+    },
+    "https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products/": {
+      "verdict": "confirmed",
+      "note": "The very large December Patch Tuesday is reported by Wccftech and ComputerBase; this follows record months (1,413 fixes in October) reported by Guru3D and The Hacker News. The exact December count was not checked against Microsoft's own list.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "ComputerBase: Dezember-Patchday mehr Sicherheitslücken",
+          "url": "https://www.computerbase.de/news/betriebssysteme/dezember-patchday-mehr-sicherheitsluecken-in-einem-monat-als-im-alten-rekordjahr.100733/"
+        },
+        {
+          "title": "Guru3D: Microsoft fixes record 1,413 vulnerabilities in October",
+          "url": "https://www.guru3d.com/story/microsoft-fixes-record-1413-vulnerabilities-in-october-2026-patch-tuesday/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/betriebssysteme/dezember-patchday-mehr-sicherheitsluecken-in-einem-monat-als-im-alten-rekordjahr.100733/": {
+      "verdict": "confirmed",
+      "note": "Reported by ComputerBase and Wccftech; context of record months confirmed by Guru3D and The Hacker News. Exact December count not checked against Microsoft's list.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Wccftech: Windows 11 final update of 2026",
+          "url": "https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products/"
+        },
+        {
+          "title": "Guru3D: record 1,413 vulnerabilities in October",
+          "url": "https://www.guru3d.com/story/microsoft-fixes-record-1413-vulnerabilities-in-october-2026-patch-tuesday/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/storage/p7-wanderer-samsung-haftet-duenne-usb4-ssd-ans-creator-smartphone.100743/": {
+      "verdict": "rumor",
+      "note": "Samsung's P7 USB4 portable SSD is official, but the thin 'Wanderer' variant for phones was found only at ComputerBase.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Samsung: P7 Portable SSD USB4",
+          "url": "https://www.samsung.com/ie/business/memory-storage/portable-ssd/p7-portable-ssd-2tb-black-mu-pf2t0g-ww/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/internet/open-source-router-os-openwrt-verkuerzt-sicherheits-support.100747/": {
+      "verdict": "rumor",
+      "note": "Only ComputerBase found for the shorter OpenWrt security support period; no OpenWrt announcement found.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "OpenWrt security guide",
+          "url": "https://openwrt.org/docs/guide-developer/security"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/wirtschaft/rekordbuchungen-synopsys-fuer-die-entwicklung-schnellster-chips-gefragt-wie-nie.100737/": {
+      "verdict": "rumor",
+      "note": "Only ComputerBase found for Synopsys record bookings; its fiscal Q4 2026 release was not found yet.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/apps/nach-krypto-funden-claude-modelle-duerfen-verschluesselung-nicht-mehr-angreifen.100739/": {
+      "verdict": "confirmed",
+      "note": "Anthropic's own post on cryptographic weaknesses exists and SecurityBrief and The Decoder report Anthropic limiting Mythos access.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Anthropic: discovering cryptographic weaknesses",
+          "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses"
+        },
+        {
+          "title": "SecurityBrief: Anthropic limits Claude Mythos over AI hacking fears",
+          "url": "https://securitybrief.co.uk/story/anthropic-limits-claude-mythos-over-ai-hacking-fears"
+        },
+        {
+          "title": "The Decoder: Mythos found vulnerabilities in cryptographic algorithms",
+          "url": "https://the-decoder.com/anthropic-says-its-mythos-model-found-vulnerabilities-in-cryptographic-algorithms-that-secure-the-internet/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/components/cooling/joao-silva/thermaltake-unveils-wb360-s-360mm-aio-with-wood-grain-finish/": {
+      "verdict": "confirmed",
+      "note": "Guru3D also reports the Thermaltake WB360-S with wood-grain look and pump display.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Guru3D: Thermaltake WB360-S",
+          "url": "https://www.guru3d.com/story/thermaltake-wb360s-aio-combines-a-woodgrain-look-with-a-pump-display/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/peripherals/monitors/joao-silva/philips-adds-320hz-oled-display-to-evnia-lineup/": {
+      "verdict": "rumor",
+      "note": "Only KitGuru found for this 320Hz OLED Evnia; Philips has other dual-mode 320Hz Evnia monitors, but this model wasn't found.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Notebookcheck: Philips Evnia 27M2N3800A 320Hz mode",
+          "url": "https://www.notebookcheck.net/4K-gaming-monitor-with-320Hz-mode-and-450-nits-for-379-Philips-Evnia-27M2N3800A-launches.1055652.0.html"
+        }
+      ]
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/steams-back-end-may-have-revealed-3-upcoming-games-including-gta-6/": {
+      "verdict": "rumor",
+      "note": "A back-end data find, as the headline says ('may have'); only KitGuru found.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/gehaeuse/fractal-design-torrent-2-gleiches-design-mit-rgb-und-groesseren-lueftern.100529/": {
+      "verdict": "confirmed",
+      "note": "KitGuru also published a full review of the Fractal Design Torrent 2 the same day, so the product is real.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "KitGuru: Fractal Design Torrent 2 review",
+          "url": "https://www.kitguru.net/components/cases/leo-waldock/fractal-design-torrent-2-review-big-changes/"
+        }
+      ]
     }
   }
 }
