@@ -1,175 +1,197 @@
 {
- "id": "daily-2026-12-10",
- "type": "daily",
- "date": "2026-12-10",
- "title": "Nvidia's late 10-Q lands with H200 China halt; NAND spot prices keep sliding",
- "summary": "Nvidia's delayed quarterly report reportedly confirms it halted H200 shipments to China and is not pursuing licences for the successor. NAND flash spot prices fell about 20% in a week, a first sign that SSDs could get cheaper in 2027, while DRAM contract prices still climb. HWiNFO added early Rubin support, and a new Nova Lake-S Geekbench leak shows the 28-core Core Ultra 9 4950K ahead of today's flagships. No watchlist price could be checked on a live listing today.",
- "takeaways": [
-  "SSD buyers can start waiting: TrendForce's NAND spot prices fell about 20% in a week, but retail prices lag and RAM contract prices are still rising.",
-  "Nova Lake-S looks competitive in this leak, but it is a pre-release sample on Geekbench 5; wait for CES on 5 January and real reviews.",
-  "If your frame pacing got worse on GeForce 621.47, one user report suggests rolling back to 617.42; it is a single, uncontrolled test.",
-  "No watchlist price (RTX 5070 in Bulgaria, RTX 5070 Ti and 5090 in the US, RTX 5080 in Germany, 32GB DDR5-6000 in the US) could be verified on a live listing, so no price alerts today."
- ],
- "sections": [
-  {
-   "category": "GPU",
-   "items": [
+  "id": "daily-2026-12-10",
+  "type": "daily",
+  "date": "2026-12-10",
+  "title": "Nvidia's late 10-Q lands with H200 China halt; NAND spot prices keep sliding",
+  "summary": "Nvidia's delayed quarterly report reportedly confirms it halted H200 shipments to China and is not pursuing licences for the successor. NAND flash spot prices fell about 20% in a week, a first sign that SSDs could get cheaper in 2027, while DRAM contract prices still climb. HWiNFO added early Rubin support, and a new Nova Lake-S Geekbench leak shows the 28-core Core Ultra 9 4950K ahead of today's flagships. No watchlist price could be checked on a live listing today.",
+  "takeaways": [
+    "SSD buyers can start waiting: TrendForce's NAND spot prices fell about 20% in a week, but retail prices lag and RAM contract prices are still rising.",
+    "Nova Lake-S looks competitive in this leak, but it is a pre-release sample on Geekbench 5; wait for CES on 5 January and real reviews.",
+    "If your frame pacing got worse on GeForce 621.47, one user report suggests rolling back to 617.42; it is a single, uncontrolled test.",
+    "No watchlist price (RTX 5070 in Bulgaria, RTX 5070 Ti and 5090 in the US, RTX 5080 in Germany, 32GB DDR5-6000 in the US) could be verified on a live listing, so no price alerts today."
+  ],
+  "sections": [
     {
-     "headline": "HWiNFO's upcoming release adds early support for Nvidia's Rubin GPUs",
-     "detail": "The changelog lists Rubin under upcoming changes, which is a sign that monitoring software is being prepared. It does not name GeForce RTX 60 cards, and reports still put consumer Rubin cards in 2028 or later.",
-     "status": "confirmed",
-     "sources": [
-      {
-       "title": "Wccftech",
-       "url": "https://wccftech.com/hwinfo-adds-early-nvidia-rubin-gpu-support/"
-      },
-      {
-       "title": "TweakTown",
-       "url": "https://www.tweaktown.com/news/115198/hwinfo-changelog-lists-early-nvidia-rubin-gpu-support-amid-geforce-rtx-60-series-rumors/index.html"
-      }
-     ]
+      "category": "GPU",
+      "items": [
+        {
+          "headline": "HWiNFO's upcoming release adds early support for Nvidia's Rubin GPUs",
+          "detail": "The changelog lists Rubin under upcoming changes, which is a sign that monitoring software is being prepared. It does not name GeForce RTX 60 cards, and reports still put consumer Rubin cards in 2028 or later.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/hwinfo-adds-early-nvidia-rubin-gpu-support/"
+            },
+            {
+              "title": "TweakTown",
+              "url": "https://www.tweaktown.com/news/115198/hwinfo-changelog-lists-early-nvidia-rubin-gpu-support-amid-geforce-rtx-60-series-rumors/index.html"
+            }
+          ]
+        },
+        {
+          "headline": "One user measures up to 18% lower 1% lows on GeForce driver 621.47 in CPU-limited scenes",
+          "detail": "A forum user on an RTX 5070 Ti and Core i5-14600K at 1440p saw nearly unchanged average FPS but 5-6% lower 1% lows in balanced scenes and up to 18% in CPU-limited ones, and rolled back to 617.42. This is one uncontrolled test with no Nvidia response.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/nvidia-game-ready-driver-621-47-causes-18-percent-performance-drop-cpu-limited-scenes/"
+            }
+          ]
+        },
+        {
+          "headline": "Amazon US data for November: AMD ahead in GPU revenue, Nvidia ahead in units",
+          "detail": "A social-media tracker of Amazon US sales has Nvidia at about 9,150 units (50.7%) and AMD at about 8,550, but AMD ahead in revenue (52.1%) thanks to a higher average price ($835 vs $737). The RX 9070 XT was the top seller at about 3,950 units. The data is unofficial, covers one retailer and one month.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/amd-takes-over-nvidia-in-both-gpu-share-and-revenue/"
+            }
+          ]
+        }
+      ]
     },
     {
-     "headline": "One user measures up to 18% lower 1% lows on GeForce driver 621.47 in CPU-limited scenes",
-     "detail": "A forum user on an RTX 5070 Ti and Core i5-14600K at 1440p saw nearly unchanged average FPS but 5-6% lower 1% lows in balanced scenes and up to 18% in CPU-limited ones, and rolled back to 617.42. This is one uncontrolled test with no Nvidia response.",
-     "status": "rumor",
-     "sources": [
-      {
-       "title": "Wccftech",
-       "url": "https://wccftech.com/nvidia-game-ready-driver-621-47-causes-18-percent-performance-drop-cpu-limited-scenes/"
-      }
-     ]
+      "category": "CPU",
+      "items": [
+        {
+          "headline": "Core Ultra 9 4950K: new Geekbench 5 scores put it up to 13% ahead of the Ryzen 9 9950X in multi-core",
+          "detail": "The 28-core Nova Lake-S sample scored about 2,643 single and 28,588 multi, roughly 3% and 13% above a 9950X's review scores and 7.5% and 5% above a 285K. It is an engineering sample on an old benchmark, compared against numbers from other sources.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/intel-core-ultra-9-4950k-obtains-up-to-13-percent-lead-over-285k-9950x/"
+            },
+            {
+              "title": "TweakTown",
+              "url": "https://www.tweaktown.com/news/115190/intel-core-ultra-9-4950k-beats-overclocked-285k-and-ryzen-9-9950x-in-leaked-single-core-benchmarks/index.html"
+            }
+          ]
+        }
+      ]
     },
     {
-     "headline": "Amazon US data for November: AMD ahead in GPU revenue, Nvidia ahead in units",
-     "detail": "A social-media tracker of Amazon US sales has Nvidia at about 9,150 units (50.7%) and AMD at about 8,550, but AMD ahead in revenue (52.1%) thanks to a higher average price ($835 vs $737). The RX 9070 XT was the top seller at about 3,950 units. The data is unofficial, covers one retailer and one month.",
-     "status": "rumor",
-     "sources": [
-      {
-       "title": "Wccftech",
-       "url": "https://wccftech.com/amd-takes-over-nvidia-in-both-gpu-share-and-revenue/"
-      }
-     ]
+      "category": "RAM",
+      "items": [
+        {
+          "headline": "NAND flash spot prices fall about 20% in a week",
+          "detail": "TrendForce put the 512Gb TLC wafer spot price at $10.07 on 7 December, down 20.5% from $12.66 a week earlier and after an 8.2% drop the week before. Weak consumer demand and inventory dumping are the stated causes. Spot prices are not retail prices; contract prices and SSD shelf prices will lag, and some suppliers have locked over half their 2027-28 capacity in long-term deals.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027/"
+            },
+            {
+              "title": "TweakTown",
+              "url": "https://www.tweaktown.com/news/115207/affordable-ssd-prices-could-be-here-soon-as-nand-flash-spot-prices-drop-by-20-percent/index.html"
+            },
+            {
+              "title": "TrendForce (previous week)",
+              "url": "https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/"
+            }
+          ]
+        },
+        {
+          "headline": "Samsung reportedly raises fourth-quarter DRAM prices about 20%",
+          "detail": "Korean reports say it is Samsung's fourth straight quarterly increase, with HBM and server DRAM rising most, while some legacy DRAM such as DDR4 is softening. It is a report on contract negotiations, not an official price list.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/"
+            },
+            {
+              "title": "TechPowerUp",
+              "url": "https://www.techpowerup.com/355550/samsung-pushes-for-another-20-dram-price-hike-in-q4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Nvidia's delayed 10-Q reportedly shows H200 China shipments halted and a $400 million charge",
+          "detail": "TrendForce's summary of the filing (9 December) says Nvidia is not pursuing licences for the H200's successor, took a $400 million charge for excess H200 inventory, reported China-headquartered customers at 9.5% of Q3 sales ($11.05 billion) and disclosed material weaknesses in financial controls plus SEC, DOJ and Commerce inquiries. We have not seen the filing itself.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/10/news-nvidias-delayed-10-q-h200-china-shipments-halted-successor-licenses-not-being-pursued-key-takeaways/"
+            },
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material"
+            },
+            {
+              "title": "AJC",
+              "url": "https://www.ajc.com/news/2026/12/nvidia-says-it-may-owe-large-fines-related-to-taiwan-deliveries-as-it-reviews-export-compliance/"
+            }
+          ],
+          "update": {
+            "date": "2026-12-11",
+            "from": "rumor",
+            "note": "The 10-Q itself is now public and Tom's Hardware, AP (via AJC) and BeInCrypto report on its contents."
+          }
+        },
+        {
+          "headline": "US adds a defendant in the Super Micro and Megaspeed Nvidia-chip diversion case",
+          "detail": "Wccftech reports a new indictment announced on 8 December against Shuwei Shao, accused of working for Singapore's Megaspeed to divert servers to China. Super Micro's co-founder and two others were charged in March over about $2.5 billion of servers. Megaspeed itself has not been charged; Nvidia says it is cooperating. We could not open the new charging document.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/chinese-ceo-linked-with-chinese-military-charged-by-us-in-fresh-nvidia-chip-smuggling-case-that-also-involves-alice-huangs-megaspeed/"
+            },
+            {
+              "title": "US Justice Department (March indictment)",
+              "url": "https://justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence"
+            },
+            {
+              "title": "Stock Analysis",
+              "url": "https://stockanalysis.com/news/megaspeed-indictment-chinese-ceo-nvidia-chips/"
+            }
+          ],
+          "update": {
+            "date": "2026-12-11",
+            "from": "rumor",
+            "note": "The US Department of Justice charged a Chinese CEO in the Megaspeed case; several outlets report the indictment."
+          }
+        },
+        {
+          "headline": "New US curbs reportedly make TSMC pause some China-bound chip shipments",
+          "detail": "Taiwanese and Japanese press, via TrendForce, say TSMC halted shipments to certain Chinese customers pending export licences, and wafer starts could freeze from Q1 2027. The FT says Samsung and TSMC warned some customers. No official rule text or company confirmation was seen.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27/"
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "category": "CPU",
-   "items": [
+  ],
+  "trends": [],
+  "alerts": [],
+  "prices": [],
+  "sources": [
     {
-     "headline": "Core Ultra 9 4950K: new Geekbench 5 scores put it up to 13% ahead of the Ryzen 9 9950X in multi-core",
-     "detail": "The 28-core Nova Lake-S sample scored about 2,643 single and 28,588 multi, roughly 3% and 13% above a 9950X's review scores and 7.5% and 5% above a 285K. It is an engineering sample on an old benchmark, compared against numbers from other sources.",
-     "status": "rumor",
-     "sources": [
-      {
-       "title": "Wccftech",
-       "url": "https://wccftech.com/intel-core-ultra-9-4950k-obtains-up-to-13-percent-lead-over-285k-9950x/"
-      },
-      {
-       "title": "TweakTown",
-       "url": "https://www.tweaktown.com/news/115190/intel-core-ultra-9-4950k-beats-overclocked-285k-and-ryzen-9-9950x-in-leaked-single-core-benchmarks/index.html"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "category": "RAM",
-   "items": [
-    {
-     "headline": "NAND flash spot prices fall about 20% in a week",
-     "detail": "TrendForce put the 512Gb TLC wafer spot price at $10.07 on 7 December, down 20.5% from $12.66 a week earlier and after an 8.2% drop the week before. Weak consumer demand and inventory dumping are the stated causes. Spot prices are not retail prices; contract prices and SSD shelf prices will lag, and some suppliers have locked over half their 2027-28 capacity in long-term deals.",
-     "status": "confirmed",
-     "sources": [
-      {
-       "title": "Wccftech",
-       "url": "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027/"
-      },
-      {
-       "title": "TweakTown",
-       "url": "https://www.tweaktown.com/news/115207/affordable-ssd-prices-could-be-here-soon-as-nand-flash-spot-prices-drop-by-20-percent/index.html"
-      },
-      {
-       "title": "TrendForce (previous week)",
-       "url": "https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/"
-      }
-     ]
+      "title": "Wccftech",
+      "url": "https://wccftech.com/"
     },
     {
-     "headline": "Samsung reportedly raises fourth-quarter DRAM prices about 20%",
-     "detail": "Korean reports say it is Samsung's fourth straight quarterly increase, with HBM and server DRAM rising most, while some legacy DRAM such as DDR4 is softening. It is a report on contract negotiations, not an official price list.",
-     "status": "rumor",
-     "sources": [
-      {
-       "title": "TrendForce",
-       "url": "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/"
-      },
-      {
-       "title": "TechPowerUp",
-       "url": "https://www.techpowerup.com/355550/samsung-pushes-for-another-20-dram-price-hike-in-q4"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "category": "Industry",
-   "items": [
-    {
-     "headline": "Nvidia's delayed 10-Q reportedly shows H200 China shipments halted and a $400 million charge",
-     "detail": "TrendForce's summary of the filing (9 December) says Nvidia is not pursuing licences for the H200's successor, took a $400 million charge for excess H200 inventory, reported China-headquartered customers at 9.5% of Q3 sales ($11.05 billion) and disclosed material weaknesses in financial controls plus SEC, DOJ and Commerce inquiries. We have not seen the filing itself.",
-     "status": "rumor",
-     "sources": [
-      {
-       "title": "TrendForce",
-       "url": "https://www.trendforce.com/news/2026/12/10/news-nvidias-delayed-10-q-h200-china-shipments-halted-successor-licenses-not-being-pursued-key-takeaways/"
-      }
-     ]
+      "title": "TrendForce News",
+      "url": "https://www.trendforce.com/news/"
     },
     {
-     "headline": "US adds a defendant in the Super Micro and Megaspeed Nvidia-chip diversion case",
-     "detail": "Wccftech reports a new indictment announced on 8 December against Shuwei Shao, accused of working for Singapore's Megaspeed to divert servers to China. Super Micro's co-founder and two others were charged in March over about $2.5 billion of servers. Megaspeed itself has not been charged; Nvidia says it is cooperating. We could not open the new charging document.",
-     "status": "rumor",
-     "sources": [
-      {
-       "title": "Wccftech",
-       "url": "https://wccftech.com/chinese-ceo-linked-with-chinese-military-charged-by-us-in-fresh-nvidia-chip-smuggling-case-that-also-involves-alice-huangs-megaspeed/"
-      },
-      {
-       "title": "US Justice Department (March indictment)",
-       "url": "https://justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence"
-      }
-     ]
-    },
-    {
-     "headline": "New US curbs reportedly make TSMC pause some China-bound chip shipments",
-     "detail": "Taiwanese and Japanese press, via TrendForce, say TSMC halted shipments to certain Chinese customers pending export licences, and wafer starts could freeze from Q1 2027. The FT says Samsung and TSMC warned some customers. No official rule text or company confirmation was seen.",
-     "status": "rumor",
-     "sources": [
-      {
-       "title": "TrendForce",
-       "url": "https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27/"
-      }
-     ]
+      "title": "TweakTown",
+      "url": "https://www.tweaktown.com/news/"
     }
-   ]
-  }
- ],
- "trends": [],
- "alerts": [],
- "prices": [],
- "sources": [
-  {
-   "title": "Wccftech",
-   "url": "https://wccftech.com/"
-  },
-  {
-   "title": "TrendForce News",
-   "url": "https://www.trendforce.com/news/"
-  },
-  {
-   "title": "TweakTown",
-   "url": "https://www.tweaktown.com/news/"
-  }
- ]
+  ]
 }

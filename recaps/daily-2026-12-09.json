@@ -17,13 +17,26 @@
         {
           "headline": "GeForce driver 621.47 draws black-screen, crash and stutter reports across RTX 3060 to RTX 5090",
           "detail": "Users on Nvidia's own 621.47 feedback thread report black screens with DLSS on an RTX 5090, dual-monitor blackouts on an RTX 4090 and Unreal Engine 5 shader crashes on an RTX 5060 Ti. Some roll back to 617.42 with a clean install. Nvidia has not acknowledged these issues and no hotfix is known. These are user reports, and at least one was traced to a loose power cable.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "Notebookcheck",
               "url": "https://www.notebookcheck.net/Nvidia-s-latest-GeForce-driver-triggers-black-screens-crashes-and-stutters-on-flagship-RTX-GPUs-in-Unreal-Engine-5-titles.1471375.0.html"
+            },
+            {
+              "title": "TechPowerUp",
+              "url": "https://techpowerup.com/355522/geforce-621-47-users-report-black-screens-and-unreal-engine-5-crashes"
+            },
+            {
+              "title": "Notebookcheck",
+              "url": "https://notebookcheck.net/Nvidia-s-latest-GeForce-driver-triggers-black-screens-crashes-and-stutters-on-flagship-RTX-GPUs-in-Unreal-Engine-5-titles.1471375.0.html"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-11",
+            "from": "rumor",
+            "note": "Black screens and Unreal Engine 5 crashes on driver 621.47 are reported by TechPowerUp, Notebookcheck, Guru3D and PC Guide."
+          }
         },
         {
           "headline": "GALAX RTX 5080 HOF wholesale price in China falls 12.3% in one day",

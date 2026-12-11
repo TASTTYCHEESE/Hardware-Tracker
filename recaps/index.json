@@ -1,19 +1,20 @@
 {
- "files": [
-  "catchup-2026-11-24.json",
-  "daily-2026-11-24.json",
-  "daily-2026-11-25.json",
-  "daily-2026-11-26.json",
-  "daily-2026-11-27.json",
-  "daily-2026-11-28.json",
-  "daily-2026-12-02.json",
-  "daily-2026-12-03.json",
-  "daily-2026-12-04.json",
-  "daily-2026-12-05.json",
-  "daily-2026-12-07.json",
-  "daily-2026-12-08.json",
-  "daily-2026-12-09.json",
-  "daily-2026-12-10.json",
-  "weekly-2026-12-06.json"
- ]
+  "files": [
+    "catchup-2026-11-24.json",
+    "daily-2026-11-24.json",
+    "daily-2026-11-25.json",
+    "daily-2026-11-26.json",
+    "daily-2026-11-27.json",
+    "daily-2026-11-28.json",
+    "daily-2026-12-02.json",
+    "daily-2026-12-03.json",
+    "daily-2026-12-04.json",
+    "daily-2026-12-05.json",
+    "daily-2026-12-07.json",
+    "daily-2026-12-08.json",
+    "daily-2026-12-09.json",
+    "daily-2026-12-10.json",
+    "daily-2026-12-11.json",
+    "weekly-2026-12-06.json"
+  ]
 }

@@ -1,0 +1,149 @@
+{
+  "id": "daily-2026-12-11",
+  "type": "daily",
+  "date": "2026-12-11",
+  "title": "HP confirms Zen 6 mobile for summer 2027; Nvidia flags possible export fines",
+  "summary": "HP gave the first OEM date for AMD's Zen 6: a next-gen Ryzen EliteBook by summer 2027, plus a Nova Lake model. Nvidia's 10-Q warns of possible material fines over deliveries to a Taiwan customer. NAND spot prices fell another 20% in a week while DRAM contract prices keep rising. No watchlist price could be verified on a live listing today.",
+  "takeaways": [
+    "Zen 6 laptops land by summer 2027; desktop Zen 6 and Nova Lake dates are still unconfirmed, so no reason to wait on a current desktop build for them yet.",
+    "SSD prices should ease in 2027 as NAND spot falls, but DRAM remains expensive; do not expect cheaper RAM soon.",
+    "Nvidia driver 621.47 has widespread crash reports; consider staying on an older driver."
+  ],
+  "sections": [
+    {
+      "category": "CPU",
+      "items": [
+        {
+          "headline": "HP confirms next-gen AMD Zen 6 mobile chips arrive by summer 2027, and an Intel Nova Lake EliteBook",
+          "detail": "HP says the EliteBook X G3a launches with a next-generation AMD processor by summer 2027, the first OEM timeline for Zen 6 mobile (Medusa Point). The EliteBook X G3i uses Intel Nova Lake with a 70 TOPS NPU; HP gave no date for it. AMD has not announced consumer Zen 6 chips.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027"
+            },
+            {
+              "title": "Notebookcheck",
+              "url": "https://notebookcheck.net/New-HP-EliteBook-X-G3-is-the-first-Intel-Nova-Lake-and-AMD-Medusa-Point-laptop.1473082.0.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "GPU",
+      "items": [
+        {
+          "headline": "Nvidia Reflex 2 with Frame Warp finally ships in a game, The Finals",
+          "detail": "The reprojection-based latency technique, announced in January 2025 with up to 75% lower latency, debuts in The Finals nearly two years later. It works on GeForce RTX cards.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement"
+            },
+            {
+              "title": "Nvidia",
+              "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-even-lower-latency-gameplay-with-frame-warp"
+            },
+            {
+              "title": "Tom's Guide",
+              "url": "https://www.tomsguide.com/computing/i-just-used-nvidia-reflex-2-playing-the-finals-heres-what-the-latency-drop-actually-feels-like"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "RAM",
+      "items": [
+        {
+          "headline": "512Gb TLC NAND wafer spot prices fall about 20% in a week; DDR5 spot slips about 4%",
+          "detail": "TrendForce's weekly spot update shows another steep NAND drop as sellers clear inventory, a first hint of cheaper SSDs in 2027. Tom's Hardware also reports DDR5 spot prices down just over 4%; DRAM contract prices are still rising.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/"
+            },
+            {
+              "title": "TechPowerUp",
+              "url": "https://www.techpowerup.com/355630/nand-flash-pricing-starts-to-collapse-down-by-up-to-20-for-512-gb-tlc-wafers"
+            },
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Nvidia warns of possible material export-control fines over deliveries to a Taiwan customer",
+          "detail": "In its delayed 10-Q Nvidia says it is reviewing deliveries of controlled products to one unnamed Taiwan customer, will self-report any violations, and calls penalties reasonably possible and potentially material. It cannot yet estimate the loss. It also admitted it did not follow its own policy on reporting relationships and delayed the filing over internal-control weaknesses.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material"
+            },
+            {
+              "title": "AJC",
+              "url": "https://www.ajc.com/news/2026/12/nvidia-says-it-may-owe-large-fines-related-to-taiwan-deliveries-as-it-reviews-export-compliance/"
+            }
+          ]
+        },
+        {
+          "headline": "Rapidus and Nvidia build an AI digital twin of Rapidus's Chitose fab (DREAM)",
+          "detail": "Rapidus unveiled DREAM at Semicon Japan, a digital twin of its fab built with Nvidia to speed development and challenge TSMC. Rapidus reportedly still struggles with working SRAM on 2nm and plans only simpler chips in 2H 2027.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume"
+            },
+            {
+              "title": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/09/news-rapidus-teams-up-with-nvidia-to-accelerate-chip-production-eyes-autonomous-fabs-with-digital-twins/"
+            }
+          ]
+        },
+        {
+          "headline": "Report: several Megaspeed employees in the Nvidia chip-smuggling case report to Chinese intelligence",
+          "detail": "A single report claims multiple Megaspeed staff report to Chinese intelligence. Not independently confirmed.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "category": "RAM",
+      "region": "Global",
+      "direction": "down",
+      "change": "-20% WoW",
+      "note": "512Gb TLC NAND wafer spot price"
+    }
+  ],
+  "alerts": [],
+  "prices": [],
+  "sources": [
+    {
+      "title": "Tom's Hardware news archive",
+      "url": "https://www.tomshardware.com/news/archive/2026/12"
+    },
+    {
+      "title": "TrendForce",
+      "url": "https://www.trendforce.com/news/"
+    }
+  ]
+}

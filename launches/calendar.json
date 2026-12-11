@@ -1,6 +1,6 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "entries": [
     {
       "date": "2026-12",
@@ -92,6 +92,15 @@
       "category": "Other",
       "status": "event",
       "note": "Usually early June."
+    },
+    {
+      "date": "2027-06",
+      "title": "AMD Zen 6 mobile (Medusa Point) in HP EliteBook X G3a",
+      "category": "CPU",
+      "maker": "AMD",
+      "status": "confirmed",
+      "note": "HP says the laptop launches with a next-generation AMD processor by summer 2027.",
+      "source": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027"
     },
     {
       "date": "2027-07",
