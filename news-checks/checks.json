@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T00:10:00Z",
+  "updated": "2026-12-11T12:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -4138,11 +4138,27 @@
       ]
     },
     "https://www.computerbase.de/news/wirtschaft/cyberangriff-auf-hoster-webgo-angreifer-sollen-zugriff-auf-kundendaten-erhalten-haben.100687/": {
-      "verdict": "rumor",
-      "note": "Only one report found for the webgo attack; webgo's own customer notice wasn't checked.",
-      "checked": "2026-12-06",
+      "verdict": "confirmed",
+      "note": "Tutkit, Blogspan and iFeng also report the webgo cyberattack and customer data exposure.",
+      "checked": "2026-12-11",
       "first": "2026-12-06",
-      "sources": []
+      "sources": [
+        {
+          "title": "Tutkit: Webgo cyberattack",
+          "url": "https://www.tutkit.com/en/news/1354-webgo-cyberattack-customer-data"
+        },
+        {
+          "title": "Blogspan: Webgo Cyberangriff",
+          "url": "https://www.blogspan.net/webgo-cyberangriff-kundendaten-transfercodes/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "verdict": "rumor",
+          "note": "Only one report found for the webgo attack; webgo's own customer notice wasn't checked."
+        }
+      ]
     },
     "https://www.computerbase.de/news/apps/wireguard-v2-vpn-entwickler-will-der-ki-zuvorkommen.100686/": {
       "verdict": "confirmed",
@@ -5125,14 +5141,25 @@
       ]
     },
     "https://www.computerbase.de/news/storage/p7-wanderer-samsung-haftet-duenne-usb4-ssd-ans-creator-smartphone.100743/": {
-      "verdict": "rumor",
-      "note": "Samsung's P7 USB4 portable SSD is official, but the thin 'Wanderer' variant for phones was found only at ComputerBase.",
-      "checked": "2026-12-10",
+      "verdict": "confirmed",
+      "note": "TechSpot, Guru3D and Notebookcheck report the Samsung P7 Wanderer.",
+      "checked": "2026-12-11",
       "first": "2026-12-10",
       "sources": [
         {
-          "title": "Samsung: P7 Portable SSD USB4",
-          "url": "https://www.samsung.com/ie/business/memory-storage/portable-ssd/p7-portable-ssd-2tb-black-mu-pf2t0g-ww/"
+          "title": "TechSpot: Samsung P7 Wanderer",
+          "url": "https://techspot.com/news/114894-samsung-magnetic-p7-wanderer-ssd-offers-4000-mbs.html"
+        },
+        {
+          "title": "Guru3D: Samsung P7 Wanderer",
+          "url": "https://www.guru3d.com/story/samsung-p7-wanderer-magnetic-usb4-ssd-reaches-4000-mb-s/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "Samsung's P7 USB4 portable SSD is official, but the thin 'Wanderer' variant for phones was found only at ComputerBase."
         }
       ]
     },
@@ -5188,14 +5215,25 @@
       ]
     },
     "https://www.kitguru.net/peripherals/monitors/joao-silva/philips-adds-320hz-oled-display-to-evnia-lineup/": {
-      "verdict": "rumor",
-      "note": "Only KitGuru found for this 320Hz OLED Evnia; Philips has other dual-mode 320Hz Evnia monitors, but this model wasn't found.",
-      "checked": "2026-12-10",
+      "verdict": "confirmed",
+      "note": "Tuttotech and BornCity report the Philips Evnia 27M4N6500U QD-OLED with 320 Hz.",
+      "checked": "2026-12-11",
       "first": "2026-12-10",
       "sources": [
         {
-          "title": "Notebookcheck: Philips Evnia 27M2N3800A 320Hz mode",
-          "url": "https://www.notebookcheck.net/4K-gaming-monitor-with-320Hz-mode-and-450-nits-for-379-Philips-Evnia-27M2N3800A-launches.1055652.0.html"
+          "title": "Tuttotech: Philips Evnia 27M4N6500U",
+          "url": "https://www.tuttotech.net/news/2026/12/09/philips-evnia-27m4n6500u-qdoled-320hz-1300-nit.html"
+        },
+        {
+          "title": "BornCity: Philips Evnia 27M4N6500U",
+          "url": "https://borncity.com/news/philips-evnia-27m4n6500u-qd-oled-monitor-erreicht-320-hz/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "Only KitGuru found for this 320Hz OLED Evnia; Philips has other dual-mode 320Hz Evnia monitors, but this model wasn't found."
         }
       ]
     },
@@ -5364,16 +5402,221 @@
       "history": []
     },
     "https://wccftech.com/amd-rdna-5-gfx13-support-advances-with-more-mesa-27-0-updates/": {
-      "verdict": "rumor",
-      "note": "RDNA 5/GFX13 driver work is covered by Phoronix and TechPowerUp, but the MALL cache and 32 SGPR details were not found elsewhere.",
-      "checked": "2026-12-10",
+      "verdict": "confirmed",
+      "note": "Phoronix reports the new GFX13/RDNA5 Mesa 27.0 patches; the MALL and SGPR details come from that patch coverage.",
+      "checked": "2026-12-11",
       "first": "2026-12-10",
       "sources": [
         {
-          "title": "Phoronix: initial RDNA5/GFX13 Mesa code",
-          "url": "https://phoronix.com/news/AMD-GFX13-Initial-Mesa"
+          "title": "Phoronix: AMD enables more GFX13 support in Mesa 27.0",
+          "url": "https://phoronix.com/news/AMD-More-GFX13-Mesa-27.0"
         }
       ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "RDNA 5/GFX13 driver work is covered by Phoronix and TechPowerUp, but the MALL cache and 32 SGPR details were not found elsewhere."
+        }
+      ]
+    },
+    "https://www.kitguru.net/gaming/operating-systems/joao-silva/microsoft-shares-plans-for-software-driven-windows-gaming-performance-gains-in-2027/": {
+      "verdict": "confirmed",
+      "note": "TechPowerUp and PCGamesHardware report the same Microsoft DirectX 12 and Windows gaming performance plans.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [
+        {
+          "title": "TechPowerUp: Microsoft wants Windows PCs to run games faster without hardware upgrades in 2027",
+          "url": "https://www.techpowerup.com/355654/microsoft-wants-windows-pcs-to-run-games-faster-without-hardware-upgrades-in-2027"
+        },
+        {
+          "title": "PCGamesHardware: Microsofts DirectX-12-Plaene",
+          "url": "https://www.pcgameshardware.de/DirectX-12-Software-255525/News/Bessere-Shader-GPU-Tools-Konsolen-Niveau-Microsofts-Plaene-1521267/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12/": {
+      "verdict": "confirmed",
+      "note": "Microsoft's DirectX 12 AI/neural plans (Shader Model 6.10) are covered by TechPowerUp and HotHardware and on Microsoft's developer blog; the exact figures in this article were not checked.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [
+        {
+          "title": "Microsoft DirectX Developer Blog: Evolving DirectX for the ML era",
+          "url": "https://developer.microsoft.com/games/articles/2026/03/gdc-2026-evolving-directx-for-ml-era-on-windows/"
+        },
+        {
+          "title": "TechPowerUp: Microsoft wants Windows PCs to run games faster in 2027",
+          "url": "https://www.techpowerup.com/355654/microsoft-wants-windows-pcs-to-run-games-faster-without-hardware-upgrades-in-2027"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/assetto-corsa-evo-official-nvidia-dlss-5-support/": {
+      "verdict": "confirmed",
+      "note": "NVIDIA's own DLSS news page, TechPowerUp and GameGPU report DLSS 5 in Assetto Corsa EVO. The 'eighth game' count was not checked.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [
+        {
+          "title": "TechPowerUp: Assetto Corsa EVO gets DLSS 5",
+          "url": "https://www.techpowerup.com/355652/assetto-corsa-evo-gets-free-roam-mode-and-dlss-5-in-latest-update"
+        },
+        {
+          "title": "GameGPU: Assetto Corsa EVO official DLSS 5 support",
+          "url": "https://en.gamegpu.com/news/igry/assetto-corsa-evo-poluchila-ofitsialnuyu-podderzhku-nvidia-dlss-5-s-obnovleniem-0-10"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/components/memory/joao-silva/team-group-launches-t-force-delta%ce%b1-rgb-ull-and-vulcan%ce%b1-ull-ddr5-memory-kits/": {
+      "verdict": "confirmed",
+      "note": "TechPowerUp and PC Guide report the same two TeamGroup DDR5 kits with AMD EXPO ULL support.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [
+        {
+          "title": "TechPowerUp: TeamGroup T-Force unveils two new DDR5 kits",
+          "url": "https://www.techpowerup.com/355582/teamgroup-t-force-unveils-two-new-ddr5-memory-kits-with-amd-expo-ull-support"
+        },
+        {
+          "title": "PC Guide: Teamgroup unveils two new DDR5 kits",
+          "url": "https://www.pcguide.com/news/teamgroup-unveils-two-new-ddr5-ram-kits-with-amd-expo-ull-support-in-rgb-and-non-rgb-styles/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/peripherals/monitors/joao-silva/asrock-expands-phantom-gaming-monitor-lineup-with-400hz-dual-mode-ultrawide/": {
+      "verdict": "confirmed",
+      "note": "Guru3D, TechPowerUp and Wccftech report the same ASRock Phantom Gaming monitors.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [
+        {
+          "title": "Guru3D: ASRock adds three Phantom Gaming monitors",
+          "url": "https://www.guru3d.com/story/asrock-adds-three-phantom-gaming-monitors-including-a-400hz-dualmode-ultrawide/"
+        },
+        {
+          "title": "TechPowerUp: ASRock expands Phantom Gaming monitor lineup",
+          "url": "https://www.techpowerup.com/355622/asrock-expands-its-phantom-gaming-monitor-lineup-with-34-inch-ultrawide-dual-mode-and-27-inch-qhd-240hz-models"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/linkedin-tracking-pixel-caught-leaking-private-backblaze-b2-file-names-and-ids-repeat-of-2021-facebook-mishap-lands-amid-tos-backlash-over-ad-sales-and-ai": {
+      "verdict": "confirmed",
+      "note": "Reported by other outlets; the 2021 Facebook pixel incident is documented by Backblaze and The Register.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [
+        {
+          "title": "All About Cookies: Backblaze files sent to LinkedIn",
+          "url": "https://allaboutcookies.org/backblaze-files-sent-to-linkedin"
+        },
+        {
+          "title": "The Register: Backblaze Facebook tracker (2021)",
+          "url": "https://www.theregister.com/2021/03/23/backblaze_facebook_tracker/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/11-billion-data-center-project-planned-in-new-mexico-discovered-in-environment-department-documents-emails-after-confusion-about-it-being-a-power-plant/": {
+      "verdict": "confirmed",
+      "note": "Construction Review Online reports the same $11 billion New Mexico data center (Project Jupiter) mistaken for a power plant; ABQ Journal covers the project's permits.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [
+        {
+          "title": "Construction Review: Supposed power plant turns out to be $11 billion data center",
+          "url": "https://constructionreviewonline.com/supposed-power-plant-turns-out-to-be-11-billion-project-rails-data-center-in-new-mexico/"
+        },
+        {
+          "title": "ABQ Journal: Project Jupiter permit applications",
+          "url": "https://www.abqjournal.com/business/project-jupiter-permit-applications-forecast-massive-carbon-fuel-use/2932903"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/computing-legend-chris-curry-passes-away-at-80-british-co-founder-of-acorn-computers-whose-engineers-would-go-on-to-develop-the-arm-architecture": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware found for Chris Curry's death; his Acorn co-founder role is well documented.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/north-korean-fake-job-interview-hackers-leave-keylogger-database-open-security-researchers-discover-github-containing-source-code-revealing-how-operation-worked": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware found for this exposed keylogger database; earlier North Korean fake-interview campaigns are widely reported.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware found for the removal; the Belgian DAZN blocking order against DNS resolvers is reported by TorrentFreak, but not this specific Cloudflare move.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/desktops/gaming-pcs/save-usd1-500-on-this-rtx-5090-gaming-pc-with-a-9800x3d-just-14-percent-more-than-the-gpus-standalone-cost-liquid-cooled-skytech-machine-ships-with-32gb-ddr5-and-a-2tb-ssd": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/garrys-mod-successor-sbox-ditches-valves-source-2-renderer-delivers-over-3x-higher-fps-without-sacrificing-visual-quality/": {
+      "verdict": "rumor",
+      "note": "Only Wccftech found for the 3x FPS claim; s&box's own site has a Vulkan news post, but the figure wasn't confirmed.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/china-unveils-0-1nm-x-ray-chip-inspection-system/": {
+      "verdict": "rumor",
+      "note": "Only Wccftech found for the 0.1nm X-ray inspection system; no second report.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/ai-agents-on-eindhoven-universitys-supercomputer-now-verify-a-notoriously-hard-chip-design-in-under-3-hours-smashing-a-job-that-takes-human-specialists-months/": {
+      "verdict": "rumor",
+      "note": "Only Wccftech found for the Eindhoven result; no second report.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/anthropics-unreleased-ai-model-tries-to-hide-its-thoughts-from-researchers-using-a-secret-language-raising-fresh-ai-safety-concerns/": {
+      "verdict": "rumor",
+      "note": "Anthropic's research on hidden reasoning is widely covered, but the 'secret language' claim for this model was found only here.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/apple-just-dropped-a-95-day-ultimatum-on-p-256-web-encryption-forcing-certificate-authorities-to-move-to-a-stronger-standard-or-face-trust-errors/": {
+      "verdict": "rumor",
+      "note": "Apple's certificate-policy proposals are reported, but the 95-day P-256 deadline was found only here.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/chips-gefragt-wie-nie-tsmcs-umsatz-explodiert-broadcoms-koennte-sich-gar-verdoppeln.100759/": {
+      "verdict": "rumor",
+      "note": "Only ComputerBase found for TSMC's latest revenue and the Broadcom doubling estimate; search returned only older TSMC reports.",
+      "checked": "2026-12-11",
+      "first": "2026-12-11",
+      "sources": [],
       "history": []
     }
   }
