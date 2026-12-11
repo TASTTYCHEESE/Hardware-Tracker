@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T12:10:00Z",
+  "updated": "2026-12-11T00:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -3782,12 +3782,18 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Only Tom's Hardware found reporting this; no second source yet.",
-      "checked": "2026-12-05",
+      "checked": "2026-12-10",
       "first": "2026-12-05",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-05",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware found reporting this; no second source yet."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review": {
       "verdict": "confirmed",
@@ -3984,7 +3990,7 @@
       ]
     },
     "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Searched again: other sites (PhoneArena, others) repeat the same report; no independent original source or TSMC statement. Searched again 2026-12-10: Digital Today (Korea) appears to be the origin, PhoneArena and others repeat it; no TSMC statement.",
       "checked": "2026-12-10",
       "first": "2026-12-05",
@@ -3992,6 +3998,13 @@
         {
           "title": "TechNode: TSMC plans 1nm chip roadmap",
           "url": "https://technode.com/2026/05/19/tsmc-plans-1nm-chip-roadmap-and-up-to-12-new-fabs/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "Searched again: other sites (PhoneArena, others) repeat the same report; no independent original source or TSMC statement. Searched again 2026-12-10: Digital Today (Korea) appears to be the origin, PhoneArena and others repeat it; no TSMC statement."
         }
       ]
     },
@@ -4059,42 +4072,70 @@
       ]
     },
     "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Searched again 2026-12-09: only a Russian-language repost found for the 219-ton vent; earlier turbine complaints are well documented.",
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "first": "2026-12-05",
       "sources": [
         {
           "title": "Tom's Hardware: Colossus 2 installed 59 gas turbines without permission",
           "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-colossus-2-data-center-installed-59-natural-gas-turbines-without-permission-report-claims-thousands-of-tons-of-pollutants-reportedly-impact-black-communities-in-mississippi-already-suffering-from-elevated-lung-disease-rates"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Searched again 2026-12-09: only a Russian-language repost found for the 219-ton vent; earlier turbine complaints are well documented."
+        }
       ]
     },
     "https://wccftech.com/tsmc-ceo-c-c-wei-jokes-every-meeting-with-trump-costs-another-100-billion-as-trump-says-first-advanced-1-4-nanometer-chips-will-be-made-in-us/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Searched again 2026-12-09: still only Wccftech for the joke and the 1.4nm claim.",
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "first": "2026-12-05",
       "sources": [
         {
           "title": "TechCrunch: TSMC pledges to spend $100B on US chip facilities",
           "url": "https://techcrunch.com/2025/03/03/tsmc-pledges-to-spend-100b-on-us-chip-facilities/"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Searched again 2026-12-09: still only Wccftech for the joke and the 1.4nm claim."
+        }
       ]
     },
     "https://wccftech.com/best-buy-accused-stealing-4tb-ssd-1100-gaming-laptop-service/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "One customer's accusation, as the headline says. No second report or Best Buy statement was found. Follow-up 12-08: only GameGPU repeats the story; still one customer's claim.",
-      "checked": "2026-12-08",
+      "checked": "2026-12-10",
       "first": "2026-12-05",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "verdict": "rumor",
+          "note": "One customer's accusation, as the headline says. No second report or Best Buy statement was found. Follow-up 12-08: only GameGPU repeats the story; still one customer's claim."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Searched again 2026-12-09: no outlet or HWBOT entry found for the 5.4 GHz kiddie pool result.",
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "first": "2026-12-05",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Searched again 2026-12-09: no outlet or HWBOT entry found for the 5.4 GHz kiddie pool result."
+        }
+      ]
     },
     "https://www.computerbase.de/news/wirtschaft/cyberangriff-auf-hoster-webgo-angreifer-sollen-zugriff-auf-kundendaten-erhalten-haben.100687/": {
       "verdict": "rumor",
@@ -5241,6 +5282,96 @@
         {
           "title": "Beebom: Ed Boon shoots down Injustice 3 testing rumors",
           "url": "https://beebom.com/ed-boon-shoots-down-injustice-3-testing-rumors-as-another-leak-surfaces/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/ramageddon-isnt-over-yet-memory-makers-are-reportedly-fulfilling-only-60-of-orders-with-a-major-price-crash-unlikely-in-2027/": {
+      "verdict": "confirmed",
+      "note": "Several outlets report memory makers will meet only about 60% of DRAM demand through 2027.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Wccftech: Memory makers only meet 60% of DRAM demand through 2027",
+          "url": "https://wccftech.com/memory-makers-only-meet-60-percent-dram-demand-through-2027/"
+        },
+        {
+          "title": "Computerworld: memory shortage set to continue through 2027",
+          "url": "https://www.computerworld.com/article/4161043/the-memory-shortage-appears-set-to-continue-through-2027.html"
+        },
+        {
+          "title": "Fortune: Team Group CEO on 2027 shortage",
+          "url": "https://fortune.com/2026/11/10/team-group-ceo-memory-chip-shortage-2027-even-money-cant-buy-goods/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material": {
+      "verdict": "confirmed",
+      "note": "Nvidia's SEC filing notice about a review of Taiwan shipments is reported by several outlets.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Taipei Times",
+          "url": "https://taipeitimes.com/News/front/archives/2026/12/06/2003868960"
+        },
+        {
+          "title": "TechTimes: Nvidia Taiwan shipments under compliance review",
+          "url": "https://www.techtimes.com/articles/332286/20261207/nvidia-taiwan-shipments-under-compliance-review-sec-notice-says-asus-compal-deny-shipment-halt.htm"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/gigabyte-chairman-says-firm-will-vet-customers-before-building-servers-after-restricted-nvidia-blackwell-unit-allegedly-surfaced-in-shanghai-data-center/": {
+      "verdict": "rumor",
+      "note": "The Shanghai Blackwell rack incident is confirmed by TrendForce and others, but the chairman's vetting pledge is so far only found in this one report.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "TrendForce: Gigabyte says Shanghai GB300 rack was Malaysian customer sample",
+          "url": "https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/msi-confirms-mpg-z990-carbon-wifi-7-for-nova-lake-s/": {
+      "verdict": "rumor",
+      "note": "MSI's first Z990 boards (MAG Z990 Tomahawk) are teased by other outlets, but the MPG Z990 Carbon WiFi 7 specifically is found only here.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Guru3D: MSI teases MAG Z990 Tomahawk",
+          "url": "https://www.guru3d.com/story/msi-teases-mag-z990-tomahawk-wifi7-motherboards-for-intel-nova-lake/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/geforce-rtx-3070-ti-is-reportedly-making-a-comeback/": {
+      "verdict": "rumor",
+      "note": "No other source found for RTX 3070 Ti; other outlets only report the RTX 3060 12GB returning in China.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "TechSpot: Nvidia brings back RTX 3060 12GB in China",
+          "url": "https://www.techspot.com/news/112626-nvidia-brings-back-rtx-3060-12gb-china-347.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/amd-rdna-5-gfx13-support-advances-with-more-mesa-27-0-updates/": {
+      "verdict": "rumor",
+      "note": "RDNA 5/GFX13 driver work is covered by Phoronix and TechPowerUp, but the MALL cache and 32 SGPR details were not found elsewhere.",
+      "checked": "2026-12-10",
+      "first": "2026-12-10",
+      "sources": [
+        {
+          "title": "Phoronix: initial RDNA5/GFX13 Mesa code",
+          "url": "https://phoronix.com/news/AMD-GFX13-Initial-Mesa"
         }
       ],
       "history": []
