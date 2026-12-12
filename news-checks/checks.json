@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:40:00Z",
+  "updated": "2026-12-12T12:12:57Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -5121,14 +5121,29 @@
       ]
     },
     "https://wccftech.com/hwinfo-adds-early-nvidia-rubin-gpu-support/": {
-      "verdict": "rumor",
-      "note": "Only Wccftech found for HWiNFO adding early Rubin (RTX 60) support. Earlier HWiNFO releases that mention unreleased Nvidia GPUs exist, but no second report of this release.",
-      "checked": "2026-12-10",
+      "verdict": "confirmed",
+      "note": "HWiNFO's own changelog lists early Rubin support; TechPowerUp and PC Gamer report it.",
+      "checked": "2026-12-12",
       "first": "2026-12-10",
       "sources": [
         {
           "title": "PC Gamer: Nvidia next-gen GPUs show up in HWiNFO release notes",
           "url": "https://pcgamer.com/nvidias-next-gen-gpus-show-up-in-hwinfos-release-notes"
+        },
+        {
+          "title": "TechPowerUp: HWiNFO readies Nvidia Rubin support",
+          "url": "https://www.techpowerup.com/355655/hwinfo-readies-nvidia-rubin-support-long-before-any-rtx-60-series-confirmation"
+        },
+        {
+          "title": "PC Gamer: Nvidia next-gen GPUs show up in HWiNFO release notes",
+          "url": "https://pcgamer.com/nvidias-next-gen-gpus-show-up-in-hwinfos-release-notes"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "Only Wccftech found for HWiNFO adding early Rubin (RTX 60) support. Earlier HWiNFO releases that mention unreleased Nvidia GPUs exist, but no second report of this release."
         }
       ]
     },
@@ -5443,17 +5458,31 @@
       "history": []
     },
     "https://www.kitguru.net/gaming/matthew-wilson/injustice-3-leak-points-to-imminent-announcement/": {
-      "verdict": "rumor",
-      "note": "A leak, as the headline says. Injustice 3 leaks and a possible Game Awards reveal are widely reported by fan-news sites, but nothing official; Ed Boon has denied some earlier rumors.",
-      "checked": "2026-12-10",
+      "verdict": "confirmed",
+      "note": "Injustice 3 was officially announced for April 27, 2027 (KitGuru, Wccftech, OpenCritic).",
+      "checked": "2026-12-12",
       "first": "2026-12-10",
       "sources": [
         {
           "title": "Beebom: Ed Boon shoots down Injustice 3 testing rumors",
           "url": "https://beebom.com/ed-boon-shoots-down-injustice-3-testing-rumors-as-another-leak-surfaces/"
+        },
+        {
+          "title": "KitGuru: Injustice 3 officially announced with April 2027 release date",
+          "url": "https://www.kitguru.net/gaming/matthew-wilson/injustice-3-officially-announced-with-april-2027-release-date/"
+        },
+        {
+          "title": "OpenCritic: New official DC fighting game confirmed for 2027",
+          "url": "https://opencritic.com/news/35076/new-official-dc-fighting-game-finally-confirmed-for-2027"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "A leak, as the headline says. Injustice 3 leaks and a possible Game Awards reveal are widely reported by fan-news sites, but nothing official; Ed Boon has denied some earlier rumors."
+        }
+      ]
     },
     "https://wccftech.com/ramageddon-isnt-over-yet-memory-makers-are-reportedly-fulfilling-only-60-of-orders-with-a-major-price-crash-unlikely-in-2027/": {
       "verdict": "confirmed",
@@ -5507,17 +5536,27 @@
       "history": []
     },
     "https://wccftech.com/msi-confirms-mpg-z990-carbon-wifi-7-for-nova-lake-s/": {
-      "verdict": "rumor",
-      "note": "MSI's first Z990 boards (MAG Z990 Tomahawk) are teased by other outlets, but the MPG Z990 Carbon WiFi 7 specifically is found only here.",
-      "checked": "2026-12-10",
+      "verdict": "confirmed",
+      "note": "MSI's own teaser of the MPG Z990 Carbon is also reported by Club386.",
+      "checked": "2026-12-12",
       "first": "2026-12-10",
       "sources": [
         {
           "title": "Guru3D: MSI teases MAG Z990 Tomahawk",
           "url": "https://www.guru3d.com/story/msi-teases-mag-z990-tomahawk-wifi7-motherboards-for-intel-nova-lake/"
+        },
+        {
+          "title": "Club386: MSI teases upcoming MPG Z990 Carbon motherboard",
+          "url": "https://www.club386.com/msi-mpg-z990-carbon-motherboard-teaser/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "MSI's first Z990 boards (MAG Z990 Tomahawk) are teased by other outlets, but the MPG Z990 Carbon WiFi 7 specifically is found only here."
+        }
+      ]
     },
     "https://wccftech.com/geforce-rtx-3070-ti-is-reportedly-making-a-comeback/": {
       "verdict": "rumor",
@@ -5904,12 +5943,23 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no independent report found yet.",
+      "verdict": "confirmed",
+      "note": "Jensen Huang said Nvidia will keep ownership of systems sent to regional cloud providers (Crypto Briefing, citing WSJ).",
       "checked": "2026-12-12",
       "first": "2026-12-12",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Crypto Briefing: Nvidia will keep ownership of computers sent to regional cloud customers, Huang says",
+          "url": "https://cryptobriefing.com/nvidia-own-computers-regional-cloud-customers/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "verdict": "rumor",
+          "note": "Only one source so far: no independent report found yet."
+        }
+      ]
     },
     "https://wccftech.com/final-fantasy-vii-revelation-pc-system-requirements/": {
       "verdict": "rumor",
@@ -5940,6 +5990,146 @@
         {
           "title": "MLex: Cloudflare to challenge Belgian site-blocking order in DAZN case",
           "url": "https://www.mlex.com/mlex/articles/2526803/cloudflare-to-challenge-belgian-site-blocking-order-in-dazn-case"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware so far for the 64-foot wall plan. Other outlets cover the Colossus power plant noise and an earlier $7M wall, not this plan.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "Ars Technica via Harvard Tagteam: xAI spent $7M on a wall that barely muffles noise",
+          "url": "https://tagteam.harvard.edu/hub_feeds/3382/feed_items/17285641"
+        },
+        {
+          "title": "Planetizen: Mississippi town besieged by power plant noise",
+          "url": "https://www.planetizen.com/news/2026/10/138591-i-cant-live-mississippi-town-besieged-power-plant-noise"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium": {
+      "verdict": "confirmed",
+      "note": "Bloomberg (via Crypto Briefing) reports Rowan paused its Texas data center amid the state grid audit; E&E News covers the Abbott approval halt.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "Crypto Briefing: Rowan pauses Texas data center amid state grid audit, Bloomberg reports",
+          "url": "https://cryptobriefing.com/rowan-pauses-texas-data-center-grid-audit/"
+        },
+        {
+          "title": "E&E News: Texas data center approval halt scrambles grid plans",
+          "url": "https://www.eenews.net/articles/texas-data-center-approval-halt-scrambles-grid-plans/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/china-wants-to-challenge-dram-with-revolutionary-2d-memory-chips-that-could-consume-99-less-energy-when-writing-data/": {
+      "verdict": "rumor",
+      "note": "Chinese 2D memory research is real (SCMP, Live Science), but the specific \"99% less energy\" figure was not found elsewhere. Lab results, not a product.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "SCMP: China new chip stores data on a single electron",
+          "url": "https://www.scmp.com/news/china/science/article/3361580/chinas-new-chip-stores-data-single-electron-breaking-ai-memory-bottleneck"
+        },
+        {
+          "title": "Live Science: 2D memory device stores data on a single electron",
+          "url": "https://livescience.com/technology/electronics/new-2d-memory-device-stores-data-on-just-a-single-electron"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/hackers-are-mass-exploiting-a-critical-windows-vulnerability-discovered-with-ai-forcing-microsoft-to-issue-another-emergency-security-update/": {
+      "verdict": "rumor",
+      "note": "December Patch Tuesday coverage confirms exploited zero-days, but an additional emergency update for this specific flaw was not found elsewhere.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "Petri: December 2026 Patch Tuesday addresses two actively exploited vulnerabilities",
+          "url": "https://petri.com/microsoft-december-2026-patch-tuesday-updates/"
+        },
+        {
+          "title": "TechRadar: December Patch Tuesday fixes 1,300 flaws",
+          "url": "https://techradar.com/pro/security/december-patch-tuesday-fixes-1-300-flaws-as-uk-gov-asks-businesses-to-take-immediate-action-on-a-critical-vulnerability"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/samsung-us-2nm-production-threatened-tsmc-tesla-poaching/": {
+      "verdict": "rumor",
+      "note": "Only Wccftech so far for the 70% pay-hike offers. TrendForce covered earlier Tesla poaching claims in October, not this report.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "TrendForce: Korean engineer accuses Tesla of pressuring Samsung, poaching talent",
+          "url": "https://www.trendforce.com/news/2026/10/16/news-korean-chip-engineer-accuses-tesla-of-pressuring-samsung-on-ai5ai6-pricing-poaching-talent-for-terafab/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/anthropics-internal-ai-is-on-track-to-surpass-human-experts-by-2028-as-its-model-7-crosses-a-key-ai-research-threshold-and-exhibits-deceptive-behavior/": {
+      "verdict": "rumor",
+      "note": "No independent coverage found of this claim.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/gpt-6-3-astra-is-tipped-to-land-today-with-a-new-persistent-mode-that-keeps-codex-agents-working-until-the-job-is-done-as-openai-turns-to-china-for-its-consumer-device/": {
+      "verdict": "rumor",
+      "note": "Testing Catalog and Runtime Wire report the persistent mode in prep; Wccftech added \"Launched\" but no OpenAI page for GPT-6.3 Astra was found.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "Testing Catalog: OpenAI preps GPT-6.3 Astra with persistent reasoning option",
+          "url": "https://testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option"
+        },
+        {
+          "title": "Runtime Wire: GPT-6.3 Astra rumors swirl",
+          "url": "https://runtimewire.com/article/gpt-6-3-astra-rumors-swirl-as-openai-wires-persistent-agent-mode-into-codex"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/mainboards/neue-desktop-cpus-asrock-feiert-drei-8-pin-stromstecker-fuer-nova-lake-und-nachfolger.100777/": {
+      "verdict": "confirmed",
+      "note": "Seasonic also confirms its PSUs are ready for Nova Lake-S needing up to three 8-pin EPS connectors (Guru3D, Overclock3D).",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "Guru3D: Seasonic prepares PRIME PSUs for Nova Lake-S with triple EPS 8-pin",
+          "url": "https://www.guru3d.com/story/seasonic-prepares-prime-power-supplies-for-intel-nova-lakes-cpus-with-triple-eps-8pin-connectors/"
+        },
+        {
+          "title": "Overclock3D: Seasonic confirms it is ready for Nova Lake with triple 8-pin",
+          "url": "https://overclock3d.net/news/power_supply/seasonic-confirms-its-ready-for-intel-nova-lake-with-triple-8-pin-power/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/match-act-us-regeln-koennten-noch-laenger-fuer-hoehere-speicherpreise-sorgen.100772/": {
+      "verdict": "rumor",
+      "note": "The MATCH Act is real (Tom's Hardware, TrendForce); the claim that it prolongs high memory prices is ComputerBase analysis (\"could\") and was not backed elsewhere.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Congress moves to strip Commerce of chip export discretion with the MATCH Act",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/congress-moves-to-strip-commerce-of-chip-export-discretion-with-the-match-act"
+        },
+        {
+          "title": "TrendForce: US proposes bill to tighten China chip tool exports",
+          "url": "https://www.trendforce.com/news/2026/04/09/news-u-s-proposes-bill-to-tighten-china-chip-tool-exports-targeting-duv-tools-to-slow-smic-and-peers-advanced-node-ambitions/"
         }
       ],
       "history": []
