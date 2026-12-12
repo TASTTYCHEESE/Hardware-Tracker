@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:10:00Z",
+  "updated": "2026-12-12T00:40:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -4193,54 +4193,89 @@
       ]
     },
     "https://www.computerbase.de/news/gaming/im-kampf-gegen-gta-6-fuer-pc-take-two-laesst-inzwischen-fast-14-000-repos-sperren.100683/": {
-      "verdict": "rumor",
-      "note": "Take-Two's takedowns are confirmed, but other sites so far report 3,007 and then about 7,800-7,900 repos; no second source yet for almost 14,000. Searched again 2026-12-10: only Instant Gaming carries the ~14,000 figure; TweakTown, ThinkComputers and GameGPU report 3,007 and about 7,800-7,900 repos.",
-      "checked": "2026-12-10",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-12",
       "first": "2026-12-06",
       "sources": [
         {
           "title": "Notebookcheck: 7,800 GitHub repos vanish after largest Take-Two DMCA takedown yet",
           "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "Take-Two's takedowns are confirmed, but other sites so far report 3,007 and then about 7,800-7,900 repos; no second source yet for almost 14,000. Searched again 2026-12-10: only Instant Gaming carries the ~14,000 figure; TweakTown, ThinkComputers and GameGPU report 3,007 and about 7,800-7,900 repos."
+        }
       ]
     },
     "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware": {
-      "verdict": "rumor",
-      "note": "One customer's accusation, as the headline says. Wccftech reports the same Reddit post; no Best Buy statement found. Follow-up 12-08: only GameGPU repeats the story; still one customer's claim.",
-      "checked": "2026-12-08",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-12",
       "first": "2026-12-06",
       "sources": [
         {
           "title": "Wccftech: Best Buy accused of stealing 4TB SSD from $1,100 gaming laptop",
           "url": "https://wccftech.com/best-buy-accused-stealing-4tb-ssd-1100-gaming-laptop-service/"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "verdict": "rumor",
+          "note": "One customer's accusation, as the headline says. Wccftech reports the same Reddit post; no Best Buy statement found. Follow-up 12-08: only GameGPU repeats the story; still one customer's claim."
+        }
       ]
     },
     "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory": {
-      "verdict": "rumor",
-      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly.",
-      "checked": "2026-12-06",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-12",
       "first": "2026-12-06",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "verdict": "rumor",
+          "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly."
+        }
+      ]
     },
     "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support": {
-      "verdict": "rumor",
-      "note": "Only one report found. The developer's GitHub has a related USB driver project (WINUSB), but the full list of new features wasn't checked.",
-      "checked": "2026-12-06",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-12",
       "first": "2026-12-06",
       "sources": [
         {
           "title": "ages2001 WINUSB wiki (GitHub)",
           "url": "https://github.com/ages2001/WINUSB/wiki"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "verdict": "rumor",
+          "note": "Only one report found. The developer's GitHub has a related USB driver project (WINUSB), but the full list of new features wasn't checked."
+        }
       ]
     },
     "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets": {
-      "verdict": "rumor",
-      "note": "A report, as the headline says. No second report on the Shiyan-33 intercept attempt was found; China hasn't commented.",
-      "checked": "2026-12-06",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-12",
       "first": "2026-12-06",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "verdict": "rumor",
+          "note": "A report, as the headline says. No second report on the Shiyan-33 intercept attempt was found; China hasn't commented."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations": {
       "verdict": "confirmed",
@@ -4287,12 +4322,18 @@
       "history": []
     },
     "https://wccftech.com/qualcomm-ceo-cristiano-amon-100b-llm-phones-2028-sk-hynix-halts-24gb-lpddr5x/": {
-      "verdict": "rumor",
-      "note": "Searched again: Notebookcheck and Korean outlets carry the SK hynix 24 GB LPDDR5X halt, apparently from the same Korean report; SK hynix hasn't confirmed.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-12",
       "first": "2026-12-06",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Searched again: Notebookcheck and Korean outlets carry the SK hynix 24 GB LPDDR5X halt, apparently from the same Korean report; SK hynix hasn't confirmed."
+        }
+      ]
     },
     "https://wccftech.com/geforce-rtx-5090-price-drops-by-up-to-14-9-in-a-single-month-amazon/": {
       "verdict": "confirmed",
@@ -4369,9 +4410,9 @@
       ]
     },
     "https://wccftech.com/elon-musk-urgent-call-online-nvidia-gb300-clusters-grok-inference-colossus-2/": {
-      "verdict": "rumor",
-      "note": "Only one report found for Musk's call for GB300 compute; his original post wasn't checked. Earlier reports say SpaceX was renting out Colossus capacity (DCD). Follow-up 12-08: still only one report; Musk's original post not found.",
-      "checked": "2026-12-08",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-12",
       "first": "2026-12-06",
       "sources": [
         {
@@ -4379,7 +4420,13 @@
           "url": "https://www.datacenterdynamics.com/en/news/musk-spacex-xai-is-actively-seeking-more-ai-compute-customers-following-anthropic-deal/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-08",
+          "verdict": "rumor",
+          "note": "Only one report found for Musk's call for GB300 compute; his original post wasn't checked. Earlier reports say SpaceX was renting out Colossus capacity (DCD). Follow-up 12-08: still only one report; Musk's original post not found."
+        }
+      ]
     },
     "https://wccftech.com/new-jersey-residents-sue-microsoft-ai-datacenter-62-gas-generators-shake-walls/": {
       "verdict": "confirmed",
@@ -4794,11 +4841,31 @@
       ]
     },
     "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release": {
-      "verdict": "rumor",
-      "note": "A leak, as the headline says. The Core Ultra 9 4950K engineering sample leak is repeated by TechSpot, HotHardware and others, but they repeat the same leaked listings; Intel hasn't confirmed the chip. Intel has only teased Core Ultra Series 4.",
-      "checked": "2026-12-09",
+      "verdict": "confirmed",
+      "note": "The Geekbench leak of the 28-core Core Ultra 9 4950K is reported by several outlets (still an unreleased-chip leak; results vary by run).",
+      "checked": "2026-12-12",
       "first": "2026-12-09",
-      "sources": []
+      "sources": [
+        {
+          "title": "TweakTown: Core Ultra 9 4950K beats overclocked 285K in leaked benchmarks",
+          "url": "https://www.tweaktown.com/news/115190/intel-core-ultra-9-4950k-beats-overclocked-285k-and-ryzen-9-9950x-in-leaked-single-core-benchmarks/index.html"
+        },
+        {
+          "title": "TechPowerUp: Core Ultra 9 4950K mixed performance in early Geekbench runs",
+          "url": "https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs"
+        },
+        {
+          "title": "Guru3D: Core Ultra 9 4950K in Geekbench AI with 28 cores",
+          "url": "https://www.guru3d.com/story/intel-core-ultra-9-4950k-appears-in-geekbench-ai-with-28-cores/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "A leak, as the headline says. The Core Ultra 9 4950K engineering sample leak is repeated by TechSpot, HotHardware and others, but they repeat the same leaked listings; Intel hasn't confirmed the chip. Intel has only teased Core Ultra Series 4."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device": {
       "verdict": "rumor",
@@ -4815,17 +4882,35 @@
       "sources": []
     },
     "https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench/": {
-      "verdict": "rumor",
-      "note": "A leak, as the headline says: one Geekbench listing. Other outlets (TweakTown, TechSpot, Club386) report the same listing; Intel has not announced the chip.",
-      "checked": "2026-12-09",
+      "verdict": "confirmed",
+      "note": "The Geekbench leak of the 28-core Core Ultra 9 4950K is reported by several outlets (still an unreleased-chip leak; results vary by run).",
+      "checked": "2026-12-12",
       "first": "2026-12-09",
       "sources": [
         {
           "title": "TweakTown: Core Ultra 9 4950K leaked as Nova Lake-S flagship",
           "url": "https://www.tweaktown.com/news/113166/intel-core-ultra-9-4950k-leaked-as-nova-lake-s-flagship-with-28-cores/index.html"
+        },
+        {
+          "title": "TweakTown: Core Ultra 9 4950K beats overclocked 285K in leaked benchmarks",
+          "url": "https://www.tweaktown.com/news/115190/intel-core-ultra-9-4950k-beats-overclocked-285k-and-ryzen-9-9950x-in-leaked-single-core-benchmarks/index.html"
+        },
+        {
+          "title": "TechPowerUp: Core Ultra 9 4950K mixed performance in early Geekbench runs",
+          "url": "https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs"
+        },
+        {
+          "title": "Guru3D: Core Ultra 9 4950K in Geekbench AI with 28 cores",
+          "url": "https://www.guru3d.com/story/intel-core-ultra-9-4950k-appears-in-geekbench-ai-with-28-cores/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "A leak, as the headline says: one Geekbench listing. Other outlets (TweakTown, TechSpot, Club386) report the same listing; Intel has not announced the chip."
+        }
+      ]
     },
     "https://wccftech.com/ex-samsung-researchers-7-year-prison-sentence-in-18nm-dram-theft-case-cut-to-5-years-after-he-testified-against-former-cxmt-colleagues/": {
       "verdict": "rumor",
@@ -4984,9 +5069,9 @@
       ]
     },
     "https://wccftech.com/amd-takes-over-nvidia-in-both-gpu-share-and-revenue/": {
-      "verdict": "rumor",
-      "note": "Only Wccftech found for AMD passing Nvidia in GPU revenue. Earlier reports about RX 9070 XT outselling Nvidia concern single retailers (Mindfactory) and a recent Wccftech piece says Nvidia retook Germany's crown.",
-      "checked": "2026-12-10",
+      "verdict": "corrected",
+      "note": "Headline overstates it: the article covers only Amazon US sales in November (third-party data from X), where AMD led in revenue and average price but NVIDIA still led in units (50.69%). Overall, Jon Peddie Research puts NVIDIA at 89% of Q3 desktop add-in-board shipments and AMD at about 9%.",
+      "checked": "2026-12-12",
       "first": "2026-12-10",
       "sources": [
         {
@@ -4996,8 +5081,24 @@
         {
           "title": "Wccftech: Nvidia retakes Germany's GPU crown",
           "url": "https://wccftech.com/nvidia-retakes-germanys-gpu-crown-with-8-more-sales-yet-amds-rx-9070-xt-still-outsells-every-single-card/"
+        },
+        {
+          "title": "TweakTown: GPU shipments fall 9.9% in Q3 2026 (Jon Peddie Research)",
+          "url": "https://www.tweaktown.com/news/115123/graphics-card-shipments-fall-9-9-percent-in-q3-2026-as-amd-gains-market-share-from-nvidia/index.html"
+        },
+        {
+          "title": "Notebookcheck: Nvidia loses share to AMD as shipments fall 9.9% in Q3",
+          "url": "https://notebookcheck.net/Nvidia-loses-share-to-AMD-as-graphics-card-shipments-fall-9-9-in-Q3.1467215.0.html"
         }
-      ]
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "Only Wccftech found for AMD passing Nvidia in GPU revenue. Earlier reports about RX 9070 XT outselling Nvidia concern single retailers (Mindfactory) and a recent Wccftech piece says Nvidia retook Germany's crown."
+        }
+      ],
+      "title": "AMD passes NVIDIA in revenue and average selling price on Amazon US in November, but NVIDIA still leads in units and overall market share"
     },
     "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027/": {
       "verdict": "confirmed",
@@ -5039,11 +5140,31 @@
       "sources": []
     },
     "https://wccftech.com/intel-core-ultra-9-4950k-obtains-up-to-13-percent-lead-over-285k-9950x/": {
-      "verdict": "rumor",
-      "note": "A leaked Geekbench result for an engineering sample, as the headline implies; no independent confirmation of the 13% figure.",
-      "checked": "2026-12-10",
+      "verdict": "confirmed",
+      "note": "The Geekbench leak of the 28-core Core Ultra 9 4950K is reported by several outlets (still an unreleased-chip leak; results vary by run).",
+      "checked": "2026-12-12",
       "first": "2026-12-10",
-      "sources": []
+      "sources": [
+        {
+          "title": "TweakTown: Core Ultra 9 4950K beats overclocked 285K in leaked benchmarks",
+          "url": "https://www.tweaktown.com/news/115190/intel-core-ultra-9-4950k-beats-overclocked-285k-and-ryzen-9-9950x-in-leaked-single-core-benchmarks/index.html"
+        },
+        {
+          "title": "TechPowerUp: Core Ultra 9 4950K mixed performance in early Geekbench runs",
+          "url": "https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs"
+        },
+        {
+          "title": "Guru3D: Core Ultra 9 4950K in Geekbench AI with 28 cores",
+          "url": "https://www.guru3d.com/story/intel-core-ultra-9-4950k-appears-in-geekbench-ai-with-28-cores/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "A leaked Geekbench result for an engineering sample, as the headline implies; no independent confirmation of the 13% figure."
+        }
+      ]
     },
     "https://wccftech.com/asrock-launches-34-inch-400-hz-and-27-inch-240-hz-monitors/": {
       "verdict": "confirmed",
@@ -5291,17 +5412,27 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume": {
-      "verdict": "rumor",
-      "note": "Only Tom's Hardware found for a Rapidus-Nvidia team-up. Rapidus has said it wants Nvidia as a customer (EE Times Japan, SEMICON Japan 2025), but no announcement of a partnership turned up.",
-      "checked": "2026-12-10",
+      "verdict": "confirmed",
+      "note": "TrendForce also reports Rapidus teaming with Nvidia (digital-twin fab program).",
+      "checked": "2026-12-12",
       "first": "2026-12-10",
       "sources": [
         {
           "title": "EE Times Japan: Rapidus eyes Nvidia contract work (SEMICON Japan 2025)",
           "url": "https://eetimes.itmedia.co.jp/ee/articles/2512/22/news042_2.html"
+        },
+        {
+          "title": "TrendForce: Rapidus teams up with Nvidia",
+          "url": "https://www.trendforce.com/news/2026/12/09/news-rapidus-teams-up-with-nvidia-to-accelerate-chip-production-eyes-autonomous-fabs-with-digital-twins/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware found for a Rapidus-Nvidia team-up. Rapidus has said it wants Nvidia as a customer (EE Times Japan, SEMICON Japan 2025), but no announcement of a partnership turned up."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/big-tech/nvidia-creates-in-house-intelligence-team-to-try-to-beat-investigative-reporters-to-the-punch-general-counsel-tim-teter-hopes-gins-will-interdict-and-intercept-future-stories": {
       "verdict": "rumor",
@@ -5556,12 +5687,27 @@
       "history": []
     },
     "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization": {
-      "verdict": "rumor",
-      "note": "Only Tom's Hardware found for the removal; the Belgian DAZN blocking order against DNS resolvers is reported by TorrentFreak, but not this specific Cloudflare move.",
-      "checked": "2026-12-11",
+      "verdict": "confirmed",
+      "note": "ComputerBase reports the same Belgian court-ordered 1.1.1.1 shutdown; MLex covered the underlying DAZN blocking order.",
+      "checked": "2026-12-12",
       "first": "2026-12-11",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "ComputerBase: court forces Cloudflare to shut 1.1.1.1 in Belgium",
+          "url": "https://www.computerbase.de/news/netzpolitik/dns-sperren-gericht-zwingt-cloudflare-1-1-1-1-in-belgien-abzuschalten.100770/"
+        },
+        {
+          "title": "MLex: Cloudflare to challenge Belgian site-blocking order in DAZN case",
+          "url": "https://www.mlex.com/mlex/articles/2526803/cloudflare-to-challenge-belgian-site-blocking-order-in-dazn-case"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware found for the removal; the Belgian DAZN blocking order against DNS resolvers is reported by TorrentFreak, but not this specific Cloudflare move."
+        }
+      ]
     },
     "https://www.tomshardware.com/desktops/gaming-pcs/save-usd1-500-on-this-rtx-5090-gaming-pc-with-a-9800x3d-just-14-percent-more-than-the-gpus-standalone-cost-liquid-cooled-skytech-machine-ships-with-32gb-ddr5-and-a-2tb-ssd": {
       "verdict": "rumor",
@@ -5617,6 +5763,185 @@
       "checked": "2026-12-11",
       "first": "2026-12-11",
       "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu": {
+      "verdict": "confirmed",
+      "note": "Confirmed by several outlets: Discord is rebuilding its client in Rust; an early build idles around 290 MB versus 1-2 GB for the Electron client. Exact savings figures differ by outlet (10x vs over 80 percent).",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "TweakTown: Discord replacing Electron with native Rust app, early build 290MB",
+          "url": "https://www.tweaktown.com/news/114511/discord-is-replacing-electron-with-a-native-rust-desktop-app-early-windows-build-uses-just-290mb-of-ram/index.html"
+        },
+        {
+          "title": "TechPowerUp: Discord is rebuilding its app in Rust",
+          "url": "https://www.techpowerup.com/354550/discord-is-rebuilding-its-app-in-rust-early-build-uses-just-290-mb-of-ram"
+        },
+        {
+          "title": "HotHardware: Discord rebuild aims to slash RAM",
+          "url": "https://hothardware.com/news/discords-ground-up-rebuild-aims-to-slash-ram-from-gigabytes-to-megabytes"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/apps/discord-phoenix-neuer-rust-client-soll-ueber-80-prozent-weniger-ram-belegen.100778/": {
+      "verdict": "confirmed",
+      "note": "Confirmed by several outlets: Discord is rebuilding its client in Rust; an early build idles around 290 MB versus 1-2 GB for the Electron client. Exact savings figures differ by outlet (10x vs over 80 percent).",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "TweakTown: Discord replacing Electron with native Rust app, early build 290MB",
+          "url": "https://www.tweaktown.com/news/114511/discord-is-replacing-electron-with-a-native-rust-desktop-app-early-windows-build-uses-just-290mb-of-ram/index.html"
+        },
+        {
+          "title": "TechPowerUp: Discord is rebuilding its app in Rust",
+          "url": "https://www.techpowerup.com/354550/discord-is-rebuilding-its-app-in-rust-early-build-uses-just-290-mb-of-ram"
+        },
+        {
+          "title": "HotHardware: Discord rebuild aims to slash RAM",
+          "url": "https://hothardware.com/news/discords-ground-up-rebuild-aims-to-slash-ram-from-gigabytes-to-megabytes"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/sonys-updated-playstation-portal-includes-128gb-of-storage-for-unknown-reasons/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: Sony's new PlayStation Portal model has 128 GB internal storage (announced for Japan, 39,980 yen).",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "HotHardware: PlayStation Portal adds storage",
+          "url": "https://hothardware.com/news/sonys-playstation-portal-adds-storage"
+        },
+        {
+          "title": "TweakTown: upgraded Japan-only PS Portal with built-in storage",
+          "url": "https://www.tweaktown.com/news/114571/sonys-upgraded-japan-only-ps-portal-with-built-in-storage-might-finally-allow-for-local-gaming/index.html"
+        },
+        {
+          "title": "Notebookcheck: new PlayStation Portal gets more storage",
+          "url": "https://notebookcheck.net/Sony-s-new-PlayStation-Portal-gets-more-storage-for-mysterious-future-features-but-still-no-OLED.1445682.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/intel-cfo-david-zinsner-says-14a-defect-density-is-dropping-like-a-rock-the-fastest-decline-intel-has-seen-since-its-breakthrough-22nm-node/": {
+      "verdict": "confirmed",
+      "note": "Zinsner's claim that 14A defect density is falling fastest since 22nm was also reported by TrendForce (first made in September 2026).",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "TrendForce: Intel CFO says 14A defect reduction fastest since 22nm",
+          "url": "https://www.trendforce.com/news/2026/09/01/news-intel-cfo-says-14a-defect-reduction-fastest-since-22nm-customer-talks-reportedly-grow-ahead-of-2028-ramp/"
+        },
+        {
+          "title": "Wccftech (Sept): Zinsner says 14A improving fastest since 2012 node",
+          "url": "https://wccftech.com/intels-david-zinsner-says-14a-improving-fastest-since-2012-node-betting-foundrys-future-on-tsmc-fight/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/the-witcher-4-trailer-confirms-lady-gaga-role-and-return-to-cintra/": {
+      "verdict": "confirmed",
+      "note": "Lady Gaga's Witcher 4 role is reported by KitGuru, ComputerBase and Wccftech after the new trailer.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "ComputerBase: Ciri meets Iorveth, Geralt and Lady Gaga",
+          "url": "https://www.computerbase.de/news/gaming/cd-projekt-ciri-trifft-in-the-witcher-iv-auf-iorveth-geralt-und-lady-gaga.100769/"
+        },
+        {
+          "title": "Wccftech: Witcher 4 Lady Gaga character",
+          "url": "https://wccftech.com/the-witcher-4-lady-gaga-aurelia-vanderhoff-not-vampire-new-creature/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/cd-projekt-ciri-trifft-in-the-witcher-iv-auf-iorveth-geralt-und-lady-gaga.100769/": {
+      "verdict": "confirmed",
+      "note": "Lady Gaga's Witcher 4 role is reported by KitGuru, ComputerBase and Wccftech.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "KitGuru: Witcher 4 trailer confirms Lady Gaga role",
+          "url": "https://www.kitguru.net/gaming/matthew-wilson/the-witcher-4-trailer-confirms-lady-gaga-role-and-return-to-cintra/"
+        },
+        {
+          "title": "Wccftech: Witcher 4 Lady Gaga character",
+          "url": "https://wccftech.com/the-witcher-4-lady-gaga-aurelia-vanderhoff-not-vampire-new-creature/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/core-ultra-9-4970k-bfc-leaks-geekbench-58-percent-faster-multi-core/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no independent report found yet.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/gigabyte-teases-aorus-z990i-pro-mini-itx-motherboard-lga-1954/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no independent report found yet.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/msi-unveils-geforce-rtx-5070-12g-doctor-doom-edition-oc/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no independent report found yet.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no independent report found yet.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/final-fantasy-vii-revelation-pc-system-requirements/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no independent report found yet.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/researcher-runs-alibabas-massive-235b-ai-model-on-a-pc-with-just-32-gb-of-ram-and-no-gpu-acceleration-using-an-ordinary-ssd/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no independent report found yet.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/netzpolitik/dns-sperren-gericht-zwingt-cloudflare-1-1-1-1-in-belgien-abzuschalten.100770/": {
+      "verdict": "confirmed",
+      "note": "Tom's Hardware reports the same; MLex covered the DAZN blocking order.",
+      "checked": "2026-12-12",
+      "first": "2026-12-12",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Cloudflare to remove 1.1.1.1 from Belgium",
+          "url": "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization"
+        },
+        {
+          "title": "MLex: Cloudflare to challenge Belgian site-blocking order in DAZN case",
+          "url": "https://www.mlex.com/mlex/articles/2526803/cloudflare-to-challenge-belgian-site-blocking-order-in-dazn-case"
+        }
+      ],
       "history": []
     }
   }
