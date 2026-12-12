@@ -1,0 +1,147 @@
+{
+  "id": "daily-2026-12-12",
+  "type": "daily",
+  "date": "2026-12-12",
+  "title": "Nvidia to keep ownership of chips at regional clouds; ITC opens a Netlist DDR5/SSD patent probe",
+  "summary": "Nvidia says it will keep title to the systems it places with regional cloud providers, a compliance move as lawmakers pile on Jensen Huang after a closed-door House Intelligence hearing. The US ITC opened a Netlist patent case naming Kingston and Lenovo over DRAM and NAND products. SanDisk's outlook for consumer NAND is reported weaker. No watchlist price could be verified on a live listing today.",
+  "takeaways": [
+    "Nothing here changes GPU or CPU buying decisions today; no new gaming cards launched.",
+    "Kingston memory and SSD imports could in theory be hit by an ITC exclusion order, but the case has only just opened and typically runs more than a year.",
+    "NAND softness points to cheaper SSDs in 2027; DRAM stays tight."
+  ],
+  "sections": [
+    {
+      "category": "RAM",
+      "items": [
+        {
+          "headline": "US ITC opens a Netlist patent investigation into DRAM and NAND products from Kingston and Lenovo",
+          "detail": "The ITC instituted Section 337 case 337-TA-1529 on 8 Dec on Netlist's 5 Nov complaint. Respondents are Kingston and Lenovo entities plus resellers CDW, Ingram Micro, Insight and Zones. Netlist seeks a limited exclusion order and cease-and-desist orders. An investigation is not a ruling.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "US ITC",
+              "url": "https://www.usitc.gov/press_room/news_release/2026/er1208_69624.htm"
+            },
+            {
+              "title": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/11/news-u-s-itc-launches-ddr5-and-ssd-patent-probe-raising-import-risks-for-kingston-and-lenovo/"
+            }
+          ]
+        },
+        {
+          "headline": "SanDisk reportedly sees flat to slightly lower consumer NAND demand in 2027",
+          "detail": "TrendForce reports CEO David Goeckeler at Barclays' conference on 10 Dec said consumer demand was slightly weaker than expected over 2-3 months. This conflicts with his 2 Dec UBS remarks that consumers return to growth in 2027 (Stocktwits), so treat it as a single-source report. TrendForce also cut its Q4 NAND contract rise forecast to 8-13%.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/"
+            },
+            {
+              "title": "Stocktwits (UBS remarks, 2 Dec)",
+              "url": "https://stocktwits.com/news-articles/markets/equity/san-disk-ceo-says-data-centers-drive-nand-growth-dismissing-spot-price-concerns/cN55JzwR9q3"
+            }
+          ]
+        },
+        {
+          "headline": "Micron reportedly first to ship automotive-grade LPDDR6 samples",
+          "detail": "Built on Micron's 1-gamma node, with about 80% more bandwidth than comparable LPDDR5X and over 2 TB/s system bandwidth, per TrendForce. Only one source found; no Micron release seen.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/11/news-micron-first-to-ship-automotive-grade-lpddr6-mediatek-eyes-dimensity-ax-opportunities/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Nvidia to keep ownership of AI systems placed with regional cloud providers",
+          "detail": "Jensen Huang says Nvidia will retain title to computers sent to regional 'neocloud' customers, part of an export-compliance overhaul after the Megaspeed/Alice Huang scandal. Non-US neoclouds must already use Nvidia's Fleet Intelligence location tool, with stricter standards from 10 Dec. Tom's Hardware says the model starts with Vera Rubin.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin"
+            },
+            {
+              "title": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/nvidia-own-computers-regional-cloud-customers/"
+            },
+            {
+              "title": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/"
+            }
+          ]
+        },
+        {
+          "headline": "House Intelligence lawmakers rip Huang after another closed-door hearing",
+          "detail": "After a nearly three-hour classified session on 10 Dec, Rep. Jim Himes called it 'a counterintelligence catastrophe' and said the government had not yet questioned Huang about possible breaches; Rep. Pat Fallon called Huang's naivete 'remarkable and stunning'. Tom's Hardware's headline says lawmakers argue Huang should not remain CEO; the Reuters text we read does not quote that.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Reuters via GV Wire",
+              "url": "https://gvwire.com/2026/12/10/closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe/"
+            },
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang"
+            }
+          ]
+        },
+        {
+          "headline": "Intel's Penang advanced-packaging plant reportedly gets its official opening in January 2027",
+          "detail": "TrendForce, summarising Intel's early-December roundtable, says the PG18 plant opens officially in January, with about $2.7 billion earmarked for 2027-28 and the first EMIB-T customer tape-out done. Single compiled report; not checked against Intel directly.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/11/news-intel-sets-january-opening-for-penang-plant-inside-its-global-advanced-packaging-push/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "headline": "ASRock adds three Phantom Gaming monitors: PG34QSR (34-inch, 400 Hz dual mode), PG27QSH and PG27QSL (27-inch QHD 240 Hz)",
+          "detail": "PG34QSR is a 1500R VA ultrawide, 3440x1440 at 200 Hz, switching to 1720x720 at 400 Hz. PG27QSH/QSL are 2560x1440 IPS at 240 Hz with 1 ms GtG; the QSL has a tilt-only low stand. No price or date.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "ASRock",
+              "url": "https://www.asrock.com/news/index.asp?iD=5874"
+            },
+            {
+              "title": "TechPowerUp",
+              "url": "https://www.techpowerup.com/355622/asrock-expands-its-phantom-gaming-monitor-lineup-with-34-inch-ultrawide-dual-mode-and-27-inch-qhd-240hz-models"
+            },
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/monitors/gaming-monitors/asrock-adds-34-inch-400hz-dual-mode-and-two-27-inch-240hz-qhd-monitors-to-phantom-gaming-lineup-1440p-offerings-promise-esports-performance"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "alerts": [],
+  "prices": [],
+  "sources": [
+    {
+      "title": "Tom's Hardware news archive",
+      "url": "https://www.tomshardware.com/news/archive/2026/12"
+    },
+    {
+      "title": "TrendForce",
+      "url": "https://www.trendforce.com/news/"
+    }
+  ]
+}

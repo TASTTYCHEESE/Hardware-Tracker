@@ -1,307 +1,320 @@
 {
- "id": "daily-2026-12-07",
- "type": "daily",
- "date": "2026-12-07",
- "title": "Nvidia misses its 10-Q deadline over Huang probe; quiet hardware weekend",
- "summary": "The biggest story is not a product: Nvidia delayed its quarterly SEC filing and reported material weaknesses in its financial controls, tied to an investigation into CEO Jensen Huang's conduct. On the hardware side the weekend was quiet: community mods for older GeForce cards, an open-source Nvidia driver heading to Windows, and another leaked Z990 board. Watchlist prices did not move.",
- "takeaways": [
-  "Nvidia's filing trouble does not change GPU prices or availability for now; it is a corporate-governance story to watch.",
-  "If you have G.Skill software downloaded recently, scan your PC.",
-  "Own a Corsair Nautilus II AIO? Check the pump for cracks or coolant residue and contact Corsair if you see any.",
-  "No real price relief: the RTX 5070 is still 749.99 EUR in Bulgaria and 32GB DDR5 is still about $440 in the US."
- ],
- "sections": [
-  {
-   "category": "GPU",
-   "items": [
+  "id": "daily-2026-12-07",
+  "type": "daily",
+  "date": "2026-12-07",
+  "title": "Nvidia misses its 10-Q deadline over Huang probe; quiet hardware weekend",
+  "summary": "The biggest story is not a product: Nvidia delayed its quarterly SEC filing and reported material weaknesses in its financial controls, tied to an investigation into CEO Jensen Huang's conduct. On the hardware side the weekend was quiet: community mods for older GeForce cards, an open-source Nvidia driver heading to Windows, and another leaked Z990 board. Watchlist prices did not move.",
+  "takeaways": [
+    "Nvidia's filing trouble does not change GPU prices or availability for now; it is a corporate-governance story to watch.",
+    "If you have G.Skill software downloaded recently, scan your PC.",
+    "Own a Corsair Nautilus II AIO? Check the pump for cracks or coolant residue and contact Corsair if you see any.",
+    "No real price relief: the RTX 5070 is still 749.99 EUR in Bulgaria and 32GB DDR5 is still about $440 in the US."
+  ],
+  "sections": [
     {
-     "headline": "Open-source NVDRIVER for GeForce cards is coming to Windows",
-     "detail": "Developer Eric Hartford says his open-source Nvidia driver, which already runs on Linux and claims large speed-ups and unlocked features there, will get a Windows version aimed at desktop and gaming use. The Linux driver is real and covered by Phoronix; the Windows performance claims have not been tested by anyone yet. It is an unofficial project, not from Nvidia.",
-     "status": "confirmed",
-     "sources": [
-      {
-       "title": "Tom's Hardware",
-       "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations"
-      },
-      {
-       "title": "ComputerBase",
-       "url": "https://www.computerbase.de/news/grafikkarten/geforce-entfesselt-freier-nvidia-treiber-soll-gpu-beschraenkungen-auch-fuer-windows-aushebeln.100692/"
-      },
-      {
-       "title": "Phoronix (Linux driver)",
-       "url": "https://phoronix.com/news/NVDRIVER-0.2"
-      }
-     ]
+      "category": "GPU",
+      "items": [
+        {
+          "headline": "Open-source NVDRIVER for GeForce cards is coming to Windows",
+          "detail": "Developer Eric Hartford says his open-source Nvidia driver, which already runs on Linux and claims large speed-ups and unlocked features there, will get a Windows version aimed at desktop and gaming use. The Linux driver is real and covered by Phoronix; the Windows performance claims have not been tested by anyone yet. It is an unofficial project, not from Nvidia.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations"
+            },
+            {
+              "title": "ComputerBase",
+              "url": "https://www.computerbase.de/news/grafikkarten/geforce-entfesselt-freier-nvidia-treiber-soll-gpu-beschraenkungen-auch-fuer-windows-aushebeln.100692/"
+            },
+            {
+              "title": "Phoronix (Linux driver)",
+              "url": "https://phoronix.com/news/NVDRIVER-0.2"
+            }
+          ]
+        },
+        {
+          "headline": "Overclocker uses Claude to find and lift a hidden RTX 3050 power limit",
+          "detail": "An overclocker used Anthropic's Claude to dig through the RTX 3050's VBIOS and found a power limit that had gone unnoticed for about three years. Lifting it raised his FurMark score by about 18%. This is a modding result on one card, not an Nvidia update, and editing a VBIOS carries risk.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TweakTown",
+              "url": "https://www.tweaktown.com/news/115071/overclocker-discovers-and-bypasses-hidden-rtx-3050-power-limit-using-claude-ai/index.html"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/overclocker-uses-claude-ai-to-unlock-hidden-nvidia-rtx-3050-power-limit-boosting-performance-by-nearly-18/"
+            },
+            {
+              "title": "ComputerBase",
+              "url": "https://www.computerbase.de/news/grafikkarten/drei-jahre-lang-gedrosselt-ki-entlarvt-versteckte-leistungsbremse-der-rtx-3050.100689/"
+            }
+          ]
+        },
+        {
+          "headline": "Community DLSS mod gives RTX 20 and RTX 30 cards up to 15-20% more FPS",
+          "detail": "A community mod runs DLSS with INT8 math on older RTX 20 and RTX 30 GPUs. The reports say it adds up to 15-20% FPS in the games tested and makes ray tracing smoother. It is not from Nvidia, and results vary by game.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/nvidia-geforce-rtx-20-30-gpus-get-a-new-lease-on-life-with-int8-dlss-mod-delivering-up-to-15-more-fps-smoother-ray-tracing/"
+            },
+            {
+              "title": "Notebookcheck",
+              "url": "https://www.notebookcheck.net/DLSS-Unlocked-mod-boosts-RTX-30-and-RTX-20-by-up-to-20-percent.1470090.0.html"
+            }
+          ]
+        }
+      ]
     },
     {
-     "headline": "Overclocker uses Claude to find and lift a hidden RTX 3050 power limit",
-     "detail": "An overclocker used Anthropic's Claude to dig through the RTX 3050's VBIOS and found a power limit that had gone unnoticed for about three years. Lifting it raised his FurMark score by about 18%. This is a modding result on one card, not an Nvidia update, and editing a VBIOS carries risk.",
-     "status": "confirmed",
-     "sources": [
-      {
-       "title": "TweakTown",
-       "url": "https://www.tweaktown.com/news/115071/overclocker-discovers-and-bypasses-hidden-rtx-3050-power-limit-using-claude-ai/index.html"
-      },
-      {
-       "title": "Wccftech",
-       "url": "https://wccftech.com/overclocker-uses-claude-ai-to-unlock-hidden-nvidia-rtx-3050-power-limit-boosting-performance-by-nearly-18/"
-      },
-      {
-       "title": "ComputerBase",
-       "url": "https://www.computerbase.de/news/grafikkarten/drei-jahre-lang-gedrosselt-ki-entlarvt-versteckte-leistungsbremse-der-rtx-3050.100689/"
-      }
-     ]
+      "category": "CPU",
+      "items": [
+        {
+          "headline": "Leaked Gigabyte AORUS Z990 Elite Duo X: seven M.2 slots and only two DIMM slots",
+          "detail": "Photos posted by Bilibili user MISAKA show an LGA 1954 board for Nova Lake with seven M.2 slots (three PCIe 5.0) and two DDR5 slots, one per channel, which usually helps memory overclocking. It has three 8-pin EPS connectors. There is no price or date. Gigabyte is teasing its Z990 boards for CES on 5 January.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Notebookcheck",
+              "url": "https://www.notebookcheck.net/AORUS-Z990-ELITE-DUO-X-packs-7-M-2-slots-and-2-DIMMs.1470088.0.html"
+            },
+            {
+              "title": "Club386",
+              "url": "https://www.club386.com/gigabyte-goes-storage-crazy-with-next-gen-z990-elite-duo-x-motherboard-seemingly-having-seven-m-2-ssd-slots/"
+            },
+            {
+              "title": "The FPS Review",
+              "url": "https://www.thefpsreview.com/2026/12/09/gigabytes-aorus-z990-elite-duo-x-wifi7-motherboard-is-a-dream-come-true-for-overclockers-and-those-with-extreme-storage-needs/"
+            }
+          ],
+          "update": {
+            "date": "2026-12-12",
+            "from": "rumor",
+            "note": "Now reported by several outlets (Club386, TheFPSReview) besides Notebookcheck. Gigabyte has not published specs, so details remain pre-launch."
+          }
+        }
+      ]
     },
     {
-     "headline": "Community DLSS mod gives RTX 20 and RTX 30 cards up to 15-20% more FPS",
-     "detail": "A community mod runs DLSS with INT8 math on older RTX 20 and RTX 30 GPUs. The reports say it adds up to 15-20% FPS in the games tested and makes ray tracing smoother. It is not from Nvidia, and results vary by game.",
-     "status": "confirmed",
-     "sources": [
-      {
-       "title": "Wccftech",
-       "url": "https://wccftech.com/nvidia-geforce-rtx-20-30-gpus-get-a-new-lease-on-life-with-int8-dlss-mod-delivering-up-to-15-more-fps-smoother-ray-tracing/"
-      },
-      {
-       "title": "Notebookcheck",
-       "url": "https://www.notebookcheck.net/DLSS-Unlocked-mod-boosts-RTX-30-and-RTX-20-by-up-to-20-percent.1470090.0.html"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "category": "CPU",
-   "items": [
-    {
-     "headline": "Leaked Gigabyte AORUS Z990 Elite Duo X: seven M.2 slots and only two DIMM slots",
-     "detail": "Photos posted by Bilibili user MISAKA show an LGA 1954 board for Nova Lake with seven M.2 slots (three PCIe 5.0) and two DDR5 slots, one per channel, which usually helps memory overclocking. It has three 8-pin EPS connectors. There is no price or date. Gigabyte is teasing its Z990 boards for CES on 5 January.",
-     "status": "rumor",
-     "sources": [
-      {
-       "title": "Notebookcheck",
-       "url": "https://www.notebookcheck.net/AORUS-Z990-ELITE-DUO-X-packs-7-M-2-slots-and-2-DIMMs.1470088.0.html"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "category": "RAM",
-   "items": [
-    {
-     "headline": "32GB DDR5 kits stay near $440 in the US; TrendForce does not expect real drops until 2028",
-     "detail": "The cheapest 32GB DDR5 kits in the US are still around $440. TrendForce's 27 November outlook says DRAM contract price rises slow through 2027 and level off in the second half, with declines in 2028. Its weaker scenario has declines starting in Q4 2027.",
-     "status": "confirmed",
-     "sources": [
-      {
-       "title": "Notebookcheck",
-       "url": "https://www.notebookcheck.net/DDR5-RAM-stays-near-440-as-TrendForce-sees-2028-drop.1470130.0.html"
-      },
-      {
-       "title": "TrendForce (official)",
-       "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "category": "Industry",
-   "items": [
-    {
-     "headline": "Nvidia misses its 10-Q deadline and reports material weaknesses tied to Huang's conduct",
-     "detail": "In a Friday (4 December) SEC filing, Nvidia said it needs more time to file its quarterly report. It reported 'material weaknesses' in its internal control over financial reporting, linked to the conduct of CEO Jensen Huang and a former executive, who did not report relationships as company policy requires. A board-led investigation is looking at Huang's relationship with a businesswoman suspected of links to Chinese intelligence, his relationships with employees, and whether AI chips were illegally diverted to China. Huang is still CEO.",
-     "status": "confirmed",
-     "sources": [
-      {
-       "title": "AP (via AJC)",
-       "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
-      },
-      {
-       "title": "Axios",
-       "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
-      },
-      {
-       "title": "ComputerBase",
-       "url": "https://www.computerbase.de/news/wirtschaft/fruehere-bewertungen-nicht-mehr-zulaessig-maengel-bei-finanzkontrollen-verzoegern-nvidias-quartalsbericht.100688/"
-      }
-     ]
+      "category": "RAM",
+      "items": [
+        {
+          "headline": "32GB DDR5 kits stay near $440 in the US; TrendForce does not expect real drops until 2028",
+          "detail": "The cheapest 32GB DDR5 kits in the US are still around $440. TrendForce's 27 November outlook says DRAM contract price rises slow through 2027 and level off in the second half, with declines in 2028. Its weaker scenario has declines starting in Q4 2027.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Notebookcheck",
+              "url": "https://www.notebookcheck.net/DDR5-RAM-stays-near-440-as-TrendForce-sees-2028-drop.1470130.0.html"
+            },
+            {
+              "title": "TrendForce (official)",
+              "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html"
+            }
+          ]
+        }
+      ]
     },
     {
-     "headline": "Report: over 300 companies routed $108 million of Nvidia chips to Russia despite sanctions",
-     "detail": "Based on one investigation (Yle), Tom's Hardware reports that at least 300 companies moved about $108 million in Nvidia hardware into Russia, and that Jetson modules were later found in drone and missile wreckage. Nvidia chips in Russian drones were reported before, but no second source for the 300-company and $108 million figures was found.",
-     "status": "confirmed",
-     "sources": [
-      {
-       "title": "Tom's Hardware",
-       "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
-      }
-     ],
-     "update": {
-      "date": "2026-12-10",
-      "from": "rumor",
-      "note": "Now also reported by TechSpot, IBTimes and United24. The dollar figure varies by outlet ($104 million to $108 million)."
-     }
-    }
-   ]
-  },
-  {
-   "category": "Other",
-   "items": [
-    {
-     "headline": "G.Skill's official download links served Windows malware",
-     "detail": "Download links on G.Skill's own website delivered a Windows backdoor instead of its RGB and memory software. If you downloaded G.Skill software recently, scan your PC and get the files again only once G.Skill confirms the site is clean.",
-     "status": "confirmed",
-     "sources": [
-      {
-       "title": "ComputerBase",
-       "url": "https://www.computerbase.de/news/apps/trojaner-statt-rgb-g-skills-eigene-website-wird-zur-malware-falle.100690/"
-      },
-      {
-       "title": "RuntimeWire (BleepingComputer report)",
-       "url": "https://runtimewire.com/article/g-skill-s-official-downloads-pointed-users-to-a-windows-backdoor"
-      },
-      {
-       "title": "CyberInsider",
-       "url": "https://cyberinsider.com/?p=350021"
-      }
-     ]
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Nvidia misses its 10-Q deadline and reports material weaknesses tied to Huang's conduct",
+          "detail": "In a Friday (4 December) SEC filing, Nvidia said it needs more time to file its quarterly report. It reported 'material weaknesses' in its internal control over financial reporting, linked to the conduct of CEO Jensen Huang and a former executive, who did not report relationships as company policy requires. A board-led investigation is looking at Huang's relationship with a businesswoman suspected of links to Chinese intelligence, his relationships with employees, and whether AI chips were illegally diverted to China. Huang is still CEO.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "AP (via AJC)",
+              "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+            },
+            {
+              "title": "Axios",
+              "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+            },
+            {
+              "title": "ComputerBase",
+              "url": "https://www.computerbase.de/news/wirtschaft/fruehere-bewertungen-nicht-mehr-zulaessig-maengel-bei-finanzkontrollen-verzoegern-nvidias-quartalsbericht.100688/"
+            }
+          ]
+        },
+        {
+          "headline": "Report: over 300 companies routed $108 million of Nvidia chips to Russia despite sanctions",
+          "detail": "Based on one investigation (Yle), Tom's Hardware reports that at least 300 companies moved about $108 million in Nvidia hardware into Russia, and that Jetson modules were later found in drone and missile wreckage. Nvidia chips in Russian drones were reported before, but no second source for the 300-company and $108 million figures was found.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
+            }
+          ],
+          "update": {
+            "date": "2026-12-10",
+            "from": "rumor",
+            "note": "Now also reported by TechSpot, IBTimes and United24. The dollar figure varies by outlet ($104 million to $108 million)."
+          }
+        }
+      ]
     },
     {
-     "headline": "Corsair reportedly pauses Nautilus II AIO shipments over coolant leaks",
-     "detail": "After at least seven leaking Nautilus II coolers were reported in two months, Notebookcheck (citing VideoCardz and Vortez) says Corsair paused shipments, puts the defect at about 0.05% of units, and offers a free replacement bracket. Owners should check the pump housing for cracks or coolant residue. The Titan II is said to be unaffected. We did not find Corsair's own statement.",
-     "status": "confirmed",
-     "sources": [
-      {
-       "title": "Notebookcheck",
-       "url": "https://www.notebookcheck.net/Corsair-halts-NAUTILUS-II-shipments-over-coolant-leaks.1470121.0.html"
-      },
-      {
-       "title": "Wccftech (leak reports)",
-       "url": "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/"
-      }
-     ],
-     "update": {
-      "date": "2026-12-10",
-      "from": "rumor",
-      "note": "Corsair confirmed the pause and the leak reports, per TechPowerUp, Guru3D and Tom's Hardware."
-     }
+      "category": "Other",
+      "items": [
+        {
+          "headline": "G.Skill's official download links served Windows malware",
+          "detail": "Download links on G.Skill's own website delivered a Windows backdoor instead of its RGB and memory software. If you downloaded G.Skill software recently, scan your PC and get the files again only once G.Skill confirms the site is clean.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "ComputerBase",
+              "url": "https://www.computerbase.de/news/apps/trojaner-statt-rgb-g-skills-eigene-website-wird-zur-malware-falle.100690/"
+            },
+            {
+              "title": "RuntimeWire (BleepingComputer report)",
+              "url": "https://runtimewire.com/article/g-skill-s-official-downloads-pointed-users-to-a-windows-backdoor"
+            },
+            {
+              "title": "CyberInsider",
+              "url": "https://cyberinsider.com/?p=350021"
+            }
+          ]
+        },
+        {
+          "headline": "Corsair reportedly pauses Nautilus II AIO shipments over coolant leaks",
+          "detail": "After at least seven leaking Nautilus II coolers were reported in two months, Notebookcheck (citing VideoCardz and Vortez) says Corsair paused shipments, puts the defect at about 0.05% of units, and offers a free replacement bracket. Owners should check the pump housing for cracks or coolant residue. The Titan II is said to be unaffected. We did not find Corsair's own statement.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Notebookcheck",
+              "url": "https://www.notebookcheck.net/Corsair-halts-NAUTILUS-II-shipments-over-coolant-leaks.1470121.0.html"
+            },
+            {
+              "title": "Wccftech (leak reports)",
+              "url": "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/"
+            }
+          ],
+          "update": {
+            "date": "2026-12-10",
+            "from": "rumor",
+            "note": "Corsair confirmed the pause and the leak reports, per TechPowerUp, Guru3D and Tom's Hardware."
+          }
+        }
+      ]
     }
-   ]
-  }
- ],
- "trends": [
-  {
-   "category": "GPU",
-   "region": "BG",
-   "direction": "flat",
-   "change": "0% vs 6 Dec",
-   "note": "The RTX 5070 on Pazaruvaj is still 749.99 EUR (MSI Ventus 3X OC at Plasico)."
-  },
-  {
-   "category": "RAM",
-   "region": "US",
-   "direction": "flat",
-   "change": "0% vs 5 Dec",
-   "note": "Cheapest 32GB DDR5 kits still about $440 (Notebookcheck)."
-  }
- ],
- "alerts": [],
- "prices": [
-  {
-   "model": "RTX 5070",
-   "category": "GPU",
-   "region": "BG",
-   "currency": "EUR",
-   "price": 749.99,
-   "date": "2026-12-07",
-   "source": "pazaruvaj.com (Plasico, MSI Ventus 3X OC)"
-  }
- ],
- "sources": [
-  {
-   "title": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations"
-  },
-  {
-   "title": "ComputerBase",
-   "url": "https://www.computerbase.de/news/grafikkarten/geforce-entfesselt-freier-nvidia-treiber-soll-gpu-beschraenkungen-auch-fuer-windows-aushebeln.100692/"
-  },
-  {
-   "title": "Phoronix (Linux driver)",
-   "url": "https://phoronix.com/news/NVDRIVER-0.2"
-  },
-  {
-   "title": "TweakTown",
-   "url": "https://www.tweaktown.com/news/115071/overclocker-discovers-and-bypasses-hidden-rtx-3050-power-limit-using-claude-ai/index.html"
-  },
-  {
-   "title": "Wccftech",
-   "url": "https://wccftech.com/overclocker-uses-claude-ai-to-unlock-hidden-nvidia-rtx-3050-power-limit-boosting-performance-by-nearly-18/"
-  },
-  {
-   "title": "ComputerBase",
-   "url": "https://www.computerbase.de/news/grafikkarten/drei-jahre-lang-gedrosselt-ki-entlarvt-versteckte-leistungsbremse-der-rtx-3050.100689/"
-  },
-  {
-   "title": "Wccftech",
-   "url": "https://wccftech.com/nvidia-geforce-rtx-20-30-gpus-get-a-new-lease-on-life-with-int8-dlss-mod-delivering-up-to-15-more-fps-smoother-ray-tracing/"
-  },
-  {
-   "title": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/DLSS-Unlocked-mod-boosts-RTX-30-and-RTX-20-by-up-to-20-percent.1470090.0.html"
-  },
-  {
-   "title": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/AORUS-Z990-ELITE-DUO-X-packs-7-M-2-slots-and-2-DIMMs.1470088.0.html"
-  },
-  {
-   "title": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/DDR5-RAM-stays-near-440-as-TrendForce-sees-2028-drop.1470130.0.html"
-  },
-  {
-   "title": "TrendForce (official)",
-   "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html"
-  },
-  {
-   "title": "AP (via AJC)",
-   "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
-  },
-  {
-   "title": "Axios",
-   "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
-  },
-  {
-   "title": "ComputerBase",
-   "url": "https://www.computerbase.de/news/wirtschaft/fruehere-bewertungen-nicht-mehr-zulaessig-maengel-bei-finanzkontrollen-verzoegern-nvidias-quartalsbericht.100688/"
-  },
-  {
-   "title": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
-  },
-  {
-   "title": "ComputerBase",
-   "url": "https://www.computerbase.de/news/apps/trojaner-statt-rgb-g-skills-eigene-website-wird-zur-malware-falle.100690/"
-  },
-  {
-   "title": "RuntimeWire (BleepingComputer report)",
-   "url": "https://runtimewire.com/article/g-skill-s-official-downloads-pointed-users-to-a-windows-backdoor"
-  },
-  {
-   "title": "CyberInsider",
-   "url": "https://cyberinsider.com/?p=350021"
-  },
-  {
-   "title": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/Corsair-halts-NAUTILUS-II-shipments-over-coolant-leaks.1470121.0.html"
-  },
-  {
-   "title": "Wccftech (leak reports)",
-   "url": "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/"
-  },
-  {
-   "title": "pazaruvaj.com: MSI RTX 5070 Ventus 3X OC",
-   "url": "https://www.pazaruvaj.com/p/msi-geforce-rtx-5070-ventus-3x-oc-12gb-gddr7-192bit-geforce-rtx-5070-12g-ventus-3x-oc-pP1186016392"
-  }
- ]
+  ],
+  "trends": [
+    {
+      "category": "GPU",
+      "region": "BG",
+      "direction": "flat",
+      "change": "0% vs 6 Dec",
+      "note": "The RTX 5070 on Pazaruvaj is still 749.99 EUR (MSI Ventus 3X OC at Plasico)."
+    },
+    {
+      "category": "RAM",
+      "region": "US",
+      "direction": "flat",
+      "change": "0% vs 5 Dec",
+      "note": "Cheapest 32GB DDR5 kits still about $440 (Notebookcheck)."
+    }
+  ],
+  "alerts": [],
+  "prices": [
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "BG",
+      "currency": "EUR",
+      "price": 749.99,
+      "date": "2026-12-07",
+      "source": "pazaruvaj.com (Plasico, MSI Ventus 3X OC)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations"
+    },
+    {
+      "title": "ComputerBase",
+      "url": "https://www.computerbase.de/news/grafikkarten/geforce-entfesselt-freier-nvidia-treiber-soll-gpu-beschraenkungen-auch-fuer-windows-aushebeln.100692/"
+    },
+    {
+      "title": "Phoronix (Linux driver)",
+      "url": "https://phoronix.com/news/NVDRIVER-0.2"
+    },
+    {
+      "title": "TweakTown",
+      "url": "https://www.tweaktown.com/news/115071/overclocker-discovers-and-bypasses-hidden-rtx-3050-power-limit-using-claude-ai/index.html"
+    },
+    {
+      "title": "Wccftech",
+      "url": "https://wccftech.com/overclocker-uses-claude-ai-to-unlock-hidden-nvidia-rtx-3050-power-limit-boosting-performance-by-nearly-18/"
+    },
+    {
+      "title": "ComputerBase",
+      "url": "https://www.computerbase.de/news/grafikkarten/drei-jahre-lang-gedrosselt-ki-entlarvt-versteckte-leistungsbremse-der-rtx-3050.100689/"
+    },
+    {
+      "title": "Wccftech",
+      "url": "https://wccftech.com/nvidia-geforce-rtx-20-30-gpus-get-a-new-lease-on-life-with-int8-dlss-mod-delivering-up-to-15-more-fps-smoother-ray-tracing/"
+    },
+    {
+      "title": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/DLSS-Unlocked-mod-boosts-RTX-30-and-RTX-20-by-up-to-20-percent.1470090.0.html"
+    },
+    {
+      "title": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/AORUS-Z990-ELITE-DUO-X-packs-7-M-2-slots-and-2-DIMMs.1470088.0.html"
+    },
+    {
+      "title": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/DDR5-RAM-stays-near-440-as-TrendForce-sees-2028-drop.1470130.0.html"
+    },
+    {
+      "title": "TrendForce (official)",
+      "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html"
+    },
+    {
+      "title": "AP (via AJC)",
+      "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+    },
+    {
+      "title": "Axios",
+      "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    },
+    {
+      "title": "ComputerBase",
+      "url": "https://www.computerbase.de/news/wirtschaft/fruehere-bewertungen-nicht-mehr-zulaessig-maengel-bei-finanzkontrollen-verzoegern-nvidias-quartalsbericht.100688/"
+    },
+    {
+      "title": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
+    },
+    {
+      "title": "ComputerBase",
+      "url": "https://www.computerbase.de/news/apps/trojaner-statt-rgb-g-skills-eigene-website-wird-zur-malware-falle.100690/"
+    },
+    {
+      "title": "RuntimeWire (BleepingComputer report)",
+      "url": "https://runtimewire.com/article/g-skill-s-official-downloads-pointed-users-to-a-windows-backdoor"
+    },
+    {
+      "title": "CyberInsider",
+      "url": "https://cyberinsider.com/?p=350021"
+    },
+    {
+      "title": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Corsair-halts-NAUTILUS-II-shipments-over-coolant-leaks.1470121.0.html"
+    },
+    {
+      "title": "Wccftech (leak reports)",
+      "url": "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/"
+    },
+    {
+      "title": "pazaruvaj.com: MSI RTX 5070 Ventus 3X OC",
+      "url": "https://www.pazaruvaj.com/p/msi-geforce-rtx-5070-ventus-3x-oc-12gb-gddr7-192bit-geforce-rtx-5070-12g-ventus-3x-oc-pP1186016392"
+    }
+  ]
 }

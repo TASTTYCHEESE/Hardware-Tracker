@@ -18,6 +18,53 @@
       "ports": "1x DisplayPort 2.1, 2x HDMI 2.1",
       "price": "$899.99",
       "sources": "https://wccftech.com/samsung-releases-worlds-first-1100-hz-gaming-monitor/"
+    },
+    {
+      "id": "asrock-phantom-gaming-pg34qsr",
+      "name": "ASRock Phantom Gaming PG34QSR",
+      "maker": "ASRock",
+      "year": 2026,
+      "date": "2026-12-09",
+      "screen_size": 34,
+      "resolution": "3440 × 1440",
+      "refresh_rate": 200,
+      "response_time": 1,
+      "panel_type": "VA",
+      "resolution_class": "1440p",
+      "sources": "https://www.asrock.com/news/index.asp?iD=5874",
+      "aspect_ratio": "21:9",
+      "max_refresh_rate_low_res": "400 Hz at 1720 × 720",
+      "curvature": "1500R"
+    },
+    {
+      "id": "asrock-phantom-gaming-pg27qsh",
+      "name": "ASRock Phantom Gaming PG27QSH",
+      "maker": "ASRock",
+      "year": 2026,
+      "date": "2026-12-09",
+      "screen_size": 27,
+      "resolution": "2560 × 1440",
+      "refresh_rate": 240,
+      "response_time": 1,
+      "panel_type": "IPS",
+      "resolution_class": "1440p",
+      "sources": "https://www.asrock.com/news/index.asp?iD=5874",
+      "aspect_ratio": "16:9"
+    },
+    {
+      "id": "asrock-phantom-gaming-pg27qsl",
+      "name": "ASRock Phantom Gaming PG27QSL",
+      "maker": "ASRock",
+      "year": 2026,
+      "date": "2026-12-09",
+      "screen_size": 27,
+      "resolution": "2560 × 1440",
+      "refresh_rate": 240,
+      "response_time": 1,
+      "panel_type": "IPS",
+      "resolution_class": "1440p",
+      "sources": "https://www.asrock.com/news/index.asp?iD=5874",
+      "aspect_ratio": "16:9"
     }
   ]
 }

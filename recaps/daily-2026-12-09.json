@@ -57,7 +57,7 @@
         {
           "headline": "Core Ultra 9 4950K, a 28-core Nova Lake-S sample, appears in Geekbench",
           "detail": "The leaked chip has 8 P-cores, 16 E-cores and 4 low-power E-cores with 36 MB L3. Geekbench 5 scores of about 2,643 single and 28,588 multi are roughly 10% and 9% above the Core Ultra 9 285K. Results come from old Geekbench versions on pre-release hardware with unknown power limits, so they are not a final verdict. Intel is expected to detail Core Ultra Series 4 at CES.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "Notebookcheck",
@@ -66,8 +66,17 @@
             {
               "title": "Wccftech",
               "url": "https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench/"
+            },
+            {
+              "title": "TechPowerUp",
+              "url": "https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-12",
+            "from": "rumor",
+            "note": "The Geekbench database entries exist and are covered by TechPowerUp, Notebookcheck, Guru3D and Club386. Specs (8P+16E+4LPE, 5.4 GHz) are preliminary; Intel has not announced the chip."
+          }
         }
       ]
     },

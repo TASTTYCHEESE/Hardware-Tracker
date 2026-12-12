@@ -58,8 +58,8 @@
       "items": [
         {
           "headline": "Core Ultra 9 4950K: new Geekbench 5 scores put it up to 13% ahead of the Ryzen 9 9950X in multi-core",
-          "detail": "The 28-core Nova Lake-S sample scored about 2,643 single and 28,588 multi, roughly 3% and 13% above a 9950X's review scores and 7.5% and 5% above a 285K. It is an engineering sample on an old benchmark, compared against numbers from other sources.",
-          "status": "rumor",
+          "detail": "Leaked Geekbench 5 runs show the 4950K clearly ahead of the 285K in single-core. Multi-core is mixed rather than a clear 13% lead: slightly above the 285K in Geekbench 5, below it in Geekbench 4 and below the Ryzen 9 9950X in the one Geekbench 4 figure TechPowerUp cites. Early samples on old Geekbench versions.",
+          "status": "corrected",
           "sources": [
             {
               "title": "Wccftech",
@@ -68,8 +68,17 @@
             {
               "title": "TweakTown",
               "url": "https://www.tweaktown.com/news/115190/intel-core-ultra-9-4950k-beats-overclocked-285k-and-ryzen-9-9950x-in-leaked-single-core-benchmarks/index.html"
+            },
+            {
+              "title": "TechPowerUp",
+              "url": "https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-12",
+            "from": "rumor",
+            "note": "Overstated. TechPowerUp finds single-core strong, but multi-core is mixed: slightly above the 285K in Geekbench 5, below it in Geekbench 4, and below the 9950X in the one Geekbench 4 figure it cites. Early samples, old Geekbench versions."
+          }
         }
       ]
     },
@@ -166,13 +175,22 @@
         {
           "headline": "New US curbs reportedly make TSMC pause some China-bound chip shipments",
           "detail": "Taiwanese and Japanese press, via TrendForce, say TSMC halted shipments to certain Chinese customers pending export licences, and wafer starts could freeze from Q1 2027. The FT says Samsung and TSMC warned some customers. No official rule text or company confirmation was seen.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "TrendForce",
               "url": "https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27/"
+            },
+            {
+              "title": "Mobile World Live (citing FT)",
+              "url": "https://www.mobileworldlive.com/samsung/samsung-tsmc-suspend-some-china-chip-shipments/"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-12",
+            "from": "rumor",
+            "note": "The pause was first reported by the Financial Times on 19 Nov after new US BIS rules, and carried by Mobile World Live. TrendForce's Q1 2027 wafer-start risk is its own estimate."
+          }
         }
       ]
     }

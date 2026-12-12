@@ -1,6 +1,6 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "entries": [
     {
       "date": "2026-12",
@@ -136,6 +136,15 @@
       "status": "rumor",
       "note": "Kopite7kimi (30 Nov) says Nvidia has set a release schedule for the GR202/GR203/GR204/GR206 chips but gives no date. Earlier reports pointed to 2028.",
       "source": "https://wccftech.com/nvidia-starts-preparing-next-gen-geforce-rtx-60-rubin-gpus/"
+    },
+    {
+      "date": "2027-01",
+      "title": "Intel Penang (PG18) packaging plant official opening",
+      "category": "Industry",
+      "maker": "Intel",
+      "status": "rumor",
+      "note": "TrendForce says Intel will formally open its first Penang advanced-packaging plant in January 2027.",
+      "source": "https://www.trendforce.com/news/2026/12/11/news-intel-sets-january-opening-for-penang-plant-inside-its-global-advanced-packaging-push/"
     }
   ]
 }

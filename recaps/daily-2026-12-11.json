@@ -114,13 +114,26 @@
         {
           "headline": "Report: several Megaspeed employees in the Nvidia chip-smuggling case report to Chinese intelligence",
           "detail": "A single report claims multiple Megaspeed staff report to Chinese intelligence. Not independently confirmed.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "Tom's Hardware",
               "url": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security"
+            },
+            {
+              "title": "Boston Globe (NYT)",
+              "url": "https://www.bostonglobe.com/2026/12/08/business/executives-nvidia-customer-contact-china-spy-agency/"
+            },
+            {
+              "title": "GV Wire",
+              "url": "https://gvwire.com/2026/12/08/executives-at-nvidia-customer-were-in-contact-with-chinas-spy-agency/"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-12",
+            "from": "rumor",
+            "note": "The New York Times reported this on 8 Dec; it is carried by the Boston Globe and GV Wire. It is a report on US officials' findings, not a charge."
+          }
         }
       ]
     }
