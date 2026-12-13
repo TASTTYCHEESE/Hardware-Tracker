@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:12:57Z",
+  "updated": "2026-12-13T00:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -4459,9 +4459,9 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage": {
-      "verdict": "rumor",
-      "note": "Searched again 2026-12-09: Novaya Gazeta Europe, TechSpot and IBTimes all carry the same Yle-based investigation; no separate original reporting.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed. Searched again 2026-12-09: Novaya Gazeta Europe, TechSpot and IBTimes all carry the same Yle-based investigation; no separate original reporting.",
+      "checked": "2026-12-13",
       "first": "2026-12-07",
       "sources": [
         {
@@ -4469,7 +4469,13 @@
           "url": "https://www.tweaktown.com/news/114701/jensen-huang-said-hed-love-to-see-smuggling-then-nvidia-chips-turned-up-in-russian-drones/index.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Searched again 2026-12-09: Novaya Gazeta Europe, TechSpot and IBTimes all carry the same Yle-based investigation; no separate original reporting."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training": {
       "verdict": "confirmed",
@@ -4531,12 +4537,18 @@
       "history": []
     },
     "https://wccftech.com/final-fantasy-vii-rebirth-path-tracing-mod-ray-reconstruction/": {
-      "verdict": "rumor",
-      "note": "Only one report found for this path tracing mod in the works; the YouTuber's own video wasn't checked. Other lighting mods for the game are widely reported.",
-      "checked": "2026-12-07",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed. Only one report found for this path tracing mod in the works; the YouTuber's own video wasn't checked. Other lighting mods for the game are widely reported.",
+      "checked": "2026-12-13",
       "first": "2026-12-07",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Only one report found for this path tracing mod in the works; the YouTuber's own video wasn't checked. Other lighting mods for the game are widely reported."
+        }
+      ]
     },
     "https://www.computerbase.de/news/grafikkarten/geforce-entfesselt-freier-nvidia-treiber-soll-gpu-beschraenkungen-auch-fuer-windows-aushebeln.100692/": {
       "verdict": "confirmed",
@@ -4556,9 +4568,9 @@
       "history": []
     },
     "https://www.computerbase.de/news/apps/kryptografie-beben-die-schwaeche-steckt-laut-anthropic-und-openai-in-der-mathematik.100693/": {
-      "verdict": "rumor",
-      "note": "Partly checked: Anthropic's own post on cryptographic weaknesses exists, and Tom's Hardware reports that RSA-2048 is left intact. OpenAI's independent findings weren't found in a second source.",
-      "checked": "2026-12-07",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed. Partly checked: Anthropic's own post on cryptographic weaknesses exists, and Tom's Hardware reports that RSA-2048 is left intact. OpenAI's independent findings weren't found in a second source.",
+      "checked": "2026-12-13",
       "first": "2026-12-07",
       "sources": [
         {
@@ -4570,7 +4582,13 @@
           "url": "https://tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Partly checked: Anthropic's own post on cryptographic weaknesses exists, and Tom's Hardware reports that RSA-2048 is left intact. OpenAI's independent findings weren't found in a second source."
+        }
+      ]
     },
     "https://www.computerbase.de/news/apps/trojaner-statt-rgb-g-skills-eigene-website-wird-zur-malware-falle.100690/": {
       "verdict": "confirmed",
@@ -4607,25 +4625,37 @@
       "history": []
     },
     "https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster/": {
-      "verdict": "rumor",
-      "note": "Searched again: other outlets report it, citing a company filing, but the filing itself wasn't opened, so still treated as a single-origin report.",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed. Searched again: other outlets report it, citing a company filing, but the filing itself wasn't opened, so still treated as a single-origin report.",
       "sources": [
         {
           "title": "Moore Threads: MTT S5000 product page",
           "url": "https://en.mthreads.com/product/S5000"
         }
       ],
-      "checked": "2026-12-09",
+      "checked": "2026-12-13",
       "first": "2026-12-07",
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Searched again: other outlets report it, citing a company filing, but the filing itself wasn't opened, so still treated as a single-origin report."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media": {
-      "verdict": "rumor",
-      "note": "Searched again: no second report found; a JST announcement dated 2026-12-03 turned up in search but wasn't opened to confirm it is this research.",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed. Searched again: no second report found; a JST announcement dated 2026-12-03 turned up in search but wasn't opened to confirm it is this research.",
       "sources": [],
-      "checked": "2026-12-09",
+      "checked": "2026-12-13",
       "first": "2026-12-07",
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Searched again: no second report found; a JST announcement dated 2026-12-03 turned up in search but wasn't opened to confirm it is this research."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges": {
       "verdict": "confirmed",
@@ -5920,8 +5950,8 @@
     },
     "https://wccftech.com/core-ultra-9-4970k-bfc-leaks-geekbench-58-percent-faster-multi-core/": {
       "verdict": "rumor",
-      "note": "Only one source so far: no independent report found yet.",
-      "checked": "2026-12-12",
+      "note": "Searched again 2026-12-13: HotHardware and Guru3D also report the 4970K BFC leak, but all trace to the same leaked listings; the Geekbench 58% figure is not confirmed.",
+      "checked": "2026-12-13",
       "first": "2026-12-12",
       "sources": [],
       "history": []
@@ -6130,6 +6160,277 @@
         {
           "title": "TrendForce: US proposes bill to tighten China chip tool exports",
           "url": "https://www.trendforce.com/news/2026/04/09/news-u-s-proposes-bill-to-tighten-china-chip-tool-exports-targeting-duv-tools-to-slow-smic-and-peers-advanced-node-ambitions/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled": {
+      "verdict": "confirmed",
+      "note": "Microsoft's support page and Pureinfotech describe the Task Manager CPU speed reporting problem after KB5132057 (a display error, not throttling).",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "Pureinfotech: KB5132057 for Windows 11 appears to break Task Manager CPU speed reporting",
+          "url": "https://pureinfotech.com/windows-11-task-manager-cpu-speed-bug/"
+        },
+        {
+          "title": "Microsoft Learn: Task Manager shows incorrect CPU speed",
+          "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/task-manager-shows-incorrect-cpu-speed"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/windows-11-task-manager-bug-displays-underclocked-cpu-speeds/": {
+      "verdict": "confirmed",
+      "note": "Microsoft's support page and Pureinfotech describe the Task Manager CPU speed reporting problem after KB5132057 (a display error, not throttling).",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "Pureinfotech: KB5132057 for Windows 11 appears to break Task Manager CPU speed reporting",
+          "url": "https://pureinfotech.com/windows-11-task-manager-cpu-speed-bug/"
+        },
+        {
+          "title": "Microsoft Learn: Task Manager shows incorrect CPU speed",
+          "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/task-manager-shows-incorrect-cpu-speed"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/desktop-pc/mustafa-mahmoud/skull-and-bones-is-free-on-the-epic-games-store/": {
+      "verdict": "confirmed",
+      "note": "Epic's holiday sale offers the Skull and Bones Deluxe Edition free until 17 December (PC Gamer, Notebookcheck, ComputerBase).",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "PC Gamer: Skull and Bones free in the Epic 2026 Holiday Sale",
+          "url": "https://pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale"
+        },
+        {
+          "title": "Notebookcheck: Epic reveals first mystery free game of the holiday season",
+          "url": "https://www.notebookcheck.net/Epic-Games-Store-reveals-first-mystery-free-game-of-the-holiday-season-and-it-s-an-open-world-pirate-RPG.1474295.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/bioshock-memento-mori-officially-revealed-alongside-bioshock-remake/": {
+      "verdict": "confirmed",
+      "note": "KitGuru and ComputerBase both report the reveal; no official 2K page was found by search.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "KitGuru: BioShock: Memento Mori officially revealed alongside BioShock remake",
+          "url": "https://www.kitguru.net/gaming/matthew-wilson/bioshock-memento-mori-officially-revealed-alongside-bioshock-remake/"
+        },
+        {
+          "title": "ComputerBase: BioShock Memento Mori, first teaser, remake planned for 2028",
+          "url": "https://www.computerbase.de/news/gaming/bioshock-memento-mori-erster-teaser-enthuellt-neuen-teil-remake-fuer-2028-geplant.100774/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/bioshock-memento-mori-erster-teaser-enthuellt-neuen-teil-remake-fuer-2028-geplant.100774/": {
+      "verdict": "confirmed",
+      "note": "KitGuru and ComputerBase both report the reveal; no official 2K page was found by search.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "KitGuru: BioShock: Memento Mori officially revealed alongside BioShock remake",
+          "url": "https://www.kitguru.net/gaming/matthew-wilson/bioshock-memento-mori-officially-revealed-alongside-bioshock-remake/"
+        },
+        {
+          "title": "ComputerBase: BioShock Memento Mori, first teaser, remake planned for 2028",
+          "url": "https://www.computerbase.de/news/gaming/bioshock-memento-mori-erster-teaser-enthuellt-neuen-teil-remake-fuer-2028-geplant.100774/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/the-simpsons-hit-run-remake-announced-for-2027/": {
+      "verdict": "confirmed",
+      "note": "KitGuru and ComputerBase both report the announcement for 2027 (remaster/remake wording differs); no official page was found by search.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "KitGuru: The Simpsons Hit & Run remake announced for 2027",
+          "url": "https://www.kitguru.net/gaming/matthew-wilson/the-simpsons-hit-run-remake-announced-for-2027/"
+        },
+        {
+          "title": "ComputerBase: Simpsons Hit & Run Remaster returns summer 2027",
+          "url": "https://www.computerbase.de/news/gaming/the-simpsons-hit-und-run-remaster-klassiker-kehrt-im-sommer-2027-runderneuert-zurueck.100775/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/the-simpsons-hit-und-run-remaster-klassiker-kehrt-im-sommer-2027-runderneuert-zurueck.100775/": {
+      "verdict": "confirmed",
+      "note": "KitGuru and ComputerBase both report the announcement for 2027 (remaster/remake wording differs); no official page was found by search.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "KitGuru: The Simpsons Hit & Run remake announced for 2027",
+          "url": "https://www.kitguru.net/gaming/matthew-wilson/the-simpsons-hit-run-remake-announced-for-2027/"
+        },
+        {
+          "title": "ComputerBase: Simpsons Hit & Run Remaster returns summer 2027",
+          "url": "https://www.computerbase.de/news/gaming/the-simpsons-hit-und-run-remaster-klassiker-kehrt-im-sommer-2027-runderneuert-zurueck.100775/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/a-routine-baidu-bug-report-just-exposed-its-hidden-stash-of-6144-nvidia-b300-gpus-scrubbed-within-3-minutes-but-still-caught/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no independent report of the Baidu GitHub bug report or 6,144 B300 figure found.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/hp-elitebook-x-flip-g3-spotted-running-on-intel-nova-lake-8-core-cpu/": {
+      "verdict": "rumor",
+      "note": "HP EliteBook X G3i with Nova Lake is reported by Guru3D, Notebookcheck and others, but those cover a 20-core test chip; the 8-core sample is only here. All trace to the same leaks.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "Guru3D: HP EliteBook X G3i benchmark leak points to a 20-core Nova Lake laptop",
+          "url": "https://www.guru3d.com/story/hp-elitebook-x-g3i-benchmark-leak-points-to-a-20core-intel-nova-lake-laptop/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/gunnir-prepares-arc-pro-b70-in-compact-mxm-form-factor/": {
+      "verdict": "rumor",
+      "note": "GUNNIR's Arc Pro B70 cards exist (Intel, TechRadar), but no second report of an MXM version was found.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "Intel: Arc Pro B70 Graphics",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245797/intel-arc-pro-b70-graphics.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage": {
+      "verdict": "rumor",
+      "note": "Seagate being sold out through 2027 is reported earlier (Tom's Hardware, The Register, Trefis), but the price-ceiling and 20% to 60% margin claims were found only here.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Seagate to start qualifying 50TB HDDs in 2027, most drives sold out through 2028",
+          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-to-start-qualifying-record-setting-50tb-hdds-in-2027-most-drives-are-sold-out-through-2028"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher": {
+      "verdict": "rumor",
+      "note": "Texas 'ghost demand' in data center grid requests is widely reported (TechCrunch, BNN Bloomberg), but the two-thirds-without-customers figure was found only here.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "TechCrunch: Texas halts new data centers as governor calls for audits",
+          "url": "https://techcrunch.com/2026/08/04/texas-halts-new-data-centers-as-governor-calls-for-audits/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/snapdragon-8-elite-extreme-gen-7-bare-die-250mah-battery/": {
+      "verdict": "rumor",
+      "note": "Snapdragon 8 Elite Gen 7 reports exist (Notebookcheck), but the bare-die package and 250 mAh battery cost were found only here.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/smic-mitbegruender-der-rueckstand-zu-tsmc-betraegt-mindestens-fuenf-bis-sechs-jahre.100779/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no other outlet found carrying the 5 to 6 year gap statement.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/final-fantasy-vii-rebirth-path-tracing-mod-60-fps-on-rtx-5090-20-gb-vram/": {
+      "verdict": "rumor",
+      "note": "The path tracing mod is covered by DSOGaming and iXBT, but the 60 FPS at 4K on RTX 5090 and 20 GB VRAM figures were found only here.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "DSOGaming: First look at the path tracing mod for Final Fantasy 7 Rebirth",
+          "url": "https://www.dsogaming.com/videotrailer-news/first-look-at-the-path-tracing-mod-for-final-fantasy-7-rebirth/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/modder-combines-nvidia-reflex-2-frame-wrap-with-6x-frame-generation-in-cyberpunk-2077/": {
+      "verdict": "rumor",
+      "note": "Frame Warp demo mods (Tom's Hardware) and DLSS 4.5 6x frame generation exist separately; the combination in Cyberpunk 2077 was found only here.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Modder builds Frame Warp demo from Reflex 2 binaries",
+          "url": "https://www.tomshardware.com/pc-components/gpus/intrepid-modder-builds-frame-warp-demo-from-nvidia-reflex-2-binaries-tech-remains-mysteriously-shelved-despite-greatly-reducing-latency"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no independent report of the 945,000 FPS CUDA rewrite found.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/eve-online-und-vanguard-gehackt-datendiebstahl-legt-identitaet-von-spielern-offen.100790/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: search found only older EVE security notices (CCP, September 2026), not this breach.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/cyberangriffe-auf-airlines-unbefugte-zugriffe-bei-ryanair-wizz-air-jet2-und-lot.100788/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no independent report of these airline intrusions found.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/injustice-3-officially-announced-with-april-2027-release-date/": {
+      "verdict": "rumor",
+      "note": "A DC fighting game confirmed for 2027 is reported (OpenCritic, Gamereactor), but the Injustice 3 name and April date were not confirmed by a second source.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "OpenCritic: New official DC fighting game confirmed for 2027",
+          "url": "https://opencritic.com/news/35076/new-official-dc-fighting-game-finally-confirmed-for-2027"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/mustafa-mahmoud/fromsoftwares-the-duskbloods-officially-launches-in-march/": {
+      "verdict": "rumor",
+      "note": "The Duskbloods slipping to 2027 is reported (GamesRadar, Wccftech); the March date was not confirmed by a second source.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "GamesRadar: FromSoftware admits The Duskbloods is delayed to 2027",
+          "url": "https://www.gamesradar.com/games/action/fromsoftware-finally-admits-it-the-duskbloods-is-delayed-to-2027-as-the-devs-respond-to-network-test-feedback/"
         }
       ],
       "history": []
