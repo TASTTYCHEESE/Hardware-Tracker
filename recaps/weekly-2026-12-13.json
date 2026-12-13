@@ -1,0 +1,1068 @@
+{
+ "id": "weekly-2026-12-13",
+ "type": "weekly",
+ "date": "2026-12-13",
+ "title": "Prices flat to mixed, AMD reshuffles its leadership, Intel's Nova Lake leaks keep coming",
+ "summary": "GPU prices did not fall this week: US and UK listings moved between -6% and +4%, Germany, Japan and Bulgaria were flat, and only Chinese wholesale prices dropped sharply. DRAM chip spot prices have eased for five weeks, but kits are still near record highs and TrendForce expects contract prices to rise another 13-18% in Q4. AMD announced a big executive reshuffle, Intel's CFO said 14A yields are improving fast, and new US export curbs are holding up some TSMC shipments to China.",
+ "takeaways": [
+  "Prices are not falling everywhere: only China wholesale (GPU), Japan (Ryzen 9800X3D) and a few US/UK single listings are lower. Buying GPUs or RAM now will not cost much more than waiting, but waiting for big drops is not supported by the data.",
+  "32 GB DDR5-6000 is $445 in the US, EUR 494 in Germany and £475 in the UK. Chip prices are easing, but retail kits are not expected to fall meaningfully before late 2027.",
+  "The Ryzen 7 9800X3D is the CPU bargain: EUR 378 in Germany, £350 in the UK, ¥53,900 in Japan, $410 in the US.",
+  "Intel's Nova Lake (Core Ultra Series 4) is expected at CES on 5 January; the 28-core 4970K leak is not confirmed, so wait for official numbers.",
+  "Micron reports on 17 December, a good read on whether DRAM tightness continues."
+ ],
+ "sections": [
+  {
+   "category": "GPU",
+   "items": [
+    {
+     "headline": "AMD's RDNA 5 (GFX13) Linux driver patches drop the MALL cache and add more shader memory",
+     "detail": "Patches merged into Mesa 27.0-devel on 9 December remove MALL (AMD's Infinity Cache) support on GFX13, treat the L2 as 'far', double user SGPRs for compute shaders to 32 and raise the shared memory (LDS) limit to 96 KB per CU. This is driver code, not an AMD announcement, so final RDNA 5 products may differ. Phoronix and Wccftech both report the same patch contents.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Phoronix: AMD enables more GFX13 support in Mesa 27.0",
+       "url": "https://phoronix.com/news/AMD-More-GFX13-Mesa-27.0"
+      },
+      {
+       "title": "Wccftech: RDNA 5 drops the MALL cache in Mesa 27.0 patches",
+       "url": "https://wccftech.com/amd-rdna-5-gfx13-support-advances-with-more-mesa-27-0-updates/"
+      },
+      {
+       "title": "TechPowerUp: RDNA 5 changes cache structure",
+       "url": "https://www.techpowerup.com/355687/amds-rdna-5-changes-cache-structure-no-more-infinity-cache"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia reportedly restarts GeForce RTX 3070 Ti production, for China only",
+     "detail": "Board Channels (via VideoCardz) says Nvidia is talking to board partners about restarting the 8 GB GA104 card, with shipments in late December or early January and no word on markets outside China. Nvidia has not commented. It would be a stopgap while RTX 50 cards are scarce.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "TechPowerUp: Nvidia rumored to restart GeForce RTX 3070 Ti production",
+       "url": "https://www.techpowerup.com/355681/nvidia-rumored-to-restart-geforce-rtx-3070-ti-production"
+      },
+      {
+       "title": "Wccftech: GeForce RTX 3070 Ti is reportedly making a comeback",
+       "url": "https://wccftech.com/geforce-rtx-3070-ti-is-reportedly-making-a-comeback/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "CPU",
+   "items": [
+    {
+     "headline": "HP announces EliteBook X G3i with Intel Nova Lake and G3a with AMD's next chip, ahead of CES",
+     "detail": "HP unveiled the 14-inch EliteBook X G3i (Intel Core Ultra Series 4 'Nova Lake', NPU up to 70 TOPS, up to 64 GB LPDDR5x-9600) and G3a (AMD) on 9 December at HP Amplify. G3i is slated for 2027 and G3a for summer 2027, with no prices. HP did not name the AMD chip; Notebookcheck says it is Zen 6 'Medusa Point', which is an inference.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TweakTown: HP announces EliteBook X G3i and G3a",
+       "url": "https://www.tweaktown.com/news/115236/hp-announces-next-gen-elitebook-x-g3i-and-g3a-laptops-with-intel-core-ultra-series-4-nova-lake-and-amd-zen-6-cpus/index.html"
+      },
+      {
+       "title": "Notebookcheck: new HP EliteBook X G3",
+       "url": "https://notebookcheck.net/New-HP-EliteBook-X-G3-is-the-first-Intel-Nova-Lake-and-AMD-Medusa-Point-laptop.1473082.0.html"
+      }
+     ]
+    },
+    {
+     "headline": "MSI and Gigabyte show more Z990 boards for Nova Lake-S",
+     "detail": "MSI teased the MPG Z990 Carbon WiFi 7 and Gigabyte teased an AORUS Z990I Mini-ITX board for the LGA 1954 socket. Intel itself has said Core Ultra Series 4 is coming at its 5 January CES event; there are no board prices or dates yet.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TechPowerUp: MSI teases the MPG Z990 Carbon WiFi7",
+       "url": "https://www.techpowerup.com/355701/msi-teases-another-nova-lake-motherboard-the-mpg-z990-carbon-wifi7"
+      },
+      {
+       "title": "Wccftech: MSI confirms MPG Z990 Carbon WiFi 7",
+       "url": "https://wccftech.com/msi-confirms-mpg-z990-carbon-wifi-7-for-nova-lake-s/"
+      },
+      {
+       "title": "Wccftech: Gigabyte teases AORUS Z990I Pro Mini-ITX",
+       "url": "https://wccftech.com/gigabyte-teases-aorus-z990i-pro-mini-itx-motherboard-lga-1954/"
+      }
+     ]
+    },
+    {
+     "headline": "Core Ultra 9 4970K BFC (28 cores) leaks on Geekbench 7",
+     "detail": "An entry first spotted on the AnandTech forums shows 28 cores, 144 MB L3, up to 5.48 GHz, and 3,372 single-core and 27,775 multi-core in Geekbench 7. The system is listed as 'NULL NULL', so it may be an early sample. Wccftech and TechPowerUp only relay the same entry; Intel has not confirmed specs or scores.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "TechPowerUp: Core Ultra 9 4970K BFC shows up in Geekbench 7",
+       "url": "https://www.techpowerup.com/355735/intel-core-ultra-9-4970k-bfc-shows-up-in-geekbench-7-beats-ryzen-9-9950x3d2-in-single-core"
+      },
+      {
+       "title": "Wccftech: Core Ultra 9 4970K BFC leaks on Geekbench",
+       "url": "https://wccftech.com/core-ultra-9-4970k-bfc-leaks-geekbench-58-percent-faster-multi-core/"
+      }
+     ]
+    },
+    {
+     "headline": "Leaker: Intel's Nova Lake flagship could be a 52-core 'Core Ultra 9 4990X BFC'",
+     "detail": "Leaker OneRaichu posted on 2 December that a 4990X BFC would have 8 P-cores and 16 E-cores on each of two compute tiles plus 4 LP cores (52 total) and 288 MB cache, with a 44-core 4980X BFC also listed. Engadget reports it; Intel has confirmed nothing, and the 28-core 4970K is expected first.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Engadget: Intel's rumored 52-core CPU",
+       "url": "https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "RAM",
+   "items": [
+    {
+     "headline": "TrendForce: PC DRAM contract prices up another 13-18% in Q4; relief not before late 2027",
+     "detail": "TrendForce expects Q4 2026 PC DRAM contract prices to rise 13-18% quarter on quarter. Increases should narrow in 2027, with prices levelling off in late 2027 and possibly falling in 2028. Retail prices lag contract prices by several months. (Last week's recap quoted 15-20%; the 13-18% figure is the PC DRAM number in TrendForce's latest release.)",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Notebookcheck: DDR5 stays near $440 as TrendForce sees 2028 drop",
+       "url": "https://www.notebookcheck.net/DDR5-RAM-stays-near-440-as-TrendForce-sees-2028-drop.1470130.0.html"
+      },
+      {
+       "title": "Wccftech: Ramageddon isn't over yet",
+       "url": "https://wccftech.com/ramageddon-isnt-over-yet-memory-makers-are-reportedly-fulfilling-only-60-of-orders-with-a-major-price-crash-unlikely-in-2027/"
+      }
+     ]
+    },
+    {
+     "headline": "DDR5 chip spot prices eased for five weeks, but kits are still at or near record highs",
+     "detail": "DDRWatcher data cited by Gizmochina and PCGH: the 16 Gbit DDR5 chip spot price was $56.17 on 9 December, down 5.9% over four weeks, while module spot prices were up 0.3%. German kits (Geizhals, 7 December): cheapest 2x16 GB DDR5-6000 is EUR 494.46, and no capacity is cheaper than a year ago. US cheapest 32 GB DDR5-6000 is $444.99 (Tom's Hardware deals, 9 December).",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Gizmochina: falling DDR5 chip prices offer little hope",
+       "url": "https://www.gizmochina.com/2026/12/10/falling-ddr5-chip-prices-finally-offer-little-hope-for-lower-ram-prices-before-2028/"
+      },
+      {
+       "title": "PC Games Hardware: DDR5 kit prices December 2026",
+       "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/Specials/DDR5-prices-December-2026-RAM-barometer-1562045/"
+      },
+      {
+       "title": "Tom's Hardware: best RAM deals",
+       "url": "https://tomshardware.com/pc-components/ram/best-ram-memory-deals-ddr5-ddr4-2026-discount"
+      }
+     ]
+    },
+    {
+     "headline": "Micron is first to ship automotive-grade LPDDR6 samples",
+     "detail": "Micron's own press release (10 December) says qualified samples built on its 1-gamma node are going to select partners, with about 80% more bandwidth than a comparable LPDDR5X setup (over 2 TB/s system bandwidth). It is aimed at cars and robots, not PCs.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Micron press release",
+       "url": "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/"
+      },
+      {
+       "title": "TrendForce: Micron first to ship automotive-grade LPDDR6",
+       "url": "https://www.trendforce.com/news/2026/12/11/news-micron-first-to-ship-automotive-grade-lpddr6-mediatek-eyes-dimensity-ax-opportunities/"
+      }
+     ]
+    },
+    {
+     "headline": "Samsung reportedly raises Q4 DRAM prices about 20%",
+     "detail": "Korean reports relayed by TrendForce and TechPowerUp say Samsung is pushing about 20% quarter-on-quarter DRAM price increases, led by HBM and server DRAM. Samsung has not confirmed, and both outlets repeat the same report.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "TrendForce: Samsung reportedly raises 4Q DRAM prices",
+       "url": "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/"
+      },
+      {
+       "title": "TechPowerUp: Samsung pushes for another 20% DRAM price hike",
+       "url": "https://www.techpowerup.com/355550/samsung-pushes-for-another-20-dram-price-hike-in-q4"
+      }
+     ]
+    },
+    {
+     "headline": "DIGITIMES: memory makers are filling only about 60% of orders",
+     "detail": "A DIGITIMES report relayed by Wccftech says DRAM makers fulfil roughly 60% of orders and that a big price crash in 2027 is unlikely. Single source; it fits TrendForce's view but the 60% figure is not independently confirmed.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Wccftech: Ramageddon isn't over yet",
+       "url": "https://wccftech.com/ramageddon-isnt-over-yet-memory-makers-are-reportedly-fulfilling-only-60-of-orders-with-a-major-price-crash-unlikely-in-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Industry",
+   "items": [
+    {
+     "headline": "AMD announces executive changes: Papermaster to president, Fei-Fei Li chief scientist, Norrod and Wang to retire",
+     "detail": "AMD's 8 December release names Mark Papermaster president and CTO, Jack Huynh EVP and GM of Computing and Graphics, Vamsi Boppana EVP and GM of AI, Dan McNamara EVP and GM of Data Center Solutions (taking over operations in January), and Dr. Fei-Fei Li EVP and chief scientist. Forrest Norrod retires in September 2027 and David Wang (SVP, GPU Technologies and Engineering) in March 2027.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "AMD press release",
+       "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth"
+      },
+      {
+       "title": "TechPowerUp: AMD announces executive appointments",
+       "url": "https://www.techpowerup.com/355626/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth"
+      }
+     ]
+    },
+    {
+     "headline": "Intel CFO: 14A defect density is 'dropping like a rock'",
+     "detail": "At Barclays' technology conference on 9 December David Zinsner said defect density on Intel 14A is falling faster than anything since 22 nm. Prospective customers are evaluating the 0.9 PDK, which takes 6-9 months, so volume decisions are expected around mid-2027. He said Intel will not announce design wins unless customers do.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Bits&Chips: Intel 14A defect density dropping like a rock",
+       "url": "https://bits-chips.com/article/intel-14a-defect-density-dropping-like-a-rock"
+      },
+      {
+       "title": "Wccftech: Intel CFO on 14A defect density",
+       "url": "https://wccftech.com/intel-cfo-david-zinsner-says-14a-defect-density-is-dropping-like-a-rock-the-fastest-decline-intel-has-seen-since-its-breakthrough-22nm-node/"
+      }
+     ]
+    },
+    {
+     "headline": "Jensen Huang: Nvidia will keep ownership of AI hardware sent to regional clouds",
+     "detail": "After the Financial Times reported Huang proposed renting rather than selling AI systems to regional cloud providers to limit smuggling (big US tech firms excluded), Huang said Nvidia will keep title to the computers it sends to such 'neoclouds'. He is also preparing to brief the House Intelligence Committee on tougher overseas compliance rules.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TrendForce: Nvidia eyes shift to AI hardware rentals",
+       "url": "https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/"
+      },
+      {
+       "title": "Crypto Briefing: Nvidia will keep ownership of computers",
+       "url": "https://cryptobriefing.com/nvidia-own-computers-regional-cloud-customers/"
+      }
+     ]
+    },
+    {
+     "headline": "TSMC reportedly pauses some China-bound shipments while licences are pending",
+     "detail": "The Financial Times (19 November) reported TSMC and Samsung paused some deliveries to Chinese customers while applying for US licences under new BIS rules. Commercial Times (via TrendForce, 8 December) repeats the TSMC pause. Its claim that wafer starts could freeze in 1Q27 if licences are late rests on that one paper. Neither company has commented.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TrendForce: new US curbs hit ASIC design houses",
+       "url": "https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27/"
+      },
+      {
+       "title": "Stocktwits (citing FT): TSMC, Samsung suspend some chip deliveries to China",
+       "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-samsung-reportedly-suspend-some-chip-deliveries-to-chinese-customers-amid-new-us-export-rules/cNbi7d3R9i6"
+      }
+     ]
+    },
+    {
+     "headline": "US ITC opens a DDR5 and flash patent investigation naming Kingston and Lenovo",
+     "detail": "On 8 December the ITC instituted Section 337 case 337-TA-1529 on Netlist's complaint covering DRAM and NAND devices, including DDR5 modules and SSDs. Kingston, Lenovo and distributors CDW, Ingram Micro, Insight and Zones are named. Netlist wants an exclusion order. It is not an import ban, and such cases usually take 12-16 months.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "USITC news release 26-174",
+       "url": "https://www.usitc.gov/press_room/news_release/2026/er1208_69624.htm"
+      },
+      {
+       "title": "TrendForce: US ITC launches DDR5 and SSD patent probe",
+       "url": "https://www.trendforce.com/news/2026/12/11/news-u-s-itc-launches-ddr5-and-ssd-patent-probe-raising-import-risks-for-kingston-and-lenovo/"
+      }
+     ]
+    },
+    {
+     "headline": "Micron reports fiscal Q1 results on 17 December",
+     "detail": "Micron's earnings call is Thursday 17 December at 2:30 pm Mountain time (21:30 Sofia). Expect commentary on DRAM and HBM supply, which drives retail RAM prices.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Micron announcement via Finviz",
+       "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Other",
+   "items": [
+    {
+     "headline": "Buyer says a 'new' Amazon Ryzen 7 9800X3D was a fake with a glued-on heat spreader",
+     "detail": "A buyer's report covered by Wccftech describes a counterfeit, delidded 9800X3D. Single report from one buyer; check seller and packaging on marketplace CPU listings.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Wccftech: buyer receives fake delidded Ryzen 7 9800X3D",
+       "url": "https://wccftech.com/buyer-receives-fake-delidded-amd-ryzen-7-9800x3d-from-amazon/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "category": "GPU",
+   "region": "US",
+   "direction": "mixed",
+   "change": "-6% to +3% since 1 Dec",
+   "note": "PC Gamer price watch (10 Dec vs 1 Dec): RTX 5080 $1,990 (Walmart, from $2,120, -6.1%), RTX 5070 Ti $1,400 (flat), RX 9070 $880 (-2.2%), RX 9070 XT $979 (flat), RX 9060 XT 16GB $730 (+2.8%). RTX 5090 is $7,100 at Newegg on PC Gamer, versus $6,499.99 on Tom's tracker on 3 Dec, but those are different trackers and sellers. All cards are still 30-100%+ above MSRP."
+  },
+  {
+   "category": "GPU",
+   "region": "UK",
+   "direction": "mixed",
+   "change": "-4% to +4% since 1 Dec",
+   "note": "PC Gamer UK: RTX 5090 £6,290 (-0.2%), RTX 5080 £1,690 (+3.0%), RTX 5070 Ti £1,280 (-2.9%), RTX 5070 £800 (+3.9%), RX 9070 XT £900 (+1.1%), RX 9070 £840 (-4.1%). Retailers differ from 1 Dec, so part of the movement is just a different cheapest shop."
+  },
+  {
+   "category": "GPU",
+   "region": "DE",
+   "direction": "flat",
+   "change": "-0.2% WoW",
+   "note": "Geizhals via hardwaredealz: cheapest RTX 5080 is EUR 1,859.00 (Palit Infinity 3), from EUR 1,863.46 on 6 Dec. RTX 5090 EUR 7,449 (page low EUR 7,199.99), RTX 5070 Ti EUR 1,449, RTX 5070 EUR 899.99."
+  },
+  {
+   "category": "GPU",
+   "region": "JP",
+   "direction": "flat",
+   "change": "-0.3% WoW (RTX 5070)",
+   "note": "gpuprix: cheapest RTX 5070 is ¥149,980 (Dec 13) vs ¥150,482 (Dec 6), around its 3-month median of ¥149,800. RTX 5080 ¥309,800 equals its 3-month median. Dospara's cheapest RTX 5090 is ¥1,198,000 (6 Dec), about 14% above the ¥1,048,000 low of 14 Nov, though that card has since sold out at lower prices."
+  },
+  {
+   "category": "GPU",
+   "region": "BG",
+   "direction": "flat",
+   "change": "0% WoW",
+   "note": "Pazaruvaj shows the cheapest RTX 5070 still at EUR 749.99 (MSI Ventus 3X OC, Plasico), unchanged since 6 Dec. RTX 5070 Ti starts at EUR 1,308 (eHUB.bg)."
+  },
+  {
+   "category": "GPU",
+   "region": "CN",
+   "direction": "down",
+   "change": "-6% to -12% in a day",
+   "note": "Wholesale reference prices from Diannaobaojia (via Wccftech, 7-8 Dec): GALAX RTX 5080 HOF Pro Black Soul OC 17,100 to 15,000 yuan (-12.3%), Colorful RTX 5080 Vulcan W OC -5.5%. These are untaxed wholesale prices, not retail, and the median card price did not move."
+  },
+  {
+   "category": "CPU",
+   "region": "US",
+   "direction": "flat",
+   "change": "~0% WoW",
+   "note": "Amazon US (9 Dec): Ryzen 7 9800X3D $410 (same as 29 Nov on Tom's index), 9950X3D $583.55, 9850X3D $454. The 9700X is $269 vs $254 on 29 Nov (+6%). No memory-style spike on CPUs."
+  },
+  {
+   "category": "CPU",
+   "region": "DE",
+   "direction": "flat",
+   "change": "no WoW data",
+   "note": "Cheapest Ryzen 7 9800X3D is EUR 377.57 (notebooksbilliger.de, 13 Dec), with Galaxus close at EUR 378. No prior week reading was found."
+  },
+  {
+   "category": "CPU",
+   "region": "UK",
+   "direction": "down",
+   "change": "about -12% vs Scan's previous price",
+   "note": "Scan lists the Ryzen 7 9800X3D at £349.99 in stock, marked down from £399.98. The date of the cut is not shown, so this is not confirmed as a one-week move."
+  },
+  {
+   "category": "CPU",
+   "region": "JP",
+   "direction": "mixed",
+   "change": "-9% in two weeks (9800X3D)",
+   "note": "Lowest Japanese retail prices, 10 Dec vs 26 Nov: Ryzen 7 9800X3D ¥53,900 (-9.1%), 9700X -2.9%, Core Ultra 7 270K Plus -1.6%, but 9850X3D +3.1% and 9900X3D +3.8%."
+  },
+  {
+   "category": "RAM",
+   "region": "US",
+   "direction": "down",
+   "change": "-3.3% WoW",
+   "note": "Cheapest 32 GB DDR5-6000 kit is $444.99 (Patriot Viper Venom CL36, Newegg, 9 Dec) vs $459.99 on 3 Dec. The cheapest 64 GB DDR5-6000 is $879.99 (from $999.99, -12%). Coupons can take more off, for example a V-Color Mantra DDR5-6400 CL32 kit at $419.99 with a code. Prices remain about 6x the 2025 lows."
+  },
+  {
+   "category": "RAM",
+   "region": "DE",
+   "direction": "mixed",
+   "change": "chips -5.9% in 4 weeks; kits flat to up",
+   "note": "DDR5 chip spot prices fell for five weeks (16 Gbit at $56.17 on 9 Dec, -5.9% over four weeks) but module prices were up 0.3%. Cheapest 2x16 GB DDR5-6000 is EUR 494.46 (Geizhals, 7 Dec); PCGH says no capacity is cheaper than in December 2025. A 3DCenter-based reading put German kits up 8.6% in November."
+  },
+  {
+   "category": "RAM",
+   "region": "UK",
+   "direction": "flat",
+   "change": "no WoW data",
+   "note": "Scan has 2x16 GB DDR5-6000 from £474.98 (was £536.99) and 2x32 GB from £889.98. No earlier reading for a weekly comparison."
+  },
+  {
+   "category": "RAM",
+   "region": "Global",
+   "direction": "up",
+   "change": "Q4 contract +13-18%",
+   "note": "TrendForce expects PC DRAM contract prices up another 13-18% in Q4 and a smaller rise in 2027. Retail lags contract prices by months, so shelf prices are not expected to fall before late 2027."
+  }
+ ],
+ "alerts": [
+  {
+   "region": "US",
+   "item": "DDR5 2x32GB (cheapest)",
+   "category": "RAM",
+   "currency": "USD",
+   "from": 999.99,
+   "to": 879.99,
+   "note": "Corsair Vengeance 64 GB DDR5-6000 CL40 at Newegg is down 12% from $999.99 (3 Dec) per Tom's Hardware's deals page (9 Dec). A promo code is listed that may lower it further. Still about 6x pre-crisis prices.",
+   "source": {
+    "title": "Tom's Hardware: best RAM deals",
+    "url": "https://tomshardware.com/pc-components/ram/best-ram-memory-deals-ddr5-ddr4-2026-discount"
+   }
+  },
+  {
+   "region": "CN",
+   "item": "RTX 5080",
+   "category": "GPU",
+   "currency": "CNY",
+   "from": 17100,
+   "to": 15000,
+   "note": "GALAX RTX 5080 HOF Pro Black Soul OC wholesale reference price fell 12.3% in one day (7 Dec) on Diannaobaojia. Untaxed wholesale, not retail; other RTX 5080 models fell 5-6%.",
+   "source": {
+    "title": "Wccftech: GALAX RTX 5080 HOF price drops by 12.3% in China",
+    "url": "https://wccftech.com/galax-rtx-5080-hof-pro-black-soul-oc-price-drops-by-12-3-in-china/"
+   }
+  }
+ ],
+ "prices": [
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 7100,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch (Newegg)",
+   "msrp": 1999
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1990,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch (Walmart)",
+   "msrp": 999
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1400,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch (Walmart)",
+   "msrp": 749
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 919,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch (Walmart)",
+   "msrp": 549
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 785,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch (Newegg)",
+   "msrp": 429
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 500,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch (Walmart)",
+   "msrp": 379
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 449,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch (Walmart)",
+   "msrp": 299
+  },
+  {
+   "model": "RTX 5050",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 399,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch (Walmart)",
+   "msrp": 249
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 979,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch (Newegg)",
+   "msrp": 599
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 880,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch (Walmart)",
+   "msrp": 549
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 730,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch (Walmart)",
+   "msrp": 349
+  },
+  {
+   "model": "RX 9060 XT 8GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 510,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch (Newegg)",
+   "msrp": 299
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 6290,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch UK (AWD-IT)"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 1690,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch UK (Scan)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 1280,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch UK (Scan)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 800,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch UK (CCL)"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 717,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch UK (Overclockers UK)"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 500,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch UK (Scan)"
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 450,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch UK (AWD-IT)"
+  },
+  {
+   "model": "RTX 5050",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 390,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch UK (Scan)"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 900,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch UK (Overclockers UK)"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 840,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch UK (Overclockers UK)"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 650,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch UK (Scan)"
+  },
+  {
+   "model": "RX 9060 XT 8GB",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 450,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch UK (Scan)"
+  },
+  {
+   "model": "Arc B580",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 500,
+   "date": "2026-12-10",
+   "source": "PC Gamer price watch UK (Overclockers UK)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 7449.0,
+   "date": "2026-12-13",
+   "source": "hardwaredealz.com / Geizhals (Zotac Solid OC)"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1859.0,
+   "date": "2026-12-13",
+   "source": "hardwaredealz.com / Geizhals (Palit Infinity 3)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1449.0,
+   "date": "2026-12-13",
+   "source": "hardwaredealz.com / Geizhals (Gigabyte Windforce OC SFF)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 899.99,
+   "date": "2026-12-13",
+   "source": "hardwaredealz.com / Geizhals (Zotac Twin Edge)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 1198000,
+   "date": "2026-12-06",
+   "source": "gaming-st.com (Dospara)"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 309800,
+   "date": "2026-12-13",
+   "source": "gpuprix.com (Palit Infinity 3, Dospara)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 235800,
+   "date": "2026-12-12",
+   "source": "gpuprix.com (Palit GamingPro-S, Dospara)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 149980,
+   "date": "2026-12-13",
+   "source": "gpuprix.com (MSI Ventus 2X / Zotac Twin Edge)"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 131980,
+   "date": "2026-12-13",
+   "source": "gpuprix.com (ASUS Dual White, PC Koubou)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 749.99,
+   "date": "2026-12-13",
+   "source": "pazaruvaj.com (Plasico, MSI Ventus 3X OC)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 1308.0,
+   "date": "2026-12-13",
+   "source": "pazaruvaj.com (eHUB.bg, MSI Gaming Trio OC White)"
+  },
+  {
+   "model": "Ryzen 7 9800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 410,
+   "date": "2026-12-09",
+   "source": "ComputingForGeeks (Amazon US, 9 Dec)"
+  },
+  {
+   "model": "Ryzen 7 9850X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 454,
+   "date": "2026-12-09",
+   "source": "ComputingForGeeks (Amazon US, 9 Dec)"
+  },
+  {
+   "model": "Ryzen 9 9950X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 583.55,
+   "date": "2026-12-09",
+   "source": "ComputingForGeeks (Amazon US, 9 Dec)"
+  },
+  {
+   "model": "Ryzen 9 9950X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 499.99,
+   "date": "2026-12-09",
+   "source": "ComputingForGeeks (Amazon US, 9 Dec)"
+  },
+  {
+   "model": "Ryzen 7 9700X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 269,
+   "date": "2026-12-09",
+   "source": "ComputingForGeeks (Amazon US, 9 Dec)"
+  },
+  {
+   "model": "Ryzen 5 9600X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 173,
+   "date": "2026-12-09",
+   "source": "ComputingForGeeks (Amazon US, 9 Dec)"
+  },
+  {
+   "model": "Core Ultra 7 265K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 340,
+   "date": "2026-12-09",
+   "source": "ComputingForGeeks (Amazon US, 9 Dec)"
+  },
+  {
+   "model": "Core Ultra 7 270K Plus",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 289.99,
+   "date": "2026-12-09",
+   "source": "ComputingForGeeks (Amazon US, 9 Dec)"
+  },
+  {
+   "model": "Ryzen 7 9800X3D",
+   "category": "CPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 377.57,
+   "date": "2026-12-13",
+   "source": "hardwaredealz.com (notebooksbilliger.de)"
+  },
+  {
+   "model": "Ryzen 7 9800X3D",
+   "category": "CPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 349.99,
+   "date": "2026-12-13",
+   "source": "Scan (own listing, in stock)"
+  },
+  {
+   "model": "Ryzen 7 9800X3D",
+   "category": "CPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 53900,
+   "date": "2026-12-10",
+   "source": "gaming-st.com (lowest at Japanese retailers excl. Amazon)"
+  },
+  {
+   "model": "Ryzen 7 9850X3D",
+   "category": "CPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 68339,
+   "date": "2026-12-10",
+   "source": "gaming-st.com (lowest at Japanese retailers excl. Amazon)"
+  },
+  {
+   "model": "Ryzen 9 9950X3D",
+   "category": "CPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 109065,
+   "date": "2026-12-10",
+   "source": "gaming-st.com (lowest at Japanese retailers excl. Amazon)"
+  },
+  {
+   "model": "Ryzen 7 9700X",
+   "category": "CPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 39209,
+   "date": "2026-12-10",
+   "source": "gaming-st.com (lowest at Japanese retailers excl. Amazon)"
+  },
+  {
+   "model": "Ryzen 5 9600X",
+   "category": "CPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 34879,
+   "date": "2026-12-10",
+   "source": "gaming-st.com (lowest at Japanese retailers excl. Amazon)"
+  },
+  {
+   "model": "Core Ultra 7 270K Plus",
+   "category": "CPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 49979,
+   "date": "2026-12-10",
+   "source": "gaming-st.com (lowest at Japanese retailers excl. Amazon)"
+  },
+  {
+   "model": "DDR5-6000 2x16GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 444.99,
+   "date": "2026-12-09",
+   "source": "Tom's Hardware RAM deals (Newegg), Patriot Viper Venom CL36"
+  },
+  {
+   "model": "DDR5-5600 2x16GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 444.99,
+   "date": "2026-12-09",
+   "source": "Tom's Hardware RAM deals (Newegg), Patriot Viper Venom DDR5-6000 CL36 (meets spec)"
+  },
+  {
+   "model": "DDR5 2x32GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 879.99,
+   "date": "2026-12-09",
+   "source": "Tom's Hardware RAM deals (Newegg), Corsair Vengeance DDR5-6000 CL40"
+  },
+  {
+   "model": "DDR5-5600 2x32GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 879.99,
+   "date": "2026-12-09",
+   "source": "Tom's Hardware RAM deals (Newegg), Corsair Vengeance DDR5-6000 CL40 (meets spec)"
+  },
+  {
+   "model": "DDR5-6000 2x16GB (cheapest)",
+   "category": "RAM",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 494.46,
+   "date": "2026-12-07",
+   "source": "PC Games Hardware / Geizhals, Patriot Viper Venom CL36"
+  },
+  {
+   "model": "DDR5-5600 2x16GB",
+   "category": "RAM",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 494.46,
+   "date": "2026-12-07",
+   "source": "PC Games Hardware / Geizhals, DDR5-6000 CL36 (meets spec)"
+  },
+  {
+   "model": "DDR5-6000 2x16GB CL30",
+   "category": "RAM",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 519.03,
+   "date": "2026-12-07",
+   "source": "PC Games Hardware / Geizhals, Patriot Viper Venom RGB CL30"
+  },
+  {
+   "model": "DDR5 2x32GB (cheapest)",
+   "category": "RAM",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1080,
+   "date": "2026-12-07",
+   "source": "PC Games Hardware / 3DCenter cheapest 2x32GB DDR5-6000"
+  },
+  {
+   "model": "DDR5-5600 2x32GB",
+   "category": "RAM",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1080,
+   "date": "2026-12-07",
+   "source": "PC Games Hardware / 3DCenter, DDR5-6000 (meets spec)"
+  },
+  {
+   "model": "DDR5-6000 2x16GB (cheapest)",
+   "category": "RAM",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 474.98,
+   "date": "2026-12-13",
+   "source": "Scan (Corsair Vengeance CL38, in stock)"
+  },
+  {
+   "model": "DDR5-5600 2x16GB",
+   "category": "RAM",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 474.98,
+   "date": "2026-12-13",
+   "source": "Scan (Corsair Vengeance DDR5-6000 CL38, meets spec)"
+  },
+  {
+   "model": "DDR5 2x32GB (cheapest)",
+   "category": "RAM",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 889.98,
+   "date": "2026-12-13",
+   "source": "Scan (Corsair Vengeance RGB DDR5-6000 CL40, low stock)"
+  },
+  {
+   "model": "DDR5-5600 2x32GB",
+   "category": "RAM",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 889.98,
+   "date": "2026-12-13",
+   "source": "Scan (Corsair Vengeance RGB DDR5-6000 CL40, meets spec)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "PC Gamer price watch",
+   "url": "https://www.pcgamer.com/best-graphics-card-deals-today"
+  },
+  {
+   "title": "hardwaredealz.com / Geizhals RTX 5080",
+   "url": "https://www.hardwaredealz.com/hardware/gpu/nvidia-geforce-rtx-5080-16gb"
+  },
+  {
+   "title": "gpuprix.com Japan RTX 5070",
+   "url": "https://gpuprix.com/japan/gpus/geforce-rtx-5070"
+  },
+  {
+   "title": "Pazaruvaj RTX 5070",
+   "url": "https://www.pazaruvaj.com/p/msi-geforce-rtx-5070-ventus-3x-oc-12gb-gddr7-192bit-geforce-rtx-5070-12g-ventus-3x-oc-pP1186016392"
+  },
+  {
+   "title": "Tom's Hardware RAM deals",
+   "url": "https://tomshardware.com/pc-components/ram/best-ram-memory-deals-ddr5-ddr4-2026-discount"
+  },
+  {
+   "title": "Scan DDR5",
+   "url": "https://www.scan.co.uk/shop/gaming/memory-ram/ddr5-single-dual-channel-6000mhzplus"
+  },
+  {
+   "title": "ComputingForGeeks CPU prices",
+   "url": "https://computingforgeeks.com/cpu-prices/"
+  },
+  {
+   "title": "gaming-st.com Japan CPU prices",
+   "url": "https://gaming-st.com/cpu/cpu-price-ryzen-9000-core-ultra-200s-plus-buy-2026-12/"
+  }
+ ]
+}
