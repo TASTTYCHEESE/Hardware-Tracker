@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T00:10:00Z",
+  "updated": "2026-12-13T12:12:47Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -5590,13 +5590,21 @@
     },
     "https://wccftech.com/geforce-rtx-3070-ti-is-reportedly-making-a-comeback/": {
       "verdict": "rumor",
-      "note": "No other source found for RTX 3070 Ti; other outlets only report the RTX 3060 12GB returning in China.",
-      "checked": "2026-12-10",
+      "note": "No other source found for RTX 3070 Ti; other outlets only report the RTX 3060 12GB returning in China. Searched again 2026-12-13: Guru3D, TweakTown, TechPowerUp and Club386 report the same rumor, with no Nvidia confirmation.",
+      "checked": "2026-12-13",
       "first": "2026-12-10",
       "sources": [
         {
           "title": "TechSpot: Nvidia brings back RTX 3060 12GB in China",
           "url": "https://www.techspot.com/news/112626-nvidia-brings-back-rtx-3060-12gb-china-347.html"
+        },
+        {
+          "title": "Guru3D: RTX 3070 Ti reportedly returning to production",
+          "url": "https://www.guru3d.com/story/nvidia-geforce-rtx-3070-ti-reportedly-returning-to-production/"
+        },
+        {
+          "title": "TechPowerUp: Nvidia rumored to restart RTX 3070 Ti production",
+          "url": "https://www.techpowerup.com/355681/nvidia-rumored-to-restart-geforce-rtx-3070-ti-production"
         }
       ],
       "history": []
@@ -5958,16 +5966,16 @@
     },
     "https://wccftech.com/gigabyte-teases-aorus-z990i-pro-mini-itx-motherboard-lga-1954/": {
       "verdict": "rumor",
-      "note": "Only one source so far: no independent report found yet.",
-      "checked": "2026-12-12",
+      "note": "Only one source so far: no independent report found yet. Searched again 2026-12-13: no independent report.",
+      "checked": "2026-12-13",
       "first": "2026-12-12",
       "sources": [],
       "history": []
     },
     "https://wccftech.com/msi-unveils-geforce-rtx-5070-12g-doctor-doom-edition-oc/": {
       "verdict": "rumor",
-      "note": "Only one source so far: no independent report found yet.",
-      "checked": "2026-12-12",
+      "note": "Only one source so far: no independent report found yet. Searched again 2026-12-13: no MSI page or other report.",
+      "checked": "2026-12-13",
       "first": "2026-12-12",
       "sources": [],
       "history": []
@@ -5992,12 +6000,27 @@
       ]
     },
     "https://wccftech.com/final-fantasy-vii-revelation-pc-system-requirements/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no independent report found yet.",
-      "checked": "2026-12-12",
+      "verdict": "confirmed",
+      "note": "Insider Gaming and RPG Site also report the Final Fantasy VII Revelation PC system requirements.",
+      "checked": "2026-12-13",
       "first": "2026-12-12",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Insider Gaming: FF7 Revelation PC specs",
+          "url": "https://insider-gaming.com/final-fantasy-7-revelation-pc-specs-revealed"
+        },
+        {
+          "title": "RPG Site: FF7 Revelation PC requirements",
+          "url": "https://www.rpgsite.net/news/21932-final-fantasy-vii-revelation-pc-system-requirements-minimum-ultra-ff7-recommended-ssd"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "verdict": "rumor",
+          "note": "Only one source so far: no independent report found yet."
+        }
+      ]
     },
     "https://wccftech.com/researcher-runs-alibabas-massive-235b-ai-model-on-a-pc-with-just-32-gb-of-ram-and-no-gpu-acceleration-using-an-ordinary-ssd/": {
       "verdict": "rumor",
@@ -6094,8 +6117,8 @@
     },
     "https://wccftech.com/samsung-us-2nm-production-threatened-tsmc-tesla-poaching/": {
       "verdict": "rumor",
-      "note": "Only Wccftech so far for the 70% pay-hike offers. TrendForce covered earlier Tesla poaching claims in October, not this report.",
-      "checked": "2026-12-12",
+      "note": "Only Wccftech so far for the 70% pay-hike offers. TrendForce covered earlier Tesla poaching claims in October, not this report. Searched again 2026-12-13: no second report of the 70% pay-hike figure.",
+      "checked": "2026-12-13",
       "first": "2026-12-12",
       "sources": [
         {
@@ -6285,7 +6308,7 @@
     },
     "https://wccftech.com/a-routine-baidu-bug-report-just-exposed-its-hidden-stash-of-6144-nvidia-b300-gpus-scrubbed-within-3-minutes-but-still-caught/": {
       "verdict": "rumor",
-      "note": "Only one source so far: no independent report of the Baidu GitHub bug report or 6,144 B300 figure found.",
+      "note": "Only one source so far: no independent report of the Baidu GitHub bug report or 6,144 B300 figure found. Searched again 2026-12-13: no independent report.",
       "checked": "2026-12-13",
       "first": "2026-12-13",
       "sources": [],
@@ -6293,7 +6316,7 @@
     },
     "https://wccftech.com/hp-elitebook-x-flip-g3-spotted-running-on-intel-nova-lake-8-core-cpu/": {
       "verdict": "rumor",
-      "note": "HP EliteBook X G3i with Nova Lake is reported by Guru3D, Notebookcheck and others, but those cover a 20-core test chip; the 8-core sample is only here. All trace to the same leaks.",
+      "note": "HP EliteBook X G3i with Nova Lake is reported by Guru3D, Notebookcheck and others, but those cover a 20-core test chip; the 8-core sample is only here. All trace to the same leaks. Searched again 2026-12-13: no source for the 8-core sample.",
       "checked": "2026-12-13",
       "first": "2026-12-13",
       "sources": [
@@ -6306,7 +6329,7 @@
     },
     "https://wccftech.com/gunnir-prepares-arc-pro-b70-in-compact-mxm-form-factor/": {
       "verdict": "rumor",
-      "note": "GUNNIR's Arc Pro B70 cards exist (Intel, TechRadar), but no second report of an MXM version was found.",
+      "note": "GUNNIR's Arc Pro B70 cards exist (Intel, TechRadar), but no second report of an MXM version was found. Searched again 2026-12-13: no second report.",
       "checked": "2026-12-13",
       "first": "2026-12-13",
       "sources": [
@@ -6319,7 +6342,7 @@
     },
     "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage": {
       "verdict": "rumor",
-      "note": "Seagate being sold out through 2027 is reported earlier (Tom's Hardware, The Register, Trefis), but the price-ceiling and 20% to 60% margin claims were found only here.",
+      "note": "Seagate being sold out through 2027 is reported earlier (Tom's Hardware, The Register, Trefis), but the price-ceiling and 20% to 60% margin claims were found only here. Searched again 2026-12-13: no second report of the price-ceiling and margin figures.",
       "checked": "2026-12-13",
       "first": "2026-12-13",
       "sources": [
@@ -6331,17 +6354,31 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher": {
-      "verdict": "rumor",
-      "note": "Texas 'ghost demand' in data center grid requests is widely reported (TechCrunch, BNN Bloomberg), but the two-thirds-without-customers figure was found only here.",
+      "verdict": "confirmed",
+      "note": "Fortune and Utility Dive also report that about two-thirds of Texas data centers queuing for power have no end-use customer (ERCOT).",
       "checked": "2026-12-13",
       "first": "2026-12-13",
       "sources": [
         {
           "title": "TechCrunch: Texas halts new data centers as governor calls for audits",
           "url": "https://techcrunch.com/2026/08/04/texas-halts-new-data-centers-as-governor-calls-for-audits/"
+        },
+        {
+          "title": "Fortune: Texas data center audit, no customers",
+          "url": "https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/"
+        },
+        {
+          "title": "Utility Dive: most planned Texas data centers have no customer under contract",
+          "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Texas 'ghost demand' in data center grid requests is widely reported (TechCrunch, BNN Bloomberg), but the two-thirds-without-customers figure was found only here."
+        }
+      ]
     },
     "https://wccftech.com/snapdragon-8-elite-extreme-gen-7-bare-die-250mah-battery/": {
       "verdict": "rumor",
@@ -6353,7 +6390,7 @@
     },
     "https://www.computerbase.de/news/wirtschaft/smic-mitbegruender-der-rueckstand-zu-tsmc-betraegt-mindestens-fuenf-bis-sechs-jahre.100779/": {
       "verdict": "rumor",
-      "note": "Only one source so far: no other outlet found carrying the 5 to 6 year gap statement.",
+      "note": "Only one source so far: no other outlet found carrying the 5 to 6 year gap statement. Searched again 2026-12-13: no second report.",
       "checked": "2026-12-13",
       "first": "2026-12-13",
       "sources": [],
@@ -6387,50 +6424,330 @@
     },
     "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/": {
       "verdict": "rumor",
-      "note": "Only one source so far: no independent report of the 945,000 FPS CUDA rewrite found.",
+      "note": "Only one source so far: no independent report of the 945,000 FPS CUDA rewrite found. Searched again 2026-12-13: no independent report.",
       "checked": "2026-12-13",
       "first": "2026-12-13",
       "sources": [],
       "history": []
     },
     "https://www.computerbase.de/news/gaming/eve-online-und-vanguard-gehackt-datendiebstahl-legt-identitaet-von-spielern-offen.100790/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: search found only older EVE security notices (CCP, September 2026), not this breach.",
+      "verdict": "confirmed",
+      "note": "CCP's own security update of 11 December and MassivelyOP confirm the EVE Online and EVE Vanguard breach.",
       "checked": "2026-12-13",
       "first": "2026-12-13",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "CCP: Important EVE Online Security Update, 11 December 2026",
+          "url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026"
+        },
+        {
+          "title": "MassivelyOP: EVE Online and Vanguard security breach",
+          "url": "https://massivelyop.com/2026/12/11/eve-online-and-eve-vanguard-alerts-players-to-a-security-breach-that-exposed-character-and-account-details/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Only one source so far: search found only older EVE security notices (CCP, September 2026), not this breach."
+        }
+      ]
     },
     "https://www.computerbase.de/news/wirtschaft/cyberangriffe-auf-airlines-unbefugte-zugriffe-bei-ryanair-wizz-air-jet2-und-lot.100788/": {
       "verdict": "rumor",
-      "note": "Only one source so far: no independent report of these airline intrusions found.",
+      "note": "Only one source so far: no independent report of these airline intrusions found. Searched again 2026-12-13: no independent report of this incident.",
       "checked": "2026-12-13",
       "first": "2026-12-13",
       "sources": [],
       "history": []
     },
     "https://www.kitguru.net/gaming/matthew-wilson/injustice-3-officially-announced-with-april-2027-release-date/": {
-      "verdict": "rumor",
-      "note": "A DC fighting game confirmed for 2027 is reported (OpenCritic, Gamereactor), but the Injustice 3 name and April date were not confirmed by a second source.",
+      "verdict": "confirmed",
+      "note": "Warner Bros. Games' announcement is reported by VGC and TechPowerUp: Injustice 3 launches April 27, 2027.",
       "checked": "2026-12-13",
       "first": "2026-12-13",
       "sources": [
         {
           "title": "OpenCritic: New official DC fighting game confirmed for 2027",
           "url": "https://opencritic.com/news/35076/new-official-dc-fighting-game-finally-confirmed-for-2027"
+        },
+        {
+          "title": "VGC: Injustice 3 confirmed for April 2027",
+          "url": "https://videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date"
+        },
+        {
+          "title": "TechPowerUp: Warner Bros. Games announces Injustice 3",
+          "url": "https://www.techpowerup.com/355724/warner-bros-games-announces-injustice-3"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "A DC fighting game confirmed for 2027 is reported (OpenCritic, Gamereactor), but the Injustice 3 name and April date were not confirmed by a second source."
+        }
+      ]
     },
     "https://www.kitguru.net/gaming/mustafa-mahmoud/fromsoftwares-the-duskbloods-officially-launches-in-march/": {
-      "verdict": "rumor",
-      "note": "The Duskbloods slipping to 2027 is reported (GamesRadar, Wccftech); the March date was not confirmed by a second source.",
+      "verdict": "confirmed",
+      "note": "Game Informer and VGC report The Duskbloods releasing March 18, 2027 on Switch 2.",
       "checked": "2026-12-13",
       "first": "2026-12-13",
       "sources": [
         {
           "title": "GamesRadar: FromSoftware admits The Duskbloods is delayed to 2027",
           "url": "https://www.gamesradar.com/games/action/fromsoftware-finally-admits-it-the-duskbloods-is-delayed-to-2027-as-the-devs-respond-to-network-test-feedback/"
+        },
+        {
+          "title": "Game Informer: The Duskbloods comes out in March",
+          "url": "https://gameinformer.com/2026/12/10/the-duskbloods-from-softwares-next-game-comes-out-in-march"
+        },
+        {
+          "title": "VGC: The Duskbloods gets a release date",
+          "url": "https://videogameschronicle.com/news/switch-2-exclusive-the-duskbloods-gets-a-release-date"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "The Duskbloods slipping to 2027 is reported (GamesRadar, Wccftech); the March date was not confirmed by a second source."
+        }
+      ]
+    },
+    "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no other report of Word 1.0 running in a GPU shader found.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent": {
+      "verdict": "confirmed",
+      "note": "Help Net Security and Dark Reading both report researchers luring offensive AI agents into video-game traps. The 2.5x and 21% figures were not checked.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "Help Net Security: Tricking offensive AI agents into playing video games",
+          "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+        },
+        {
+          "title": "Dark Reading: Researchers trick offensive AI agents with video games",
+          "url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps": {
+      "verdict": "rumor",
+      "note": "Only one report found for the tripling and the 347 DroneAware nodes / 63,000 detections. Ecosistema Startup reports record delivery-drone noise complaints to the FAA, but not these figures.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "Ecosistema Startup: FAA recorded record delivery drone noise complaints",
+          "url": "https://ecosistemastartup.com/drones-de-entrega-record-de-quejas-por-ruido-en-ee-uu/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The monitor is real (ASUS, Tom's Hardware review), but the $250 discount was not checked and deal prices change quickly.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "ASUS ROG Strix OLED XG27AQWMG",
+          "url": "https://rog.asus.com/wa/monitors/27-to-31-5-inches/rog-strix-oled-xg27aqwmg/"
+        },
+        {
+          "title": "Notebookcheck: XG27AQWMG discount",
+          "url": "https://www.notebookcheck.net/27-inch-280-Hz-Tandem-OLED-Asus-ROG-Swift-gaming-monitor-gets-41-discount.1459716.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials": {
+      "verdict": "confirmed",
+      "note": "The extension is listed on the Chrome Web Store and Firefox Add-ons. The GOG support and the \"no credentials\" claim were not tested.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "Chrome Web Store: Free Game Claimer for Steam & Epic",
+          "url": "https://chromewebstore.google.com/detail/free-game-claimer-for-ste/mndghaafpgiinfecbbbcppppiblmjepk?hl=en"
+        },
+        {
+          "title": "Firefox Add-ons: Free Game Claimer",
+          "url": "https://addons.mozilla.org/en-GB/firefox/addon/free-game-claime-steam-epic"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/zelda-ocarina-of-time-remake-pc-port-longshot-ray-tracing-dlss-5/": {
+      "verdict": "confirmed",
+      "note": "DSOGaming, TweakTown and GameGPU report the unofficial Ocarina of Time remake PC port; GameGPU reports DLSS 5 at 4K on an RTX 5090.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "DSOGaming: Ocarina of Time remake gets an unofficial PC port",
+          "url": "https://dsogaming.com/news/the-legend-of-zelda-ocarina-of-time-remake-gets-an-unofficial-pc-port/"
+        },
+        {
+          "title": "TweakTown: Zelda OoT remake runs natively on PC",
+          "url": "https://www.tweaktown.com/news/114545/zelda-ocarina-of-time-remake-now-runs-natively-on-pc-with-ultrawide-at-60-fps-on-rtx-5090/index.html"
+        },
+        {
+          "title": "GameGPU: Ocarina of Time on PC with DLSS 5",
+          "url": "https://en.gamegpu.com/news/igry/the-legend-of-zelda-ocarina-of-time-zapustili-na-pk-s-dlss-5-v-4k-pri-180-fps-na-rtx-5090"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no other report of the HTC One M8 revival found.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/": {
+      "verdict": "rumor",
+      "note": "Only one source so far. Other outlets cover GPT-6 Astra building games, but not this 12-hour Unreal Engine 5 demo.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "Vice: GPT-6 Astra can build video games fast",
+          "url": "https://www.vice.com/en/article/gpt-6-astra-can-build-video-games-fast-but-they-look-awfully-familiar/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/atomic-heart-the-cube-nvidia-dlss-5-support-tga-2026-trailer/": {
+      "verdict": "rumor",
+      "note": "The Atomic Heart: The CUBE trailer at The Game Awards is confirmed (TechPowerUp, Gaming Trend), but DLSS 5 support was found only in Wccftech.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "TechPowerUp: The Game Awards reveals Atomic Heart The Cube gameplay",
+          "url": "https://www.techpowerup.com/355711/the-game-awards-reveals-atomic-heart-the-cube-gameplay-new-fps-with-puzzle-platformer-elements"
+        },
+        {
+          "title": "Gaming Trend: Atomic Heart The Cube trailer",
+          "url": "https://gamingtrend.com/news/atomic-heart-the-cubes-trailer-from-the-game-awards-is-blowing-our-minds/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/free-ai-image-upscaler-repixel-runs-a-powerful-4-billion-parameter-ai-model-on-just-8-gb-of-vram-no-subscriptions-required/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no other report or project page for RePixel found.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/amazon-customer-empty-1100-samsung-990-pro-4tb-ssd/": {
+      "verdict": "rumor",
+      "note": "A single customer's report. No second report of this locker case found; TweakTown covered an earlier, different Amazon swap case.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "TweakTown: Amazon swap scam, 990 Pro replaced by 970 EVO (earlier, different case)",
+          "url": "https://www.tweaktown.com/news/112398/amazon-swap-scam-strikes-again-buyer-orders-samsung-990-pro-receives-970-evo-ssd-with-fake-label-instead/index.html?type=News"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/anthropics-interpretability-tools-translated-claude-mythos-internal-state-into-words-like-wtf-im-livid-and-gaslighting-after-a-user-edited-its-memory/": {
+      "verdict": "confirmed",
+      "note": "OfficeChai and TweakTown both report Anthropic's disclosure of Claude Mythos Preview internal activations after its memory was edited.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "OfficeChai: 'WTF I'm livid' Claude Mythos Preview activations",
+          "url": "https://officechai.com/ai/wtf-im-livid-claude-mythos-previews-internal-activations-flared-after-a-user-edited-its-memory-to-get-around-a-refusal/"
+        },
+        {
+          "title": "TweakTown: Anthropic unredacts how its restricted AI reverted the human edit",
+          "url": "https://www.tweaktown.com/news/115237/anthropic-unredacts-how-its-restricted-ai-refused-to-degrade-another-ai-then-reverted-the-human-edit/index.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/joao-silva/gta-6-claims-eight-trophies-including-game-of-the-year-at-the-game-awards-2026/": {
+      "verdict": "confirmed",
+      "note": "IBTimes and Windows Report also report GTA 6 winning Game of the Year and eight awards at The Game Awards 2026.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "IBTimes UK: GTA 6 wins Game of the Year and eight awards",
+          "url": "https://www.ibtimes.co.uk/gta-vi-wins-game-year-game-awards-2026-1838245"
+        },
+        {
+          "title": "Windows Report: GTA 6 wins eight awards",
+          "url": "https://windowsreport.com/gta-6-wins-eight-awards-at-the-game-awards-2026-including-game-of-the-year/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/mech-tig-viel-action-armored-core-prisoners-vigil-laesst-robos-kaempfen.100256/": {
+      "verdict": "confirmed",
+      "note": "Bandai Namco's own announcement and Game Informer confirm Armored Core: Prisoner's Vigil, shown at The Game Awards, for 2027.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "Bandai Namco: Armored Core Prisoner's Vigil",
+          "url": "https://bandainamcoent.com/news/armored-core-prisoners-vigil-a-new-entry-in-the-franchise-coming-2027"
+        },
+        {
+          "title": "Game Informer: Armored Core Prisoner's Vigil",
+          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/armored-core-prisoners-vigil-brings-more-mech-action-in-2027"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/psp-emulator-ppsspp-2-0-unterstuetzt-installation-der-original-firmware.100789/": {
+      "verdict": "confirmed",
+      "note": "Digital Trends and Android Authority report PPSSPP 2.0 with firmware and XMB support.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "Digital Trends: PPSSPP 2.0 update",
+          "url": "https://digitaltrends.com/gaming/retro-gaming-on-your-phone-or-pc-just-got-better-with-the-huge-ppsspp-2-0-update"
+        },
+        {
+          "title": "Android Authority: PPSSPP v2.0",
+          "url": "https://androidauthority.com/ppsspp-v2-0-psp-emulator-update-3744987"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/clutch-forza-horizon-wird-im-maerz-herausgefordert.100786/": {
+      "verdict": "confirmed",
+      "note": "TechPowerUp and Push Square report Clutch getting a March 2027 release date at The Game Awards.",
+      "checked": "2026-12-13",
+      "first": "2026-12-13",
+      "sources": [
+        {
+          "title": "TechPowerUp: Clutch gets release date",
+          "url": "https://www.techpowerup.com/355713/clutch-the-open-world-racing-game-led-by-forza-horizon-5-creative-director-gets-release-date-at-the-game-awards"
+        },
+        {
+          "title": "Push Square: Clutch in March",
+          "url": "https://www.pushsquare.com/news/2026/12/clutch-will-give-forza-horizon-6-a-run-for-its-money-in-march-on-ps5"
         }
       ],
       "history": []
