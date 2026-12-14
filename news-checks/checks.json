@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:10:00Z",
+  "updated": "2026-12-14T12:12:20Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -4929,14 +4929,29 @@
       ]
     },
     "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues": {
-      "verdict": "rumor",
-      "note": "Taiwan's indictment of nine people over B300 servers bound for China is reported (PBS, The Next Web, BNN Bloomberg, August), but those reports cite about 130 servers; the 64 servers via Japan and the 8/56 split were not found elsewhere.",
-      "checked": "2026-12-09",
+      "verdict": "confirmed",
+      "note": "Taiwan's indictment of nine people over B300 server exports to China is reported by PBS and TheNextWeb; the Japan route is reported by CryptoBriefing. The exact 64/8/56 split was not found elsewhere.",
+      "checked": "2026-12-14",
       "first": "2026-12-09",
       "sources": [
         {
           "title": "PBS NewsHour: Taiwan charges 9 over illegal AI server exports",
           "url": "https://www.pbs.org/newshour/economy/taiwan-charges-9-over-illegal-ai-server-exports-to-china-including-nvidia-and-super-micro-staffers"
+        },
+        {
+          "title": "PBS: Taiwan charges 9 over illegal AI server exports",
+          "url": "https://www.pbs.org/newshour/economy/taiwan-charges-9-over-illegal-ai-server-exports-to-china-including-nvidia-and-super-micro-staffers"
+        },
+        {
+          "title": "TheNextWeb: nine charged over B300 servers",
+          "url": "https://thenextweb.com/news/taiwan-indicts-nine-ai-server-smuggling"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Taiwan's indictment of nine people over B300 servers bound for China is reported (PBS, The Next Web, BNN Bloomberg, August), but those reports cite about 130 servers; the 64 servers via Japan and the 8/56 split were not found elsewhere."
         }
       ]
     },
@@ -6509,17 +6524,31 @@
       "history": []
     },
     "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage": {
-      "verdict": "rumor",
-      "note": "Seagate being sold out through 2027 is reported earlier (Tom's Hardware, The Register, Trefis), but the price-ceiling and 20% to 60% margin claims were found only here. Searched again 2026-12-13: no second report of the price-ceiling and margin figures.",
-      "checked": "2026-12-13",
+      "verdict": "confirmed",
+      "note": "Seagate's sold-out status is also reported by Yahoo Finance and earlier by Tom's Hardware (most drives sold out through 2028). Margin figures not separately checked.",
+      "checked": "2026-12-14",
       "first": "2026-12-13",
       "sources": [
         {
           "title": "Tom's Hardware: Seagate to start qualifying 50TB HDDs in 2027, most drives sold out through 2028",
           "url": "https://www.tomshardware.com/pc-components/hdds/seagate-to-start-qualifying-record-setting-50tb-hdds-in-2027-most-drives-are-sold-out-through-2028"
+        },
+        {
+          "title": "Yahoo Finance: Seagate sold out for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-sold-2027-ai-reshapes-152610054.html"
+        },
+        {
+          "title": "Tom's Hardware: Seagate 50TB HDDs, sold out through 2028",
+          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-to-start-qualifying-record-setting-50tb-hdds-in-2027-most-drives-are-sold-out-through-2028"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Seagate being sold out through 2027 is reported earlier (Tom's Hardware, The Register, Trefis), but the price-ceiling and 20% to 60% margin claims were found only here. Searched again 2026-12-13: no second report of the price-ceiling and margin figures."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher": {
       "verdict": "confirmed",
@@ -7149,6 +7178,96 @@
       "checked": "2026-12-14",
       "first": "2026-12-14",
       "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/ddr5/corsair-accidentally-sends-customer-usd658-worth-of-ram-instead-of-usd50-light-enhancement-kit-pc-builder-bought-dummy-rgb-lighting-to-spice-up-rig-hits-the-jackpot": {
+      "verdict": "rumor",
+      "note": "Based on one buyer's account; no Corsair statement found. Tom's Hardware and TechRadar have covered similar Corsair mix-ups with dummy RGB sticks, but not this exact case.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Corsair ships dummy RAM in warranty claim",
+          "url": "https://www.tomshardware.com/pc-components/ddr5/corsair-ships-customer-usd35-decorative-memory-sticks-instead-of-usd1-000-worth-of-96-gb-of-ddr5-memory-buyer-accidentally-receives-dummy-ram-in-unlucky-warranty-claim"
+        },
+        {
+          "title": "TechRadar: dummy RGB modules swapped for Corsair kit",
+          "url": "https://www.techradar.com/computing/memory/ram-buyers-beware-expensive-high-end-memory-kit-from-corsair-was-reportedly-swapped-for-dummy-rgb-lighting-modules"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware seen so far; a search found only a low-quality aggregator (AI Weekly) and no Federal Register or Reuters/Bloomberg item yet.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "Tom's Hardware: US export curbs on backside power tools",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare": {
+      "verdict": "rumor",
+      "note": "Single developer claim reported by one outlet; no independent test or second report found.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "Tom's Hardware: VRAMShare",
+          "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware found. Solidigm has shown 5-bit PLC NAND before (2022), but no official source for the 240-layer 2.5 Tb figure was found.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Solidigm PLC 3D NAND",
+          "url": "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds"
+        },
+        {
+          "title": "Solidigm: first PLC SSD demo (2022)",
+          "url": "https://news.solidigm.com/en-WW/217006-solidigm-demonstrates-world-s-first-penta-level-cell-ssd-at-flash-memory-summit"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance": {
+      "verdict": "rumor",
+      "note": "Developer's own test results, one outlet. A similar project (Open-IOV) was covered by HWBusters, but no independent confirmation of these numbers.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "Tom's Hardware: RTX 3090 split across four VMs",
+          "url": "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance"
+        },
+        {
+          "title": "HWBusters: Open-IOV vGPU without licence",
+          "url": "https://hwbusters.com/news/open-iov-wants-to-bring-nvidia-vgpu-to-any-vm-without-a-license-by-emulating-the-gsp/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/prozessoren/starke-single-core-leistung-intel-core-ultra-9-4970k-bfc-erstmals-im-geekbench.100796/": {
+      "verdict": "rumor",
+      "note": "Geekbench leak of an unreleased Intel chip; TechPowerUp and Wccftech cover the same leak, so it is still one source. Intel has not confirmed.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "TechPowerUp: Core Ultra 9 4970K BFC in Geekbench 7",
+          "url": "https://www.techpowerup.com/355735/intel-core-ultra-9-4970k-bfc-shows-up-in-geekbench-7-beats-ryzen-9-9950x3d2-in-single-core"
+        }
+      ],
       "history": []
     }
   }
