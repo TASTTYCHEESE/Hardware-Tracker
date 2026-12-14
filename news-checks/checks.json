@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T12:12:47Z",
+  "updated": "2026-12-14T00:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -4685,9 +4685,9 @@
       ]
     },
     "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips": {
-      "verdict": "rumor",
-      "note": "Searched again 2026-12-09: Club386, Guru3D, TweakTown and others report the same leak; leaks only, no Intel confirmation.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Still only one independent source after 5 days. Searched again 2026-12-09: Club386, Guru3D, TweakTown and others report the same leak; leaks only, no Intel confirmation.",
+      "checked": "2026-12-14",
       "first": "2026-12-08",
       "sources": [
         {
@@ -4699,12 +4699,18 @@
           "url": "https://hothardware.com/news/intel-raptor-lake-next-rumor-roundup"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Searched again 2026-12-09: Club386, Guru3D, TweakTown and others report the same leak; leaks only, no Intel confirmation."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise": {
-      "verdict": "rumor",
-      "note": "Only one report found for the 300 TB move to Azure because of server shortages. Docusign's earlier Azure moves are documented by Microsoft, but not this one.",
-      "checked": "2026-12-08",
+      "verdict": "unverified",
+      "note": "Still only one independent source after 5 days. Only one report found for the 300 TB move to Azure because of server shortages. Docusign's earlier Azure moves are documented by Microsoft, but not this one.",
+      "checked": "2026-12-14",
       "first": "2026-12-08",
       "sources": [
         {
@@ -4712,7 +4718,13 @@
           "url": "https://www.microsoft.com/customers/story/27599-docusign-azure-sql-database"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-08",
+          "verdict": "rumor",
+          "note": "Only one report found for the 300 TB move to Azure because of server shortages. Docusign's earlier Azure moves are documented by Microsoft, but not this one."
+        }
+      ]
     },
     "https://www.computerbase.de/news/wirtschaft/lg-energy-solution-cyberangriff-legt-weltweite-batterieproduktion-ueber-stunden-lahm.100700/": {
       "verdict": "confirmed",
@@ -4769,9 +4781,9 @@
       ]
     },
     "https://wccftech.com/modder-upgrades-nvidia-gtx-970-to-8gb-vram-using-clothes-iron/": {
-      "verdict": "rumor",
-      "note": "Tom's Hardware also reports the Reddit user's GTX 970 upgrade to 8 GB using a clothes iron and one resistor. Both go back to the same Reddit post; the result wasn't tested independently. Both reports trace back to one Reddit post, so this stays a rumor.",
-      "checked": "2026-12-08",
+      "verdict": "unverified",
+      "note": "Still only one independent source after 5 days. Tom's Hardware also reports the Reddit user's GTX 970 upgrade to 8 GB using a clothes iron and one resistor. Both go back to the same Reddit post; the result wasn't tested independently. Both reports trace back to one Reddit post, so this stays a rumor.",
+      "checked": "2026-12-14",
       "first": "2026-12-08",
       "sources": [
         {
@@ -4779,12 +4791,18 @@
           "url": "https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-08",
+          "verdict": "rumor",
+          "note": "Tom's Hardware also reports the Reddit user's GTX 970 upgrade to 8 GB using a clothes iron and one resistor. Both go back to the same Reddit post; the result wasn't tested independently. Both reports trace back to one Reddit post, so this stays a rumor."
+        }
+      ]
     },
     "https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile": {
-      "verdict": "rumor",
-      "note": "Wccftech also reports the Reddit user's GTX 970 upgrade to 8 GB using a clothes iron and one resistor. Both go back to the same Reddit post; the result wasn't tested independently. Both reports trace back to one Reddit post, so this stays a rumor.",
-      "checked": "2026-12-08",
+      "verdict": "unverified",
+      "note": "Still only one independent source after 5 days. Wccftech also reports the Reddit user's GTX 970 upgrade to 8 GB using a clothes iron and one resistor. Both go back to the same Reddit post; the result wasn't tested independently. Both reports trace back to one Reddit post, so this stays a rumor.",
+      "checked": "2026-12-14",
       "first": "2026-12-08",
       "sources": [
         {
@@ -4792,23 +4810,41 @@
           "url": "https://wccftech.com/modder-upgrades-nvidia-gtx-970-to-8gb-vram-using-clothes-iron/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-08",
+          "verdict": "rumor",
+          "note": "Wccftech also reports the Reddit user's GTX 970 upgrade to 8 GB using a clothes iron and one resistor. Both go back to the same Reddit post; the result wasn't tested independently. Both reports trace back to one Reddit post, so this stays a rumor."
+        }
+      ]
     },
     "https://wccftech.com/gunnir-launches-arc-pro-b65-super-card/": {
-      "verdict": "rumor",
-      "note": "Searched again 2026-12-09: Guru3D and eTeknix report a GUNNIR 32 GB Arc Pro B65 in China, but the \"Super\" 260 W spec is only confirmed by GUNNIR-sourced posts.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Still only one independent source after 5 days. Searched again 2026-12-09: Guru3D and eTeknix report a GUNNIR 32 GB Arc Pro B65 in China, but the \"Super\" 260 W spec is only confirmed by GUNNIR-sourced posts.",
+      "checked": "2026-12-14",
       "first": "2026-12-08",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Searched again 2026-12-09: Guru3D and eTeknix report a GUNNIR 32 GB Arc Pro B65 in China, but the \"Super\" 260 W spec is only confirmed by GUNNIR-sourced posts."
+        }
+      ]
     },
     "https://wccftech.com/asus-lists-nova-lake-h-zenbook-14-laptop/": {
-      "verdict": "rumor",
-      "note": "Searched again 2026-12-09: Notebookcheck, Digital Trends and others report the same Amazon listing; a retailer listing, not an ASUS announcement.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Still only one independent source after 5 days. Searched again 2026-12-09: Notebookcheck, Digital Trends and others report the same Amazon listing; a retailer listing, not an ASUS announcement.",
+      "checked": "2026-12-14",
       "first": "2026-12-08",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Searched again 2026-12-09: Notebookcheck, Digital Trends and others report the same Amazon listing; a retailer listing, not an ASUS announcement."
+        }
+      ]
     },
     "https://wccftech.com/over-220000-android-devices-infected-with-preinstalled-malware-that-even-a-factory-reset-cannot-remove/": {
       "verdict": "confirmed",
@@ -4828,35 +4864,69 @@
       "history": []
     },
     "https://www.tomshardware.com/pc-components/gpus/chinese-technician-rescues-usd9-862-gold-plated-rtx-5090-dhahab-edition-that-was-dropped-and-broken-before-rendering-a-single-frame-donor-pcb-transplant-saves-middle-east-exclusive-card-in-export-controlled-china": {
-      "verdict": "rumor",
-      "note": "Only one report found for this repair. The ROG Astral RTX 5090 Dhahab Edition itself is a real, Middle East-only card.",
-      "checked": "2026-12-08",
+      "verdict": "unverified",
+      "note": "Still only one independent source after 5 days. Only one report found for this repair. The ROG Astral RTX 5090 Dhahab Edition itself is a real, Middle East-only card.",
+      "checked": "2026-12-14",
       "first": "2026-12-08",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-08",
+          "verdict": "rumor",
+          "note": "Only one report found for this repair. The ROG Astral RTX 5090 Dhahab Edition itself is a real, Middle East-only card."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/ddr5/score-32gb-ddr5-at-its-lowest-price-in-months-and-save-usd160-now-usd419-price-cut-on-fast-v-color-ram-with-customizable-rgb-and-speeds-of-6-400-mt-s": {
-      "verdict": "rumor",
-      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly.",
-      "checked": "2026-12-08",
+      "verdict": "unverified",
+      "note": "Still only one independent source after 5 days. A shopping deal. The store price wasn't checked, and deal prices change quickly.",
+      "checked": "2026-12-14",
       "first": "2026-12-08",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-08",
+          "verdict": "rumor",
+          "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion": {
-      "verdict": "rumor",
-      "note": "Only one report found for this owner's attack; other reports cover earlier Synology ransomware and patches, not this case.",
-      "checked": "2026-12-08",
+      "verdict": "unverified",
+      "note": "Still only one independent source after 5 days. Only one report found for this owner's attack; other reports cover earlier Synology ransomware and patches, not this case.",
+      "checked": "2026-12-14",
       "first": "2026-12-08",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-08",
+          "verdict": "rumor",
+          "note": "Only one report found for this owner's attack; other reports cover earlier Synology ransomware and patches, not this case."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging": {
-      "verdict": "rumor",
-      "note": "Only one report found for this unsealed indictment naming Megaspeed. Search turned up earlier Nvidia chip smuggling cases (Supermicro-linked, Fortune, Bloomberg), but no second report of this indictment.",
-      "checked": "2026-12-09",
+      "verdict": "confirmed",
+      "note": "The US Justice Department indictment of a Chinese CEO over diverting Nvidia chips for Megaspeed is reported by Scripps News, WJLA and BankInfoSecurity.",
+      "checked": "2026-12-14",
       "first": "2026-12-09",
-      "sources": []
+      "sources": [
+        {
+          "title": "Scripps News: Chinese CEO working for Megaspeed diverted Nvidia AI chips",
+          "url": "https://www.scrippsnews.com/us-news/crime/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges"
+        },
+        {
+          "title": "BankInfoSecurity: DOJ indicts Megaspeed executive",
+          "url": "https://www.bankinfosecurity.com/doj-indicts-megaspeed-executive-in-nvidia-chip-scheme-a-33650"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Only one report found for this unsealed indictment naming Megaspeed. Search turned up earlier Nvidia chip smuggling cases (Supermicro-linked, Fortune, Bloomberg), but no second report of this indictment."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues": {
       "verdict": "rumor",
@@ -4898,11 +4968,31 @@
       ]
     },
     "https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device": {
-      "verdict": "rumor",
-      "note": "Only one report found. Cohesity's own pages found only cover the older CX8000 line; the CX10K and its 'five times faster' claim (a company claim) weren't verified.",
-      "checked": "2026-12-09",
+      "verdict": "confirmed",
+      "note": "Cohesity's own CX10K datasheet and StorageReview cover the 430 TB QLC appliance; the 'five times faster' restore figure is a company claim.",
+      "checked": "2026-12-14",
       "first": "2026-12-09",
-      "sources": []
+      "sources": [
+        {
+          "title": "Cohesity CX10K datasheet",
+          "url": "https://www.cohesity.com/resources/datasheet/cohesity-cx10k-series/"
+        },
+        {
+          "title": "StorageReview: Cohesity Photon CX10K",
+          "url": "https://www.storagereview.com/news/cohesity-photon-cx10k-qlc-accelerator-430tb-1u"
+        },
+        {
+          "title": "Blocks and Files: Cohesity speeds up restore",
+          "url": "https://www.blocksandfiles.com/data-protection/2026/12/08/cohesity-speeds-up-restore-with-faster-photon-appliance/5315265"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-09",
+          "verdict": "rumor",
+          "note": "Only one report found. Cohesity's own pages found only cover the older CX8000 line; the CX10K and its 'five times faster' claim (a company claim) weren't verified."
+        }
+      ]
     },
     "https://www.computerbase.de/news/wirtschaft/geheime-auflagen-seitens-china-wie-sich-exportvorgaben-mit-nvidia-chips-umgehen-liessen.100716/": {
       "verdict": "rumor",
@@ -4943,17 +5033,27 @@
       ]
     },
     "https://wccftech.com/ex-samsung-researchers-7-year-prison-sentence-in-18nm-dram-theft-case-cut-to-5-years-after-he-testified-against-former-cxmt-colleagues/": {
-      "verdict": "rumor",
-      "note": "Korea JoongAng Daily reports the appeal cut; no second independent report of the 5-year sentence found yet. Searched again 2026-12-10: only Korea JoongAng Daily (and a repost) report the 5-year appeal sentence.",
-      "checked": "2026-12-10",
+      "verdict": "confirmed",
+      "note": "Korea JoongAng Daily and Pause Hardware both report the appeal cutting the sentence from 7 to 5 years.",
+      "checked": "2026-12-14",
       "first": "2026-12-09",
       "sources": [
         {
           "title": "Korea JoongAng Daily: ex-Samsung employee's chip leak sentence cut on appeal",
           "url": "https://www.koreajoongangdaily.com/business/exsamsung-employees-chip-leak-sentence-cut-on-appeal/12934022"
+        },
+        {
+          "title": "Pause Hardware: DRAM 18nm sentence cut to five years",
+          "url": "https://pausehardware.com/dram-18nm-samsung-peine-reduite-cinq-ans/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "Korea JoongAng Daily reports the appeal cut; no second independent report of the 5-year sentence found yet. Searched again 2026-12-10: only Korea JoongAng Daily (and a repost) report the 5-year appeal sentence."
+        }
+      ]
     },
     "https://www.kitguru.net/channel/generaltech/joao-silva/idc-warns-consumers-face-years-of-higher-smartphone-and-pc-prices/": {
       "verdict": "confirmed",
@@ -5748,12 +5848,23 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/computing-legend-chris-curry-passes-away-at-80-british-co-founder-of-acorn-computers-whose-engineers-would-go-on-to-develop-the-arm-architecture": {
-      "verdict": "rumor",
-      "note": "Only Tom's Hardware found for Chris Curry's death; his Acorn co-founder role is well documented.",
-      "checked": "2026-12-11",
+      "verdict": "confirmed",
+      "note": "The Register also reports Chris Curry's death at 80.",
+      "checked": "2026-12-14",
       "first": "2026-12-11",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "The Register: Chris Curry",
+          "url": "https://www.theregister.com/a/5315952"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware found for Chris Curry's death; his Acorn co-founder role is well documented."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/cyber-security/north-korean-fake-job-interview-hackers-leave-keylogger-database-open-security-researchers-discover-github-containing-source-code-revealing-how-operation-worked": {
       "verdict": "rumor",
@@ -5965,12 +6076,27 @@
       "history": []
     },
     "https://wccftech.com/gigabyte-teases-aorus-z990i-pro-mini-itx-motherboard-lga-1954/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no independent report found yet. Searched again 2026-12-13: no independent report.",
-      "checked": "2026-12-13",
+      "verdict": "confirmed",
+      "note": "Gigabyte's own teaser, also reported by Pause Hardware and TechNetBooks (reveal due 5 Jan 2027).",
+      "checked": "2026-12-14",
       "first": "2026-12-12",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Pause Hardware: AORUS Z990I PRO",
+          "url": "https://pausehardware.com/aorus-z990i-pro-carte-fille-mini-itx/"
+        },
+        {
+          "title": "TechNetBooks: Gigabyte teases AORUS Z990I Pro",
+          "url": "https://www.technetbooks.com/2026/12/gigabyte-teases-aorus-z990i-pro-mini.html"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Only one source so far: no independent report found yet. Searched again 2026-12-13: no independent report."
+        }
+      ]
     },
     "https://wccftech.com/msi-unveils-geforce-rtx-5070-12g-doctor-doom-edition-oc/": {
       "verdict": "rumor",
@@ -6048,9 +6174,9 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china": {
-      "verdict": "rumor",
-      "note": "Only Tom's Hardware so far for the 64-foot wall plan. Other outlets cover the Colossus power plant noise and an earlier $7M wall, not this plan.",
-      "checked": "2026-12-12",
+      "verdict": "confirmed",
+      "note": "The 64-foot noise wall around the Mississippi Colossus power plant is reported by CBS News, Bisnow and (per Unusual Whales) the WSJ.",
+      "checked": "2026-12-14",
       "first": "2026-12-12",
       "sources": [
         {
@@ -6060,9 +6186,23 @@
         {
           "title": "Planetizen: Mississippi town besieged by power plant noise",
           "url": "https://www.planetizen.com/news/2026/10/138591-i-cant-live-mississippi-town-besieged-power-plant-noise"
+        },
+        {
+          "title": "CBS News: Musk wall, Mississippi data center noise",
+          "url": "https://cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise"
+        },
+        {
+          "title": "Bisnow: 64-foot wall to buffer data center noise",
+          "url": "https://www.bisnow.com/news/national/data-center/elon-musk-building-64-foot-wall-to-buffer-his-mississippi-data-center-noise"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-12",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware so far for the 64-foot wall plan. Other outlets cover the Colossus power plant noise and an earlier $7M wall, not this plan."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium": {
       "verdict": "confirmed",
@@ -6099,9 +6239,9 @@
       "history": []
     },
     "https://wccftech.com/hackers-are-mass-exploiting-a-critical-windows-vulnerability-discovered-with-ai-forcing-microsoft-to-issue-another-emergency-security-update/": {
-      "verdict": "rumor",
-      "note": "December Patch Tuesday coverage confirms exploited zero-days, but an additional emergency update for this specific flaw was not found elsewhere.",
-      "checked": "2026-12-12",
+      "verdict": "confirmed",
+      "note": "Microsoft's emergency update for an actively exploited critical Windows Server IIS flaw (KB5143579) is reported by Guru3D, Thurrott and WinCentral. That the flaw was found with AI was not checked.",
+      "checked": "2026-12-14",
       "first": "2026-12-12",
       "sources": [
         {
@@ -6111,9 +6251,23 @@
         {
           "title": "TechRadar: December Patch Tuesday fixes 1,300 flaws",
           "url": "https://techradar.com/pro/security/december-patch-tuesday-fixes-1-300-flaws-as-uk-gov-asks-businesses-to-take-immediate-action-on-a-critical-vulnerability"
+        },
+        {
+          "title": "Guru3D: emergency updates for actively exploited IIS flaw",
+          "url": "https://www.guru3d.com/story/microsoft-issues-emergency-windows-11-and-windows-10-security-updates-for-actively-exploited-critical-iis-vulnerability/"
+        },
+        {
+          "title": "Thurrott: emergency Windows 11 updates",
+          "url": "https://www.thurrott.com/?p=341648"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-12",
+          "verdict": "rumor",
+          "note": "December Patch Tuesday coverage confirms exploited zero-days, but an additional emergency update for this specific flaw was not found elsewhere."
+        }
+      ]
     },
     "https://wccftech.com/samsung-us-2nm-production-threatened-tsmc-tesla-poaching/": {
       "verdict": "rumor",
@@ -6137,9 +6291,9 @@
       "history": []
     },
     "https://wccftech.com/gpt-6-3-astra-is-tipped-to-land-today-with-a-new-persistent-mode-that-keeps-codex-agents-working-until-the-job-is-done-as-openai-turns-to-china-for-its-consumer-device/": {
-      "verdict": "rumor",
-      "note": "Testing Catalog and Runtime Wire report the persistent mode in prep; Wccftech added \"Launched\" but no OpenAI page for GPT-6.3 Astra was found.",
-      "checked": "2026-12-12",
+      "verdict": "confirmed",
+      "note": "OpenAI's own page introduces GPT-6.3 Astra; VentureBeat, TestingCatalog and others report the launch with persistent mode.",
+      "checked": "2026-12-14",
       "first": "2026-12-12",
       "sources": [
         {
@@ -6149,9 +6303,23 @@
         {
           "title": "Runtime Wire: GPT-6.3 Astra rumors swirl",
           "url": "https://runtimewire.com/article/gpt-6-3-astra-rumors-swirl-as-openai-wires-persistent-agent-mode-into-codex"
+        },
+        {
+          "title": "OpenAI: Introducing GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "title": "VentureBeat: OpenAI launches GPT-6.3 Astra",
+          "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-12",
+          "verdict": "rumor",
+          "note": "Testing Catalog and Runtime Wire report the persistent mode in prep; Wccftech added \"Launched\" but no OpenAI page for GPT-6.3 Astra was found."
+        }
+      ]
     },
     "https://www.computerbase.de/news/mainboards/neue-desktop-cpus-asrock-feiert-drei-8-pin-stromstecker-fuer-nova-lake-und-nachfolger.100777/": {
       "verdict": "confirmed",
@@ -6750,6 +6918,237 @@
           "url": "https://www.pushsquare.com/news/2026/12/clutch-will-give-forza-horizon-6-a-run-for-its-money-in-march-on-ps5"
         }
       ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware found for the 2028 GPU and 125 kW CFD limit; searches only returned an FIA/AWS AI deal and Ferrari saying rules still stop GPUs.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "The Race: AI will help design future F1 cars (FIA/AWS)",
+          "url": "https://www.the-race.com/formula-1/ai-will-help-design-future-f1-cars-in-new-fia-aws-deal/"
+        },
+        {
+          "title": "TNW: Ferrari on F1 rules and GPUs",
+          "url": "https://thenextweb.com/news/ferrari-f1-gpus-ibm-fan-app-giorgetti-gitex"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff": {
+      "verdict": "rumor",
+      "note": "The Miami Cybercab launch with $5 rides is confirmed (NBC Miami, InsideEVs, TNW), but the cat standoff and Musk's promise were found only in Tom's Hardware.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "NBC Miami: Tesla launches Cybercab service in Miami with $5 rides",
+          "url": "https://www.nbcmiami.com/news/local/tesla-launches-cybercab-service-in-miami-with-5-rides/3899184/?noamp=mobile"
+        },
+        {
+          "title": "InsideEVs: Tesla Cybercab Miami launch",
+          "url": "https://insideevs.com/news/818487/tesla-cybercab-robotaxi-miami-launch/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware found for this Vaio P replacement SSD; other open-source SSD projects exist, but not this one.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "Hackster: open-source 1.8in ZIF IDE SSD (other project)",
+          "url": "https://www.hackster.io/news/this-custom-built-open-source-ssd-aims-to-fill-the-1-8-zif-ide-hard-drive-gap-in-vintage-computing-697279526cd7"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying": {
+      "verdict": "confirmed",
+      "note": "The Uniformation S10 printer with built-in washing and drying is real: 3DPrint.com, 3Dnatives and All3DP cover it; this is Tom's Hardware's own review.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "3DPrint.com: Uniformation S10 heads to Kickstarter",
+          "url": "https://3dprint.com/334652/uniformation-s10-heads-to-kickstarter-with-an-integrated-resin-printing-and-post-processing-system/"
+        },
+        {
+          "title": "3Dnatives: UniFormation S10",
+          "url": "https://www.3dnatives.com/en/uniformation-s10-resin-3d-printer-07102026/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/developer-boots-alibabas-qwen-ai-straight-from-a-16-gb-usb-stick-on-an-rtx-3090-at-105-tokens-per-second-no-windows-linux-or-cuda-required/": {
+      "verdict": "rumor",
+      "note": "Only Wccftech found for the USB-boot Qwen demo and the 105 tokens per second figure.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "Search: no other report found",
+          "url": "https://wccftech.com/rtx-3090-4-6x-token-generation-27b-llm-inference-optimizations/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/intel-arrow-lake-cpu-sales-surge-by-579-in-november-according-to-amazon-us-data/": {
+      "verdict": "rumor",
+      "note": "Only Wccftech found for the 579% November jump; other Amazon CPU sales reports (TechPowerUp, TechSpot, PC Guide) give different monthly figures and none this one.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "TechPowerUp: Intel CPUs return to Amazon top 10",
+          "url": "https://www.techpowerup.com/351891/intel-cpus-return-to-amazons-top-10-best-selling-list-after-months"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/despite-ddr5-spot-prices-dropping-by-10-retail-ram-prices-continue-to-soar/": {
+      "verdict": "rumor",
+      "note": "Falling DDR5 spot prices with retail kits still expensive is reported by PC Gamer, Notebookcheck and TechSpot, but the 10% figure and 'continue to soar' were found only in Wccftech.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "PC Gamer: five weeks of DDR5 spot price drops",
+          "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/"
+        },
+        {
+          "title": "TechSpot: memory prices finally falling but RAM remains unaffordable",
+          "url": "https://www.techspot.com/news/112030-memory-prices-finally-falling-but-ram-remain-unaffordable.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/googles-antigravity-ai-coding-tool-is-reportedly-wearing-down-ssds-with-one-user-recording-a-staggering-210tb-of-writes/": {
+      "verdict": "rumor",
+      "note": "A Google AI forum post by one user reports Antigravity writing about 30 GiB a day; the 210 TB figure was found only in Wccftech.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "Google AI forum: Antigravity writing ~30 GiB/day to SSD",
+          "url": "https://discuss.ai.google.dev/t/antigravity-is-quietly-writing-30-gib-day-to-my-ssd-a-wal-level-breakdown-of-where-it-goes/187421"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/ai-powered-investigation-uncovers-500-scientific-papers-presenting-randomly-generated-numbers-as-real-data-even-flagging-a-nobel-prize-winners-study/": {
+      "verdict": "rumor",
+      "note": "Only Wccftech found for this 500-paper investigation; searches returned only earlier reports on AI-generated fake papers.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "IEEE Spectrum: I used AI to fake a scientific paper",
+          "url": "https://spectrum.ieee.org/ai-generated-scientific-papers"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/amazon-ships-three-asus-rog-nuc-2025-rtx-5070-gaming-mini-pcs-155-dollars/": {
+      "verdict": "rumor",
+      "note": "A single customer's pricing-glitch order; no second report found. The ROG NUC 2025 line is real (Notebookcheck).",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "Notebookcheck: ROG NUC 2025 with RTX 5060 and 5070",
+          "url": "https://www.notebookcheck.net/Asus-releases-cheaper-ROG-NUC-2025-gaming-mini-PCs-globally-with-Nvidia-GeForce-RTX-5060-and-RTX-5070-GPUs.1092166.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/save-400-samsung-990-pro-4tb-ssd-amazon-deal/": {
+      "verdict": "rumor",
+      "note": "A shopping deal. The $400 discount was not checked and deal prices change quickly.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "PC Guide: 4TB Samsung 990 Pro Amazon deal",
+          "url": "https://www.pcguide.com/deals/beat-the-global-ssd-shortage-with-this-massive-4tb-samsung-990-pro-deal-on-amazon/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/huawei-vp-china-ai-scale-without-nvidia-gpus-llms-1t-to-10t-parameters-ascend-2027/": {
+      "verdict": "rumor",
+      "note": "Huawei's 10-trillion-parameter Ascend 960 SuperPod goal is reported (TechRadar, CRN Asia), but this VP's 2027 timeline was found only in Wccftech.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "TechRadar: Huawei Ascend 960 SuperPod aims for 10 trillion parameters",
+          "url": "https://www.techradar.com/pro/huawei-ascend-960-superpod-aims-to-surpass-nvidia-ai-hardware-in-china-960e-with-over-4-000-npus-and-an-upgraded-unifiedbus-interconnect-aims-for-10-trillion-parameters"
+        },
+        {
+          "title": "CRN Asia: Huawei outlines Ascend 960 roadmap",
+          "url": "https://www.crnasia.com/news/2026/artificial-intelligence/huawei-outlines-ascend-960-roadmap-and-million-processor-ai"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/gpt-6-3-astra-spider-man-browser-game/": {
+      "verdict": "rumor",
+      "note": "GPT-6.3 Astra is real (OpenAI), but the Spider-Man-style browser game demo was found only in Wccftech.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "OpenAI: Introducing GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/joao-silva/final-fantasy-vii-revelation-pc-specs-revealed-ahead-of-april-2027-launch/": {
+      "verdict": "confirmed",
+      "note": "PC requirements (including 250 GB SSD) are reported by RPG Site, Insider Gaming and TechSpot.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "RPG Site: FF7 Revelation PC system requirements",
+          "url": "https://www.rpgsite.net/news/21932-final-fantasy-vii-revelation-pc-system-requirements-minimum-ultra-ff7-recommended-ssd"
+        },
+        {
+          "title": "Insider Gaming: FF7 Revelation PC specs",
+          "url": "https://insider-gaming.com/final-fantasy-7-revelation-pc-specs-revealed"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/joao-silva/clair-obscur-expedition-33-announces-massive-80000-seat-concert/": {
+      "verdict": "confirmed",
+      "note": "The 80,000-seat Stade de France finale is reported by VGC, Instant Gaming and Actugaming.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [
+        {
+          "title": "VGC: Clair Obscur tour finale, largest video game concert",
+          "url": "https://www.videogameschronicle.com/news/clair-obscur-expedition-33-tour-finale-will-be-the-largest-ever-video-game-concert/"
+        },
+        {
+          "title": "Instant Gaming: last concert aims to draw 80,000 in Paris",
+          "url": "https://news.instant-gaming.com/en/articles/23532-the-last-clair-obscur-expedition-33-concert-aims-to-draw-80-000-people-in-paris"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-13-win-a-iiyama-red-eagle-gaming-monitor/": {
+      "verdict": "confirmed",
+      "note": "KitGuru's own competition; nothing to check.",
+      "checked": "2026-12-14",
+      "first": "2026-12-14",
+      "sources": [],
       "history": []
     }
   }
