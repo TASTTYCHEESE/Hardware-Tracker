@@ -1,6 +1,6 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "entries": [
     {
       "date": "2026-12",
@@ -145,6 +145,15 @@
       "status": "rumor",
       "note": "TrendForce says Intel will formally open its first Penang advanced-packaging plant in January 2027.",
       "source": "https://www.trendforce.com/news/2026/12/11/news-intel-sets-january-opening-for-penang-plant-inside-its-global-advanced-packaging-push/"
+    },
+    {
+      "date": "2027-02",
+      "title": "ISSCC 2027: Huawei custom HBM paper",
+      "category": "RAM",
+      "maker": "Huawei",
+      "status": "event",
+      "note": "Huawei to detail a 4,096-bit custom HBM design.",
+      "source": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
     }
   ]
 }

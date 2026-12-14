@@ -1,0 +1,78 @@
+{
+  "id": "daily-2026-12-14",
+  "type": "daily",
+  "date": "2026-12-14",
+  "title": "Quiet weekend: Huawei's custom HBM and steady prices",
+  "summary": "A slow weekend for launches. The one new item is Huawei's plan to show a custom 4,096-bit HBM design at ISSCC in February 2027. Prices barely moved; the cheapest RTX 5080 in Germany is still about 1,860 EUR.",
+  "takeaways": [
+    "No new GPU, CPU or RAM launches this weekend; buying conditions are unchanged.",
+    "RTX 5080 in Germany is flat at about 1,859 EUR (Geizhals).",
+    "Memory supply stays tight; the Samsung Q4 price-hike and 3070 Ti reports are still single-origin rumors."
+  ],
+  "sections": [
+    {
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Huawei to present a custom 4,096-bit, 64-channel HBM design at ISSCC in February 2027",
+          "detail": "Huawei's paper describes a hybrid-bonded stacked HBM with twice the interface width of HBM4, aimed at working around China's process limits. It is a paper at the conference, not a product launch.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware: Huawei custom HBM",
+              "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
+            },
+            {
+              "title": "TrendForce: Huawei custom HBM",
+              "url": "https://www.trendforce.com/news/2026-11-26/news-huawei-reportedly-set-to-unveil-custom-hbm-architecture-with-twice-hbm4s-interface-width-and-hybrid-bonding/"
+            },
+            {
+              "title": "TechRepublic: Huawei HBM",
+              "url": "https://www.techrepublic.com/article/news-huawei-high-bandwidth-memory-design-china-apac/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "category": "GPU",
+      "region": "DE",
+      "direction": "flat",
+      "change": "0% WoW",
+      "note": "Cheapest RTX 5080 1,858.89 EUR vs 1,859 EUR a day earlier."
+    }
+  ],
+  "alerts": [],
+  "prices": [
+    {
+      "model": "RTX 5080",
+      "category": "GPU",
+      "region": "DE",
+      "currency": "EUR",
+      "price": 1858.89,
+      "msrp": 999,
+      "date": "2026-12-14",
+      "source": "Geizhals (Zotac Solid Core OC, 29 offers)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tom's Hardware: Huawei custom HBM",
+      "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
+    },
+    {
+      "title": "TrendForce: Huawei custom HBM",
+      "url": "https://www.trendforce.com/news/2026-11-26/news-huawei-reportedly-set-to-unveil-custom-hbm-architecture-with-twice-hbm4s-interface-width-and-hybrid-bonding/"
+    },
+    {
+      "title": "TechRepublic: Huawei HBM",
+      "url": "https://www.techrepublic.com/article/news-huawei-high-bandwidth-memory-design-china-apac/"
+    },
+    {
+      "title": "Geizhals RTX 5080",
+      "url": "https://geizhals.de/?cat=gra16_512&xf=9816_08+11+5080"
+    }
+  ]
+}
