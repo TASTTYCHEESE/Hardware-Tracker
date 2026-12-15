@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T00:12:08Z",
+  "updated": "2026-12-15T12:30:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -5139,9 +5139,9 @@
       ]
     },
     "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out": {
-      "verdict": "rumor",
-      "note": "Only Tom's Hardware found with the 19% drop in 2025 retail SSD shipments. Earlier TrendForce data (14% fall in 2024) and Silicon Motion comments about a shrinking retail SSD market fit the trend, but the 19% figure has no second source yet.",
-      "checked": "2026-12-10",
+      "verdict": "unverified",
+      "note": "Only Tom's Hardware found with the 19% drop in 2025 retail SSD shipments. Earlier TrendForce data (14% fall in 2024) and Silicon Motion comments about a shrinking retail SSD market fit the trend, but the 19% figure has no second source yet. Still one source after 5 days.",
+      "checked": "2026-12-15",
       "first": "2026-12-10",
       "sources": [
         {
@@ -5153,12 +5153,18 @@
           "url": "https://www.tomshardware.com/pc-components/ssds/the-retail-ssd-market-has-almost-disappeared-says-silicon-motion-exec-pc-oems-are-buying-third-party-drives-as-direct-nand-supply-dries-up"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware found with the 19% drop in 2025 retail SSD shipments. Earlier TrendForce data (14% fall in 2024) and Silicon Motion comments about a shrinking retail SSD market fit the trend, but the 19% figure has no second source yet."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china": {
-      "verdict": "rumor",
-      "note": "Only Tom's Hardware found for the new ASML warning and the 16% revenue figure. NL Times reports analysts estimating about 10% revenue at risk from the US Match Act, a different number.",
-      "checked": "2026-12-10",
+      "verdict": "unverified",
+      "note": "Only Tom's Hardware found for the new ASML warning and the 16% revenue figure. NL Times reports analysts estimating about 10% revenue at risk from the US Match Act, a different number. Still one source after 5 days.",
+      "checked": "2026-12-15",
       "first": "2026-12-10",
       "sources": [
         {
@@ -5166,7 +5172,13 @@
           "url": "https://nltimes.nl/2026/11/30/analysts-asml-revenue-fall-10-percent-due-us-match-act"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware found for the new ASML warning and the 16% revenue figure. NL Times reports analysts estimating about 10% revenue at risk from the US Match Act, a different number."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting": {
       "verdict": "confirmed",
@@ -5228,9 +5240,9 @@
       "history": []
     },
     "https://wccftech.com/why-a-25-performance-jump-from-a0-to-b0-has-a-chip-veteran-doubting-openais-jalapeno-spin/": {
-      "verdict": "rumor",
-      "note": "OpenAI's Jalapeño chip and its published first results exist, but this is one analyst's opinion on the A0 to B0 25% gain; no second source found for that claim.",
-      "checked": "2026-12-10",
+      "verdict": "unverified",
+      "note": "OpenAI's Jalapeño chip and its published first results exist, but this is one analyst's opinion on the A0 to B0 25% gain; no second source found for that claim. Still one source after 5 days.",
+      "checked": "2026-12-15",
       "first": "2026-12-10",
       "sources": [
         {
@@ -5242,7 +5254,13 @@
           "url": "https://techradar.com/pro/openai-lifts-the-lid-on-its-in-house-jalapeno-chip-with-benchmarks-claiming-it-beats-nvidias-gb300"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "OpenAI's Jalapeño chip and its published first results exist, but this is one analyst's opinion on the A0 to B0 25% gain; no second source found for that claim."
+        }
+      ]
     },
     "https://wccftech.com/amd-takes-over-nvidia-in-both-gpu-share-and-revenue/": {
       "verdict": "corrected",
@@ -5325,12 +5343,18 @@
       ]
     },
     "https://wccftech.com/msi-hit-by-another-security-scare-as-customer-accounts-may-have-been-compromised-one-user-reports-unauthorized-login-from-russia/": {
-      "verdict": "rumor",
-      "note": "A single user's report, as the headline says; no second report or MSI statement found.",
-      "checked": "2026-12-10",
+      "verdict": "unverified",
+      "note": "A single user's report, as the headline says; no second report or MSI statement found. Still one source after 5 days.",
+      "checked": "2026-12-15",
       "first": "2026-12-10",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "A single user's report, as the headline says; no second report or MSI statement found."
+        }
+      ]
     },
     "https://wccftech.com/intel-core-ultra-9-4950k-obtains-up-to-13-percent-lead-over-285k-9950x/": {
       "verdict": "confirmed",
@@ -5499,9 +5523,9 @@
       ]
     },
     "https://www.computerbase.de/news/internet/open-source-router-os-openwrt-verkuerzt-sicherheits-support.100747/": {
-      "verdict": "rumor",
-      "note": "Only ComputerBase found for the shorter OpenWrt security support period; no OpenWrt announcement found.",
-      "checked": "2026-12-10",
+      "verdict": "unverified",
+      "note": "Only ComputerBase found for the shorter OpenWrt security support period; no OpenWrt announcement found. Still one source after 5 days.",
+      "checked": "2026-12-15",
       "first": "2026-12-10",
       "sources": [
         {
@@ -5509,15 +5533,27 @@
           "url": "https://openwrt.org/docs/guide-developer/security"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Only ComputerBase found for the shorter OpenWrt security support period; no OpenWrt announcement found."
+        }
+      ]
     },
     "https://www.computerbase.de/news/wirtschaft/rekordbuchungen-synopsys-fuer-die-entwicklung-schnellster-chips-gefragt-wie-nie.100737/": {
-      "verdict": "rumor",
-      "note": "Only ComputerBase found for Synopsys record bookings; its fiscal Q4 2026 release was not found yet.",
-      "checked": "2026-12-10",
+      "verdict": "unverified",
+      "note": "Only ComputerBase found for Synopsys record bookings; its fiscal Q4 2026 release was not found yet. Still one source after 5 days.",
+      "checked": "2026-12-15",
       "first": "2026-12-10",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Only ComputerBase found for Synopsys record bookings; its fiscal Q4 2026 release was not found yet."
+        }
+      ]
     },
     "https://www.computerbase.de/news/apps/nach-krypto-funden-claude-modelle-duerfen-verschluesselung-nicht-mehr-angreifen.100739/": {
       "verdict": "confirmed",
@@ -5577,12 +5613,18 @@
       ]
     },
     "https://www.kitguru.net/gaming/matthew-wilson/steams-back-end-may-have-revealed-3-upcoming-games-including-gta-6/": {
-      "verdict": "rumor",
-      "note": "A back-end data find, as the headline says ('may have'); only KitGuru found.",
-      "checked": "2026-12-10",
+      "verdict": "unverified",
+      "note": "A back-end data find, as the headline says ('may have'); only KitGuru found. Still one source after 5 days.",
+      "checked": "2026-12-15",
       "first": "2026-12-10",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "A back-end data find, as the headline says ('may have'); only KitGuru found."
+        }
+      ]
     },
     "https://www.computerbase.de/news/gehaeuse/fractal-design-torrent-2-gleiches-design-mit-rgb-und-groesseren-lueftern.100529/": {
       "verdict": "confirmed",
@@ -5655,12 +5697,18 @@
       ]
     },
     "https://www.tomshardware.com/tech-industry/big-tech/nvidia-creates-in-house-intelligence-team-to-try-to-beat-investigative-reporters-to-the-punch-general-counsel-tim-teter-hopes-gins-will-interdict-and-intercept-future-stories": {
-      "verdict": "rumor",
-      "note": "Only Tom's Hardware found for the new in-house intelligence team; Teter is Nvidia's general counsel, but no Nvidia statement or second report turned up.",
-      "checked": "2026-12-10",
+      "verdict": "unverified",
+      "note": "Only Tom's Hardware found for the new in-house intelligence team; Teter is Nvidia's general counsel, but no Nvidia statement or second report turned up. Still one source after 5 days.",
+      "checked": "2026-12-15",
       "first": "2026-12-10",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware found for the new in-house intelligence team; Teter is Nvidia's general counsel, but no Nvidia statement or second report turned up."
+        }
+      ]
     },
     "https://www.kitguru.net/gaming/matthew-wilson/injustice-3-leak-points-to-imminent-announcement/": {
       "verdict": "confirmed",
@@ -5778,8 +5826,8 @@
       ]
     },
     "https://wccftech.com/geforce-rtx-3070-ti-is-reportedly-making-a-comeback/": {
-      "verdict": "rumor",
-      "note": "Still a rumor: TechPowerUp, TechSpot, Guru3D and TechRadar all report the same unconfirmed production-restart claim; Nvidia has not confirmed.",
+      "verdict": "unverified",
+      "note": "Still a rumor: TechPowerUp, TechSpot, Guru3D and TechRadar all report the same unconfirmed production-restart claim; Nvidia has not confirmed. Still one source after 5 days.",
       "checked": "2026-12-15",
       "first": "2026-12-10",
       "sources": [
@@ -5804,7 +5852,13 @@
           "url": "https://techspot.com/news/114913-nvidia-could-bring-back-rtx-3070-ti-gpu.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Still a rumor: TechPowerUp, TechSpot, Guru3D and TechRadar all report the same unconfirmed production-restart claim; Nvidia has not confirmed."
+        }
+      ]
     },
     "https://wccftech.com/amd-rdna-5-gfx13-support-advances-with-more-mesa-27-0-updates/": {
       "verdict": "confirmed",
@@ -7478,6 +7532,178 @@
         }
       ],
       "history": []
+    },
+    "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts": {
+      "verdict": "rumor",
+      "note": "Samsung's HBM4E samples are official, but the March 2027 mass-production date appears only in press reports (Tom's Hardware, ComputerBase), likely from the same Korean source. No Samsung date found.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "Samsung HBM4E samples",
+          "url": "https://news.samsung.com/global/samsung-electronics-begins-shipment-of-industry-first-hbm4e-samples"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/arbeitsspeicher/teurer-hbm4e-speicher-samsung-startet-massenproduktion-drei-monate-frueher.100805/": {
+      "verdict": "rumor",
+      "note": "Same report as the Tom's Hardware story: mass production three months earlier. No Samsung statement found.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "Samsung HBM4E samples",
+          "url": "https://news.samsung.com/global/samsung-electronics-begins-shipment-of-industry-first-hbm4e-samples"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor": {
+      "verdict": "rumor",
+      "note": "Based on DeepSeek's own tests as reported by one outlet; no DeepSeek or Huawei statement found. A search found only an earlier Notebookcheck item on DeepSeek running on Huawei chips.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "Notebookcheck: DeepSeek on Huawei AI chips",
+          "url": "https://notebookcheck.net/DeepSeek-hits-138-tokens-per-second-on-Huawei-AI-chips-in-real-world-deployment.1465757.0.html"
+        }
+      ]
+    },
+    "https://wccftech.com/deepseek-built-an-internal-benchmark-that-tests-how-well-v4-1-flash-writes-indispensable-code-for-huaweis-ascend-950dt-accelerators-amidst-chinas-ai-chip-push/": {
+      "verdict": "rumor",
+      "note": "Based on DeepSeek's own tests as reported by one outlet; no DeepSeek or Huawei statement found. A search found only an earlier Notebookcheck item on DeepSeek running on Huawei chips.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "Notebookcheck: DeepSeek on Huawei AI chips",
+          "url": "https://notebookcheck.net/DeepSeek-hits-138-tokens-per-second-on-Huawei-AI-chips-in-real-world-deployment.1465757.0.html"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/ssds/14-year-old-ocz-vertex-3-ssd-still-reports-100-percent-health-after-33-3tb-of-data-written-25nm-mlc-flash-has-used-less-than-5-percent-of-its-rated-endurance": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware and Wccftech both report the same single test; no independent report found.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": []
+    },
+    "https://wccftech.com/ocz-vertex-3-240-gb-ssd-survives-14-years-with-33-tb-of-writes/": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware and Wccftech both report the same single test; no independent report found.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": []
+    },
+    "https://wccftech.com/memory-psu-cooler-manufacturers-gear-up-for-intel-nova-lake-cpus/": {
+      "verdict": "rumor",
+      "note": "Triple 8-pin CPU power for Nova Lake is confirmed by Seasonic and ASRock (Guru3D, OC3D), but the 10,000 MT/s DDR5 figure was not found elsewhere; Intel officially lists DDR5-8000.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "Seasonic triple EPS 8-pin for Nova Lake",
+          "url": "https://www.guru3d.com/story/seasonic-prepares-prime-power-supplies-for-intel-nova-lakes-cpus-with-triple-eps-8pin-connectors/"
+        },
+        {
+          "title": "ASRock 3x 8-pin on Z990",
+          "url": "https://overclock3d.net/news/cpu_mainboard/big-power-asrock-confirms-3x-8-pin-cpu-power-for-all-z990-motherboards/"
+        }
+      ]
+    },
+    "https://wccftech.com/nvidia-tensorrt-llm-nemo-rl-become-engines-that-accelerate-vera-rubin-in-rl-training/": {
+      "verdict": "rumor",
+      "note": "Only Wccftech found; MLPerf v6.1 results were not checked against MLCommons.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": []
+    },
+    "https://wccftech.com/elon-musk-teases-1-8t-parameter-looped-grok-model-as-bill-ackman-says-he-wouldnt-bet-against-elon-on-any-aspect-of-his-business/": {
+      "verdict": "rumor",
+      "note": "Musk's own tease reported by one outlet; no model released or independently confirmed.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/grafikkarten/amd-radeon-bsi-warnt-vor-schwachstellen-im-video-bios-updates-stehen-bereit.100817/": {
+      "verdict": "confirmed",
+      "note": "AMD published a video BIOS security bulletin and Born City also reports the BSI warning.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "AMD Video BIOS Vulnerabilities",
+          "url": "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-6023.html"
+        },
+        {
+          "title": "Born City: BSI warns of AMD video BIOS flaws",
+          "url": "https://borncity.com/news/amd-video-bios-bsi-warnt-vor-luecken-mit-code-ausfuehrung-auf-rx-7000/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/storage/seagate-festplattenproduktion-fuer-2027-ist-bereits-ausverkauft.100813/": {
+      "verdict": "confirmed",
+      "note": "Seagate's 2027 sell-out is reported by Tom's Hardware and ITPro.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Seagate sold out through 2028",
+          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-to-start-qualifying-record-setting-50tb-hdds-in-2027-most-drives-are-sold-out-through-2028"
+        },
+        {
+          "title": "ITPro: AI helps Seagate sell out",
+          "url": "https://www.itpro.com/technology/artificial-intelligence/ai-helps-seagate-sell-out-of-exabyte-hard-drives"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/wirtschaft/nach-cyberangriff-britische-kernfusionsbehoerde-schaltet-microsoft-dienste-ab.100820/": {
+      "verdict": "confirmed",
+      "note": "UKAEA confirmed a cyber incident and closed some Microsoft services (Al Jazeera, Arab News).",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident"
+        },
+        {
+          "title": "Arab News",
+          "url": "https://www.arabnews.pk/world/uk-atomic-energy-authority-hit-by-cyber-incident-3009810"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/apps/claude-fuer-den-desktop-anthropic-testet-gemeinsame-oberflaeche-fuer-chat-und-code.100801/": {
+      "verdict": "confirmed",
+      "note": "Anthropic's own docs describe a unified Claude app; TestingCatalog also reports it.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "Anthropic docs: unified Claude",
+          "url": "https://claude.com/docs/third-party/claude-desktop/unified-claude"
+        },
+        {
+          "title": "TestingCatalog",
+          "url": "https://testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/apps/character-ai-insolvent-wenn-intimste-gespraeche-mit-der-ki-zum-verkauf-stehen.100810/": {
+      "verdict": "confirmed",
+      "note": "Character.AI's bankruptcy and chat-data sale are reported by Bloomberg Law and Malwarebytes.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/litigation/character-ais-bankruptcy-chat-data-sale-is-privacy-nightmare"
+        },
+        {
+          "title": "Malwarebytes",
+          "url": "https://malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it"
+        }
+      ]
     }
   }
 }
