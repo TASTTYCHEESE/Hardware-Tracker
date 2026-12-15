@@ -1,0 +1,61 @@
+{
+  "id": "daily-2026-12-15",
+  "type": "daily",
+  "date": "2026-12-15",
+  "title": "Quiet Tuesday: PC makers brace for a memory-driven slump",
+  "summary": "Little new broke in the last day, and the search tools returned mostly older stories, so this recap is thin on purpose. The two items kept are from 9 December and are confirmed by the companies' own filings or statements. No prices were added because none could be checked on a live listing today.",
+  "takeaways": [
+    "Intel expects the PC market to shrink in 2027 because of memory costs, so do not wait for RAM or prebuilt prices to ease soon.",
+    "Samsung is spending heavily on AI data-center cooling, which says where its money is going rather than into consumer parts."
+  ],
+  "sections": [
+    {
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Intel expects a double-digit PC market decline in 2027 as memory prices keep climbing",
+          "detail": "Intel told investors on 9 December that rising memory prices will weigh on PC demand into 2027, while server CPU demand is outrunning its manufacturing capacity. Older item, kept because it frames the current RAM market.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TechPowerUp",
+              "url": "https://techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb"
+            },
+            {
+              "title": "TechRadar",
+              "url": "https://techradar.com/pro/intel-expects-pc-demand-to-slump-in-2027-as-server-cpu-demand-outstrips-its-manufacturing-capacity"
+            }
+          ]
+        },
+        {
+          "headline": "Samsung agrees to buy data-center cooling firm Modexus for $14.5 billion",
+          "detail": "Announced 9 December and described as Samsung's largest acquisition. Closing is expected in mid-2027.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Modexus SEC 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm"
+            },
+            {
+              "title": "Network World",
+              "url": "https://networkworld.com/article/4259391/samsung-lays-out-for-14-5b-for-data-center-cooling-specialists-modexus.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "alerts": [],
+  "prices": [],
+  "sources": [
+    {
+      "title": "TechPowerUp",
+      "url": "https://techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb"
+    },
+    {
+      "title": "Network World",
+      "url": "https://networkworld.com/article/4259391/samsung-lays-out-for-14-5b-for-data-center-cooling-specialists-modexus.html"
+    }
+  ]
+}
