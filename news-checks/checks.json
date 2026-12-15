@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:12:20Z",
+  "updated": "2026-12-15T00:12:08Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -3967,7 +3967,8 @@
           "title": "The Register: Micron cuts Crucial",
           "url": "https://www.theregister.com/2025/12/03/micron_cuts_crucial/"
         }
-      ]
+      ],
+      "history": []
     },
     "https://wccftech.com/huawei-ascend-960dt-980-roadmap-q1-2027-outpace-nvidia-rubin/": {
       "verdict": "confirmed",
@@ -3987,7 +3988,8 @@
           "title": "Tom's Hardware: Huawei details AI accelerator roadmap",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huawei-details-ai-accelerator-roadmap-pulls-in-next-generation-ascend-npus-by-quarters-fp4-performance-of-the-ascend-960pr-doubles-expectations"
         }
-      ]
+      ],
+      "history": []
     },
     "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/": {
       "verdict": "unverified",
@@ -4053,7 +4055,8 @@
           "title": "Engadget: AMD will bring FSR 4.1 to older GPUs",
           "url": "https://engadget.com/2173003/amd-will-bring-its-next-generation-fsr-41-upscaling-tech-to-older-gpus"
         }
-      ]
+      ],
+      "history": []
     },
     "https://wccftech.com/intel-becomes-the-only-foundry-able-to-mass-produce-9x-reticle-packages-spanning-120-x-120-mm-with-240-x-240-mm-quarter-panel-designs-in-development/": {
       "verdict": "confirmed",
@@ -4069,7 +4072,8 @@
           "title": "Tom's Hardware: Analyzing Intel's EMIB and Foveros roadmaps",
           "url": "https://tomshardware.com/tech-industry/semiconductors/analyzing-intels-emib-and-foveros-advanced-packaging-roadmaps-how-intel-plans-to-scale-chips-in-every-direction"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge": {
       "verdict": "unverified",
@@ -4174,7 +4178,8 @@
           "title": "Neowin: WireGuard's creator is already working on a post-quantum v2",
           "url": "https://www.neowin.net/news/wireguards-creator-is-already-working-on-a-post-quantum-v2/"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.computerbase.de/news/audio-video-foto/netflix-glownet-ki-macht-aus-8-bit-videos-4k-hdr-material-mit-16-bit.100685/": {
       "verdict": "confirmed",
@@ -4190,7 +4195,8 @@
           "title": "StartupHub: Netflix GlowNet rebuilds the pixels your video lost",
           "url": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/netflix-glownet-rebuilds-the-pixels-your-video-lost"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.computerbase.de/news/gaming/im-kampf-gegen-gta-6-fuer-pc-take-two-laesst-inzwischen-fast-14-000-repos-sperren.100683/": {
       "verdict": "unverified",
@@ -5010,11 +5016,18 @@
       ]
     },
     "https://www.computerbase.de/news/wirtschaft/geheime-auflagen-seitens-china-wie-sich-exportvorgaben-mit-nvidia-chips-umgehen-liessen.100716/": {
-      "verdict": "rumor",
-      "note": "Only one report found for the details of these Chinese conditions. Ways Chinese firms get around US export rules are widely reported, but no second report of this specific claim.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up. Only one report found for the details of these Chinese conditions. Ways Chinese firms get around US export rules are widely reported, but no second report of this specific claim.",
+      "checked": "2026-12-15",
       "first": "2026-12-09",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Only one report found for the details of these Chinese conditions. Ways Chinese firms get around US export rules are widely reported, but no second report of this specific claim."
+        }
+      ]
     },
     "https://wccftech.com/intel-core-ultra-9-4950k-with-28-cores-spotted-at-geekbench/": {
       "verdict": "confirmed",
@@ -5088,9 +5101,9 @@
       "history": []
     },
     "https://wccftech.com/alibabas-free-qwen4-ai-now-runs-at-a-blistering-710-tokens-per-second-on-an-rtx-5090-while-even-the-rtx-3060-manages-77/": {
-      "verdict": "rumor",
-      "note": "Only one report found for the 710 tokens per second figure; HWBusters has separate Qwen4 RTX 5090 tests but not this number.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up. Only one report found for the 710 tokens per second figure; HWBusters has separate Qwen4 RTX 5090 tests but not this number.",
+      "checked": "2026-12-15",
       "first": "2026-12-09",
       "sources": [
         {
@@ -5098,12 +5111,18 @@
           "url": "https://hwbusters.com/systems/qwen4-benchmarks-dgx-spark-rtx-5090/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Only one report found for the 710 tokens per second figure; HWBusters has separate Qwen4 RTX 5090 tests but not this number."
+        }
+      ]
     },
     "https://wccftech.com/smic-co-founder-says-china-chip-industry-will-match-us-by-2032/": {
-      "verdict": "rumor",
-      "note": "Only one report found; this is a prediction by one person, and no other outlet was found carrying the 2032 claim.",
-      "checked": "2026-12-09",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up. Only one report found; this is a prediction by one person, and no other outlet was found carrying the 2032 claim.",
+      "checked": "2026-12-15",
       "first": "2026-12-09",
       "sources": [
         {
@@ -5111,7 +5130,13 @@
           "url": "https://www.scmp.com/tech/big-tech/article/3096152/chip-maker-smics-founder-says-optimistic-china-can-catch-us"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Only one report found; this is a prediction by one person, and no other outlet was found carrying the 2032 claim."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out": {
       "verdict": "rumor",
@@ -5127,7 +5152,8 @@
           "title": "Tom's Hardware: retail SSD market has almost disappeared",
           "url": "https://www.tomshardware.com/pc-components/ssds/the-retail-ssd-market-has-almost-disappeared-says-silicon-motion-exec-pc-oems-are-buying-third-party-drives-as-direct-nand-supply-dries-up"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china": {
       "verdict": "rumor",
@@ -5139,7 +5165,8 @@
           "title": "NL Times: analysts, ASML revenue could fall 10 percent due to US Match Act",
           "url": "https://nltimes.nl/2026/11/30/analysts-asml-revenue-fall-10-percent-due-us-match-act"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting": {
       "verdict": "confirmed",
@@ -5159,7 +5186,8 @@
           "title": "AP via NY1: Nvidia misses an SEC deadline",
           "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/04/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs"
         }
-      ]
+      ],
+      "history": []
     },
     "https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks/": {
       "verdict": "confirmed",
@@ -5175,7 +5203,8 @@
           "title": "noobfeed: DirectX 12 cross-vendor neural rendering, Shader Model 6.10",
           "url": "https://www.noobfeed.com/hardware/directx-12-neural-rendering-shader-model-6-10"
         }
-      ]
+      ],
+      "history": []
     },
     "https://wccftech.com/spacex-cfo-brett-johnsen-says-orbital-compute-will-become-cheaper-than-compute-on-earth-with-enormous-amount-of-space-compute-meaningfully-starting-in-2029/": {
       "verdict": "confirmed",
@@ -5195,7 +5224,8 @@
           "title": "Webull: SpaceX exec Bret Johnsen, operating cost in space is zero",
           "url": "https://www.webull.com/news/15974107771814912"
         }
-      ]
+      ],
+      "history": []
     },
     "https://wccftech.com/why-a-25-performance-jump-from-a0-to-b0-has-a-chip-veteran-doubting-openais-jalapeno-spin/": {
       "verdict": "rumor",
@@ -5211,7 +5241,8 @@
           "title": "TechRadar: OpenAI lifts the lid on Jalapeño",
           "url": "https://techradar.com/pro/openai-lifts-the-lid-on-its-in-house-jalapeno-chip-with-benchmarks-claiming-it-beats-nvidias-gb300"
         }
-      ]
+      ],
+      "history": []
     },
     "https://wccftech.com/amd-takes-over-nvidia-in-both-gpu-share-and-revenue/": {
       "verdict": "corrected",
@@ -5263,7 +5294,8 @@
           "title": "TrendForce: 512Gb TLC wafer spot prices fall 8-18%",
           "url": "https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/"
         }
-      ]
+      ],
+      "history": []
     },
     "https://wccftech.com/hwinfo-adds-early-nvidia-rubin-gpu-support/": {
       "verdict": "confirmed",
@@ -5297,7 +5329,8 @@
       "note": "A single user's report, as the headline says; no second report or MSI statement found.",
       "checked": "2026-12-10",
       "first": "2026-12-10",
-      "sources": []
+      "sources": [],
+      "history": []
     },
     "https://wccftech.com/intel-core-ultra-9-4950k-obtains-up-to-13-percent-lead-over-285k-9950x/": {
       "verdict": "confirmed",
@@ -5340,14 +5373,31 @@
           "title": "Newegg PG34QSR listing",
           "url": "https://www.newegg.com/p/N82E16824028010"
         }
-      ]
+      ],
+      "history": []
     },
     "https://wccftech.com/asrock-brings-support-for-raptor-lake-next-s-to-z790/": {
-      "verdict": "rumor",
-      "note": "Only Wccftech found for the Z790 BIOS support for Raptor Lake Next-S; no ASRock BIOS notes found.",
-      "checked": "2026-12-10",
+      "verdict": "confirmed",
+      "note": "Confirmed: ASRock's BIOS updates are reported by TechPowerUp, OC3D and Guru3D.",
+      "checked": "2026-12-15",
       "first": "2026-12-10",
-      "sources": []
+      "sources": [
+        {
+          "title": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355668/asrock-z790-boards-get-bios-support-for-upcoming-processors"
+        },
+        {
+          "title": "OC3D",
+          "url": "https://overclock3d.net/news/cpu_mainboard/asrock-confirms-upcoming-processors-for-intel-z790-motherboards/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "Only Wccftech found for the Z790 BIOS support for Raptor Lake Next-S; no ASRock BIOS notes found."
+        }
+      ]
     },
     "https://wccftech.com/chinas-deepseek-and-minimax-are-now-holding-back-their-most-powerful-ai-capabilities-over-fears-they-could-compromise-internet-security/": {
       "verdict": "confirmed",
@@ -5367,7 +5417,8 @@
           "title": "The Star: China's top AI firms limit cyber capabilities",
           "url": "https://www.thestar.com.my/tech/tech-news/2026/11/17/chinas-top-ai-firms-limit-cyber-capabilities-in-latest-models"
         }
-      ]
+      ],
+      "history": []
     },
     "https://wccftech.com/playstation-discs-ending-january-2028-reorders-caveat/": {
       "verdict": "confirmed",
@@ -5387,7 +5438,8 @@
           "title": "KitGuru: Sony confirms cut-off date for physical discs",
           "url": "https://www.kitguru.net/tech-news/mustafa-mahmoud/sony-confirms-its-cut-off-date-for-physical-playstation-game-disc-submissions/"
         }
-      ]
+      ],
+      "history": []
     },
     "https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products/": {
       "verdict": "confirmed",
@@ -5403,7 +5455,8 @@
           "title": "Guru3D: Microsoft fixes record 1,413 vulnerabilities in October",
           "url": "https://www.guru3d.com/story/microsoft-fixes-record-1413-vulnerabilities-in-october-2026-patch-tuesday/"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.computerbase.de/news/betriebssysteme/dezember-patchday-mehr-sicherheitsluecken-in-einem-monat-als-im-alten-rekordjahr.100733/": {
       "verdict": "confirmed",
@@ -5419,7 +5472,8 @@
           "title": "Guru3D: record 1,413 vulnerabilities in October",
           "url": "https://www.guru3d.com/story/microsoft-fixes-record-1413-vulnerabilities-in-october-2026-patch-tuesday/"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.computerbase.de/news/storage/p7-wanderer-samsung-haftet-duenne-usb4-ssd-ans-creator-smartphone.100743/": {
       "verdict": "confirmed",
@@ -5454,14 +5508,16 @@
           "title": "OpenWrt security guide",
           "url": "https://openwrt.org/docs/guide-developer/security"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.computerbase.de/news/wirtschaft/rekordbuchungen-synopsys-fuer-die-entwicklung-schnellster-chips-gefragt-wie-nie.100737/": {
       "verdict": "rumor",
       "note": "Only ComputerBase found for Synopsys record bookings; its fiscal Q4 2026 release was not found yet.",
       "checked": "2026-12-10",
       "first": "2026-12-10",
-      "sources": []
+      "sources": [],
+      "history": []
     },
     "https://www.computerbase.de/news/apps/nach-krypto-funden-claude-modelle-duerfen-verschluesselung-nicht-mehr-angreifen.100739/": {
       "verdict": "confirmed",
@@ -5481,7 +5537,8 @@
           "title": "The Decoder: Mythos found vulnerabilities in cryptographic algorithms",
           "url": "https://the-decoder.com/anthropic-says-its-mythos-model-found-vulnerabilities-in-cryptographic-algorithms-that-secure-the-internet/"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.kitguru.net/components/cooling/joao-silva/thermaltake-unveils-wb360-s-360mm-aio-with-wood-grain-finish/": {
       "verdict": "confirmed",
@@ -5493,7 +5550,8 @@
           "title": "Guru3D: Thermaltake WB360-S",
           "url": "https://www.guru3d.com/story/thermaltake-wb360s-aio-combines-a-woodgrain-look-with-a-pump-display/"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.kitguru.net/peripherals/monitors/joao-silva/philips-adds-320hz-oled-display-to-evnia-lineup/": {
       "verdict": "confirmed",
@@ -5523,7 +5581,8 @@
       "note": "A back-end data find, as the headline says ('may have'); only KitGuru found.",
       "checked": "2026-12-10",
       "first": "2026-12-10",
-      "sources": []
+      "sources": [],
+      "history": []
     },
     "https://www.computerbase.de/news/gehaeuse/fractal-design-torrent-2-gleiches-design-mit-rgb-und-groesseren-lueftern.100529/": {
       "verdict": "confirmed",
@@ -5535,7 +5594,8 @@
           "title": "KitGuru: Fractal Design Torrent 2 review",
           "url": "https://www.kitguru.net/components/cases/leo-waldock/fractal-design-torrent-2-review-big-changes/"
         }
-      ]
+      ],
+      "history": []
     },
     "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement": {
       "verdict": "confirmed",
@@ -5668,17 +5728,31 @@
       "history": []
     },
     "https://wccftech.com/gigabyte-chairman-says-firm-will-vet-customers-before-building-servers-after-restricted-nvidia-blackwell-unit-allegedly-surfaced-in-shanghai-data-center/": {
-      "verdict": "rumor",
-      "note": "The Shanghai Blackwell rack incident is confirmed by TrendForce and others, but the chairman's vetting pledge is so far only found in this one report.",
-      "checked": "2026-12-10",
+      "verdict": "confirmed",
+      "note": "Confirmed: TechSpot and TrendForce both report Gigabyte's statement on the Shanghai rack and customer vetting.",
+      "checked": "2026-12-15",
       "first": "2026-12-10",
       "sources": [
         {
           "title": "TrendForce: Gigabyte says Shanghai GB300 rack was Malaysian customer sample",
           "url": "https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen"
+        },
+        {
+          "title": "TechSpot",
+          "url": "https://www.techspot.com/news/114769-gigabyte-server-banned-nvidia-chips-found-shanghai-shipped.html"
+        },
+        {
+          "title": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-10",
+          "verdict": "rumor",
+          "note": "The Shanghai Blackwell rack incident is confirmed by TrendForce and others, but the chairman's vetting pledge is so far only found in this one report."
+        }
+      ]
     },
     "https://wccftech.com/msi-confirms-mpg-z990-carbon-wifi-7-for-nova-lake-s/": {
       "verdict": "confirmed",
@@ -5705,8 +5779,8 @@
     },
     "https://wccftech.com/geforce-rtx-3070-ti-is-reportedly-making-a-comeback/": {
       "verdict": "rumor",
-      "note": "No other source found for RTX 3070 Ti; other outlets only report the RTX 3060 12GB returning in China. Searched again 2026-12-13: Guru3D, TweakTown, TechPowerUp and Club386 report the same rumor, with no Nvidia confirmation.",
-      "checked": "2026-12-13",
+      "note": "Still a rumor: TechPowerUp, TechSpot, Guru3D and TechRadar all report the same unconfirmed production-restart claim; Nvidia has not confirmed.",
+      "checked": "2026-12-15",
       "first": "2026-12-10",
       "sources": [
         {
@@ -5720,6 +5794,14 @@
         {
           "title": "TechPowerUp: Nvidia rumored to restart RTX 3070 Ti production",
           "url": "https://www.techpowerup.com/355681/nvidia-rumored-to-restart-geforce-rtx-3070-ti-production"
+        },
+        {
+          "title": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355681/nvidia-rumored-to-restart-geforce-rtx-3070-ti-production"
+        },
+        {
+          "title": "TechSpot",
+          "url": "https://techspot.com/news/114913-nvidia-could-bring-back-rtx-3070-ti-gpu.html"
         }
       ],
       "history": []
@@ -6083,12 +6165,27 @@
       "history": []
     },
     "https://wccftech.com/core-ultra-9-4970k-bfc-leaks-geekbench-58-percent-faster-multi-core/": {
-      "verdict": "rumor",
-      "note": "Searched again 2026-12-13: HotHardware and Guru3D also report the 4970K BFC leak, but all trace to the same leaked listings; the Geekbench 58% figure is not confirmed.",
-      "checked": "2026-12-13",
+      "verdict": "confirmed",
+      "note": "Confirmed as a leak: TechPowerUp, TweakTown, OC3D and HotHardware all report the Geekbench 7 listing. It is a leaked benchmark, not an official result.",
+      "checked": "2026-12-15",
       "first": "2026-12-12",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355735/intel-core-ultra-9-4970k-bfc-shows-up-in-geekbench-7-beats-ryzen-9-9950x3d2-in-single-core"
+        },
+        {
+          "title": "TweakTown",
+          "url": "https://www.tweaktown.com/news/115246/intel-core-ultra-9-4970k-bfc-beats-the-285k-by-20-percent-in-leaked-geekbench-7-single-core-tests-despite-lower-clocks/index.html"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Searched again 2026-12-13: HotHardware and Guru3D also report the 4970K BFC leak, but all trace to the same leaked listings; the Geekbench 58% figure is not confirmed."
+        }
+      ]
     },
     "https://wccftech.com/gigabyte-teases-aorus-z990i-pro-mini-itx-motherboard-lga-1954/": {
       "verdict": "confirmed",
@@ -6114,12 +6211,27 @@
       ]
     },
     "https://wccftech.com/msi-unveils-geforce-rtx-5070-12g-doctor-doom-edition-oc/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no independent report found yet. Searched again 2026-12-13: no MSI page or other report.",
-      "checked": "2026-12-13",
+      "verdict": "confirmed",
+      "note": "Confirmed: TechPowerUp, OC3D, Club386 and KitGuru report the card.",
+      "checked": "2026-12-15",
       "first": "2026-12-12",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "TechPowerUp",
+          "url": "https://techpowerup.com/355743/msis-rtx-5070-doctor-doom-edition-arrives-ahead-of-avengers-doomsday"
+        },
+        {
+          "title": "OC3D",
+          "url": "https://overclock3d.net/news/gpu-displays/msi-launches-its-rtx-5070-doctor-doom-edition-gpu/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Only one source so far: no independent report found yet. Searched again 2026-12-13: no MSI page or other report."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin": {
       "verdict": "confirmed",
@@ -7040,9 +7152,9 @@
       "history": []
     },
     "https://wccftech.com/despite-ddr5-spot-prices-dropping-by-10-retail-ram-prices-continue-to-soar/": {
-      "verdict": "rumor",
-      "note": "Falling DDR5 spot prices with retail kits still expensive is reported by PC Gamer, Notebookcheck and TechSpot, but the 10% figure and 'continue to soar' were found only in Wccftech.",
-      "checked": "2026-12-14",
+      "verdict": "confirmed",
+      "note": "The trend is confirmed: TechSpot and PC Gamer report DDR5 spot prices falling while retail kits stay expensive. The exact 10% figure was not independently seen.",
+      "checked": "2026-12-15",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7052,9 +7164,23 @@
         {
           "title": "TechSpot: memory prices finally falling but RAM remains unaffordable",
           "url": "https://www.techspot.com/news/112030-memory-prices-finally-falling-but-ram-remain-unaffordable.html"
+        },
+        {
+          "title": "TechSpot: memory prices finally falling but RAM remains unaffordable",
+          "url": "https://www.techspot.com/news/112030-memory-prices-finally-falling-but-ram-remain-unaffordable.html"
+        },
+        {
+          "title": "PC Gamer: five weeks of DDR5 spot price drops",
+          "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "Falling DDR5 spot prices with retail kits still expensive is reported by PC Gamer, Notebookcheck and TechSpot, but the 10% figure and 'continue to soar' were found only in Wccftech."
+        }
+      ]
     },
     "https://wccftech.com/googles-antigravity-ai-coding-tool-is-reportedly-wearing-down-ssds-with-one-user-recording-a-staggering-210tb-of-writes/": {
       "verdict": "rumor",
@@ -7258,14 +7384,97 @@
       "history": []
     },
     "https://www.computerbase.de/news/prozessoren/starke-single-core-leistung-intel-core-ultra-9-4970k-bfc-erstmals-im-geekbench.100796/": {
-      "verdict": "rumor",
-      "note": "Geekbench leak of an unreleased Intel chip; TechPowerUp and Wccftech cover the same leak, so it is still one source. Intel has not confirmed.",
-      "checked": "2026-12-14",
+      "verdict": "confirmed",
+      "note": "Confirmed as a leak: TechPowerUp, TweakTown and HotHardware report the same Geekbench listing.",
+      "checked": "2026-12-15",
       "first": "2026-12-14",
       "sources": [
         {
           "title": "TechPowerUp: Core Ultra 9 4970K BFC in Geekbench 7",
           "url": "https://www.techpowerup.com/355735/intel-core-ultra-9-4970k-bfc-shows-up-in-geekbench-7-beats-ryzen-9-9950x3d2-in-single-core"
+        },
+        {
+          "title": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355735/intel-core-ultra-9-4970k-bfc-shows-up-in-geekbench-7-beats-ryzen-9-9950x3d2-in-single-core"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "Geekbench leak of an unreleased Intel chip; TechPowerUp and Wccftech cover the same leak, so it is still one source. Intel has not confirmed."
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu": {
+      "verdict": "confirmed",
+      "note": "Native DDR5-8000 support for Nova Lake-S is backed by earlier TechPowerUp, TweakTown and Wccftech reports. The \"32GB kits start at $710\" price was not independently checked.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "TechPowerUp: Nova Lake-S with B960 and DDR5-8000",
+          "url": "https://www.techpowerup.com/347256/intel-nova-lake-s-appears-with-b960-chipset-and-support-for-ddr5-8000"
+        },
+        {
+          "title": "TweakTown: Nova Lake-S native DDR5-8000",
+          "url": "https://www.tweaktown.com/news/105834/intels-new-nova-lake-desktop-cpus-to-natively-support-ddr5-8000-up-36-pcie-gen5-lanes/index.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2": {
+      "verdict": "rumor",
+      "note": "Only one source so far for the 830x figure. TSMC's CoWoS roadmap with 24 HBM stacks by 2029 is reported by TrendForce and Tom's Hardware, but no other report of the 830x number was found.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "TrendForce: TSMC CoWoS with 24 HBM stacks in 2029",
+          "url": "https://www.trendforce.com/news/2026/05/14/news-tsmc-sees-ai-wafer-demand-rising-11x-from-2022-2026-targets-cowos-with-24-hbm-stacks-in-2029/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no other report of the tripled hardware cost or $13 million figure was found; earlier coverage only covers AI scraper strain.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "The Register: Wikimedia bemoans AI bot bandwidth burden (2025)",
+          "url": "https://www.theregister.com/2025/04/03/wikimedia_foundation_bemoans_bot_bandwidth/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/channel/generaltech/joao-silva/thermal-grizzly-introduces-gpu-protecting-wirebalance-cable/": {
+      "verdict": "rumor",
+      "note": "Only one source so far. TechPowerUp reports a different Thermal Grizzly product (WireView II Phanteks Edition with passive load balancing), but nothing named WireBalance was found.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "TechPowerUp: WireView II Phanteks Edition",
+          "url": "https://techpowerup.com/355741/thermal-grizzlys-wireview-ii-phanteks-edition-adds-passive-load-balancing-for-16-pin-connectors"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/components/graphic-cards/joao-silva/msi-has-doctor-doom-themed-rtx-5070-graphics-card-coming-out/": {
+      "verdict": "confirmed",
+      "note": "TechPowerUp, OC3D and Club386 all report the MSI RTX 5070 Doctor Doom Edition.",
+      "checked": "2026-12-15",
+      "first": "2026-12-15",
+      "sources": [
+        {
+          "title": "TechPowerUp: MSI RTX 5070 Doctor Doom Edition",
+          "url": "https://techpowerup.com/355743/msis-rtx-5070-doctor-doom-edition-arrives-ahead-of-avengers-doomsday"
+        },
+        {
+          "title": "OC3D: MSI launches RTX 5070 Doctor Doom GPU",
+          "url": "https://overclock3d.net/news/gpu-displays/msi-launches-its-rtx-5070-doctor-doom-edition-gpu/"
         }
       ],
       "history": []
