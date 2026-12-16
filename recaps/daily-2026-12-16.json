@@ -1,76 +1,65 @@
 {
-  "id": "daily-2026-12-16",
-  "type": "daily",
-  "date": "2026-12-16",
-  "title": "Quiet Wednesday: NAND outlook softens while GPU prices stay far above MSRP",
-  "summary": "Very little new broke in the last day and search returned mostly older stories, so this recap is deliberately thin. SanDisk's CEO now sees flat to slightly lower consumer NAND demand in 2027, and TrendForce expects Q1 2027 NAND contract prices to dip 0-5%. High-end GeForce cards still sell at several times MSRP in the US.",
-  "takeaways": [
-    "NAND (SSD) prices may start to ease in early 2027, but DRAM is still tight, so do not expect cheaper RAM soon.",
-    "RTX 50 prices are still far above MSRP; the RTX 5090 is listed near $7,100 in the US."
-  ],
-  "sections": [
+ "id": "daily-2026-12-16",
+ "type": "daily",
+ "date": "2026-12-16",
+ "title": "Quiet Wednesday: NAND outlook softens while GPU prices stay far above MSRP",
+ "summary": "Very little new broke in the last day and search returned mostly older stories, so this recap is deliberately thin. SanDisk's CEO now sees flat to slightly lower consumer NAND demand in 2027, and TrendForce expects Q1 2027 NAND contract prices to dip 0-5%. High-end GeForce cards still sell at several times MSRP in the US.",
+ "takeaways": [
+  "NAND (SSD) prices may start to ease in early 2027, but DRAM is still tight, so do not expect cheaper RAM soon.",
+  "RTX 50 prices are still far above MSRP; the RTX 5090 is listed near $7,100 in the US."
+ ],
+ "sections": [
+  {
+   "category": "RAM",
+   "items": [
     {
-      "category": "RAM",
-      "items": [
-        {
-          "headline": "SanDisk CEO sees flat to slightly lower consumer NAND demand in 2027",
-          "detail": "Speaking at the Barclays conference on 10 December, CEO David Goeckeler cut the outlook after consumer device demand came in slightly weaker over the last two to three months. Previously SanDisk had projected modest growth.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "TrendForce: SanDisk flags softer consumer demand",
-              "url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/"
-            },
-            {
-              "title": "StockTwits: SanDisk CEO on NAND growth",
-              "url": "https://stocktwits.com/news-articles/markets/equity/san-disk-ceo-says-data-centers-drive-nand-growth-dismissing-spot-price-concerns/cN55JzwR9q3"
-            }
-          ]
-        },
-        {
-          "headline": "TrendForce expects Q1 2027 NAND contract prices to fall 0-5%",
-          "detail": "Falling consumer electronics shipments and reduced China enterprise SSD orders weigh on Q4 2026 NAND contract prices. This is TrendForce's own forecast; it covers NAND, not DRAM.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "TrendForce: SanDisk flags softer consumer demand",
-              "url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/"
-            }
-          ]
-        }
-      ]
-    }
-  ],
-  "trends": [
-    {
-      "category": "RAM",
-      "region": "Global",
-      "direction": "down",
-      "change": "0-5% QoQ (forecast)",
-      "note": "TrendForce expects NAND contract prices to dip in Q1 2027."
-    }
-  ],
-  "alerts": [],
-  "prices": [
-    {
-      "model": "RTX 5090",
-      "category": "GPU",
-      "region": "US",
-      "currency": "USD",
-      "price": 7099.99,
-      "msrp": 1999,
-      "date": "2026-12-14",
-      "source": "Newegg (Gigabyte Gaming, via Tom's Hardware)"
-    }
-  ],
-  "sources": [
-    {
-      "title": "TrendForce: SanDisk flags softer consumer demand",
-      "url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/"
+     "headline": "SanDisk CEO sees flat to slightly lower consumer NAND demand in 2027",
+     "detail": "Speaking at the Barclays conference on 10 December, CEO David Goeckeler cut the outlook after consumer device demand came in slightly weaker over the last two to three months. Previously SanDisk had projected modest growth.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TrendForce: SanDisk flags softer consumer demand",
+       "url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/"
+      },
+      {
+       "title": "StockTwits: SanDisk CEO on NAND growth",
+       "url": "https://stocktwits.com/news-articles/markets/equity/san-disk-ceo-says-data-centers-drive-nand-growth-dismissing-spot-price-concerns/cN55JzwR9q3"
+      }
+     ]
     },
     {
-      "title": "Tom's Hardware: lowest GPU prices",
-      "url": "https://www.tomshardware.com/news/lowest-gpu-prices"
+     "headline": "TrendForce expects Q1 2027 NAND contract prices to fall 0-5%",
+     "detail": "Falling consumer electronics shipments and reduced China enterprise SSD orders weigh on Q4 2026 NAND contract prices. This is TrendForce's own forecast; it covers NAND, not DRAM.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TrendForce: SanDisk flags softer consumer demand",
+       "url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/"
+      }
+     ]
     }
-  ]
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "category": "RAM",
+   "region": "Global",
+   "direction": "down",
+   "change": "0-5% QoQ (forecast)",
+   "note": "TrendForce expects NAND contract prices to dip in Q1 2027."
+  }
+ ],
+ "alerts": [],
+ "prices": [],
+ "sources": [
+  {
+   "title": "TrendForce: SanDisk flags softer consumer demand",
+   "url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/"
+  },
+  {
+   "title": "Tom's Hardware: lowest GPU prices",
+   "url": "https://www.tomshardware.com/news/lowest-gpu-prices"
+  }
+ ]
 }
