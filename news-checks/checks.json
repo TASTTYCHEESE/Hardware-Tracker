@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:11:45Z",
+  "updated": "2026-12-16T12:12:32Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -7769,6 +7769,206 @@
         {
           "title": "Servermall: CXL in 2026, expansion and pooling",
           "url": "https://servermall.com/en-us/blog/cxl-in-2026-memory-expansion-and-pooling/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources": {
+      "verdict": "rumor",
+      "note": "Micron SSD firmware bugs tied to power-on hours are documented (Micron 5200 case), but the specific 65,535-hour 16-bit counter detail was found only in this report.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "Veeam community: Micron 5200 firmware bug",
+          "url": "https://community.veeam.com/blogs-and-podcasts-57/two-weeks-chasing-a-ghost-how-a-micron-5200-firmware-bug-almost-ate-two-production-sites-13988"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3": {
+      "verdict": "rumor",
+      "note": "Backblaze's own Q3 2026 drive stats post was not found in search; earlier Backblaze reports show the trend toward 20TB+ drives (92% of new deployments in Q1 2026).",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "Backblaze Q1 2026 Drive Stats",
+          "url": "https://www.nasdaq.com/press-release/backblaze-publishes-q1-2026-drive-stats-reliability-improves-as-92-new-deployments"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/nvidia-ceo-jensen-attend-ces-2027-featured-guest-attends-trumps-mar-a-lago-dinner/": {
+      "verdict": "rumor",
+      "note": "No second source or official CES announcement found.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/amd-is-teaming-up-with-startup-sabi-on-a-thought-to-text-beanie-and-both-companies-will-show-it-together-at-ces-2027-in-january/": {
+      "verdict": "confirmed",
+      "note": "Sabi's own announcement says its on-device brain-computer-interface models are powered by AMD.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "Sabi builds on-device AI models for BCIs, powered by AMD",
+          "url": "https://investingnews.com/sabi-builds-on-device-ai-models-for-brain-computer-interfaces-powered-by-amd/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/nvidia-expected-to-launch-shield-tv-2-soon-featuring-4-gb-ram/": {
+      "verdict": "rumor",
+      "note": "Leak; no other report or Nvidia announcement found.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/samsung-unveils-ufs-5-0-storage-10-8-gbs-speeds-ces-2027-honoree/": {
+      "verdict": "confirmed",
+      "note": "Samsung announced UFS 5.0 at 10.8 GB/s read; CES 2027 Innovation Award listing confirms the honoree status.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "Samsung: industry's fastest UFS 5.0",
+          "url": "https://news.samsung.com/global/samsung-unveils-industrys-fastest-ufs-5-0-solution"
+        },
+        {
+          "title": "CES 2027 Innovation Awards: UFS 5.0",
+          "url": "https://www.ces.tech/ces-innovation-awards/2027/ufs-50/"
+        },
+        {
+          "title": "TweakTown: UFS 5.0 10.8 GB/s",
+          "url": "https://tweaktown.com/news/112337/samsung-announces-worlds-first-ufs-5-0-chip-with-10-8-gb-s-read-and-9-5-gb-s-write-speeds/index.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/leaked-table-reveals-intel-prepared-h910/": {
+      "verdict": "rumor",
+      "note": "Intel 900-series chipsets for Nova Lake are widely leaked, but the H910 entry itself came only from this leaked table.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Nova Lake 900-series chipset leak",
+          "url": "https://www.tomshardware.com/pc-components/chipsets/intels-new-platform-for-nova-lake-chips-leaked-up-to-48-pcie-lanes-and-all-new-chipset-900-series-motherboards-with-lga1954-socket-arrive-in-late-2026"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/amd-reveals-serious-security-flaws-affecting-radeon-rx-5000-rx-6000-rx-7000-gpus-but-older-cards-wont-receive-fixes/": {
+      "verdict": "confirmed",
+      "note": "AMD published a Video BIOS vulnerabilities bulletin; Germany's BSI also warned and updates are available for some cards.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "AMD-SB-6023 Video BIOS Vulnerabilities",
+          "url": "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-6023.html"
+        },
+        {
+          "title": "ComputerBase: BSI warns of Radeon video BIOS flaws",
+          "url": "https://www.computerbase.de/news/grafikkarten/amd-radeon-bsi-warnt-vor-schwachstellen-im-video-bios-updates-stehen-bereit.100817/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/nvidia-gives-relief-ai-customers-amazon-meta-one-year-payments/": {
+      "verdict": "rumor",
+      "note": "Reports of Nvidia stretching customer payment terms exist, but the Amazon/Meta one-year window was not confirmed elsewhere.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/nvidia-prepares-limited-return-of-rtx-3070-ti-8-gb-gpu/": {
+      "verdict": "rumor",
+      "note": "Multiple outlets repeat the same supply-chain rumor; Nvidia has not confirmed.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "TechPowerUp: Nvidia rumored to restart RTX 3070 Ti production",
+          "url": "https://www.techpowerup.com/355681/nvidia-rumored-to-restart-geforce-rtx-3070-ti-production"
+        },
+        {
+          "title": "TweakTown: Nvidia reportedly reviving RTX 3070 Ti",
+          "url": "https://www.tweaktown.com/news/115209/nvidia-reportedly-reviving-the-five-year-old-geforce-rtx-3070-ti-amid-rtx-50-series-shortages/index.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/grafikkarten/restbestaende-comeback-der-geforce-rtx-3070-ti-steht-angeblich-bevor.100835/": {
+      "verdict": "rumor",
+      "note": "Same RTX 3070 Ti revival rumor; not confirmed by Nvidia.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "TechPowerUp: Nvidia rumored to restart RTX 3070 Ti production",
+          "url": "https://www.techpowerup.com/355681/nvidia-rumored-to-restart-geforce-rtx-3070-ti-production"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/nvidia-reportedly-halts-shipments-of-four-gpus-to-china-that-arent-subject-to-us-export-controls-after-shocking-modification-videos-surfaced-in-october/": {
+      "verdict": "rumor",
+      "note": "Nvidia's halt of Hopper data-centre chips to China is confirmed, but this report on four non-controlled GPUs was found only here.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "TweakTown: Nvidia stops shipping Hopper AI chips to China",
+          "url": "https://www.tweaktown.com/news/114771/nvidia-stops-shipping-licensed-hopper-ai-chips-including-h200-to-china/index.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/trump-said-china-will-have-a-very-good-chip-pretty-soon-hygons-new-3000w-dcu-4g-matches-nvidia-b300s-288gb-hbm3e-with-60-of-its-compute/": {
+      "verdict": "confirmed",
+      "note": "Hygon's DCU-4G launch is reported by SCMP and TrendForce; performance claims are Hygon's own.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "SCMP: Hygon to unveil GPU rivaling international mainstream",
+          "url": "https://scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products"
+        },
+        {
+          "title": "TrendForce: Hygon readies DCU-4G",
+          "url": "https://www.trendforce.com/news/2026/12/10/news-hygon-reportedly-readies-dcu-4g-gpu-supernodes-for-december-performance-said-to-match-global-flagships/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/arbeitsspeicher/chip-subventionen-sk-hynix-plant-test-und-packaging-in-japan.100826/": {
+      "verdict": "rumor",
+      "note": "TrendForce reported in September that SK hynix weighs a Japan plant; no official confirmation of test and packaging there.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "TrendForce: SK hynix reportedly weighs Japan memory plant",
+          "url": "https://www.trendforce.com/news/2026/09/02/news-sk-hynix-reportedly-weighs-japan-memory-plant-u-s-pressure-korean-approval-could-complicate-plans/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/storage/samsung-v-nand-weil-v10-humpelt-erhalten-v8-und-v9-ein-high-speed-upgrade.100822/": {
+      "verdict": "rumor",
+      "note": "Industry-report claim that V10 is delayed and V8/V9 get faster variants; no official Samsung statement.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "Crypto Briefing: Samsung developing high-speed V8/V9 NAND as V10 delayed",
+          "url": "https://cryptobriefing.com/samsung-high-speed-v8-v9-nand-v10-delay/"
         }
       ],
       "history": []
