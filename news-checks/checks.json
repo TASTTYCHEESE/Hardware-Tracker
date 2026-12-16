@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:30:00Z",
+  "updated": "2026-12-16T00:11:45Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -7704,6 +7704,74 @@
           "url": "https://malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it"
         }
       ]
+    },
+    "https://www.kitguru.net/peripherals/monitors/joao-silva/gigabyte-launches-540hz-woled-monitor-with-720hz-mode/": {
+      "verdict": "confirmed",
+      "note": "Gigabyte lists the AORUS ELITE FO27Q54G on its own site; 540 Hz QHD / 720 Hz dual-mode WOLED panels match LG's 4th-gen panel (TFTCentral, Tom's Hardware).",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "Gigabyte: AORUS ELITE FO27Q54G",
+          "url": "https://www.gigabyte.com/ca/Monitor/FO27Q54G"
+        },
+        {
+          "title": "TFTCentral: LG 27GX790B 540Hz/720Hz WOLED",
+          "url": "https://tftcentral.co.uk/reviews/lg-27gx790b"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/msi-launches-27-inch-ips-triple-mode-monitor/": {
+      "verdict": "confirmed",
+      "note": "MSI lists the MAG 274QRDW27 on its own site and Guru3D reports triple modes up to 500 Hz.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "MSI: MAG 274QRDW27",
+          "url": "https://www.msi.com/Monitor/MAG-274QRDW27"
+        },
+        {
+          "title": "Guru3D: MSI MAG 274QRDW27 triple modes up to 500Hz",
+          "url": "https://www.guru3d.com/story/msi-mag-274qrdw27-gaming-monitor-offers-triple-modes-up-to-500hz/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform": {
+      "verdict": "rumor",
+      "note": "Superheat is a real company (its H1C water heater was covered by Tom's Hardware), but only Tom's Hardware found for this prototype and the $799 monthly fee; it is the company's own claim.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Superheat bitcoin-mining water heater",
+          "url": "https://www.tomshardware.com/tech-industry/cryptomining/bitcoin-mining-water-heater-firm-says-its-usd2-000-product-can-rake-back-usd1-000-a-year-in-btc-and-claims-it-can-offset-up-to-80-percent-of-electricity-and-water-costs"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/nzxt-rma-ordeal-96gb-ddr5-workstation-used-hardware-refund/": {
+      "verdict": "rumor",
+      "note": "One customer's account of the NZXT warranty dispute and $2,900 refund; no NZXT statement or second report found.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment": {
+      "verdict": "rumor",
+      "note": "Analysis piece; the general picture (CXL expansion in use, pooling still limited) matches other 2026 coverage, but the specific claims (no certified switches, one confirmed pooling deployment) were found only here.",
+      "checked": "2026-12-16",
+      "first": "2026-12-16",
+      "sources": [
+        {
+          "title": "Servermall: CXL in 2026, expansion and pooling",
+          "url": "https://servermall.com/en-us/blog/cxl-in-2026-memory-expansion-and-pooling/"
+        }
+      ],
+      "history": []
     }
   }
 }
