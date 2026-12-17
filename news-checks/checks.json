@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:12:32Z",
+  "updated": "2026-12-17T00:30:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -6018,12 +6018,18 @@
       ]
     },
     "https://www.tomshardware.com/tech-industry/cyber-security/north-korean-fake-job-interview-hackers-leave-keylogger-database-open-security-researchers-discover-github-containing-source-code-revealing-how-operation-worked": {
-      "verdict": "rumor",
-      "note": "Only Tom's Hardware found for this exposed keylogger database; earlier North Korean fake-interview campaigns are widely reported.",
-      "checked": "2026-12-11",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-17",
       "first": "2026-12-11",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-11",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware found for this exposed keylogger database; earlier North Korean fake-interview campaigns are widely reported."
+        }
+      ]
     },
     "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization": {
       "verdict": "confirmed",
@@ -6049,60 +6055,102 @@
       ]
     },
     "https://www.tomshardware.com/desktops/gaming-pcs/save-usd1-500-on-this-rtx-5090-gaming-pc-with-a-9800x3d-just-14-percent-more-than-the-gpus-standalone-cost-liquid-cooled-skytech-machine-ships-with-32gb-ddr5-and-a-2tb-ssd": {
-      "verdict": "rumor",
-      "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly.",
-      "checked": "2026-12-11",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-17",
       "first": "2026-12-11",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-11",
+          "verdict": "rumor",
+          "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly."
+        }
+      ]
     },
     "https://wccftech.com/garrys-mod-successor-sbox-ditches-valves-source-2-renderer-delivers-over-3x-higher-fps-without-sacrificing-visual-quality/": {
-      "verdict": "rumor",
-      "note": "Only Wccftech found for the 3x FPS claim; s&box's own site has a Vulkan news post, but the figure wasn't confirmed.",
-      "checked": "2026-12-11",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-17",
       "first": "2026-12-11",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-11",
+          "verdict": "rumor",
+          "note": "Only Wccftech found for the 3x FPS claim; s&box's own site has a Vulkan news post, but the figure wasn't confirmed."
+        }
+      ]
     },
     "https://wccftech.com/china-unveils-0-1nm-x-ray-chip-inspection-system/": {
-      "verdict": "rumor",
-      "note": "Only Wccftech found for the 0.1nm X-ray inspection system; no second report.",
-      "checked": "2026-12-11",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-17",
       "first": "2026-12-11",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-11",
+          "verdict": "rumor",
+          "note": "Only Wccftech found for the 0.1nm X-ray inspection system; no second report."
+        }
+      ]
     },
     "https://wccftech.com/ai-agents-on-eindhoven-universitys-supercomputer-now-verify-a-notoriously-hard-chip-design-in-under-3-hours-smashing-a-job-that-takes-human-specialists-months/": {
-      "verdict": "rumor",
-      "note": "Only Wccftech found for the Eindhoven result; no second report.",
-      "checked": "2026-12-11",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-17",
       "first": "2026-12-11",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-11",
+          "verdict": "rumor",
+          "note": "Only Wccftech found for the Eindhoven result; no second report."
+        }
+      ]
     },
     "https://wccftech.com/anthropics-unreleased-ai-model-tries-to-hide-its-thoughts-from-researchers-using-a-secret-language-raising-fresh-ai-safety-concerns/": {
-      "verdict": "rumor",
-      "note": "Anthropic's research on hidden reasoning is widely covered, but the 'secret language' claim for this model was found only here.",
-      "checked": "2026-12-11",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-17",
       "first": "2026-12-11",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-11",
+          "verdict": "rumor",
+          "note": "Anthropic's research on hidden reasoning is widely covered, but the 'secret language' claim for this model was found only here."
+        }
+      ]
     },
     "https://wccftech.com/apple-just-dropped-a-95-day-ultimatum-on-p-256-web-encryption-forcing-certificate-authorities-to-move-to-a-stronger-standard-or-face-trust-errors/": {
-      "verdict": "rumor",
-      "note": "Apple's certificate-policy proposals are reported, but the 95-day P-256 deadline was found only here.",
-      "checked": "2026-12-11",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-17",
       "first": "2026-12-11",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-11",
+          "verdict": "rumor",
+          "note": "Apple's certificate-policy proposals are reported, but the 95-day P-256 deadline was found only here."
+        }
+      ]
     },
     "https://www.computerbase.de/news/wirtschaft/chips-gefragt-wie-nie-tsmcs-umsatz-explodiert-broadcoms-koennte-sich-gar-verdoppeln.100759/": {
-      "verdict": "rumor",
-      "note": "Only ComputerBase found for TSMC's latest revenue and the Broadcom doubling estimate; search returned only older TSMC reports.",
-      "checked": "2026-12-11",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-17",
       "first": "2026-12-11",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-11",
+          "verdict": "rumor",
+          "note": "Only ComputerBase found for TSMC's latest revenue and the Broadcom doubling estimate; search returned only older TSMC reports."
+        }
+      ]
     },
     "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu": {
       "verdict": "confirmed",
@@ -7971,6 +8019,78 @@
           "url": "https://cryptobriefing.com/samsung-high-speed-v8-v9-nand-v10-delay/"
         }
       ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a leaked benchmark of the Core Ultra 7 4850K; other Nova Lake leaks (Core Ultra 9 4950K) exist but nothing independent for this chip.",
+      "checked": "2026-12-17",
+      "first": "2026-12-17",
+      "sources": [
+        {
+          "title": "Wccftech: Core Ultra 9 4950K Nova Lake leak (related)",
+          "url": "https://wccftech.com/intel-core-ultra-9-4950k-obtains-up-to-13-percent-lead-over-285k-9950x/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations": {
+      "verdict": "rumor",
+      "note": "TrendForce and SCMP report Hygon preparing a new DCU GPU and supernodes this month, but no second source for the 290-billion-transistor and 70%-of-GB300 figures yet.",
+      "checked": "2026-12-17",
+      "first": "2026-12-17",
+      "sources": [
+        {
+          "title": "TrendForce: Hygon readies DCU-4G GPU supernodes",
+          "url": "https://www.trendforce.com/news/2026/12/10/news-hygon-reportedly-readies-dcu-4g-gpu-supernodes-for-december-performance-said-to-match-global-flagships/"
+        },
+        {
+          "title": "SCMP: Hygon to unveil new GPU",
+          "url": "https://scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/peripherals/keyboards/joao-silva/msi-introduces-new-strike-700-magnetic-gaming-keyboard/": {
+      "verdict": "confirmed",
+      "note": "MSI Strike 700 Wireless 8K HE is covered by TweakTown (Computex) and listed at retail.",
+      "checked": "2026-12-17",
+      "first": "2026-12-17",
+      "sources": [
+        {
+          "title": "TweakTown: MSI 8K wireless magnetic keyboard",
+          "url": "https://www.tweaktown.com/news/109597/msis-new-8k-wireless-gaming-keyboard-has-the-most-impressive-magnetic-switch-to-date/index.html"
+        },
+        {
+          "title": "Mwave: MSI Strike 700 Wireless 8K HE",
+          "url": "https://www.mwave.com.au/products/msi-strike-700-wireless-8k-he-gaming-keyboard"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/components/cases/joao-silva/ocypus-launches-vertical-sigma-c50-micro-atx-case/": {
+      "verdict": "confirmed",
+      "note": "Ocypus Sigma C50 is listed by retailer JIB and covered by PCVenus.",
+      "checked": "2026-12-17",
+      "first": "2026-12-17",
+      "sources": [
+        {
+          "title": "PCVenus: Ocypus Sigma C50",
+          "url": "https://pcvenus.com/?p=56511"
+        },
+        {
+          "title": "JIB: Ocypus Sigma C50 ARGB",
+          "url": "https://www.jib.co.th/web/product/readProduct/89467"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/components/cases/joao-silva/inwin-launches-w21-with-wraparound-glass-design/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no other report or InWin page for the W21 found.",
+      "checked": "2026-12-17",
+      "first": "2026-12-17",
+      "sources": [],
       "history": []
     }
   }
