@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:30:00Z",
+  "updated": "2026-12-17T12:19:14Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -7583,8 +7583,8 @@
     },
     "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts": {
       "verdict": "rumor",
-      "note": "Samsung's HBM4E samples are official, but the March 2027 mass-production date appears only in press reports (Tom's Hardware, ComputerBase), likely from the same Korean source. No Samsung date found.",
-      "checked": "2026-12-15",
+      "note": "Samsung's HBM4E samples are official, but the March 2027 mass-production date appears only in press reports (Tom's Hardware, ComputerBase), likely from the same Korean source. No Samsung date found. Rechecked 17 Dec: further outlets repeat the same report, no official confirmation.",
+      "checked": "2026-12-17",
       "first": "2026-12-15",
       "sources": [
         {
@@ -7937,8 +7937,8 @@
     },
     "https://wccftech.com/nvidia-prepares-limited-return-of-rtx-3070-ti-8-gb-gpu/": {
       "verdict": "rumor",
-      "note": "Multiple outlets repeat the same supply-chain rumor; Nvidia has not confirmed.",
-      "checked": "2026-12-16",
+      "note": "Multiple outlets repeat the same supply-chain rumor; Nvidia has not confirmed. Rechecked 17 Dec: further outlets repeat the same report, no official confirmation.",
+      "checked": "2026-12-17",
       "first": "2026-12-16",
       "sources": [
         {
@@ -7966,17 +7966,31 @@
       "history": []
     },
     "https://wccftech.com/nvidia-reportedly-halts-shipments-of-four-gpus-to-china-that-arent-subject-to-us-export-controls-after-shocking-modification-videos-surfaced-in-october/": {
-      "verdict": "rumor",
-      "note": "Nvidia's halt of Hopper data-centre chips to China is confirmed, but this report on four non-controlled GPUs was found only here.",
-      "checked": "2026-12-16",
+      "verdict": "confirmed",
+      "note": "Reuters (sources) and SCMP both report Nvidia paused China shipments of four export-compliant chips.",
+      "checked": "2026-12-17",
       "first": "2026-12-16",
       "sources": [
         {
           "title": "TweakTown: Nvidia stops shipping Hopper AI chips to China",
           "url": "https://www.tweaktown.com/news/114771/nvidia-stops-shipping-licensed-hopper-ai-chips-including-h200-to-china/index.html"
+        },
+        {
+          "title": "SCMP",
+          "url": "https://scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
+        },
+        {
+          "title": "Reuters via Zawya",
+          "url": "https://www.zawya.com/en/special-coverage/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say-2942810"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-16",
+          "verdict": "rumor",
+          "note": "Nvidia's halt of Hopper data-centre chips to China is confirmed, but this report on four non-controlled GPUs was found only here."
+        }
+      ]
     },
     "https://wccftech.com/trump-said-china-will-have-a-very-good-chip-pretty-soon-hygons-new-3000w-dcu-4g-matches-nvidia-b300s-288gb-hbm3e-with-60-of-its-compute/": {
       "verdict": "confirmed",
@@ -8091,6 +8105,75 @@
       "checked": "2026-12-17",
       "first": "2026-12-17",
       "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab": {
+      "verdict": "confirmed",
+      "note": "TSMC filed a Form 6-K on 17 Dec; TrendForce had reported the $22.6B Brazos County plan on 24 Nov.",
+      "checked": "2026-12-17",
+      "first": "2026-12-17",
+      "sources": [
+        {
+          "title": "TSMC Form 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000878/a20261217.htm"
+        },
+        {
+          "title": "TrendForce: TSMC eyes US$22.6B fab",
+          "url": "https://www.trendforce.com/news/2026-11-24/news-tsmc-reportedly-eyes-us22-6b-fab-for-2nm-and-beyond-in-brazos-county-texas-targeting-2031-completion/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/amd-brings-fsr-4-1-2-to-unity-with-new-open-source-plugin-supporting-radeon-rx-6000-rx-7000-rx-9000-gpus-and-gaming-handhelds/": {
+      "verdict": "rumor",
+      "note": "Only Wccftech found for the Unity plugin; searches show AMD's FSR 4.1.2 plugin for Unreal Engine 5 (OC3D), not yet a second source for Unity.",
+      "checked": "2026-12-17",
+      "first": "2026-12-17",
+      "sources": [
+        {
+          "title": "OC3D: FSR 4.1.2 Unreal Engine 5 plugin",
+          "url": "https://overclock3d.net/news/software/amd-brings-fsr-4-1-2-to-unreal-engine-5-with-an-official-plugin/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/nvidia-chip-heist-worth-200-million-unravels-after-one-stolen-tractor-trailer-leads-police-to-two-more-trucks-and-a-sophisticated-criminal-syndicate/": {
+      "verdict": "rumor",
+      "note": "No second source found for the $200M recovery; earlier Nvidia cargo thefts (Oakland $11.4M, sand trailers) are different incidents.",
+      "checked": "2026-12-17",
+      "first": "2026-12-17",
+      "sources": [
+        {
+          "title": "TechSpot: earlier $11.4M Nvidia theft",
+          "url": "https://techspot.com/news/114482-thieves-steal-114-million-nvidia-equipment-ai-hardware.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/mega-investition-samsung-baut-drei-neue-fabs-fuer-75-mrd-usd-in-den-usa.100869/": {
+      "verdict": "rumor",
+      "note": "Could not find a second source or Samsung statement for three fabs at $75B.",
+      "checked": "2026-12-17",
+      "first": "2026-12-17",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Samsung US fab deals",
+          "url": "https://www.tomshardware.com/tech-industry/samsung-amkor-and-ti-finalize-chips-deals-2nm-and-advanced-packaging-coming-to-u-s"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/intel-nova-lake-desktop-cpu-die-shot-next-gen-28-core-chip-with-bfc-cache/": {
+      "verdict": "rumor",
+      "note": "Nova Lake 28-core with BFC cache is leak-based; consistent with earlier Core Ultra 9 4950K leaks but no official source.",
+      "checked": "2026-12-17",
+      "first": "2026-12-17",
+      "sources": [
+        {
+          "title": "TechPowerUp: Core Ultra 9 4950K Geekbench",
+          "url": "https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs"
+        }
+      ],
       "history": []
     }
   }
