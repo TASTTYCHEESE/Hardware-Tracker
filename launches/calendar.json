@@ -1,6 +1,6 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "entries": [
     {
       "date": "2026-12",
@@ -143,7 +143,7 @@
       "category": "Industry",
       "maker": "Intel",
       "status": "rumor",
-      "note": "TrendForce says Intel will formally open its first Penang advanced-packaging plant in January 2027.",
+      "note": "TrendForce says Intel will formally open its first Penang advanced-packaging plant in January 2027. Still single-source as of 17 Dec.",
       "source": "https://www.trendforce.com/news/2026/12/11/news-intel-sets-january-opening-for-penang-plant-inside-its-global-advanced-packaging-push/"
     },
     {
@@ -154,6 +154,24 @@
       "status": "event",
       "note": "Huawei to detail a 4,096-bit custom HBM design.",
       "source": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
+    },
+    {
+      "date": "2026-12",
+      "title": "RTX 3070 Ti China-only batch (GA102)",
+      "category": "GPU",
+      "maker": "NVIDIA",
+      "status": "rumor",
+      "note": "MSI/Gigabyte cards may ship in December, Palit in January 2027; may be old 2022 silicon, not a production restart.",
+      "source": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order"
+    },
+    {
+      "date": "2027-03",
+      "title": "Samsung 48GB 12-high HBM4E mass production",
+      "category": "RAM",
+      "maker": "Samsung",
+      "status": "rumor",
+      "note": "Reportedly pulled forward about three months (Seoul Economic Daily).",
+      "source": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"
     }
   ]
 }
