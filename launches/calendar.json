@@ -1,6 +1,6 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "entries": [
     {
       "date": "2026-12",
@@ -39,8 +39,8 @@
       "category": "Industry",
       "maker": "AMD",
       "status": "event",
-      "note": "Jack Huynh teased 'the next era of computing' for CES 2027; Zen 6 or RDNA 5 news is speculation.",
-      "source": "https://techspot.com/news/114604-amd-teases-mystery-ces-2027-announcement-zen-6.html"
+      "note": "Jack Huynh teased 'More devices. More gaming. More possibilities.' on 16 Dec; likely Zen 6 laptop/handheld chips, desktop Zen 6 and RDNA 5 are speculation.",
+      "source": "https://www.club386.com/amd-more-gaming-ces-2027-tease/"
     },
     {
       "date": "2027-01",
