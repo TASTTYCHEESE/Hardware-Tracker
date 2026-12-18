@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:22:52Z",
+  "updated": "2026-12-18T12:12:30Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -8095,21 +8095,27 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations": {
-      "verdict": "rumor",
-      "note": "TrendForce and SCMP report Hygon preparing a new DCU GPU and supernodes this month, but no second source for the 290-billion-transistor and 70%-of-GB300 figures yet.",
-      "checked": "2026-12-17",
+      "verdict": "confirmed",
+      "note": "Hygon unveiled the DCU-4G (about 290B transistors, 288GB HBM3E, 3000W) at HAIC 2026; TweakTown, HWBusters and Wccftech cover it. Performance figures vary by outlet (60% of B300 vs up to 70% of GB300), and are Hygon's own claims.",
+      "checked": "2026-12-18",
       "first": "2026-12-17",
       "sources": [
         {
-          "title": "TrendForce: Hygon readies DCU-4G GPU supernodes",
-          "url": "https://www.trendforce.com/news/2026/12/10/news-hygon-reportedly-readies-dcu-4g-gpu-supernodes-for-december-performance-said-to-match-global-flagships/"
+          "title": "TweakTown",
+          "url": "https://www.tweaktown.com/news/115302/hygon-unveils-3000w-dcu-4g-ai-chip-with-288gb-hbm3e-claims-60-percent-of-nvidia-b300s-compute/index.html"
         },
         {
-          "title": "SCMP: Hygon to unveil new GPU",
-          "url": "https://scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products"
+          "title": "HWBusters",
+          "url": "https://hwbusters.com/news/hygons-dcu-4g-packs-290-billion-transistors-to-chase-nvidias-blackwell-ultra-and-needs-3000-w-to-do-it/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-18",
+          "verdict": "rumor",
+          "note": "TrendForce and SCMP report Hygon preparing a new DCU GPU and supernodes this month, but no second source for the 290-billion-transistor and 70%-of-GB300 figures yet."
+        }
+      ]
     },
     "https://www.kitguru.net/peripherals/keyboards/joao-silva/msi-introduces-new-strike-700-magnetic-gaming-keyboard/": {
       "verdict": "confirmed",
@@ -8197,17 +8203,27 @@
       "history": []
     },
     "https://www.computerbase.de/news/wirtschaft/mega-investition-samsung-baut-drei-neue-fabs-fuer-75-mrd-usd-in-den-usa.100869/": {
-      "verdict": "rumor",
-      "note": "Could not find a second source or Samsung statement for three fabs at $75B.",
-      "checked": "2026-12-17",
+      "verdict": "confirmed",
+      "note": "Samsung is adding three Texas fabs as part of a raised $133B US plan (about $75B for the three); Korea Times and TNW report it.",
+      "checked": "2026-12-18",
       "first": "2026-12-17",
       "sources": [
         {
-          "title": "Tom's Hardware: Samsung US fab deals",
-          "url": "https://www.tomshardware.com/tech-industry/samsung-amkor-and-ti-finalize-chips-deals-2nm-and-advanced-packaging-coming-to-u-s"
+          "title": "Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil"
+        },
+        {
+          "title": "The Next Web",
+          "url": "https://thenextweb.com/news/samsung-133b-us-chipmaking-taylor-texas-three-fabs"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-18",
+          "verdict": "rumor",
+          "note": "Could not find a second source or Samsung statement for three fabs at $75B."
+        }
+      ]
     },
     "https://wccftech.com/intel-nova-lake-desktop-cpu-die-shot-next-gen-28-core-chip-with-bfc-cache/": {
       "verdict": "rumor",
@@ -8249,17 +8265,27 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs": {
-      "verdict": "rumor",
-      "note": "No second source or Micron release for the $25B New York HBM packaging site found yet; earlier Micron US plans include HBM assembly in the US.",
+      "verdict": "confirmed",
+      "note": "Micron's $25B HBM packaging site in New York (production from 2031) is reported by both Tom's Hardware and ComputerBase as a Micron announcement.",
       "checked": "2026-12-18",
       "first": "2026-12-18",
       "sources": [
         {
-          "title": "Tom's Hardware: Micron US fab projects",
+          "title": "Tom's Hardware: Micron announces $25B HBM packaging facility in NY",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs"
+        },
+        {
+          "title": "Micron US fab projects overview (Tom's Hardware)",
           "url": "https://www.tomshardware.com/pc-components/dram/micron-details-new-u-s-fab-projects-idaho-fab-1-comes-online-in-2h-2027-new-york-fabs-come-later-hbm-assembly-in-the-u-s"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-18",
+          "verdict": "rumor",
+          "note": "No second source or Micron release for the $25B New York HBM packaging site found yet; earlier Micron US plans include HBM assembly in the US."
+        }
+      ]
     },
     "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant": {
       "verdict": "rumor",
@@ -8319,6 +8345,393 @@
           "url": "https://tftcentral.co.uk/news/msi-unveil-the-worlds-first-32-4k-360hz-qd-oled-monitor-with-triple-mode-support"
         }
       ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds": {
+      "verdict": "rumor",
+      "title": "Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/cryptocurrency/state-sponsored-north-korean-hackers-stole-83-of-all-crypto-taken-in-2026-a-single-heist-alone-accounts-for-usd6-36-billion": {
+      "verdict": "rumor",
+      "title": "State-sponsored North Korean hackers stole 83% of all crypto taken in 2026, or $7.4 billion",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/zotac-rejects-rtx-4070-ti-super-rma-normal-pcie-contact-wear/": {
+      "verdict": "rumor",
+      "title": "ZOTAC denies RTX 4070 Ti SUPER RMA over PCIe wear",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/treasury-secretary-scott-bessent-says-trump-has-drawn-a-very-hard-line-at-nvidias-h200-for-china-but-rules-could-change-as-chips-evolve/": {
+      "verdict": "rumor",
+      "title": "Bessent says Trump has a hard line on NVIDIA H200 sales to China",
+      "note": "Bessent has made similar H200 statements before, but this specific Dec 17 remark has no second source yet.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/developer-fixes-nvidia-physxs-longstanding-single-core-cpu-bottleneck-delivering-performance-that-can-even-surpass-gpu-accelerated-physx/": {
+      "verdict": "rumor",
+      "title": "Open-source UnhobbleX fixes single-core CPU bottleneck in NVIDIA PhysX",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/windows-7-boots-on-32-year-old-intel-dx4-100mhz-cpu-256mb-ram/": {
+      "verdict": "rumor",
+      "title": "Windows 7 boots on a 32-year-old Intel DX4 with 256MB RAM",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/sony-ceo-ps6-not-coming-soon-no-rush-generational-transition/": {
+      "verdict": "rumor",
+      "title": "Sony CEO says no rush for PS6 while PS5 sells well",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/intel-ceo-lip-bu-tans-execution-is-leading-to-intact-foundry-business-performance-says-analyst-with-14a-chip-tech-on-track-for-2028-production/": {
+      "verdict": "confirmed",
+      "title": "Analyst says Intel 14A is on track for 2028 and foundry performance is solid",
+      "note": "Intel itself has committed to 14A volume production in 2028 (Tom's Hardware); the analyst remark matches.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Intel commits to 14A mass production in 2028",
+          "url": "https://www.tomshardware.com/pc-components/cpus/intel-commits-to-14a-mass-production-in-2028-as-its-sales-rise-25-percent-year-over-year"
+        },
+        {
+          "title": "Wccftech: Intel 14A volume production 2028",
+          "url": "https://wccftech.com/intel-14a-enters-high-volume-production-2028-as-risk-production-moved-ahead-to-2027/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/atomic-heart-the-cube-first-hands-on-impressions-from-the-game-awards-2026/": {
+      "verdict": "rumor",
+      "title": "Atomic Heart: The CUBE hands-on impressions from The Game Awards 2026",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/the-witcher-iv-red-dead-redemption-2-inspiration-exploration-side-content/": {
+      "verdict": "rumor",
+      "title": "Witcher IV director cites Red Dead Redemption 2 as exploration inspiration",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/consumer-memory-nand-ssd-spot-prices-fall-returning-to-levels-seen-a-year-ago/": {
+      "verdict": "confirmed",
+      "title": "Consumer memory and NAND SSD spot prices keep falling",
+      "note": "TrendForce spot-price updates show NAND wafer and DDR5 spot prices falling in December.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "TrendForce 2026-12-09",
+          "url": "https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/"
+        },
+        {
+          "title": "TrendForce 2026-12-16",
+          "url": "https://www.trendforce.com/news/2026/12/16/insights-memory-spot-price-update-ddr5-prices-fall-5-28-nand-price-declines-expected-to-moderate/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/amd-medusa-point-ryzen-apu-22-core-44-thread-192-mb-cache-radeon-960m-leak/": {
+      "verdict": "rumor",
+      "title": "Leaked Geekbench result for a 22-core AMD Medusa Point chip",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/defilade-ai-steam-cliff-bleszinski-players-wont-care/": {
+      "verdict": "rumor",
+      "title": "Solo-developed, AI-assisted RTS Defilade tops Steam best-seller chart",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/new-nvidia-telemetry-reducer-utility-aims-to-curb-excessive-ssd-writes-without-uninstalling-nvidia-app-or-reinstalling-gpu-drivers/": {
+      "verdict": "rumor",
+      "title": "Third-party utility reduces NVIDIA telemetry SSD writes",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/apex-legends-bans-over-50000-pc-players-in-just-30-days-nearly-12000-hit-with-hardware-bans-as-respawn-cracks-down-on-cheaters/": {
+      "verdict": "rumor",
+      "title": "Apex Legends issues over 50,000 PC bans in 30 days",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/ram-manufacturer-advises-customer-swap-defective-sticks-trick-amazon-return-system/": {
+      "verdict": "rumor",
+      "title": "RAM maker reportedly suggests a customer exploit Amazon returns",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/bethesda-creation-engine-2-ray-tracing-starfield-rtx-5080-60-fps-1440p/": {
+      "verdict": "rumor",
+      "title": "Starfield gets a ray tracing mod with a large RTX 5080 performance cost",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/desktop-pc/mustafa-mahmoud/my-time-at-sandrock-is-free-on-the-epic-games-store-for-a-limited-time/": {
+      "verdict": "rumor",
+      "title": "My Time at Sandrock is free on the Epic Games Store for a limited time",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-18-win-a-cyberpowerpc-ma-01-pc-case/": {
+      "verdict": "rumor",
+      "title": "KitGuru Advent Calendar Day 18: Win a CyberPowerPC MA-01 PC case",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/joao-silva/no-rest-for-the-wicked-is-now-in-open-beta/": {
+      "verdict": "rumor",
+      "title": "No Rest for the Wicked is now in open beta",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/1047-games-announce-surprise-major-update-coming-to-splitgate-and-empulse/": {
+      "verdict": "rumor",
+      "title": "1047 Games announce surprise major update coming to SplitGate and Empulse",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/pragmata-surpasses-3-million-total-copies-sold/": {
+      "verdict": "confirmed",
+      "title": "PRAGMATA surpasses 3 million total copies sold",
+      "note": "Capcom confirmed 3 million copies sold; PC Gamer and Gematsu report it.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/"
+        },
+        {
+          "title": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/detroit-become-human-has-officially-sold-over-20-million-copies/": {
+      "verdict": "confirmed",
+      "title": "Detroit: Become Human has officially sold over 20 million copies",
+      "note": "Quantic Dream reported 20 million sales; Inven Global and Beebom report it.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30085/detroit-become-human-passes-20-million-sales"
+        },
+        {
+          "title": "Beebom",
+          "url": "https://beebom.com/detroit-become-human-20-million-copies-sold-worldwide/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/marathon-will-release-a-permanent-and-free-starter-edition-in-march/": {
+      "verdict": "confirmed",
+      "title": "Marathon will release a permanent and free Starter Edition in March",
+      "note": "Bungie announced a free Starter Edition for March 2027; PC Gamer, Kotaku and Insider Gaming report it.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "PC Gamer: Marathon free Starter Edition",
+          "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/"
+        },
+        {
+          "title": "Kotaku",
+          "url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/desktop-pc/dominic-moass/geekom-a5-2027-edition-ryzen-7730u-mini-pc-review/": {
+      "verdict": "rumor",
+      "title": "Geekom A5 2027 Edition (Ryzen 7730U) Mini PC Review",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/spieler-gesucht-marathon-kriegt-eine-kostenlose-starter-version.100893/": {
+      "verdict": "confirmed",
+      "title": "Marathon: Eine kostenlose Version soll endlich Spieler holen",
+      "note": "Same Bungie announcement as the free Starter Edition (PC Gamer, Kotaku).",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "PC Gamer: Marathon free Starter Edition",
+          "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/"
+        },
+        {
+          "title": "Kotaku",
+          "url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/internet/5g-frequenzen-bundesnetzagentur-startet-konsultation-ohne-neuauktion.100890/": {
+      "verdict": "rumor",
+      "title": "5G-Frequenzen: Bundesnetzagentur startet Konsultation ohne Neuauktion",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/arbeitsspeicher/packaging-fuer-speicher-micron-baut-mega-fabrik-fuer-25-mrd-usd-mit-starttermin-2031.100886/": {
+      "verdict": "confirmed",
+      "title": "Packaging fuer Speicher: Micron baut Mega-Fabrik fuer 25 Mrd. USD mit Starttermin 2031",
+      "note": "Micron's $25B HBM packaging site in New York (production from 2031) is reported by both Tom's Hardware and ComputerBase as a Micron announcement.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Micron announces $25B HBM packaging facility in NY",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs"
+        },
+        {
+          "title": "Micron US fab projects overview (Tom's Hardware)",
+          "url": "https://www.tomshardware.com/pc-components/dram/micron-details-new-u-s-fab-projects-idaho-fab-1-comes-online-in-2h-2027-new-york-fabs-come-later-hbm-assembly-in-the-u-s"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/steam-sale-valve-bringt-rabatte-award-abstimmung-und-rueckblick.100851/": {
+      "verdict": "confirmed",
+      "title": "Steam Sale: Grosse Winter-Rabattaktion auf Steam hat begonnen",
+      "note": "Steam Winter Sale 2026 started Dec 17 and runs 18 days (SteamDB, The Loadout).",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "SteamDB",
+          "url": "https://steamdb.com/en/steam/steam-winter-sale-2026"
+        },
+        {
+          "title": "The Loadout",
+          "url": "https://theloadout.com/steam-winter-sale-2026-dates-hall-of-fame"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/prozessoren/big-medusa-point-amds-22-kern-apu-zeigt-sich-im-geekbench.100887/": {
+      "verdict": "rumor",
+      "title": "Big Medusa Point: AMDs 22-Kern-APU zeigt sich im Geekbench",
+      "note": "Wccftech and ComputerBase both report the same Geekbench leak; one leak, not independent confirmation.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/netzpolitik/eu-kommission-1-9-milliarden-euro-strafe-fuer-tiktoks-doomscrolling-algorithmus.100883/": {
+      "verdict": "rumor",
+      "title": "EU-Kommission: 1,9 Milliarden Euro Strafe fuer TikToks Doomscrolling-Algorithmus",
+      "note": "Only the Feb 2026 preliminary finding was found in search; no source confirming a 1.9B EUR fine yet.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/smartphones/samsung-galaxy-s28-galaxy-flaggschiffe-moeglicherweise-weltweit-ohne-snapdragon.100884/": {
+      "verdict": "rumor",
+      "title": "Samsung Galaxy S28: Galaxy-Flaggschiffe moeglicherweise weltweit ohne Snapdragon",
+      "note": "Several outlets (SamMobile, Android Authority, HotHardware) repeat one tipster claim; no official word.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/hohe-nachfrage-renesas-kauft-sharp-display-werk-fuer-fertigung-von-power-chips.100878/": {
+      "verdict": "confirmed",
+      "title": "Hohe Nachfrage: Renesas kauft Sharp-Display-Werk fuer Fertigung von Power-Chips",
+      "note": "Renesas announced buying Sharp's Kameyama Plant No. 2 (about 85 billion yen) for power chips; Renesas press release and Evertiq agree.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "Renesas press release",
+          "url": "https://www.renesas.com/en/about/newsroom/renesas-and-sharp-enter-agreement-renesas-acquire-sharp-s-kameyama-plant-no-2-and-begin-exploring"
+        },
+        {
+          "title": "Evertiq",
+          "url": "https://evertiq.com/design/2026-12-15-renesas-buys-sharp-lcd-plant-to-make-power-semiconductors"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/netzpolitik/hackerparagraphen-innenminister-wollen-it-sicherheitsforscher-besser-schuetzen.100881/": {
+      "verdict": "rumor",
+      "title": "IT-Sicherheitsforschung: Bundeslaender draengen auf Reform des Computerstrafrechts",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [],
       "history": []
     }
   }
