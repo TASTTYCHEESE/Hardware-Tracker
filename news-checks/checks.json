@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:19:14Z",
+  "updated": "2026-12-18T00:22:52Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -6378,12 +6378,18 @@
       ]
     },
     "https://wccftech.com/researcher-runs-alibabas-massive-235b-ai-model-on-a-pc-with-just-32-gb-of-ram-and-no-gpu-acceleration-using-an-ordinary-ssd/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Only one source so far: no independent report found yet.",
-      "checked": "2026-12-12",
+      "checked": "2026-12-18",
       "first": "2026-12-12",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-18",
+          "verdict": "rumor",
+          "note": "Only one source so far: no independent report found yet."
+        }
+      ]
     },
     "https://www.computerbase.de/news/netzpolitik/dns-sperren-gericht-zwingt-cloudflare-1-1-1-1-in-belgien-abzuschalten.100770/": {
       "verdict": "confirmed",
@@ -6451,9 +6457,9 @@
       "history": []
     },
     "https://wccftech.com/china-wants-to-challenge-dram-with-revolutionary-2d-memory-chips-that-could-consume-99-less-energy-when-writing-data/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Chinese 2D memory research is real (SCMP, Live Science), but the specific \"99% less energy\" figure was not found elsewhere. Lab results, not a product.",
-      "checked": "2026-12-12",
+      "checked": "2026-12-18",
       "first": "2026-12-12",
       "sources": [
         {
@@ -6465,7 +6471,13 @@
           "url": "https://livescience.com/technology/electronics/new-2d-memory-device-stores-data-on-just-a-single-electron"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-18",
+          "verdict": "rumor",
+          "note": "Chinese 2D memory research is real (SCMP, Live Science), but the specific \"99% less energy\" figure was not found elsewhere. Lab results, not a product."
+        }
+      ]
     },
     "https://wccftech.com/hackers-are-mass-exploiting-a-critical-windows-vulnerability-discovered-with-ai-forcing-microsoft-to-issue-another-emergency-security-update/": {
       "verdict": "confirmed",
@@ -6499,9 +6511,9 @@
       ]
     },
     "https://wccftech.com/samsung-us-2nm-production-threatened-tsmc-tesla-poaching/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Only Wccftech so far for the 70% pay-hike offers. TrendForce covered earlier Tesla poaching claims in October, not this report. Searched again 2026-12-13: no second report of the 70% pay-hike figure.",
-      "checked": "2026-12-13",
+      "checked": "2026-12-18",
       "first": "2026-12-12",
       "sources": [
         {
@@ -6509,15 +6521,27 @@
           "url": "https://www.trendforce.com/news/2026/10/16/news-korean-chip-engineer-accuses-tesla-of-pressuring-samsung-on-ai5ai6-pricing-poaching-talent-for-terafab/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-18",
+          "verdict": "rumor",
+          "note": "Only Wccftech so far for the 70% pay-hike offers. TrendForce covered earlier Tesla poaching claims in October, not this report. Searched again 2026-12-13: no second report of the 70% pay-hike figure."
+        }
+      ]
     },
     "https://wccftech.com/anthropics-internal-ai-is-on-track-to-surpass-human-experts-by-2028-as-its-model-7-crosses-a-key-ai-research-threshold-and-exhibits-deceptive-behavior/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "No independent coverage found of this claim.",
-      "checked": "2026-12-12",
+      "checked": "2026-12-18",
       "first": "2026-12-12",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-18",
+          "verdict": "rumor",
+          "note": "No independent coverage found of this claim."
+        }
+      ]
     },
     "https://wccftech.com/gpt-6-3-astra-is-tipped-to-land-today-with-a-new-persistent-mode-that-keeps-codex-agents-working-until-the-job-is-done-as-openai-turns-to-china-for-its-consumer-device/": {
       "verdict": "confirmed",
@@ -6568,9 +6592,9 @@
       "history": []
     },
     "https://www.computerbase.de/news/wirtschaft/match-act-us-regeln-koennten-noch-laenger-fuer-hoehere-speicherpreise-sorgen.100772/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "The MATCH Act is real (Tom's Hardware, TrendForce); the claim that it prolongs high memory prices is ComputerBase analysis (\"could\") and was not backed elsewhere.",
-      "checked": "2026-12-12",
+      "checked": "2026-12-18",
       "first": "2026-12-12",
       "sources": [
         {
@@ -6582,7 +6606,13 @@
           "url": "https://www.trendforce.com/news/2026/04/09/news-u-s-proposes-bill-to-tighten-china-chip-tool-exports-targeting-duv-tools-to-slow-smic-and-peers-advanced-node-ambitions/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-18",
+          "verdict": "rumor",
+          "note": "The MATCH Act is real (Tom's Hardware, TrendForce); the claim that it prolongs high memory prices is ComputerBase analysis (\"could\") and was not backed elsewhere."
+        }
+      ]
     },
     "https://www.tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled": {
       "verdict": "confirmed",
@@ -7936,34 +7966,50 @@
       "history": []
     },
     "https://wccftech.com/nvidia-prepares-limited-return-of-rtx-3070-ti-8-gb-gpu/": {
-      "verdict": "rumor",
-      "note": "Multiple outlets repeat the same supply-chain rumor; Nvidia has not confirmed. Rechecked 17 Dec: further outlets repeat the same report, no official confirmation.",
-      "checked": "2026-12-17",
+      "verdict": "confirmed",
+      "note": "Now reported by TechPowerUp, TweakTown, TechSpot, Guru3D and Club386 (Gigabyte/MSI first, Palit later); no official Nvidia statement.",
+      "checked": "2026-12-18",
       "first": "2026-12-16",
       "sources": [
         {
-          "title": "TechPowerUp: Nvidia rumored to restart RTX 3070 Ti production",
-          "url": "https://www.techpowerup.com/355681/nvidia-rumored-to-restart-geforce-rtx-3070-ti-production"
+          "title": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355817/gigabyte-and-msi-to-ship-revived-rtx-3070-ti-first-followed-by-palit"
         },
         {
-          "title": "TweakTown: Nvidia reportedly reviving RTX 3070 Ti",
-          "url": "https://www.tweaktown.com/news/115209/nvidia-reportedly-reviving-the-five-year-old-geforce-rtx-3070-ti-amid-rtx-50-series-shortages/index.html"
+          "title": "TweakTown",
+          "url": "https://www.tweaktown.com/news/115289/gigabyte-msi-and-palit-are-prepping-to-re-launch-new-geforce-rtx-3070-ti-gpus-very-soon/index.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-18",
+          "verdict": "rumor",
+          "note": "Multiple outlets repeat the same supply-chain rumor; Nvidia has not confirmed. Rechecked 17 Dec: further outlets repeat the same report, no official confirmation."
+        }
+      ]
     },
     "https://www.computerbase.de/news/grafikkarten/restbestaende-comeback-der-geforce-rtx-3070-ti-steht-angeblich-bevor.100835/": {
-      "verdict": "rumor",
-      "note": "Same RTX 3070 Ti revival rumor; not confirmed by Nvidia.",
-      "checked": "2026-12-16",
+      "verdict": "confirmed",
+      "note": "Now reported by TechPowerUp, TweakTown, TechSpot, Guru3D and Club386 (Gigabyte/MSI first, Palit later); no official Nvidia statement.",
+      "checked": "2026-12-18",
       "first": "2026-12-16",
       "sources": [
         {
-          "title": "TechPowerUp: Nvidia rumored to restart RTX 3070 Ti production",
-          "url": "https://www.techpowerup.com/355681/nvidia-rumored-to-restart-geforce-rtx-3070-ti-production"
+          "title": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355817/gigabyte-and-msi-to-ship-revived-rtx-3070-ti-first-followed-by-palit"
+        },
+        {
+          "title": "TweakTown",
+          "url": "https://www.tweaktown.com/news/115289/gigabyte-msi-and-palit-are-prepping-to-re-launch-new-geforce-rtx-3070-ti-gpus-very-soon/index.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-18",
+          "verdict": "rumor",
+          "note": "Same RTX 3070 Ti revival rumor; not confirmed by Nvidia."
+        }
+      ]
     },
     "https://wccftech.com/nvidia-reportedly-halts-shipments-of-four-gpus-to-china-that-arent-subject-to-us-export-controls-after-shocking-modification-videos-surfaced-in-october/": {
       "verdict": "confirmed",
@@ -8172,6 +8218,105 @@
         {
           "title": "TechPowerUp: Core Ultra 9 4950K Geekbench",
           "url": "https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware found with the Dell/Supermicro detail; The Hill and Bloomberg Government cover the wider Lutnick/Nvidia export dispute.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "The Hill: Lutnick Nvidia chip export controversy",
+          "url": "https://thehill.com/homenews/senate/6243590-lutnick-nvidia-chip-export-controversy/amp/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally": {
+      "verdict": "rumor",
+      "note": "NAND price falls are covered by Wccftech/TweakTown, but no second source for Buffalo's 'up to 60%' cut yet.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "TweakTown: NAND spot prices fall 20%",
+          "url": "https://www.tweaktown.com/news/115207/affordable-ssd-prices-could-be-here-soon-as-nand-flash-spot-prices-drop-by-20-percent/index.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs": {
+      "verdict": "rumor",
+      "note": "No second source or Micron release for the $25B New York HBM packaging site found yet; earlier Micron US plans include HBM assembly in the US.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Micron US fab projects",
+          "url": "https://www.tomshardware.com/pc-components/dram/micron-details-new-u-s-fab-projects-idaho-fab-1-comes-online-in-2h-2027-new-york-fabs-come-later-hbm-assembly-in-the-u-s"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant": {
+      "verdict": "rumor",
+      "note": "No independent source found for the 45GX950C and its 1700 nits; LG pages list only the earlier 45GX950A/B.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "LG 45GX950B page",
+          "url": "https://www.lg.com/uk/monitors/oled-monitors/45gx950b-b/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027": {
+      "verdict": "rumor",
+      "note": "TrendForce and Korea Herald carry the same report; likely one origin and no company confirmation.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/14/news-broadcom-toppan-reportedly-eye-2027-glass-substrate-pilot-line-pressuring-samsung-electro-mechanics/"
+        },
+        {
+          "title": "Korea Herald",
+          "url": "https://www.koreaherald.com/article/10969134"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time": {
+      "verdict": "rumor",
+      "note": "Circana's report not found in search yet, so the $7.13B figure is single-source.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "Circana: GTA VI launch impact",
+          "url": "https://www.circana.com/post/so-how-impactful-was-the-launch-of-grand-theft-auto-vi"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/msi-mpg-oled-322urdx36-penta-tandem-qd-oled-4k-360hz-1080p-680hz/": {
+      "verdict": "confirmed",
+      "note": "MSI and several outlets list 4K 360Hz and 1080p 680Hz (plus 1440p 520Hz); the monitor was shown at Computex 2026, so 'teases' is dated but not wrong.",
+      "checked": "2026-12-18",
+      "first": "2026-12-18",
+      "sources": [
+        {
+          "title": "MSI press release",
+          "url": "https://www.msi.com/news/detail/The-World-s-First-Triple-Mode-QD-OLED-Gaming-Monitor--MPG-OLED-322URDX36-31-5-Inch-4K-360Hz-Debuts-at-COMPUTEX-2026-148961"
+        },
+        {
+          "title": "TFTCentral",
+          "url": "https://tftcentral.co.uk/news/msi-unveil-the-worlds-first-32-4k-360hz-qd-oled-monitor-with-triple-mode-support"
         }
       ],
       "history": []
