@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:11:54Z",
+  "updated": "2026-12-19T12:11:48Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -8883,17 +8883,27 @@
       "history": []
     },
     "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix": {
-      "verdict": "rumor",
-      "note": "Only Tom's Hardware found for this specific update; Phoronix covers earlier RADV GCN work but not this change.",
+      "verdict": "confirmed",
+      "note": "Valve RADV work on GCN 1.0 GPUs is documented by Phoronix and ComputerBase.",
       "checked": "2026-12-19",
       "first": "2026-12-19",
       "sources": [
         {
-          "title": "Phoronix: RADV GFX6/GFX7 Vulkan 1.3",
-          "url": "https://phoronix.com/news/RADV-GFX6-GFX7-Vulkan-1.3"
+          "title": "Phoronix: Valve Still Making RADV Driver Improvements To AMD GCN 1.0 Era Hardware",
+          "url": "https://www.phoronix.com/news/AMD-GFX6-RADV-DGC"
+        },
+        {
+          "title": "ComputerBase",
+          "url": "https://www.computerbase.de/news/grafikkarten/noch-lange-kein-alteisen-valve-verbessert-vulkan-fuer-15-jahre-alte-radeon-hd-7000.100898/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-19",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware found for this specific update; Phoronix covers earlier RADV GCN work but not this change."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result": {
       "verdict": "rumor",
@@ -8902,6 +8912,90 @@
       "first": "2026-12-19",
       "sources": [],
       "history": []
+    },
+    "https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909/": {
+      "verdict": "confirmed",
+      "note": "Retail availability of the relaunched RTX 3070 Ti reported by two outlets, following earlier production rumors.",
+      "checked": "2026-12-19",
+      "first": "2026-12-19",
+      "sources": [
+        {
+          "title": "ComputerBase: RTX 3070 Ti wieder im Handel",
+          "url": "https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909/"
+        },
+        {
+          "title": "Wccftech: RTX 3070 Ti returns at $544 in China",
+          "url": "https://wccftech.com/nvidia-geforce-rtx-3070-ti-returns-at-544-in-china-cheaper-than-rtx-5060-ti-but-pricier-than-rtx-5060/"
+        }
+      ]
+    },
+    "https://wccftech.com/nvidia-geforce-rtx-3070-ti-returns-at-544-in-china-cheaper-than-rtx-5060-ti-but-pricier-than-rtx-5060/": {
+      "verdict": "confirmed",
+      "note": "Retail availability of the relaunched RTX 3070 Ti reported by two outlets, following earlier production rumors.",
+      "checked": "2026-12-19",
+      "first": "2026-12-19",
+      "sources": [
+        {
+          "title": "ComputerBase: RTX 3070 Ti wieder im Handel",
+          "url": "https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909/"
+        },
+        {
+          "title": "Wccftech: RTX 3070 Ti returns at $544 in China",
+          "url": "https://wccftech.com/nvidia-geforce-rtx-3070-ti-returns-at-544-in-china-cheaper-than-rtx-5060-ti-but-pricier-than-rtx-5060/"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps": {
+      "verdict": "rumor",
+      "note": "Single source (Tom's Hardware); community tool, no second outlet found.",
+      "checked": "2026-12-19",
+      "first": "2026-12-19",
+      "sources": [
+        {
+          "title": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/gaming/grafikdemo-into-the-woods-nvidia-rendert-60-millionen-animierte-baeume-in-nur-6-gb-vram.100902/": {
+      "verdict": "rumor",
+      "note": "Nvidia tech demo; only ComputerBase found, not independently verified.",
+      "checked": "2026-12-19",
+      "first": "2026-12-19",
+      "sources": [
+        {
+          "title": "ComputerBase",
+          "url": "https://www.computerbase.de/news/gaming/grafikdemo-into-the-woods-nvidia-rendert-60-millionen-animierte-baeume-in-nur-6-gb-vram.100902/"
+        }
+      ]
+    },
+    "https://wccftech.com/custom-c-cuda-engine-nibbler-pushes-qwen4-35b-to-1249-tokens-per-second-on-nvidias-rtx-spark-windows-on-arm-laptops-up-to-15x-faster-than-llama-cpp/": {
+      "verdict": "rumor",
+      "note": "Self-reported benchmark from the developer; single source.",
+      "checked": "2026-12-19",
+      "first": "2026-12-19",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/custom-c-cuda-engine-nibbler-pushes-qwen4-35b-to-1249-tokens-per-second-on-nvidias-rtx-spark-windows-on-arm-laptops-up-to-15x-faster-than-llama-cpp/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/grafikkarten/noch-lange-kein-alteisen-valve-verbessert-vulkan-fuer-15-jahre-alte-radeon-hd-7000.100898/": {
+      "verdict": "confirmed",
+      "note": "Valve RADV work on GCN 1.0 GPUs is documented by Phoronix.",
+      "checked": "2026-12-19",
+      "first": "2026-12-19",
+      "sources": [
+        {
+          "title": "Phoronix: Valve Still Making RADV Driver Improvements To AMD GCN 1.0 Era Hardware",
+          "url": "https://www.phoronix.com/news/AMD-GFX6-RADV-DGC"
+        },
+        {
+          "title": "ComputerBase",
+          "url": "https://www.computerbase.de/news/grafikkarten/noch-lange-kein-alteisen-valve-verbessert-vulkan-fuer-15-jahre-alte-radeon-hd-7000.100898/"
+        }
+      ]
     }
   }
 }
