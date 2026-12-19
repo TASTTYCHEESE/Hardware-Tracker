@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:12:30Z",
+  "updated": "2026-12-19T00:11:54Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -6734,38 +6734,72 @@
       "history": []
     },
     "https://wccftech.com/a-routine-baidu-bug-report-just-exposed-its-hidden-stash-of-6144-nvidia-b300-gpus-scrubbed-within-3-minutes-but-still-caught/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no independent report of the Baidu GitHub bug report or 6,144 B300 figure found. Searched again 2026-12-13: no independent report.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Only one source so far: no independent report of the Baidu GitHub bug report or 6,144 B300 figure found. Searched again 2026-12-13: no independent report."
+        }
+      ]
     },
     "https://wccftech.com/hp-elitebook-x-flip-g3-spotted-running-on-intel-nova-lake-8-core-cpu/": {
-      "verdict": "rumor",
-      "note": "HP EliteBook X G3i with Nova Lake is reported by Guru3D, Notebookcheck and others, but those cover a 20-core test chip; the 8-core sample is only here. All trace to the same leaks. Searched again 2026-12-13: no source for the 8-core sample.",
-      "checked": "2026-12-13",
+      "verdict": "confirmed",
+      "note": "HP announced the EliteBook X G3i/G3a with Nova Lake / Zen 6; Notebookcheck and TweakTown report the Nova Lake 8-core engineering sample.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [
         {
           "title": "Guru3D: HP EliteBook X G3i benchmark leak points to a 20-core Nova Lake laptop",
           "url": "https://www.guru3d.com/story/hp-elitebook-x-g3i-benchmark-leak-points-to-a-20core-intel-nova-lake-laptop/"
+        },
+        {
+          "title": "TweakTown: Nova Lake public laptop debut in HP EliteBook",
+          "url": "https://www.tweaktown.com/news/115250/intel-nova-lake-makes-its-public-laptop-debut-with-an-8-core-engineering-sample-in-hps-elitebook/index.html"
+        },
+        {
+          "title": "Notebookcheck: HP EliteBook X G3 first Nova Lake laptop",
+          "url": "https://notebookcheck.net/New-HP-EliteBook-X-G3-is-the-first-Intel-Nova-Lake-and-AMD-Medusa-Point-laptop.1473082.0.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "HP EliteBook X G3i with Nova Lake is reported by Guru3D, Notebookcheck and others, but those cover a 20-core test chip; the 8-core sample is only here. All trace to the same leaks. Searched again 2026-12-13: no source for the 8-core sample."
+        }
+      ]
     },
     "https://wccftech.com/gunnir-prepares-arc-pro-b70-in-compact-mxm-form-factor/": {
-      "verdict": "rumor",
-      "note": "GUNNIR's Arc Pro B70 cards exist (Intel, TechRadar), but no second report of an MXM version was found. Searched again 2026-12-13: no second report.",
-      "checked": "2026-12-13",
+      "verdict": "confirmed",
+      "note": "Second independent report of the Gunnir Arc Pro B70 MXM module (32 Xe2 cores).",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [
         {
           "title": "Intel: Arc Pro B70 Graphics",
           "url": "https://www.intel.com/content/www/us/en/products/sku/245797/intel-arc-pro-b70-graphics.html"
+        },
+        {
+          "title": "Born City: GUNNIR Arc Pro B70 MXM module",
+          "url": "https://borncity.com/news/gunnir-arc-pro-b70-mxm-modul-bringt-intels-groesste-battlemage-gpu-in-mini-pcs/"
+        },
+        {
+          "title": "Pause Hardware: Arc Pro B70 MXM module",
+          "url": "https://pausehardware.com/arc-pro-b70-gunnir-module-mxm/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "GUNNIR's Arc Pro B70 cards exist (Intel, TechRadar), but no second report of an MXM version was found. Searched again 2026-12-13: no second report."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage": {
       "verdict": "confirmed",
@@ -6822,25 +6856,37 @@
       ]
     },
     "https://wccftech.com/snapdragon-8-elite-extreme-gen-7-bare-die-250mah-battery/": {
-      "verdict": "rumor",
-      "note": "Snapdragon 8 Elite Gen 7 reports exist (Notebookcheck), but the bare-die package and 250 mAh battery cost were found only here.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Snapdragon 8 Elite Gen 7 reports exist (Notebookcheck), but the bare-die package and 250 mAh battery cost were found only here."
+        }
+      ]
     },
     "https://www.computerbase.de/news/wirtschaft/smic-mitbegruender-der-rueckstand-zu-tsmc-betraegt-mindestens-fuenf-bis-sechs-jahre.100779/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no other outlet found carrying the 5 to 6 year gap statement. Searched again 2026-12-13: no second report.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Only one source so far: no other outlet found carrying the 5 to 6 year gap statement. Searched again 2026-12-13: no second report."
+        }
+      ]
     },
     "https://wccftech.com/final-fantasy-vii-rebirth-path-tracing-mod-60-fps-on-rtx-5090-20-gb-vram/": {
-      "verdict": "rumor",
-      "note": "The path tracing mod is covered by DSOGaming and iXBT, but the 60 FPS at 4K on RTX 5090 and 20 GB VRAM figures were found only here.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [
         {
@@ -6848,12 +6894,18 @@
           "url": "https://www.dsogaming.com/videotrailer-news/first-look-at-the-path-tracing-mod-for-final-fantasy-7-rebirth/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "The path tracing mod is covered by DSOGaming and iXBT, but the 60 FPS at 4K on RTX 5090 and 20 GB VRAM figures were found only here."
+        }
+      ]
     },
     "https://wccftech.com/modder-combines-nvidia-reflex-2-frame-wrap-with-6x-frame-generation-in-cyberpunk-2077/": {
-      "verdict": "rumor",
-      "note": "Frame Warp demo mods (Tom's Hardware) and DLSS 4.5 6x frame generation exist separately; the combination in Cyberpunk 2077 was found only here.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [
         {
@@ -6861,15 +6913,27 @@
           "url": "https://www.tomshardware.com/pc-components/gpus/intrepid-modder-builds-frame-warp-demo-from-nvidia-reflex-2-binaries-tech-remains-mysteriously-shelved-despite-greatly-reducing-latency"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Frame Warp demo mods (Tom's Hardware) and DLSS 4.5 6x frame generation exist separately; the combination in Cyberpunk 2077 was found only here."
+        }
+      ]
     },
     "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no independent report of the 945,000 FPS CUDA rewrite found. Searched again 2026-12-13: no independent report.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Only one source so far: no independent report of the 945,000 FPS CUDA rewrite found. Searched again 2026-12-13: no independent report."
+        }
+      ]
     },
     "https://www.computerbase.de/news/gaming/eve-online-und-vanguard-gehackt-datendiebstahl-legt-identitaet-von-spielern-offen.100790/": {
       "verdict": "confirmed",
@@ -6895,12 +6959,18 @@
       ]
     },
     "https://www.computerbase.de/news/wirtschaft/cyberangriffe-auf-airlines-unbefugte-zugriffe-bei-ryanair-wizz-air-jet2-und-lot.100788/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no independent report of these airline intrusions found. Searched again 2026-12-13: no independent report of this incident.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Only one source so far: no independent report of these airline intrusions found. Searched again 2026-12-13: no independent report of this incident."
+        }
+      ]
     },
     "https://www.kitguru.net/gaming/matthew-wilson/injustice-3-officially-announced-with-april-2027-release-date/": {
       "verdict": "confirmed",
@@ -6957,12 +7027,18 @@
       ]
     },
     "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no other report of Word 1.0 running in a GPU shader found.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Only one source so far: no other report of Word 1.0 running in a GPU shader found."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent": {
       "verdict": "confirmed",
@@ -6982,9 +7058,9 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps": {
-      "verdict": "rumor",
-      "note": "Only one report found for the tripling and the 347 DroneAware nodes / 63,000 detections. Ecosistema Startup reports record delivery-drone noise complaints to the FAA, but not these figures.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [
         {
@@ -6992,12 +7068,18 @@
           "url": "https://ecosistemastartup.com/drones-de-entrega-record-de-quejas-por-ruido-en-ee-uu/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Only one report found for the tripling and the 347 DroneAware nodes / 63,000 detections. Ecosistema Startup reports record delivery-drone noise complaints to the FAA, but not these figures."
+        }
+      ]
     },
     "https://www.tomshardware.com/monitors/gaming-monitors/grab-a-27-inch-280-hz-tandem-oled-gaming-monitor-for-usd250-off-asus-rog-strix-xg27aqwmg-gets-a-huge-discount": {
-      "verdict": "rumor",
-      "note": "A shopping deal. The monitor is real (ASUS, Tom's Hardware review), but the $250 discount was not checked and deal prices change quickly.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [
         {
@@ -7009,7 +7091,13 @@
           "url": "https://www.notebookcheck.net/27-inch-280-Hz-Tandem-OLED-Asus-ROG-Swift-gaming-monitor-gets-41-discount.1459716.0.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "A shopping deal. The monitor is real (ASUS, Tom's Hardware review), but the $250 discount was not checked and deal prices change quickly."
+        }
+      ]
     },
     "https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials": {
       "verdict": "confirmed",
@@ -7050,17 +7138,23 @@
       "history": []
     },
     "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no other report of the HTC One M8 revival found.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Only one source so far: no other report of the HTC One M8 revival found."
+        }
+      ]
     },
     "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/": {
-      "verdict": "rumor",
-      "note": "Only one source so far. Other outlets cover GPT-6 Astra building games, but not this 12-hour Unreal Engine 5 demo.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [
         {
@@ -7068,12 +7162,18 @@
           "url": "https://www.vice.com/en/article/gpt-6-astra-can-build-video-games-fast-but-they-look-awfully-familiar/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Only one source so far. Other outlets cover GPT-6 Astra building games, but not this 12-hour Unreal Engine 5 demo."
+        }
+      ]
     },
     "https://wccftech.com/atomic-heart-the-cube-nvidia-dlss-5-support-tga-2026-trailer/": {
-      "verdict": "rumor",
-      "note": "The Atomic Heart: The CUBE trailer at The Game Awards is confirmed (TechPowerUp, Gaming Trend), but DLSS 5 support was found only in Wccftech.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [
         {
@@ -7085,20 +7185,32 @@
           "url": "https://gamingtrend.com/news/atomic-heart-the-cubes-trailer-from-the-game-awards-is-blowing-our-minds/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "The Atomic Heart: The CUBE trailer at The Game Awards is confirmed (TechPowerUp, Gaming Trend), but DLSS 5 support was found only in Wccftech."
+        }
+      ]
     },
     "https://wccftech.com/free-ai-image-upscaler-repixel-runs-a-powerful-4-billion-parameter-ai-model-on-just-8-gb-of-vram-no-subscriptions-required/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no other report or project page for RePixel found.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "Only one source so far: no other report or project page for RePixel found."
+        }
+      ]
     },
     "https://wccftech.com/amazon-customer-empty-1100-samsung-990-pro-4tb-ssd/": {
-      "verdict": "rumor",
-      "note": "A single customer's report. No second report of this locker case found; TweakTown covered an earlier, different Amazon swap case.",
-      "checked": "2026-12-13",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days; no longer followed.",
+      "checked": "2026-12-19",
       "first": "2026-12-13",
       "sources": [
         {
@@ -7106,7 +7218,13 @@
           "url": "https://www.tweaktown.com/news/112398/amazon-swap-scam-strikes-again-buyer-orders-samsung-990-pro-receives-970-evo-ssd-with-fake-label-instead/index.html?type=News"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-13",
+          "verdict": "rumor",
+          "note": "A single customer's report. No second report of this locker case found; TweakTown covered an earlier, different Amazon swap case."
+        }
+      ]
     },
     "https://wccftech.com/anthropics-interpretability-tools-translated-claude-mythos-internal-state-into-words-like-wtf-im-livid-and-gaslighting-after-a-user-edited-its-memory/": {
       "verdict": "confirmed",
@@ -8731,6 +8849,57 @@
       "note": "Single outlet so far; no independent second source found.",
       "checked": "2026-12-18",
       "first": "2026-12-18",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028": {
+      "verdict": "confirmed",
+      "note": "HWBusters also reports Micron's ~87% gross margin and tight supply through 2028; figure comes from Micron's earnings.",
+      "checked": "2026-12-19",
+      "first": "2026-12-19",
+      "sources": [
+        {
+          "title": "HWBusters: Micron earnings 87% margin",
+          "url": "https://hwbusters.com/news/micron-earnings-hit-54-billion-at-an-87-margin-and-memory-supply-gets-tighter-through-2028/"
+        },
+        {
+          "title": "Micron investor relations",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement": {
+      "verdict": "rumor",
+      "note": "Huang's reinstatement by the board (Nov 23) is confirmed by AP, but the contents of the board letter to Congress are only reported by Tom's Hardware so far.",
+      "checked": "2026-12-19",
+      "first": "2026-12-19",
+      "sources": [
+        {
+          "title": "AP via ATL News First: Nvidia board reinstates Jensen Huang",
+          "url": "https://www.atlantanewsfirst.com/2026/11/23/nvidia-board-unanimously-reinstates-jensen-huang-ceo-chairman/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix": {
+      "verdict": "rumor",
+      "note": "Only Tom's Hardware found for this specific update; Phoronix covers earlier RADV GCN work but not this change.",
+      "checked": "2026-12-19",
+      "first": "2026-12-19",
+      "sources": [
+        {
+          "title": "Phoronix: RADV GFX6/GFX7 Vulkan 1.3",
+          "url": "https://phoronix.com/news/RADV-GFX6-GFX7-Vulkan-1.3"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result": {
+      "verdict": "rumor",
+      "note": "Wccftech, ComputerBase and Tom's all repeat one Geekbench listing: one source.",
+      "checked": "2026-12-19",
+      "first": "2026-12-19",
       "sources": [],
       "history": []
     }
