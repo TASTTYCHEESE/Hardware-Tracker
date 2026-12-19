@@ -1,0 +1,70 @@
+{
+  "id": "daily-2026-12-19",
+  "type": "daily",
+  "date": "2026-12-19",
+  "title": "Server DRAM spot prices slide while PowerColor's teaser turns out to be a puzzle-box RX 9070 XT",
+  "summary": "A quiet day. Server DDR5 spot prices are about 38% below their autumn peak and DDR5/NAND spot keeps sliding, but retail and contract prices have not followed yet. PowerColor's 18 December reveal was the UV-puzzle Red Devil Relics Edition of the RX 9070 XT, not a new chip. No live retail price changes could be verified today.",
+  "takeaways": [
+    "Falling server/spot DRAM is the first relief signal, but desktop kit prices have not moved; do not wait on it to buy what you need now.",
+    "The PowerColor teaser was a special edition of an existing RX 9070 XT, not new silicon."
+  ],
+  "sections": [
+    {
+      "category": "RAM",
+      "items": [
+        {
+          "headline": "32GB DDR5 RDIMM spot prices fall about 38% from the autumn peak",
+          "detail": "Server 32GB DDR5 spot fell from roughly $2,200 to just over $1,300 by 7 December, and TrendForce's 16 December update says DDR5 spot kept sliding (headline -5.28%; DDR4 1Gx8 -1.36% to $40.14). Contract prices remain high and 16GB desktop UDIMM spot barely moved.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware: 32GB DDR5 RDIMM spot prices fall ~38%",
+              "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high"
+            },
+            {
+              "title": "TrendForce: Memory spot price update, 16 Dec",
+              "url": "https://www.trendforce.com/news/2026/12/16/insights-memory-spot-price-update-ddr5-prices-fall-5-28-nand-price-declines-expected-to-moderate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "GPU",
+      "items": [
+        {
+          "headline": "PowerColor reveals Radeon RX 9070 XT Red Devil Relics Edition",
+          "detail": "UV-reactive metal backplate hiding a riddle (three random designs), UV flashlight and decoding guide in the box; contest runs to 31 January 2027. Price and regions undisclosed per Guru3D. A VideoCardz headline cites 1,400 EUR but the page could not be opened, so that price is unverified.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TweakTown: PowerColor RX 9050 low-profile, teases 18 Dec reveal",
+              "url": "https://www.tweaktown.com/news/115137/powercolors-dual-slot-low-profile-radeon-rx-9050-8gb-revealed-as-company-teases-new-gpu-reveal-ahead-of-ces-2027/index.html"
+            },
+            {
+              "title": "Guru3D: PowerColor Red Devil Relics Edition",
+              "url": "https://www.guru3d.com/story/powercolor-hides-uvreactive-riddles-on-its-radeon-rx-9070-xt-red-devil"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "alerts": [],
+  "prices": [],
+  "sources": [
+    {
+      "title": "Tom's Hardware: 32GB DDR5 RDIMM spot prices fall ~38%",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high"
+    },
+    {
+      "title": "TrendForce: Memory spot price update, 16 Dec",
+      "url": "https://www.trendforce.com/news/2026/12/16/insights-memory-spot-price-update-ddr5-prices-fall-5-28-nand-price-declines-expected-to-moderate/"
+    },
+    {
+      "title": "Guru3D: PowerColor Red Devil Relics Edition",
+      "url": "https://www.guru3d.com/story/powercolor-hides-uvreactive-riddles-on-its-radeon-rx-9070-xt-red-devil"
+    }
+  ]
+}

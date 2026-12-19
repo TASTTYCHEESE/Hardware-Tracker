@@ -17,13 +17,22 @@
         {
           "headline": "PowerColor teases a new Radeon card reveal for 18 December",
           "detail": "VideoCardz reports PowerColor is teasing a reveal today and speculates it is a new Red Devil, possibly an RX 9070 XT variant. The model is not named. Single source for now.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "VideoCardz: PowerColor teases new Radeon graphics card reveal for December 18",
               "url": "https://videocardz.com/newz/powercolor-teases-new-radeon-graphics-card-reveal-for-december-18-possibly-a-new-red-devil"
+            },
+            {
+              "title": "Guru3D: PowerColor Red Devil Relics Edition",
+              "url": "https://www.guru3d.com/story/powercolor-hides-uvreactive-riddles-on-its-radeon-rx-9070-xt-red-devil"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-19",
+            "from": "rumor",
+            "note": "PowerColor revealed the RX 9070 XT Red Devil Relics Edition (UV puzzle backplate) on 18 December, as speculated."
+          }
         }
       ]
     },
