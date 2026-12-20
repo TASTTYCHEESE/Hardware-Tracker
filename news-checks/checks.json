@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:11:31Z",
+  "updated": "2026-12-20T12:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -7783,17 +7783,27 @@
       "history": []
     },
     "https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no other report of the tripled hardware cost or $13 million figure was found; earlier coverage only covers AI scraper strain.",
-      "checked": "2026-12-15",
+      "verdict": "confirmed",
+      "note": "Wikimedia's hardware bill tripling to about $13M is reported by several independent outlets.",
+      "checked": "2026-12-20",
       "first": "2026-12-15",
       "sources": [
         {
-          "title": "The Register: Wikimedia bemoans AI bot bandwidth burden (2025)",
-          "url": "https://www.theregister.com/2025/04/03/wikimedia_foundation_bemoans_bot_bandwidth/"
+          "title": "TechRadar",
+          "url": "https://www.techradar.com/pro/wikipedia-owner-says-ai-caused-its-hardware-bills-to-triple-in-a-year-wikimedia-now-says-its-spending-millions-on-hardware-purchases-alone"
+        },
+        {
+          "title": "gHacks",
+          "url": "https://www.ghacks.net/2026/12/14/ai-boom-triples-wikipedias-hardware-bill-to-13-million-a-year/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Only one source so far: no other report of the tripled hardware cost or $13 million figure was found; earlier coverage only covers AI scraper strain."
+        }
+      ]
     },
     "https://www.kitguru.net/channel/generaltech/joao-silva/thermal-grizzly-introduces-gpu-protecting-wirebalance-cable/": {
       "verdict": "rumor",
@@ -9128,6 +9138,167 @@
           "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review"
         }
       ]
+    },
+    "https://wccftech.com/hp-next-gen-elitebook-x-intel-core-ultra-series-4-zbook-ultra-amd-ryzen-ai-500-laptops/": {
+      "verdict": "confirmed",
+      "note": "HP and Intel announced the next-gen EliteBook X with Core Ultra Series 4 (Nova Lake) and an AMD Ryzen AI 500 variant. The March launch and 85 TOPS figures were not separately checked.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": [
+        {
+          "title": "Intel Newsroom: Intel-HP collaboration",
+          "url": "https://newsroom.intel.com/client-computing/intel-hp-collaboration-delivers-next-gen-ai-pcs"
+        },
+        {
+          "title": "TweakTown",
+          "url": "https://www.tweaktown.com/news/115236/hp-announces-next-gen-elitebook-x-g3i-and-g3a-laptops-with-intel-core-ultra-series-4-nova-lake-and-amd-zen-6-cpus/index.html"
+        },
+        {
+          "title": "Notebookcheck",
+          "url": "https://notebookcheck.net/New-HP-EliteBook-X-G3-is-the-first-Intel-Nova-Lake-and-AMD-Medusa-Point-laptop.1473082.0.html"
+        }
+      ]
+    },
+    "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/": {
+      "verdict": "confirmed",
+      "note": "Meta did release Muse Glimmer 1.5 (open weights, single-GPU). The 'most intelligent in its class' ranking is Meta's own benchmark claim.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": [
+        {
+          "title": "Meta research blog",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+        },
+        {
+          "title": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/"
+        },
+        {
+          "title": "OpenRouter listing",
+          "url": "https://openrouter.ai/meta/muse-glimmer-1.5"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/wirtschaft/datenleck-bei-dienstleister-booking-com-warnt-vor-moeglichem-zugriff-auf-ausweisdaten.100916/": {
+      "verdict": "confirmed",
+      "note": "Booking.com did warn of a third-party provider breach exposing ID verification data.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data"
+        },
+        {
+          "title": "Malwarebytes",
+          "url": "https://malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/smart-home/angriff-auf-shelly-cloud-smart-home-hersteller-fordert-nutzer-zum-passwortwechsel-auf.100917/": {
+      "verdict": "rumor",
+      "note": "Only ComputerBase found; a search turned up no second report or Shelly statement on the cloud attack.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://wccftech.com/system-integrators-begin-pushing-8-gb-ram-and-4-gb-gpus-in-sub-1000-pre-built-gaming-pcs/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://wccftech.com/hp-omen-max-refund-legion-pro-7/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://wccftech.com/corsair-adds-retention-springs-to-its-updated-nautilus-ii-rs-mounting-brackets/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://wccftech.com/hedgehogwsi-reduces-macos-gaming-input-lag-72-percent/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://wccftech.com/super-mario-galaxy-2-gets-a-native-pc-port-with-path-tracing-nvidia-dlss-ray-reconstruction-hdr-and-uncapped-fps/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://wccftech.com/red-dead-redemption-fan-spends-three-years-remastering-rockstars-classic-adding-volumetric-clouds-smarter-npcs-improved-graphics-and-more/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://wccftech.com/god-of-war-laufey-1-most-pre-ordered-playstation-5-2027/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/website-von-retro-gamer-gehackt-angreifer-erbeutet-adressen-aber-keine-zahlungsmittel.100919/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/apps/adobe-creative-cloud-photoshop-und-lightroom-lassen-generative-ki-abschalten.100918/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/grafikkarten/physx-ohne-geforce-unhobblex-verteilt-physikeffekte-auf-bis-zu-32-cpu-threads.100914/": {
+      "verdict": "rumor",
+      "note": "Wccftech's PhysX CPU-bottleneck fix and this ComputerBase item cover the same developer tool; one origin, no independent confirmation.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/apps/sichere-verschluesselung-microsoft-forciert-umstieg-auf-post-quanten-kryptografie.100915/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/netzpolitik/datendiebstahl-bei-mydealz-angreifer-erbeutet-e-mail-adressen-und-passwort-hashes.100913/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": []
     }
   }
 }
