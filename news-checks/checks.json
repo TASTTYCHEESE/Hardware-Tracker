@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:11:48Z",
+  "updated": "2026-12-20T00:11:31Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -7312,9 +7312,9 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Only Tom's Hardware found for the 2028 GPU and 125 kW CFD limit; searches only returned an FIA/AWS AI deal and Ferrari saying rules still stop GPUs.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7326,12 +7326,18 @@
           "url": "https://thenextweb.com/news/ferrari-f1-gpus-ibm-fan-app-giorgetti-gitex"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware found for the 2028 GPU and 125 kW CFD limit; searches only returned an FIA/AWS AI deal and Ferrari saying rules still stop GPUs."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "The Miami Cybercab launch with $5 rides is confirmed (NBC Miami, InsideEVs, TNW), but the cat standoff and Musk's promise were found only in Tom's Hardware.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7343,12 +7349,18 @@
           "url": "https://insideevs.com/news/818487/tesla-cybercab-robotaxi-miami-launch/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "The Miami Cybercab launch with $5 rides is confirmed (NBC Miami, InsideEVs, TNW), but the cat standoff and Musk's promise were found only in Tom's Hardware."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Only Tom's Hardware found for this Vaio P replacement SSD; other open-source SSD projects exist, but not this one.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7356,7 +7368,13 @@
           "url": "https://www.hackster.io/news/this-custom-built-open-source-ssd-aims-to-fill-the-1-8-zif-ide-hard-drive-gap-in-vintage-computing-697279526cd7"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware found for this Vaio P replacement SSD; other open-source SSD projects exist, but not this one."
+        }
+      ]
     },
     "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying": {
       "verdict": "confirmed",
@@ -7376,9 +7394,9 @@
       "history": []
     },
     "https://wccftech.com/developer-boots-alibabas-qwen-ai-straight-from-a-16-gb-usb-stick-on-an-rtx-3090-at-105-tokens-per-second-no-windows-linux-or-cuda-required/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Only Wccftech found for the USB-boot Qwen demo and the 105 tokens per second figure.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7386,12 +7404,18 @@
           "url": "https://wccftech.com/rtx-3090-4-6x-token-generation-27b-llm-inference-optimizations/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "Only Wccftech found for the USB-boot Qwen demo and the 105 tokens per second figure."
+        }
+      ]
     },
     "https://wccftech.com/intel-arrow-lake-cpu-sales-surge-by-579-in-november-according-to-amazon-us-data/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Only Wccftech found for the 579% November jump; other Amazon CPU sales reports (TechPowerUp, TechSpot, PC Guide) give different monthly figures and none this one.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7399,7 +7423,13 @@
           "url": "https://www.techpowerup.com/351891/intel-cpus-return-to-amazons-top-10-best-selling-list-after-months"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "Only Wccftech found for the 579% November jump; other Amazon CPU sales reports (TechPowerUp, TechSpot, PC Guide) give different monthly figures and none this one."
+        }
+      ]
     },
     "https://wccftech.com/despite-ddr5-spot-prices-dropping-by-10-retail-ram-prices-continue-to-soar/": {
       "verdict": "confirmed",
@@ -7433,9 +7463,9 @@
       ]
     },
     "https://wccftech.com/googles-antigravity-ai-coding-tool-is-reportedly-wearing-down-ssds-with-one-user-recording-a-staggering-210tb-of-writes/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "A Google AI forum post by one user reports Antigravity writing about 30 GiB a day; the 210 TB figure was found only in Wccftech.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7443,12 +7473,18 @@
           "url": "https://discuss.ai.google.dev/t/antigravity-is-quietly-writing-30-gib-day-to-my-ssd-a-wal-level-breakdown-of-where-it-goes/187421"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "A Google AI forum post by one user reports Antigravity writing about 30 GiB a day; the 210 TB figure was found only in Wccftech."
+        }
+      ]
     },
     "https://wccftech.com/ai-powered-investigation-uncovers-500-scientific-papers-presenting-randomly-generated-numbers-as-real-data-even-flagging-a-nobel-prize-winners-study/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Only Wccftech found for this 500-paper investigation; searches returned only earlier reports on AI-generated fake papers.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7456,12 +7492,18 @@
           "url": "https://spectrum.ieee.org/ai-generated-scientific-papers"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "Only Wccftech found for this 500-paper investigation; searches returned only earlier reports on AI-generated fake papers."
+        }
+      ]
     },
     "https://wccftech.com/amazon-ships-three-asus-rog-nuc-2025-rtx-5070-gaming-mini-pcs-155-dollars/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "A single customer's pricing-glitch order; no second report found. The ROG NUC 2025 line is real (Notebookcheck).",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7469,12 +7511,18 @@
           "url": "https://www.notebookcheck.net/Asus-releases-cheaper-ROG-NUC-2025-gaming-mini-PCs-globally-with-Nvidia-GeForce-RTX-5060-and-RTX-5070-GPUs.1092166.0.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "A single customer's pricing-glitch order; no second report found. The ROG NUC 2025 line is real (Notebookcheck)."
+        }
+      ]
     },
     "https://wccftech.com/save-400-samsung-990-pro-4tb-ssd-amazon-deal/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "A shopping deal. The $400 discount was not checked and deal prices change quickly.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7482,12 +7530,18 @@
           "url": "https://www.pcguide.com/deals/beat-the-global-ssd-shortage-with-this-massive-4tb-samsung-990-pro-deal-on-amazon/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "A shopping deal. The $400 discount was not checked and deal prices change quickly."
+        }
+      ]
     },
     "https://wccftech.com/huawei-vp-china-ai-scale-without-nvidia-gpus-llms-1t-to-10t-parameters-ascend-2027/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Huawei's 10-trillion-parameter Ascend 960 SuperPod goal is reported (TechRadar, CRN Asia), but this VP's 2027 timeline was found only in Wccftech.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7499,12 +7553,18 @@
           "url": "https://www.crnasia.com/news/2026/artificial-intelligence/huawei-outlines-ascend-960-roadmap-and-million-processor-ai"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "Huawei's 10-trillion-parameter Ascend 960 SuperPod goal is reported (TechRadar, CRN Asia), but this VP's 2027 timeline was found only in Wccftech."
+        }
+      ]
     },
     "https://wccftech.com/gpt-6-3-astra-spider-man-browser-game/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "GPT-6.3 Astra is real (OpenAI), but the Spider-Man-style browser game demo was found only in Wccftech.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7512,7 +7572,13 @@
           "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "GPT-6.3 Astra is real (OpenAI), but the Spider-Man-style browser game demo was found only in Wccftech."
+        }
+      ]
     },
     "https://www.kitguru.net/gaming/joao-silva/final-fantasy-vii-revelation-pc-specs-revealed-ahead-of-april-2027-launch/": {
       "verdict": "confirmed",
@@ -7557,9 +7623,9 @@
       "history": []
     },
     "https://www.tomshardware.com/pc-components/ddr5/corsair-accidentally-sends-customer-usd658-worth-of-ram-instead-of-usd50-light-enhancement-kit-pc-builder-bought-dummy-rgb-lighting-to-spice-up-rig-hits-the-jackpot": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Based on one buyer's account; no Corsair statement found. Tom's Hardware and TechRadar have covered similar Corsair mix-ups with dummy RGB sticks, but not this exact case.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7571,12 +7637,18 @@
           "url": "https://www.techradar.com/computing/memory/ram-buyers-beware-expensive-high-end-memory-kit-from-corsair-was-reportedly-swapped-for-dummy-rgb-lighting-modules"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "Based on one buyer's account; no Corsair statement found. Tom's Hardware and TechRadar have covered similar Corsair mix-ups with dummy RGB sticks, but not this exact case."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Only Tom's Hardware seen so far; a search found only a low-quality aggregator (AI Weekly) and no Federal Register or Reuters/Bloomberg item yet.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7584,12 +7656,18 @@
           "url": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware seen so far; a search found only a low-quality aggregator (AI Weekly) and no Federal Register or Reuters/Bloomberg item yet."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Single developer claim reported by one outlet; no independent test or second report found.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7597,12 +7675,18 @@
           "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "Single developer claim reported by one outlet; no independent test or second report found."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Only Tom's Hardware found. Solidigm has shown 5-bit PLC NAND before (2022), but no official source for the 240-layer 2.5 Tb figure was found.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7614,12 +7698,18 @@
           "url": "https://news.solidigm.com/en-WW/217006-solidigm-demonstrates-world-s-first-penta-level-cell-ssd-at-flash-memory-summit"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "Only Tom's Hardware found. Solidigm has shown 5-bit PLC NAND before (2022), but no official source for the 240-layer 2.5 Tb figure was found."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Developer's own test results, one outlet. A similar project (Open-IOV) was covered by HWBusters, but no independent confirmation of these numbers.",
-      "checked": "2026-12-14",
+      "checked": "2026-12-20",
       "first": "2026-12-14",
       "sources": [
         {
@@ -7631,7 +7721,13 @@
           "url": "https://hwbusters.com/news/open-iov-wants-to-bring-nvidia-vgpu-to-any-vm-without-a-license-by-emulating-the-gsp/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-14",
+          "verdict": "rumor",
+          "note": "Developer's own test results, one outlet. A similar project (Open-IOV) was covered by HWBusters, but no independent confirmation of these numbers."
+        }
+      ]
     },
     "https://www.computerbase.de/news/prozessoren/starke-single-core-leistung-intel-core-ultra-9-4970k-bfc-erstmals-im-geekbench.100796/": {
       "verdict": "confirmed",
@@ -8994,6 +9090,42 @@
         {
           "title": "ComputerBase",
           "url": "https://www.computerbase.de/news/grafikkarten/noch-lange-kein-alteisen-valve-verbessert-vulkan-fuer-15-jahre-alte-radeon-hd-7000.100898/"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores": {
+      "verdict": "rumor",
+      "note": "Only one source so far; a search found no second report of the Dec 31 closure, only older coverage of the 2019 store opening.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": [
+        {
+          "title": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112": {
+      "verdict": "rumor",
+      "note": "Only one source so far; a search found no second report of Unitcom's refurbished-RAM PCs.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": [
+        {
+          "title": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review": {
+      "verdict": "unverified",
+      "note": "Product review (Tom's Hardware's own testing), not a news claim; 540 Hz FHD spec is the vendor's.",
+      "checked": "2026-12-20",
+      "first": "2026-12-20",
+      "sources": [
+        {
+          "title": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review"
         }
       ]
     }
