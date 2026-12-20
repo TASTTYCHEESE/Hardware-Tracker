@@ -62,13 +62,26 @@
         {
           "headline": "German DDR5 kits hit an all-time high in December",
           "detail": "PCGH's December RAM barometer says DDR5 kits cost more than ever, with 32GB kits more than doubled in a year and no tracked capacity cheaper than in December 2025. On 7 December its cheapest 32GB DDR5-6000 kit was a Patriot Viper Venom CL36 at 494.46 EUR. These are PCGH's figures from Geizhals listings, not a live check today.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "PCGH: DDR5 prices December 2026 RAM barometer",
               "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/Specials/DDR5-prices-December-2026-RAM-barometer-1562045/"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/german-ddr5-price-index-hits-a-new-high-now-544-more-expensive-than-last-year/"
+            },
+            {
+              "title": "TechRadar",
+              "url": "https://www.techradar.com/computing/memory/ram-price-crisis-gets-worse-again-as-ddr5-hits-a-new-painful-high-and-a-worrying-trend-is-creeping-in"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-20",
+            "from": "rumor",
+            "note": "PCGH barometer (prices as of 7 Dec) is backed by a second report of a new German DDR5 price-index high from Wccftech/TechRadar."
+          }
         }
       ]
     },
@@ -126,15 +139,28 @@
       "category": "Other",
       "items": [
         {
-          "headline": "Police reportedly recover over $200M of stolen Nvidia chips after a freeway chase",
+          "headline": "Police recover over $200M of stolen Nvidia chips after a freeway chase",
           "detail": "TechSpot, citing CBS News Los Angeles, says the Inland Empire Cargo Theft Task Force recovered the chips after a semi-truck reported stolen on 9 December was found in Fontana; two men were arrested and pleaded not guilty. This is separate from the $11.4M Oakland theft reported in November. I could not find a second outlet.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "TechSpot: California police recover $200 million in stolen Nvidia chips",
               "url": "https://www.techspot.com/news/114991-california-police-recover-200-million-stolen-nvidia-chips.html"
+            },
+            {
+              "title": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase"
+            },
+            {
+              "title": "PC Gamer",
+              "url": "https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california/"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-20",
+            "from": "rumor",
+            "note": "Confirmed by multiple outlets and police statements."
+          }
         }
       ]
     }

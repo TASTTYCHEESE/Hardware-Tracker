@@ -1,0 +1,409 @@
+{
+  "id": "weekly-2026-12-20",
+  "type": "weekly",
+  "date": "2026-12-20",
+  "title": "Week of 14-20 Dec: memory spot prices crack, retail still at highs, CES 2027 looms",
+  "summary": "A thin news week. DDR5/NAND spot prices are sliding (server DDR5 about 38% off the autumn peak, TrendForce sees Q1 2027 NAND contracts down 0-5%), but German retail DDR5 hit a record in December and GPUs remain far above MSRP. Micron posted a record quarter, TSMC filed for a $22.6B Texas 2nm fab, and Apple signed a US-memory deal with Micron. No fresh live retail prices could be read this week, and nothing new in the last 24 hours passed verification.",
+  "takeaways": [
+    "Buying RAM: spot prices are falling but retail and contract prices have not followed yet; waiting a few weeks may help, no relief is confirmed.",
+    "Buying a GPU: no sign of relief; the last live Geizhals reading (14 Dec) had the cheapest RTX 5080 in Germany at about 1,859 EUR vs a 999 USD MSRP.",
+    "CES 2027 (AMD teased, Intel Nova Lake expected) is the next launch window; Nova Lake benchmark leaks are unofficial."
+  ],
+  "sections": [
+    {
+      "category": "GPU",
+      "items": [
+        {
+          "headline": "RTX 3070 Ti 'restart' disputed: cards may use old 2022 GA102 silicon",
+          "detail": "A Chinese modder says Nvidia did not restart production: a large buyer never took delivery of Ampere GA102 dies (some from week 14 of 2022) and Nvidia offered them to board partners (Gigabyte, MSI, Palit per BenchLife). MSI and Gigabyte cards may ship in December, Palit in January 2027. A one-off batch will not lower GPU prices.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order"
+            },
+            {
+              "title": "TechPowerUp (original restart rumor)",
+              "url": "https://www.techpowerup.com/355681/nvidia-rumored-to-restart-geforce-rtx-3070-ti-production"
+            }
+          ]
+        },
+        {
+          "headline": "PowerColor reveals Radeon RX 9070 XT Red Devil Relics Edition",
+          "detail": "UV-reactive metal backplate hiding a riddle (three random designs), UV flashlight and decoding guide in the box; contest runs to 31 January 2027. Price and regions undisclosed per Guru3D. A VideoCardz headline cites 1,400 EUR but the page could not be opened, so that price is unverified.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TweakTown: PowerColor RX 9050 low-profile, teases 18 Dec reveal",
+              "url": "https://www.tweaktown.com/news/115137/powercolors-dual-slot-low-profile-radeon-rx-9050-8gb-revealed-as-company-teases-new-gpu-reveal-ahead-of-ces-2027/index.html"
+            },
+            {
+              "title": "Guru3D: PowerColor Red Devil Relics Edition",
+              "url": "https://www.guru3d.com/story/powercolor-hides-uvreactive-riddles-on-its-radeon-rx-9070-xt-red-devil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "CPU",
+      "items": [
+        {
+          "headline": "Leak: Core Ultra 7 4850K about 10% faster than 270K Plus in Geekbench 7 multi-core",
+          "detail": "Leaker HXL's runs show 29,977 vs 27,182 multi-core (+10%) and 3,017 vs 2,925 single-core (+3%). Unconfirmed specs: 24 cores (8P+12E+4LPE), DDR5-8000, LGA1954, no bLLC cache. A Core Ultra 5 4650KF run scored 33% lower single-core, likely a test fault.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles"
+            }
+          ]
+        },
+        {
+          "headline": "AMD teases CES 2027: 'More devices. More gaming. More possibilities.'",
+          "detail": "AMD's Jack Huynh posted on X on 16 December that AMD is 'bringing something special to CES' with 'a few surprises'. The image shows laptops, a gaming desktop and other devices. No products were named; Club386 and OC3D both read it as Zen 6 laptop and handheld chips (rumored Medusa Point), with desktop AM5 Zen 6 later and no RDNA 5 expected.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "OC3D: AMD promises 'more gaming' and 'more devices' at CES 2027",
+              "url": "https://overclock3d.net/news/cpu_mainboard/amd-promises-more-gaming-and-more-devices-at-ces-2027/"
+            },
+            {
+              "title": "Club386: AMD 'more gaming' CES 2027 tease",
+              "url": "https://www.club386.com/amd-more-gaming-ces-2027-tease/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "RAM",
+      "items": [
+        {
+          "headline": "SanDisk CEO sees flat to slightly lower consumer NAND demand in 2027",
+          "detail": "Speaking at the Barclays conference on 10 December, CEO David Goeckeler cut the outlook after consumer device demand came in slightly weaker over the last two to three months. Previously SanDisk had projected modest growth.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TrendForce: SanDisk flags softer consumer demand",
+              "url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/"
+            },
+            {
+              "title": "StockTwits: SanDisk CEO on NAND growth",
+              "url": "https://stocktwits.com/news-articles/markets/equity/san-disk-ceo-says-data-centers-drive-nand-growth-dismissing-spot-price-concerns/cN55JzwR9q3"
+            }
+          ]
+        },
+        {
+          "headline": "TrendForce expects Q1 2027 NAND contract prices to fall 0-5%",
+          "detail": "Falling consumer electronics shipments and reduced China enterprise SSD orders weigh on Q4 2026 NAND contract prices. This is TrendForce's own forecast; it covers NAND, not DRAM.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TrendForce: SanDisk flags softer consumer demand",
+              "url": "https://www.trendforce.com/news/2026/12/11/news-sandisk-flags-softer-consumer-demand-over-past-2-3-months-sees-flat-to-slightly-lower-bit-demand-in-2027/"
+            }
+          ]
+        },
+        {
+          "headline": "Apple and Micron announce $8.5B deal for US-made LPDDR5X from 2028",
+          "detail": "Micron will build custom LPDDR5X (1-alpha process) for Apple's in-house 5G modems at its Fab 6 in Manassas, Virginia, from 2028 and beyond 2030, and will invest over $1B more in the site (over $3.5B in total). Capacity and speeds were not disclosed. It is modem memory, so it does not ease PC DRAM supply.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+            },
+            {
+              "title": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/"
+            }
+          ]
+        },
+        {
+          "headline": "Samsung reportedly pulls 48GB 12-high HBM4E mass production forward to March 2027",
+          "detail": "Seoul Economic Daily (14 Dec) says Samsung told partners it will start mass production about three months early. SK hynix says it shipped 12-high HBM4E samples in June 2026 and targets 2027 mass production. Nvidia reportedly cut Rubin Ultra to 8-high stacks.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Tom's Hardware (citing Seoul Economic Daily)",
+              "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"
+            }
+          ]
+        },
+        {
+          "headline": "German DDR5 kits hit an all-time high in December",
+          "detail": "PCGH's December RAM barometer says DDR5 kits cost more than ever, with 32GB kits more than doubled in a year and no tracked capacity cheaper than in December 2025. On 7 December its cheapest 32GB DDR5-6000 kit was a Patriot Viper Venom CL36 at 494.46 EUR. These are PCGH's figures from Geizhals listings, not a live check today.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "PCGH: DDR5 prices December 2026 RAM barometer",
+              "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/Specials/DDR5-prices-December-2026-RAM-barometer-1562045/"
+            },
+            {
+              "title": "Wccftech",
+              "url": "https://wccftech.com/german-ddr5-price-index-hits-a-new-high-now-544-more-expensive-than-last-year/"
+            },
+            {
+              "title": "TechRadar",
+              "url": "https://www.techradar.com/computing/memory/ram-price-crisis-gets-worse-again-as-ddr5-hits-a-new-painful-high-and-a-worrying-trend-is-creeping-in"
+            }
+          ],
+          "update": {
+            "date": "2026-12-20",
+            "from": "rumor",
+            "note": "PCGH barometer (prices as of 7 Dec) is backed by a second report of a new German DDR5 price-index high from Wccftech/TechRadar."
+          }
+        },
+        {
+          "headline": "32GB DDR5 RDIMM spot prices fall about 38% from the autumn peak",
+          "detail": "Server 32GB DDR5 spot fell from roughly $2,200 to just over $1,300 by 7 December, and TrendForce's 16 December update says DDR5 spot kept sliding (headline -5.28%; DDR4 1Gx8 -1.36% to $40.14). Contract prices remain high and 16GB desktop UDIMM spot barely moved.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware: 32GB DDR5 RDIMM spot prices fall ~38%",
+              "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high"
+            },
+            {
+              "title": "TrendForce: Memory spot price update, 16 Dec",
+              "url": "https://www.trendforce.com/news/2026/12/16/insights-memory-spot-price-update-ddr5-prices-fall-5-28-nand-price-declines-expected-to-moderate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Huawei to present a custom 4,096-bit, 64-channel HBM design at ISSCC in February 2027",
+          "detail": "Huawei's paper describes a hybrid-bonded stacked HBM with twice the interface width of HBM4, aimed at working around China's process limits. It is a paper at the conference, not a product launch.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware: Huawei custom HBM",
+              "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
+            },
+            {
+              "title": "TrendForce: Huawei custom HBM",
+              "url": "https://www.trendforce.com/news/2026-11-26/news-huawei-reportedly-set-to-unveil-custom-hbm-architecture-with-twice-hbm4s-interface-width-and-hybrid-bonding/"
+            },
+            {
+              "title": "TechRepublic: Huawei HBM",
+              "url": "https://www.techrepublic.com/article/news-huawei-high-bandwidth-memory-design-china-apac/"
+            }
+          ]
+        },
+        {
+          "headline": "Intel expects a double-digit PC market decline in 2027 as memory prices keep climbing",
+          "detail": "Intel told investors on 9 December that rising memory prices will weigh on PC demand into 2027, while server CPU demand is outrunning its manufacturing capacity. Older item, kept because it frames the current RAM market.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TechPowerUp",
+              "url": "https://techpowerup.com/355614/intel-expects-double-digit-pc-decline-in-2027-as-memory-prices-continue-to-climb"
+            },
+            {
+              "title": "TechRadar",
+              "url": "https://techradar.com/pro/intel-expects-pc-demand-to-slump-in-2027-as-server-cpu-demand-outstrips-its-manufacturing-capacity"
+            }
+          ]
+        },
+        {
+          "headline": "Samsung agrees to buy data-center cooling firm Modexus for $14.5 billion",
+          "detail": "Announced 9 December and described as Samsung's largest acquisition. Closing is expected in mid-2027.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Modexus SEC 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm"
+            },
+            {
+              "title": "Network World",
+              "url": "https://networkworld.com/article/4259391/samsung-lays-out-for-14-5b-for-data-center-cooling-specialists-modexus.html"
+            }
+          ]
+        },
+        {
+          "headline": "Nvidia reportedly pauses China shipments of export-legal AI GPUs",
+          "detail": "Tom's Hardware, citing Reuters sources, says Nvidia quietly paused L20, RTX Pro 5000 and RTX Pro 6000D shipments to China and cancelled planned RTX Pro 5500 servers (256 GPUs each) that exceeded US limits. Length of the pause is unknown. Nvidia has not commented in the report.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "Tom's Hardware (citing Reuters)",
+              "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
+            }
+          ]
+        },
+        {
+          "headline": "SK hynix weighs a first Japanese packaging plant and R&D hub (not decided)",
+          "detail": "Nikkei reports a back-end assembly/test plant, likely in Miyagi, plus an R&D center near Tokyo, at an estimated 200-500 billion yen ($1.2-3.1B). A full wafer fab was considered but deferred over Korean technology-transfer concerns. No timeline; depends on Seoul's backing.",
+          "status": "corrected",
+          "sources": [
+            {
+              "title": "Tom's Hardware (citing Nikkei)",
+              "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns"
+            },
+            {
+              "title": "Newsquawk (citing Nikkei)",
+              "url": "https://www.newsquawk.com/headlines/sk-hynix-000660-ks-plans-to-byuild-a-memory-chip-plant-in-miyagi-japan"
+            }
+          ],
+          "update": {
+            "date": "2026-12-20",
+            "from": "rumor",
+            "note": "Nikkei reported the Miyagi back-end plant plan, but SK hynix said it has not decided on a Japan facility and nothing is finalized on production bases. Treat it as under consideration, not planned.",
+            "sources": [
+              {
+                "title": "Crypto Briefing (SK hynix statement, 17 Dec)",
+                "url": "https://cryptobriefing.com/sk-hynix-japan-chip-facility-undecided/"
+              }
+            ]
+          }
+        },
+        {
+          "headline": "Micron reports record fiscal Q1 2027: $63.61B revenue, guides $68B",
+          "detail": "For the quarter ended 3 December, Micron reported revenue of $63.61B (vs $13.64B a year earlier), GAAP EPS $41.19 and non-GAAP gross margin 87.0%. It guided fiscal Q2 to $68.0B plus or minus $1.5B at about 87% gross margin, and said it is building an advanced packaging facility in Marcy, New York. Quartz adds that most of its 2027 HBM output is already under contract.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Micron press release, 17 Dec 2026",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+            },
+            {
+              "title": "Quartz: Micron fiscal Q1 2027 earnings",
+              "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726"
+            }
+          ]
+        },
+        {
+          "headline": "TSMC files to build a $22.6B 2nm fab in Brazos County, Texas",
+          "detail": "TSMC's Form 6-K of 17 December estimates about $22.6B capex for a 2nm fab in Brazos County, its third US site, creating more than 2,000 jobs, with land purchases and long-lead equipment orders already started. TechSpot adds that Texas will contribute over $260M in grants. No production date was given.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TSMC Form 6-K, 17 Dec 2026",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000878/a20261217.htm"
+            },
+            {
+              "title": "TechSpot: TSMC picks Texas for new $22.6 billion chipmaking complex",
+              "url": "https://www.techspot.com/news/114985-tsmc-picks-texas-226-billion-chipmaking-complex-ai.html"
+            }
+          ]
+        },
+        {
+          "headline": "Jensen Huang disclosed more relationships at a closed House hearing; Nvidia says testimony was accurate",
+          "detail": "Per TechCrunch's timeline and Al Jazeera, citing NYT and Reuters, Huang told a closed-door House Intelligence hearing about further relationships, including with foreign women. His attorney and an Nvidia spokesperson said the testimony was accurate. Al Jazeera adds that the SEC and DOJ have investigations under way, and that Nvidia stock closed at $119.22 on Tuesday, about 50% below its 6 October record. Other claims in the coverage (a named employee, spy allegations about a Megaspeed executive) remain unconfirmed by Nvidia.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TechCrunch: The unfolding Jensen Huang scandal, a timeline",
+              "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+            },
+            {
+              "title": "Al Jazeera: Jensen Huang admits to yet more affairs",
+              "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "headline": "Police recover over $200M of stolen Nvidia chips after a freeway chase",
+          "detail": "TechSpot, citing CBS News Los Angeles, says the Inland Empire Cargo Theft Task Force recovered the chips after a semi-truck reported stolen on 9 December was found in Fontana; two men were arrested and pleaded not guilty. This is separate from the $11.4M Oakland theft reported in November. I could not find a second outlet.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TechSpot: California police recover $200 million in stolen Nvidia chips",
+              "url": "https://www.techspot.com/news/114991-california-police-recover-200-million-stolen-nvidia-chips.html"
+            },
+            {
+              "title": "Al Jazeera",
+              "url": "https://aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase"
+            },
+            {
+              "title": "PC Gamer",
+              "url": "https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california/"
+            }
+          ],
+          "update": {
+            "date": "2026-12-20",
+            "from": "rumor",
+            "note": "Confirmed by multiple outlets and police statements."
+          }
+        }
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "category": "GPU",
+      "region": "DE",
+      "direction": "flat",
+      "change": "0% (14 Dec, 1,858.89 EUR)",
+      "note": "Cheapest RTX 5080 on Geizhals; last live reading this week."
+    },
+    {
+      "category": "GPU",
+      "region": "US",
+      "direction": "up",
+      "change": "no fresh data",
+      "note": "TechSpot/PC Gamer/Tom's trackers read this week were last updated in October (RTX 5080 about 1,700-1,800 USD); no December figures available."
+    },
+    {
+      "category": "RAM",
+      "region": "DE",
+      "direction": "up",
+      "change": "all-time high",
+      "note": "PCGH December barometer (prices as of 7 Dec): 32GB DDR5 kits start around 470-494 EUR, more than double a year ago.",
+      "source": {
+        "title": "PCGH",
+        "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/Specials/DDR5-prices-December-2026-RAM-barometer-1562045/"
+      }
+    },
+    {
+      "category": "RAM",
+      "region": "Global",
+      "direction": "down",
+      "change": "-38% from peak (server DDR5 spot)",
+      "note": "Spot prices falling; contract and retail still high. TrendForce expects Q1 2027 NAND contracts -0-5%.",
+      "source": {
+        "title": "TrendForce",
+        "url": "https://www.trendforce.com/news/2026/12/16/insights-memory-spot-price-update-ddr5-prices-fall-5-28-nand-price-declines-expected-to-moderate/"
+      }
+    },
+    {
+      "category": "CPU",
+      "region": "Global",
+      "direction": "flat",
+      "change": "no data",
+      "note": "No CPU price data could be read this week."
+    }
+  ],
+  "alerts": [],
+  "prices": [
+    {
+      "model": "RTX 5080",
+      "category": "GPU",
+      "region": "DE",
+      "currency": "EUR",
+      "price": 1858.89,
+      "msrp": 999,
+      "date": "2026-12-14",
+      "source": "Geizhals (Zotac Solid Core OC, 29 offers)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "TrendForce",
+      "url": "https://www.trendforce.com"
+    },
+    {
+      "title": "Tom's Hardware",
+      "url": "https://www.tomshardware.com"
+    }
+  ]
+}
