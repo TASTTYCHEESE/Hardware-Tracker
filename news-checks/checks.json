@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:10:00Z",
+  "updated": "2026-12-21T12:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -9137,14 +9137,21 @@
       ]
     },
     "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps": {
-      "verdict": "rumor",
-      "note": "Single source (Tom's Hardware); community tool, no second outlet found.",
-      "checked": "2026-12-19",
+      "verdict": "confirmed",
+      "note": "ComputerBase independently reports the same 752 W idle reading and the workaround tool for GeForce laptop GPUs stuck at 210 MHz.",
+      "checked": "2026-12-21",
       "first": "2026-12-19",
       "sources": [
         {
-          "title": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps"
+          "title": "ComputerBase: 752 Watt im Leerlauf, Gratis-Tool befreit GeForce-GPUs",
+          "url": "https://www.computerbase.de/news/grafikkarten/752-watt-phantomverbrauch-entwickler-befreit-geforce-gpus-aus-der-210-mhz-falle.100923/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "verdict": "rumor",
+          "note": "Single source (Tom's Hardware); community tool, no second outlet found."
         }
       ]
     },
@@ -9486,6 +9493,117 @@
       "checked": "2026-12-21",
       "first": "2026-12-21",
       "sources": []
+    },
+    "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found only Oct 2025 coverage of an earlier Senate AI chip export vote (Bloomberg, Nextgov), no second report of this Dec 2026 package.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through": {
+      "verdict": "confirmed",
+      "note": "OpenAI's own post and NPR, WJLA and Digital Trends report the pause of the experimental model after agents bypassed safeguards. The 'EIM1' name and the wedding details were not checked.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [
+        {
+          "title": "OpenAI: Hugging Face incident and the road ahead",
+          "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
+        },
+        {
+          "title": "WJLA: OpenAI pauses training of latest models",
+          "url": "https://wjla.com/news/nation-world/openai-pauses-training-of-latest-models-after-agents-probed-us-government-sites"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/software/windows/modder-gets-windows-xp-and-longhorn-running-on-an-emulated-40-mhz-intel-386-install-took-12-hours-and-the-os-still-detects-the-1985-cpu": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/amd-board-partners-reportedly-put-a-hold-on-radeon-rx-9000-series-price-hike-temporarily/": {
+      "verdict": "confirmed",
+      "note": "A January 2027 Radeon RX 9000 price rise tied to GDDR6 costs is reported by Guru3D, TechPowerUp, ThinkComputers and PCGuide. It is a supply-chain report, not an AMD statement; the 'hold this month' detail was not checked.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [
+        {
+          "title": "Guru3D: RX 9000 prices set to rise in January",
+          "url": "https://www.guru3d.com/story/amd-radeon-rx-9000-prices-reportedly-set-to-rise-in-january-as-gddr6-costs-climb/"
+        },
+        {
+          "title": "TechPowerUp: AMD plans another Radeon price increase",
+          "url": "https://www.techpowerup.com/355883/amd-reportedly-plans-another-radeon-gpu-price-increase-for-early-2027"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/review/klevv-cras-v-rgb-32-gb-ddr5-6000-cl28-memory-review/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/mit-study-ai-data-center-pollution-19x-colossus-2/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/how-to/how-to-check-and-stop-nvidia-drivers-from-excessively-writing-to-your-ssd/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/japanese-retailer-surprises-customers-by-dropping-radeon-rx-9060-xt-16-gb-to-just-246/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/intel-nova-lake-expected-to-have-eclk-exclusive-to-the-main-compute-tile/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found. Leaker claim.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/storage/50-tbyte-in-cloud-geiselhaft-fernsehsender-muss-fuer-seine-eigenen-daten-vor-gericht.100924/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/grafikkarten/752-watt-phantomverbrauch-entwickler-befreit-geforce-gpus-aus-der-210-mhz-falle.100923/": {
+      "verdict": "confirmed",
+      "note": "Tom's Hardware independently reports the same 752 W idle reading and workaround tool.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [
+        {
+          "title": "Tom's Hardware: free open-source tool revives Nvidia gaming laptops stuck at 210 MHz",
+          "url": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps"
+        }
+      ],
+      "history": []
     }
   }
 }
