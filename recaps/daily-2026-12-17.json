@@ -31,13 +31,18 @@
         {
           "headline": "Samsung reportedly pulls 48GB 12-high HBM4E mass production forward to March 2027",
           "detail": "Seoul Economic Daily (14 Dec) says Samsung told partners it will start mass production about three months early. SK hynix says it shipped 12-high HBM4E samples in June 2026 and targets 2027 mass production. Nvidia reportedly cut Rubin Ultra to 8-high stacks.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "Tom's Hardware (citing Seoul Economic Daily)",
               "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-21",
+            "from": "rumor",
+            "note": "Still one origin after 5 days: every outlet repeats the Seoul Economic Daily report. No Samsung date; only the HBM4E samples are official."
+          }
         }
       ]
     },
@@ -63,7 +68,7 @@
         {
           "headline": "RTX 3070 Ti 'restart' disputed: cards may use old 2022 GA102 silicon",
           "detail": "A Chinese modder says Nvidia did not restart production: a large buyer never took delivery of Ampere GA102 dies (some from week 14 of 2022) and Nvidia offered them to board partners (Gigabyte, MSI, Palit per BenchLife). MSI and Gigabyte cards may ship in December, Palit in January 2027. A one-off batch will not lower GPU prices.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "Tom's Hardware",
@@ -72,8 +77,21 @@
             {
               "title": "TechPowerUp (original restart rumor)",
               "url": "https://www.techpowerup.com/355681/nvidia-rumored-to-restart-geforce-rtx-3070-ti-production"
+            },
+            {
+              "title": "ComputerBase: RTX 3070 Ti wieder im Handel",
+              "url": "https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909/"
+            },
+            {
+              "title": "HWBusters: RTX 3070 Ti returns at $544 with a relabeled RTX 3080 Ti chip",
+              "url": "https://hwbusters.com/news/rtx-3070-ti-returns-at-544-with-a-relabeled-rtx-3080-ti-chip-and-a-320w-power-rating/"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-21",
+            "from": "rumor",
+            "note": "The cards are now on sale in China at about $544 (ComputerBase, Wccftech). HWBusters reports they use a relabeled RTX 3080 Ti chip (GA102) rated 320 W, so the leftover-silicon claim held up. Nvidia has not commented."
+          }
         }
       ]
     },
@@ -83,13 +101,26 @@
         {
           "headline": "Nvidia reportedly pauses China shipments of export-legal AI GPUs",
           "detail": "Tom's Hardware, citing Reuters sources, says Nvidia quietly paused L20, RTX Pro 5000 and RTX Pro 6000D shipments to China and cancelled planned RTX Pro 5500 servers (256 GPUs each) that exceeded US limits. Length of the pause is unknown. Nvidia has not commented in the report.",
-          "status": "rumor",
+          "status": "confirmed",
           "sources": [
             {
               "title": "Tom's Hardware (citing Reuters)",
               "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
+            },
+            {
+              "title": "TechRepublic: Nvidia reportedly pauses AI chip shipments to China",
+              "url": "https://www.techrepublic.com/article/news-nvidia-ai-chip-shipment-pause-apac-china/"
+            },
+            {
+              "title": "TweakTown: Nvidia stops shipping licensed Hopper chips to China",
+              "url": "https://www.tweaktown.com/news/114771/nvidia-stops-shipping-licensed-hopper-ai-chips-including-h200-to-china/index.html"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-21",
+            "from": "rumor",
+            "note": "Reuters' report is repeated by TechRepublic, IBTimes and TweakTown; Nvidia's H200 shipments to China remain stalled. Nvidia has not publicly commented."
+          }
         },
         {
           "headline": "SK hynix weighs a first Japanese packaging plant and R&D hub (not decided)",

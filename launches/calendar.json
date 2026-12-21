@@ -1,6 +1,6 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "entries": [
     {
       "date": "2026-12",
@@ -160,8 +160,8 @@
       "title": "RTX 3070 Ti China-only batch (GA102)",
       "category": "GPU",
       "maker": "NVIDIA",
-      "status": "rumor",
-      "note": "MSI/Gigabyte cards may ship in December, Palit in January 2027; may be old 2022 silicon, not a production restart.",
+      "status": "confirmed",
+      "note": "On sale in China at about $544 (ComputerBase, Wccftech); built on relabeled RTX 3080 Ti (GA102) silicon per HWBusters.",
       "source": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order"
     },
     {
