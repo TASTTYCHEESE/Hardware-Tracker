@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:10:00Z",
+  "updated": "2026-12-21T00:10:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -7770,9 +7770,9 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2": {
-      "verdict": "rumor",
-      "note": "Only one source so far for the 830x figure. TSMC's CoWoS roadmap with 24 HBM stacks by 2029 is reported by TrendForce and Tom's Hardware, but no other report of the 830x number was found.",
-      "checked": "2026-12-15",
+      "verdict": "unverified",
+      "note": "Still one source after 5+ days of follow-up; no second independent report or official confirmation found. Only one source so far for the 830x figure. TSMC's CoWoS roadmap with 24 HBM stacks by 2029 is reported by TrendForce and Tom's Hardware, but no other report of the 830x number was found.",
+      "checked": "2026-12-21",
       "first": "2026-12-15",
       "sources": [
         {
@@ -7780,7 +7780,13 @@
           "url": "https://www.trendforce.com/news/2026/05/14/news-tsmc-sees-ai-wafer-demand-rising-11x-from-2022-2026-targets-cowos-with-24-hbm-stacks-in-2029/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Only one source so far for the 830x figure. TSMC's CoWoS roadmap with 24 HBM stacks by 2029 is reported by TrendForce and Tom's Hardware, but no other report of the 830x number was found."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers": {
       "verdict": "confirmed",
@@ -7806,9 +7812,9 @@
       ]
     },
     "https://www.kitguru.net/channel/generaltech/joao-silva/thermal-grizzly-introduces-gpu-protecting-wirebalance-cable/": {
-      "verdict": "rumor",
-      "note": "Only one source so far. TechPowerUp reports a different Thermal Grizzly product (WireView II Phanteks Edition with passive load balancing), but nothing named WireBalance was found.",
-      "checked": "2026-12-15",
+      "verdict": "unverified",
+      "note": "Still one source after 5+ days of follow-up; no second independent report or official confirmation found. Only one source so far. TechPowerUp reports a different Thermal Grizzly product (WireView II Phanteks Edition with passive load balancing), but nothing named WireBalance was found.",
+      "checked": "2026-12-21",
       "first": "2026-12-15",
       "sources": [
         {
@@ -7816,7 +7822,13 @@
           "url": "https://techpowerup.com/355741/thermal-grizzlys-wireview-ii-phanteks-edition-adds-passive-load-balancing-for-16-pin-connectors"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Only one source so far. TechPowerUp reports a different Thermal Grizzly product (WireView II Phanteks Edition with passive load balancing), but nothing named WireBalance was found."
+        }
+      ]
     },
     "https://www.kitguru.net/components/graphic-cards/joao-silva/msi-has-doctor-doom-themed-rtx-5070-graphics-card-coming-out/": {
       "verdict": "confirmed",
@@ -7836,71 +7848,113 @@
       "history": []
     },
     "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts": {
-      "verdict": "rumor",
-      "note": "Samsung's HBM4E samples are official, but the March 2027 mass-production date appears only in press reports (Tom's Hardware, ComputerBase), likely from the same Korean source. No Samsung date found. Rechecked 17 Dec: further outlets repeat the same report, no official confirmation.",
-      "checked": "2026-12-17",
+      "verdict": "unverified",
+      "note": "Still one source after 5+ days of follow-up; no second independent report or official confirmation found. Samsung's HBM4E samples are official, but the March 2027 mass-production date appears only in press reports (Tom's Hardware, ComputerBase), likely from the same Korean source. No Samsung date found. Rechecked 17 Dec: further outlets repeat the same report, no official confirmation.",
+      "checked": "2026-12-21",
       "first": "2026-12-15",
       "sources": [
         {
           "title": "Samsung HBM4E samples",
           "url": "https://news.samsung.com/global/samsung-electronics-begins-shipment-of-industry-first-hbm4e-samples"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-17",
+          "verdict": "rumor",
+          "note": "Samsung's HBM4E samples are official, but the March 2027 mass-production date appears only in press reports (Tom's Hardware, ComputerBase), likely from the same Korean source. No Samsung date found. Rechecked 17 Dec: further outlets repeat the same report, no official confirmation."
         }
       ]
     },
     "https://www.computerbase.de/news/arbeitsspeicher/teurer-hbm4e-speicher-samsung-startet-massenproduktion-drei-monate-frueher.100805/": {
-      "verdict": "rumor",
-      "note": "Same report as the Tom's Hardware story: mass production three months earlier. No Samsung statement found.",
-      "checked": "2026-12-15",
+      "verdict": "unverified",
+      "note": "Still one source after 5+ days of follow-up; no second independent report or official confirmation found. Same report as the Tom's Hardware story: mass production three months earlier. No Samsung statement found.",
+      "checked": "2026-12-21",
       "first": "2026-12-15",
       "sources": [
         {
           "title": "Samsung HBM4E samples",
           "url": "https://news.samsung.com/global/samsung-electronics-begins-shipment-of-industry-first-hbm4e-samples"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Same report as the Tom's Hardware story: mass production three months earlier. No Samsung statement found."
+        }
       ]
     },
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor": {
-      "verdict": "rumor",
-      "note": "Based on DeepSeek's own tests as reported by one outlet; no DeepSeek or Huawei statement found. A search found only an earlier Notebookcheck item on DeepSeek running on Huawei chips.",
-      "checked": "2026-12-15",
+      "verdict": "unverified",
+      "note": "Still one source after 5+ days of follow-up; no second independent report or official confirmation found. Based on DeepSeek's own tests as reported by one outlet; no DeepSeek or Huawei statement found. A search found only an earlier Notebookcheck item on DeepSeek running on Huawei chips.",
+      "checked": "2026-12-21",
       "first": "2026-12-15",
       "sources": [
         {
           "title": "Notebookcheck: DeepSeek on Huawei AI chips",
           "url": "https://notebookcheck.net/DeepSeek-hits-138-tokens-per-second-on-Huawei-AI-chips-in-real-world-deployment.1465757.0.html"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Based on DeepSeek's own tests as reported by one outlet; no DeepSeek or Huawei statement found. A search found only an earlier Notebookcheck item on DeepSeek running on Huawei chips."
         }
       ]
     },
     "https://wccftech.com/deepseek-built-an-internal-benchmark-that-tests-how-well-v4-1-flash-writes-indispensable-code-for-huaweis-ascend-950dt-accelerators-amidst-chinas-ai-chip-push/": {
-      "verdict": "rumor",
-      "note": "Based on DeepSeek's own tests as reported by one outlet; no DeepSeek or Huawei statement found. A search found only an earlier Notebookcheck item on DeepSeek running on Huawei chips.",
-      "checked": "2026-12-15",
+      "verdict": "unverified",
+      "note": "Still one source after 5+ days of follow-up; no second independent report or official confirmation found. Based on DeepSeek's own tests as reported by one outlet; no DeepSeek or Huawei statement found. A search found only an earlier Notebookcheck item on DeepSeek running on Huawei chips.",
+      "checked": "2026-12-21",
       "first": "2026-12-15",
       "sources": [
         {
           "title": "Notebookcheck: DeepSeek on Huawei AI chips",
           "url": "https://notebookcheck.net/DeepSeek-hits-138-tokens-per-second-on-Huawei-AI-chips-in-real-world-deployment.1465757.0.html"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Based on DeepSeek's own tests as reported by one outlet; no DeepSeek or Huawei statement found. A search found only an earlier Notebookcheck item on DeepSeek running on Huawei chips."
+        }
       ]
     },
     "https://www.tomshardware.com/pc-components/ssds/14-year-old-ocz-vertex-3-ssd-still-reports-100-percent-health-after-33-3tb-of-data-written-25nm-mlc-flash-has-used-less-than-5-percent-of-its-rated-endurance": {
-      "verdict": "rumor",
-      "note": "Tom's Hardware and Wccftech both report the same single test; no independent report found.",
-      "checked": "2026-12-15",
+      "verdict": "unverified",
+      "note": "Still one source after 5+ days of follow-up; no second independent report or official confirmation found. Tom's Hardware and Wccftech both report the same single test; no independent report found.",
+      "checked": "2026-12-21",
       "first": "2026-12-15",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Tom's Hardware and Wccftech both report the same single test; no independent report found."
+        }
+      ]
     },
     "https://wccftech.com/ocz-vertex-3-240-gb-ssd-survives-14-years-with-33-tb-of-writes/": {
-      "verdict": "rumor",
-      "note": "Tom's Hardware and Wccftech both report the same single test; no independent report found.",
-      "checked": "2026-12-15",
+      "verdict": "unverified",
+      "note": "Still one source after 5+ days of follow-up; no second independent report or official confirmation found. Tom's Hardware and Wccftech both report the same single test; no independent report found.",
+      "checked": "2026-12-21",
       "first": "2026-12-15",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Tom's Hardware and Wccftech both report the same single test; no independent report found."
+        }
+      ]
     },
     "https://wccftech.com/memory-psu-cooler-manufacturers-gear-up-for-intel-nova-lake-cpus/": {
-      "verdict": "rumor",
-      "note": "Triple 8-pin CPU power for Nova Lake is confirmed by Seasonic and ASRock (Guru3D, OC3D), but the 10,000 MT/s DDR5 figure was not found elsewhere; Intel officially lists DDR5-8000.",
-      "checked": "2026-12-15",
+      "verdict": "unverified",
+      "note": "Still one source after 5+ days of follow-up; no second independent report or official confirmation found. Triple 8-pin CPU power for Nova Lake is confirmed by Seasonic and ASRock (Guru3D, OC3D), but the 10,000 MT/s DDR5 figure was not found elsewhere; Intel officially lists DDR5-8000.",
+      "checked": "2026-12-21",
       "first": "2026-12-15",
       "sources": [
         {
@@ -7911,21 +7965,42 @@
           "title": "ASRock 3x 8-pin on Z990",
           "url": "https://overclock3d.net/news/cpu_mainboard/big-power-asrock-confirms-3x-8-pin-cpu-power-for-all-z990-motherboards/"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Triple 8-pin CPU power for Nova Lake is confirmed by Seasonic and ASRock (Guru3D, OC3D), but the 10,000 MT/s DDR5 figure was not found elsewhere; Intel officially lists DDR5-8000."
+        }
       ]
     },
     "https://wccftech.com/nvidia-tensorrt-llm-nemo-rl-become-engines-that-accelerate-vera-rubin-in-rl-training/": {
-      "verdict": "rumor",
-      "note": "Only Wccftech found; MLPerf v6.1 results were not checked against MLCommons.",
-      "checked": "2026-12-15",
+      "verdict": "unverified",
+      "note": "Still one source after 5+ days of follow-up; no second independent report or official confirmation found. Only Wccftech found; MLPerf v6.1 results were not checked against MLCommons.",
+      "checked": "2026-12-21",
       "first": "2026-12-15",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Only Wccftech found; MLPerf v6.1 results were not checked against MLCommons."
+        }
+      ]
     },
     "https://wccftech.com/elon-musk-teases-1-8t-parameter-looped-grok-model-as-bill-ackman-says-he-wouldnt-bet-against-elon-on-any-aspect-of-his-business/": {
-      "verdict": "rumor",
-      "note": "Musk's own tease reported by one outlet; no model released or independently confirmed.",
-      "checked": "2026-12-15",
+      "verdict": "unverified",
+      "note": "Still one source after 5+ days of follow-up; no second independent report or official confirmation found. Musk's own tease reported by one outlet; no model released or independently confirmed.",
+      "checked": "2026-12-21",
       "first": "2026-12-15",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "verdict": "rumor",
+          "note": "Musk's own tease reported by one outlet; no model released or independently confirmed."
+        }
+      ]
     },
     "https://www.computerbase.de/news/grafikkarten/amd-radeon-bsi-warnt-vor-schwachstellen-im-video-bios-updates-stehen-bereit.100817/": {
       "verdict": "confirmed",
@@ -8512,17 +8587,27 @@
       ]
     },
     "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant": {
-      "verdict": "rumor",
-      "note": "No independent source found for the 45GX950C and its 1700 nits; LG pages list only the earlier 45GX950A/B.",
-      "checked": "2026-12-18",
+      "verdict": "confirmed",
+      "note": "LG's 45GX950C (5K2K tandem OLED, 1,700 nits, AI assistant) is covered by TFTCentral, TweakTown and others ahead of CES 2027.",
+      "checked": "2026-12-21",
       "first": "2026-12-18",
       "sources": [
         {
-          "title": "LG 45GX950B page",
-          "url": "https://www.lg.com/uk/monitors/oled-monitors/45gx950b-b/"
+          "title": "TFTCentral: The LG UltraGear evo 45GX950C Brings Tandem WOLED to the 45\" OLED Market",
+          "url": "https://tftcentral.co.uk/news/the-lg-ultragear-evo-45gx950c-brings-tandem-woled-to-the-45-oled-market"
+        },
+        {
+          "title": "TweakTown: LG UltraGear evo GX9 45-inch 5K OLED with 1,700 nits",
+          "url": "https://www.tweaktown.com/news/115334/lg-ultragear-evo-gx9-is-a-45-inch-5k-oled-gaming-monitor-with-an-impressive-1700-nits-of-brightness/index.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-18",
+          "verdict": "rumor",
+          "note": "No independent source found for the 45GX950C and its 1700 nits; LG pages list only the earlier 45GX950A/B."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027": {
       "verdict": "rumor",
@@ -9298,6 +9383,108 @@
       "note": "Single outlet so far; no independent second source found.",
       "checked": "2026-12-20",
       "first": "2026-12-20",
+      "sources": []
+    },
+    "https://www.kitguru.net/peripherals/monitors/joao-silva/lg-unveils-brighter-45-inch-ultragear-gx9-oled-monitor/": {
+      "verdict": "confirmed",
+      "note": "LG 45GX950C with 1,700 nits is covered by TFTCentral and TweakTown; pricing still unannounced.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [
+        {
+          "title": "TFTCentral: The LG UltraGear evo 45GX950C Brings Tandem WOLED to the 45\" OLED Market",
+          "url": "https://tftcentral.co.uk/news/the-lg-ultragear-evo-45gx950c-brings-tandem-woled-to-the-45-oled-market"
+        },
+        {
+          "title": "TweakTown: LG UltraGear evo GX9 45-inch 5K OLED with 1,700 nits",
+          "url": "https://www.tweaktown.com/news/115334/lg-ultragear-evo-gx9-is-a-45-inch-5k-oled-gaming-monitor-with-an-impressive-1700-nits-of-brightness/index.html"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out": {
+      "verdict": "confirmed",
+      "note": "FSP officially announced the EnerXCube 450-M/550-M PSUs with built-in battery backup; runtime depends on load (Notebookcheck cites up to 25 minutes).",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": [
+        {
+          "title": "TechPowerUp: FSP unveils EnerXCube 450-M/550-M all-in-one PSU plus BBU",
+          "url": "https://www.techpowerup.com/355904/fsp-group-unveils-the-enerxcube-450-m-550-m-all-in-one-psu-plus-bbu"
+        },
+        {
+          "title": "FSP press release (PRWeb)",
+          "url": "https://www.prweb.com/releases/fsp-group-unveils-the-revolutionary-enerxcube-450-m--550-m-all-in-one-psu-plus-bbu-302964356.html"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling": {
+      "verdict": "rumor",
+      "note": "Axios confirms Commerce added dozens of foreign companies to the Entity List on Dec 18, but no second source found naming Ubitus, Visual Technology and NHP Solution.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": []
+    },
+    "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": []
+    },
+    "https://www.tomshardware.com/3d-printing/axiloop-mc8-hands-on-usd1-499-eight-tool-klipper-3d-printer-undercuts-bambu-labs-h3c-by-usd1-000": {
+      "verdict": "rumor",
+      "note": "Hands-on of an early alpha unit; price and specs from the Kickstarter, no second outlet found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": []
+    },
+    "https://wccftech.com/used-rtx-4090-furmark-trap-memtest-vulkan/": {
+      "verdict": "rumor",
+      "note": "One buyer's account; Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": []
+    },
+    "https://www.kitguru.net/peripherals/monitors/joao-silva/msi-reveals-triple-mode-qd-oled-monitors-ahead-of-ces-2027/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": []
+    },
+    "https://www.kitguru.net/components/graphic-cards/joao-silva/powercolor-unveils-uv-reactive-rx-9070-xt-red-devil-relics-edition/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": []
+    },
+    "https://www.kitguru.net/peripherals/keyboards/joao-silva/8bitdo-unveils-gamecube-inspired-retro-68he-keyboard/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": []
+    },
+    "https://www.kitguru.net/components/cases/joao-silva/lian-li-tidies-up-o11-vision-compact-builds-with-new-stealth-kits/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": []
+    },
+    "https://www.kitguru.net/components/cooling/joao-silva/origin-code-enters-pc-cooling-with-vector-120-fan-and-stella-360-aio/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
+      "sources": []
+    },
+    "https://www.kitguru.net/components/cooling/joao-silva/esgaming-unveils-torrent-pro-aio-cooler-series/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-21",
+      "first": "2026-12-21",
       "sources": []
     }
   }
