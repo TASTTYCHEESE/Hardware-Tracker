@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "fsp-enerxcube-450-m",
+      "name": "FSP EnerXCube 450-M",
+      "maker": "FSP",
+      "year": 2026,
+      "wattage": 450,
+      "features": "Built-in battery backup, 65 W USB PD port",
+      "sources": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out"
+    },
+    {
+      "id": "fsp-enerxcube-550-m",
+      "name": "FSP EnerXCube 550-M",
+      "maker": "FSP",
+      "year": 2026,
+      "wattage": 550,
+      "features": "Built-in battery backup, 65 W USB PD port",
+      "sources": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out"
+    }
+  ]
+}

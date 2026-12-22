@@ -1,163 +1,168 @@
 {
-  "id": "daily-2026-12-17",
-  "type": "daily",
-  "date": "2026-12-17",
-  "title": "Apple locks in US-made Micron memory while Nvidia's China business tightens",
-  "summary": "A joint Apple and Micron announcement is the one confirmed item: an $8.5B deal for US-made LPDDR5X from 2028. Reports say Nvidia paused export-legal AI GPU shipments to China, and the RTX 3070 Ti China 'restart' story now looks like leftover 2022 silicon. Nova Lake benchmark leaks continue. No prices could be verified on live listings today.",
-  "takeaways": [
-    "The Apple deal is modem memory from 2028, so it does not change PC RAM prices in the near term.",
-    "A one-off RTX 3070 Ti batch for China will not ease GPU prices.",
-    "Nova Lake gains in leaks look modest for the non-bLLC chips; wait for official reviews."
-  ],
-  "sections": [
+ "id": "daily-2026-12-17",
+ "type": "daily",
+ "date": "2026-12-17",
+ "title": "Apple locks in US-made Micron memory while Nvidia's China business tightens",
+ "summary": "A joint Apple and Micron announcement is the one confirmed item: an $8.5B deal for US-made LPDDR5X from 2028. Reports say Nvidia paused export-legal AI GPU shipments to China, and the RTX 3070 Ti China 'restart' story now looks like leftover 2022 silicon. Nova Lake benchmark leaks continue. No prices could be verified on live listings today.",
+ "takeaways": [
+  "The Apple deal is modem memory from 2028, so it does not change PC RAM prices in the near term.",
+  "A one-off RTX 3070 Ti batch for China will not ease GPU prices.",
+  "Nova Lake gains in leaks look modest for the non-bLLC chips; wait for official reviews."
+ ],
+ "sections": [
+  {
+   "category": "RAM",
+   "items": [
     {
-      "category": "RAM",
-      "items": [
-        {
-          "headline": "Apple and Micron announce $8.5B deal for US-made LPDDR5X from 2028",
-          "detail": "Micron will build custom LPDDR5X (1-alpha process) for Apple's in-house 5G modems at its Fab 6 in Manassas, Virginia, from 2028 and beyond 2030, and will invest over $1B more in the site (over $3.5B in total). Capacity and speeds were not disclosed. It is modem memory, so it does not ease PC DRAM supply.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "Tom's Hardware",
-              "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
-            },
-            {
-              "title": "9to5Mac",
-              "url": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/"
-            }
-          ]
-        },
-        {
-          "headline": "Samsung reportedly pulls 48GB 12-high HBM4E mass production forward to March 2027",
-          "detail": "Seoul Economic Daily (14 Dec) says Samsung told partners it will start mass production about three months early. SK hynix says it shipped 12-high HBM4E samples in June 2026 and targets 2027 mass production. Nvidia reportedly cut Rubin Ultra to 8-high stacks.",
-          "status": "unverified",
-          "sources": [
-            {
-              "title": "Tom's Hardware (citing Seoul Economic Daily)",
-              "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"
-            }
-          ],
-          "update": {
-            "date": "2026-12-21",
-            "from": "rumor",
-            "note": "Still one origin after 5 days: every outlet repeats the Seoul Economic Daily report. No Samsung date; only the HBM4E samples are official."
-          }
-        }
-      ]
+     "headline": "Apple and Micron announce $8.5B deal for US-made LPDDR5X from 2028",
+     "detail": "Micron will build custom LPDDR5X (1-alpha process) for Apple's in-house 5G modems at its Fab 6 in Manassas, Virginia, from 2028 and beyond 2030, and will invest over $1B more in the site (over $3.5B in total). Capacity and speeds were not disclosed. It is modem memory, so it does not ease PC DRAM supply.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+      },
+      {
+       "title": "9to5Mac",
+       "url": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/"
+      }
+     ]
     },
     {
-      "category": "CPU",
-      "items": [
-        {
-          "headline": "Leak: Core Ultra 7 4850K about 10% faster than 270K Plus in Geekbench 7 multi-core",
-          "detail": "Leaker HXL's runs show 29,977 vs 27,182 multi-core (+10%) and 3,017 vs 2,925 single-core (+3%). Unconfirmed specs: 24 cores (8P+12E+4LPE), DDR5-8000, LGA1954, no bLLC cache. A Core Ultra 5 4650KF run scored 33% lower single-core, likely a test fault.",
-          "status": "rumor",
-          "sources": [
-            {
-              "title": "Tom's Hardware",
-              "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "category": "GPU",
-      "items": [
-        {
-          "headline": "RTX 3070 Ti 'restart' disputed: cards may use old 2022 GA102 silicon",
-          "detail": "A Chinese modder says Nvidia did not restart production: a large buyer never took delivery of Ampere GA102 dies (some from week 14 of 2022) and Nvidia offered them to board partners (Gigabyte, MSI, Palit per BenchLife). MSI and Gigabyte cards may ship in December, Palit in January 2027. A one-off batch will not lower GPU prices.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "Tom's Hardware",
-              "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order"
-            },
-            {
-              "title": "TechPowerUp (original restart rumor)",
-              "url": "https://www.techpowerup.com/355681/nvidia-rumored-to-restart-geforce-rtx-3070-ti-production"
-            },
-            {
-              "title": "ComputerBase: RTX 3070 Ti wieder im Handel",
-              "url": "https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909/"
-            },
-            {
-              "title": "HWBusters: RTX 3070 Ti returns at $544 with a relabeled RTX 3080 Ti chip",
-              "url": "https://hwbusters.com/news/rtx-3070-ti-returns-at-544-with-a-relabeled-rtx-3080-ti-chip-and-a-320w-power-rating/"
-            }
-          ],
-          "update": {
-            "date": "2026-12-21",
-            "from": "rumor",
-            "note": "The cards are now on sale in China at about $544 (ComputerBase, Wccftech). HWBusters reports they use a relabeled RTX 3080 Ti chip (GA102) rated 320 W, so the leftover-silicon claim held up. Nvidia has not commented."
-          }
-        }
-      ]
-    },
-    {
-      "category": "Industry",
-      "items": [
-        {
-          "headline": "Nvidia reportedly pauses China shipments of export-legal AI GPUs",
-          "detail": "Tom's Hardware, citing Reuters sources, says Nvidia quietly paused L20, RTX Pro 5000 and RTX Pro 6000D shipments to China and cancelled planned RTX Pro 5500 servers (256 GPUs each) that exceeded US limits. Length of the pause is unknown. Nvidia has not commented in the report.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "Tom's Hardware (citing Reuters)",
-              "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
-            },
-            {
-              "title": "TechRepublic: Nvidia reportedly pauses AI chip shipments to China",
-              "url": "https://www.techrepublic.com/article/news-nvidia-ai-chip-shipment-pause-apac-china/"
-            },
-            {
-              "title": "TweakTown: Nvidia stops shipping licensed Hopper chips to China",
-              "url": "https://www.tweaktown.com/news/114771/nvidia-stops-shipping-licensed-hopper-ai-chips-including-h200-to-china/index.html"
-            }
-          ],
-          "update": {
-            "date": "2026-12-21",
-            "from": "rumor",
-            "note": "Reuters' report is repeated by TechRepublic, IBTimes and TweakTown; Nvidia's H200 shipments to China remain stalled. Nvidia has not publicly commented."
-          }
-        },
-        {
-          "headline": "SK hynix weighs a first Japanese packaging plant and R&D hub (not decided)",
-          "detail": "Nikkei reports a back-end assembly/test plant, likely in Miyagi, plus an R&D center near Tokyo, at an estimated 200-500 billion yen ($1.2-3.1B). A full wafer fab was considered but deferred over Korean technology-transfer concerns. No timeline; depends on Seoul's backing.",
-          "status": "corrected",
-          "sources": [
-            {
-              "title": "Tom's Hardware (citing Nikkei)",
-              "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns"
-            },
-            {
-              "title": "Newsquawk (citing Nikkei)",
-              "url": "https://www.newsquawk.com/headlines/sk-hynix-000660-ks-plans-to-byuild-a-memory-chip-plant-in-miyagi-japan"
-            }
-          ],
-          "update": {
-            "date": "2026-12-20",
-            "from": "rumor",
-            "note": "Nikkei reported the Miyagi back-end plant plan, but SK hynix said it has not decided on a Japan facility and nothing is finalized on production bases. Treat it as under consideration, not planned.",
-            "sources": [
-              {
-                "title": "Crypto Briefing (SK hynix statement, 17 Dec)",
-                "url": "https://cryptobriefing.com/sk-hynix-japan-chip-facility-undecided/"
-              }
-            ]
-          }
-        }
-      ]
+     "headline": "Samsung reportedly pulls 48GB 12-high HBM4E mass production forward to March 2027",
+     "detail": "Seoul Economic Daily (14 Dec) says Samsung told partners it will start mass production about three months early. SK hynix says it shipped 12-high HBM4E samples in June 2026 and targets 2027 mass production. Nvidia reportedly cut Rubin Ultra to 8-high stacks.",
+     "status": "unverified",
+     "sources": [
+      {
+       "title": "Tom's Hardware (citing Seoul Economic Daily)",
+       "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"
+      }
+     ],
+     "update": {
+      "date": "2026-12-21",
+      "from": "rumor",
+      "note": "Still one origin after 5 days: every outlet repeats the Seoul Economic Daily report. No Samsung date; only the HBM4E samples are official."
+     }
     }
-  ],
-  "trends": [],
-  "alerts": [],
-  "prices": [],
-  "sources": [
+   ]
+  },
+  {
+   "category": "CPU",
+   "items": [
     {
-      "title": "Tom's Hardware news archive, December 2026",
-      "url": "https://www.tomshardware.com/news/archive/2026/12"
+     "headline": "Leak: Core Ultra 7 4850K about 10% faster than 270K Plus in Geekbench 7 multi-core",
+     "detail": "Leaker HXL's runs show 29,977 vs 27,182 multi-core (+10%) and 3,017 vs 2,925 single-core (+3%). Unconfirmed specs: 24 cores (8P+12E+4LPE), DDR5-8000, LGA1954, no bLLC cache. A Core Ultra 5 4650KF run scored 33% lower single-core, likely a test fault.",
+     "status": "unverified",
+     "sources": [
+      {
+       "title": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles"
+      }
+     ],
+     "update": {
+      "date": "2026-12-22",
+      "from": "rumor",
+      "note": "After 5 days all reports still trace to the same Geekbench listing; no independent result. No longer followed."
+     }
     }
-  ]
+   ]
+  },
+  {
+   "category": "GPU",
+   "items": [
+    {
+     "headline": "RTX 3070 Ti 'restart' disputed: cards may use old 2022 GA102 silicon",
+     "detail": "A Chinese modder says Nvidia did not restart production: a large buyer never took delivery of Ampere GA102 dies (some from week 14 of 2022) and Nvidia offered them to board partners (Gigabyte, MSI, Palit per BenchLife). MSI and Gigabyte cards may ship in December, Palit in January 2027. A one-off batch will not lower GPU prices.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order"
+      },
+      {
+       "title": "TechPowerUp (original restart rumor)",
+       "url": "https://www.techpowerup.com/355681/nvidia-rumored-to-restart-geforce-rtx-3070-ti-production"
+      },
+      {
+       "title": "ComputerBase: RTX 3070 Ti wieder im Handel",
+       "url": "https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909/"
+      },
+      {
+       "title": "HWBusters: RTX 3070 Ti returns at $544 with a relabeled RTX 3080 Ti chip",
+       "url": "https://hwbusters.com/news/rtx-3070-ti-returns-at-544-with-a-relabeled-rtx-3080-ti-chip-and-a-320w-power-rating/"
+      }
+     ],
+     "update": {
+      "date": "2026-12-21",
+      "from": "rumor",
+      "note": "The cards are now on sale in China at about $544 (ComputerBase, Wccftech). HWBusters reports they use a relabeled RTX 3080 Ti chip (GA102) rated 320 W, so the leftover-silicon claim held up. Nvidia has not commented."
+     }
+    }
+   ]
+  },
+  {
+   "category": "Industry",
+   "items": [
+    {
+     "headline": "Nvidia reportedly pauses China shipments of export-legal AI GPUs",
+     "detail": "Tom's Hardware, citing Reuters sources, says Nvidia quietly paused L20, RTX Pro 5000 and RTX Pro 6000D shipments to China and cancelled planned RTX Pro 5500 servers (256 GPUs each) that exceeded US limits. Length of the pause is unknown. Nvidia has not commented in the report.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Tom's Hardware (citing Reuters)",
+       "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
+      },
+      {
+       "title": "TechRepublic: Nvidia reportedly pauses AI chip shipments to China",
+       "url": "https://www.techrepublic.com/article/news-nvidia-ai-chip-shipment-pause-apac-china/"
+      },
+      {
+       "title": "TweakTown: Nvidia stops shipping licensed Hopper chips to China",
+       "url": "https://www.tweaktown.com/news/114771/nvidia-stops-shipping-licensed-hopper-ai-chips-including-h200-to-china/index.html"
+      }
+     ],
+     "update": {
+      "date": "2026-12-21",
+      "from": "rumor",
+      "note": "Reuters' report is repeated by TechRepublic, IBTimes and TweakTown; Nvidia's H200 shipments to China remain stalled. Nvidia has not publicly commented."
+     }
+    },
+    {
+     "headline": "SK hynix weighs a first Japanese packaging plant and R&D hub (not decided)",
+     "detail": "Nikkei reports a back-end assembly/test plant, likely in Miyagi, plus an R&D center near Tokyo, at an estimated 200-500 billion yen ($1.2-3.1B). A full wafer fab was considered but deferred over Korean technology-transfer concerns. No timeline; depends on Seoul's backing.",
+     "status": "corrected",
+     "sources": [
+      {
+       "title": "Tom's Hardware (citing Nikkei)",
+       "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns"
+      },
+      {
+       "title": "Newsquawk (citing Nikkei)",
+       "url": "https://www.newsquawk.com/headlines/sk-hynix-000660-ks-plans-to-byuild-a-memory-chip-plant-in-miyagi-japan"
+      }
+     ],
+     "update": {
+      "date": "2026-12-20",
+      "from": "rumor",
+      "note": "Nikkei reported the Miyagi back-end plant plan, but SK hynix said it has not decided on a Japan facility and nothing is finalized on production bases. Treat it as under consideration, not planned.",
+      "sources": [
+       {
+        "title": "Crypto Briefing (SK hynix statement, 17 Dec)",
+        "url": "https://cryptobriefing.com/sk-hynix-japan-chip-facility-undecided/"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "trends": [],
+ "alerts": [],
+ "prices": [],
+ "sources": [
+  {
+   "title": "Tom's Hardware news archive, December 2026",
+   "url": "https://www.tomshardware.com/news/archive/2026/12"
+  }
+ ]
 }

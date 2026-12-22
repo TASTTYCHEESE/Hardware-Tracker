@@ -65,6 +65,17 @@
       "resolution_class": "1440p",
       "sources": "https://www.asrock.com/news/index.asp?iD=5874",
       "aspect_ratio": "16:9"
+    },
+    {
+      "id": "lg-ultragear-45gx950c",
+      "name": "LG UltraGear 45GX950C",
+      "maker": "LG",
+      "year": 2026,
+      "screen_size": 45,
+      "resolution": "5120 × 2160",
+      "panel_type": "Tandem OLED",
+      "peak_brightness": "1700 nits",
+      "sources": "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant"
     }
   ]
 }

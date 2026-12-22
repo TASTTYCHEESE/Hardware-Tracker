@@ -1,191 +1,200 @@
 {
-  "id": "daily-2026-12-21",
-  "type": "daily",
-  "date": "2026-12-21",
-  "title": "Nvidia's relaunched RTX 3070 Ti is real and China pause confirmed, as HP shows the first Nova Lake laptop",
-  "summary": "Two earlier rumors firmed up: the RTX 3070 Ti is on sale in China at about $544 and uses GA102 silicon, and Nvidia has paused China shipments of export-legal AI GPUs. HP and Intel announced the EliteBook X G3i/G3a with Nova Lake and Zen 6 chips. Retail GPU and RAM prices were not re-checked on a live listing today.",
-  "takeaways": [
-    "An RTX 3070 Ti at about $544 is a China-only leftover batch and does nothing for GPU prices elsewhere.",
-    "Nova Lake laptops are coming in 2027; desktop details should arrive at Intel's CES event on 5 January.",
-    "Memory costs are hurting even Wikimedia, which says its hardware bill tripled to about $13M in a year."
-  ],
-  "sections": [
+ "id": "daily-2026-12-21",
+ "type": "daily",
+ "date": "2026-12-21",
+ "title": "Nvidia's relaunched RTX 3070 Ti is real and China pause confirmed, as HP shows the first Nova Lake laptop",
+ "summary": "Two earlier rumors firmed up: the RTX 3070 Ti is on sale in China at about $544 and uses GA102 silicon, and Nvidia has paused China shipments of export-legal AI GPUs. HP and Intel announced the EliteBook X G3i/G3a with Nova Lake and Zen 6 chips. Retail GPU and RAM prices were not re-checked on a live listing today.",
+ "takeaways": [
+  "An RTX 3070 Ti at about $544 is a China-only leftover batch and does nothing for GPU prices elsewhere.",
+  "Nova Lake laptops are coming in 2027; desktop details should arrive at Intel's CES event on 5 January.",
+  "Memory costs are hurting even Wikimedia, which says its hardware bill tripled to about $13M in a year."
+ ],
+ "sections": [
+  {
+   "category": "GPU",
+   "items": [
     {
-      "category": "GPU",
-      "items": [
-        {
-          "headline": "Relaunched RTX 3070 Ti goes on sale in China at about $544",
-          "detail": "ComputerBase and Wccftech report retail availability at roughly $544. HWBusters says the card is built on a relabeled RTX 3080 Ti (GA102) chip with a 320 W rating. Nvidia has not commented.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "ComputerBase",
-              "url": "https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909/"
-            },
-            {
-              "title": "Wccftech",
-              "url": "https://wccftech.com/nvidia-geforce-rtx-3070-ti-returns-at-544-in-china-cheaper-than-rtx-5060-ti-but-pricier-than-rtx-5060/"
-            },
-            {
-              "title": "HWBusters",
-              "url": "https://hwbusters.com/news/rtx-3070-ti-returns-at-544-with-a-relabeled-rtx-3080-ti-chip-and-a-320w-power-rating/"
-            }
-          ]
-        },
-        {
-          "headline": "Gunnir puts Intel's Arc Pro B70 on an MXM module",
-          "detail": "The compact module keeps all 32 Xe2 cores and 256 XMX engines of Intel's workstation card, aimed at mini PCs and compact workstations. Price and date not given.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "TechPowerUp",
-              "url": "https://www.techpowerup.com/355775/gunnir-puts-intels-arc-pro-b70-on-an-mxm-board-for-compact-systems"
-            },
-            {
-              "title": "Born City",
-              "url": "https://borncity.com/news/gunnir-arc-pro-b70-mxm-modul-bringt-intels-groesste-battlemage-gpu-in-mini-pcs/"
-            },
-            {
-              "title": "Intel: Arc Pro B70",
-              "url": "https://www.intel.com/content/www/us/en/products/sku/245797/intel-arc-pro-b70-graphics.html"
-            }
-          ]
-        }
-      ]
+     "headline": "Relaunched RTX 3070 Ti goes on sale in China at about $544",
+     "detail": "ComputerBase and Wccftech report retail availability at roughly $544. HWBusters says the card is built on a relabeled RTX 3080 Ti (GA102) chip with a 320 W rating. Nvidia has not commented.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "ComputerBase",
+       "url": "https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909/"
+      },
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/nvidia-geforce-rtx-3070-ti-returns-at-544-in-china-cheaper-than-rtx-5060-ti-but-pricier-than-rtx-5060/"
+      },
+      {
+       "title": "HWBusters",
+       "url": "https://hwbusters.com/news/rtx-3070-ti-returns-at-544-with-a-relabeled-rtx-3080-ti-chip-and-a-320w-power-rating/"
+      }
+     ]
     },
     {
-      "category": "CPU",
-      "items": [
-        {
-          "headline": "HP and Intel announce EliteBook X G3i (Nova Lake) and G3a (AMD Zen 6)",
-          "detail": "Intel's newsroom confirms the next-gen EliteBook X with Core Ultra Series 4 (Nova Lake); an AMD Ryzen AI 500 variant is also announced. These are the first announced Nova Lake and Zen 6 laptops. Retail date and prices were not confirmed.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "Intel Newsroom",
-              "url": "https://newsroom.intel.com/client-computing/intel-hp-collaboration-delivers-next-gen-ai-pcs"
-            },
-            {
-              "title": "TweakTown",
-              "url": "https://www.tweaktown.com/news/115236/hp-announces-next-gen-elitebook-x-g3i-and-g3a-laptops-with-intel-core-ultra-series-4-nova-lake-and-amd-zen-6-cpus/index.html"
-            },
-            {
-              "title": "Notebookcheck",
-              "url": "https://notebookcheck.net/New-HP-EliteBook-X-G3-is-the-first-Intel-Nova-Lake-and-AMD-Medusa-Point-laptop.1473082.0.html"
-            }
-          ]
-        },
-        {
-          "headline": "Leak: AMD 22-core Medusa Point APU with Radeon 960M beats Ryzen AI 400 by 30%",
-          "detail": "A single Geekbench listing of a Zen 6 engineering sample, repeated by Wccftech, ComputerBase and Tom's Hardware. Engineering samples are not final.",
-          "status": "rumor",
-          "sources": [
-            {
-              "title": "ComputerBase",
-              "url": "https://www.computerbase.de/news/prozessoren/big-medusa-point-amds-22-kern-apu-zeigt-sich-im-geekbench.100887/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "category": "RAM",
-      "items": [
-        {
-          "headline": "Wikimedia says its hardware bill tripled to about $13M in a year",
-          "detail": "The Wikimedia Foundation attributes the rise to AI bot traffic and higher hardware prices.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "TechRadar",
-              "url": "https://www.techradar.com/pro/wikipedia-owner-says-ai-caused-its-hardware-bills-to-triple-in-a-year-wikimedia-now-says-its-spending-millions-on-hardware-purchases-alone"
-            },
-            {
-              "title": "gHacks",
-              "url": "https://www.ghacks.net/2026/12/14/ai-boom-triples-wikipedias-hardware-bill-to-13-million-a-year/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "category": "Industry",
-      "items": [
-        {
-          "headline": "Nvidia's paused China shipments confirmed by several outlets",
-          "detail": "Reuters' report that Nvidia halted China shipments of export-legal AI GPUs (L20, RTX Pro 5000/6000D) is repeated by TechRepublic, IBTimes and TweakTown. See the follow-up on the 17 Dec item.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "TechRepublic",
-              "url": "https://www.techrepublic.com/article/news-nvidia-ai-chip-shipment-pause-apac-china/"
-            },
-            {
-              "title": "TweakTown",
-              "url": "https://www.tweaktown.com/news/114771/nvidia-stops-shipping-licensed-hopper-ai-chips-including-h200-to-china/index.html"
-            }
-          ]
-        },
-        {
-          "headline": "US reportedly adds three Nvidia-backed Japanese AI firms to the Entity List",
-          "detail": "Tom's Hardware names Ubitus, Visual Technology and NHP Solution over chip smuggling. Axios confirms Commerce added dozens of foreign companies on 18 Dec, but no second source names these three.",
-          "status": "rumor",
-          "sources": [
-            {
-              "title": "Tom's Hardware",
-              "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "category": "Other",
-      "items": [
-        {
-          "headline": "LG's 45GX950C: 45-inch 5K2K tandem OLED gaming monitor with 1,700 nits",
-          "detail": "Shown ahead of CES 2027; pricing not announced.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "TFTCentral",
-              "url": "https://tftcentral.co.uk/news/the-lg-ultragear-evo-45gx950c-brings-tandem-woled-to-the-45-oled-market"
-            },
-            {
-              "title": "TweakTown",
-              "url": "https://www.tweaktown.com/news/115334/lg-ultragear-evo-gx9-is-a-45-inch-5k-oled-gaming-monitor-with-an-impressive-1700-nits-of-brightness/index.html"
-            }
-          ]
-        },
-        {
-          "headline": "FSP announces EnerXCube 450-M/550-M PSUs with built-in battery backup",
-          "detail": "Runtime depends on load; Notebookcheck cites up to 25 minutes.",
-          "status": "confirmed",
-          "sources": [
-            {
-              "title": "TechPowerUp",
-              "url": "https://www.techpowerup.com/355904/fsp-group-unveils-the-enerxcube-450-m-550-m-all-in-one-psu-plus-bbu"
-            },
-            {
-              "title": "FSP press release",
-              "url": "https://www.prweb.com/releases/fsp-group-unveils-the-revolutionary-enerxcube-450-m--550-m-all-in-one-psu-plus-bbu-302964356.html"
-            }
-          ]
-        }
-      ]
+     "headline": "Gunnir puts Intel's Arc Pro B70 on an MXM module",
+     "detail": "The compact module keeps all 32 Xe2 cores and 256 XMX engines of Intel's workstation card, aimed at mini PCs and compact workstations. Price and date not given.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TechPowerUp",
+       "url": "https://www.techpowerup.com/355775/gunnir-puts-intels-arc-pro-b70-on-an-mxm-board-for-compact-systems"
+      },
+      {
+       "title": "Born City",
+       "url": "https://borncity.com/news/gunnir-arc-pro-b70-mxm-modul-bringt-intels-groesste-battlemage-gpu-in-mini-pcs/"
+      },
+      {
+       "title": "Intel: Arc Pro B70",
+       "url": "https://www.intel.com/content/www/us/en/products/sku/245797/intel-arc-pro-b70-graphics.html"
+      }
+     ]
     }
-  ],
-  "trends": [],
-  "alerts": [],
-  "prices": [],
-  "sources": [
+   ]
+  },
+  {
+   "category": "CPU",
+   "items": [
     {
-      "title": "Intel Newsroom",
-      "url": "https://newsroom.intel.com/client-computing/intel-hp-collaboration-delivers-next-gen-ai-pcs"
+     "headline": "HP and Intel announce EliteBook X G3i (Nova Lake) and G3a (AMD Zen 6)",
+     "detail": "Intel's newsroom confirms the next-gen EliteBook X with Core Ultra Series 4 (Nova Lake); an AMD Ryzen AI 500 variant is also announced. These are the first announced Nova Lake and Zen 6 laptops. Retail date and prices were not confirmed.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Intel Newsroom",
+       "url": "https://newsroom.intel.com/client-computing/intel-hp-collaboration-delivers-next-gen-ai-pcs"
+      },
+      {
+       "title": "TweakTown",
+       "url": "https://www.tweaktown.com/news/115236/hp-announces-next-gen-elitebook-x-g3i-and-g3a-laptops-with-intel-core-ultra-series-4-nova-lake-and-amd-zen-6-cpus/index.html"
+      },
+      {
+       "title": "Notebookcheck",
+       "url": "https://notebookcheck.net/New-HP-EliteBook-X-G3-is-the-first-Intel-Nova-Lake-and-AMD-Medusa-Point-laptop.1473082.0.html"
+      }
+     ]
     },
     {
-      "title": "ComputerBase",
-      "url": "https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909/"
+     "headline": "Leak: AMD 22-core Medusa Point APU with Radeon 960M beats Ryzen AI 400 by 30%",
+     "detail": "A single Geekbench listing of a Zen 6 engineering sample, repeated by Wccftech, ComputerBase and Tom's Hardware. Engineering samples are not final.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "ComputerBase",
+       "url": "https://www.computerbase.de/news/prozessoren/big-medusa-point-amds-22-kern-apu-zeigt-sich-im-geekbench.100887/"
+      }
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "category": "RAM",
+   "items": [
+    {
+     "headline": "Wikimedia says its hardware bill tripled to about $13M in a year",
+     "detail": "The Wikimedia Foundation attributes the rise to AI bot traffic and higher hardware prices.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TechRadar",
+       "url": "https://www.techradar.com/pro/wikipedia-owner-says-ai-caused-its-hardware-bills-to-triple-in-a-year-wikimedia-now-says-its-spending-millions-on-hardware-purchases-alone"
+      },
+      {
+       "title": "gHacks",
+       "url": "https://www.ghacks.net/2026/12/14/ai-boom-triples-wikipedias-hardware-bill-to-13-million-a-year/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Industry",
+   "items": [
+    {
+     "headline": "Nvidia's paused China shipments confirmed by several outlets",
+     "detail": "Reuters' report that Nvidia halted China shipments of export-legal AI GPUs (L20, RTX Pro 5000/6000D) is repeated by TechRepublic, IBTimes and TweakTown. See the follow-up on the 17 Dec item.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TechRepublic",
+       "url": "https://www.techrepublic.com/article/news-nvidia-ai-chip-shipment-pause-apac-china/"
+      },
+      {
+       "title": "TweakTown",
+       "url": "https://www.tweaktown.com/news/114771/nvidia-stops-shipping-licensed-hopper-ai-chips-including-h200-to-china/index.html"
+      }
+     ]
+    },
+    {
+     "headline": "US reportedly adds three Nvidia-backed Japanese AI firms to the Entity List",
+     "detail": "Tom's Hardware names Ubitus, Visual Technology and NHP Solution over chip smuggling. Axios confirms Commerce added dozens of foreign companies on 18 Dec, but no second source names these three.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling"
+      },
+      {
+       "title": "Nippon.com (Jiji)",
+       "url": "https://www.nippon.com/en/articles/-/59247"
+      }
+     ],
+     "update": {
+      "date": "2026-12-22",
+      "from": "rumor",
+      "note": "Jiji (Nippon.com) independently names Ubitus, Visual Technology and NHP Solution among the 18 December additions."
+     }
+    }
+   ]
+  },
+  {
+   "category": "Other",
+   "items": [
+    {
+     "headline": "LG's 45GX950C: 45-inch 5K2K tandem OLED gaming monitor with 1,700 nits",
+     "detail": "Shown ahead of CES 2027; pricing not announced.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TFTCentral",
+       "url": "https://tftcentral.co.uk/news/the-lg-ultragear-evo-45gx950c-brings-tandem-woled-to-the-45-oled-market"
+      },
+      {
+       "title": "TweakTown",
+       "url": "https://www.tweaktown.com/news/115334/lg-ultragear-evo-gx9-is-a-45-inch-5k-oled-gaming-monitor-with-an-impressive-1700-nits-of-brightness/index.html"
+      }
+     ]
+    },
+    {
+     "headline": "FSP announces EnerXCube 450-M/550-M PSUs with built-in battery backup",
+     "detail": "Runtime depends on load; Notebookcheck cites up to 25 minutes.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TechPowerUp",
+       "url": "https://www.techpowerup.com/355904/fsp-group-unveils-the-enerxcube-450-m-550-m-all-in-one-psu-plus-bbu"
+      },
+      {
+       "title": "FSP press release",
+       "url": "https://www.prweb.com/releases/fsp-group-unveils-the-revolutionary-enerxcube-450-m--550-m-all-in-one-psu-plus-bbu-302964356.html"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "trends": [],
+ "alerts": [],
+ "prices": [],
+ "sources": [
+  {
+   "title": "Intel Newsroom",
+   "url": "https://newsroom.intel.com/client-computing/intel-hp-collaboration-delivers-next-gen-ai-pcs"
+  },
+  {
+   "title": "ComputerBase",
+   "url": "https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909/"
+  }
+ ]
 }

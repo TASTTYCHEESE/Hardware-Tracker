@@ -1,0 +1,102 @@
+{
+ "id": "daily-2026-12-22",
+ "type": "daily",
+ "date": "2026-12-22",
+ "title": "Radeon price rises reportedly wait for January as 2027 DRAM forecasts climb",
+ "summary": "A quiet day for hardware launches. AMD partners are reportedly pausing Radeon RX 9000 price increases until January, Omdia expects DRAM prices to keep rising in 2027, and the US blacklist additions are now confirmed to include the three Japanese AI firms. No retail prices could be verified on a live listing today.",
+ "takeaways": [
+  "If you want a Radeon RX 9000 card, the reported January price rise is a reason not to wait, though it is not official.",
+  "DRAM forecasts give no sign of cheaper RAM in 2027."
+ ],
+ "sections": [
+  {
+   "category": "GPU",
+   "items": [
+    {
+     "headline": "AMD board partners reportedly hold Radeon RX 9000 price rises until January",
+     "detail": "A Chinese supply-chain report (ChannelGate), relayed by Wccftech and others, says partners are pausing further RX 9000 increases for now and expect larger ones in January 2027 as GDDR6 costs climb. AMD has not commented. The outlets all trace to supply-chain reporting.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "The FPS Review",
+       "url": "https://www.thefpsreview.com/2026/12/21/bracing-for-impact-amd-board-partners-reportedly-agree-to-pause-price-increases-for-now-ahead-of-major-hikes-in-the-new-year/"
+      },
+      {
+       "title": "Guru3D",
+       "url": "https://guru3d.com/story/amd-radeon-rx-9000-price-increases-reportedly-delayed-until-january-2027"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "RAM",
+   "items": [
+    {
+     "headline": "Omdia forecasts average DRAM prices up about 41% in 2027",
+     "detail": "Seoul Economic Daily reports Omdia now expects the average DRAM selling price to reach $2.36 per gigabit next year, up 40.9%, a forecast raised by 9.4 points in three months. It is a market forecast for all DRAM, not a retail price.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Seoul Economic Daily",
+       "url": "https://en.sedaily.com/finance/2026/12/21/dram-prices-seen-surging-41-percent-on-hbm-long-term-deals"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Industry",
+   "items": [
+    {
+     "headline": "US export blacklist additions include Malaysian and Singaporean firms tied to Nvidia chip flows",
+     "detail": "The Commerce Department added 47 companies and individuals on 18 December. The Edge Malaysia lists nine Malaysian firms plus a group of Singaporean ones; reporting links the move to suspected chip smuggling to China.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "The Edge Malaysia",
+       "url": "https://theedgemalaysia.com/node/830396"
+      },
+      {
+       "title": "CBS Austin",
+       "url": "https://cbsaustin.com/news/nation-world/commerce-adds-47-foreign-entities-to-export-blacklist-amid-chip-smuggling-concerns"
+      },
+      {
+       "title": "Nippon.com (Jiji)",
+       "url": "https://www.nippon.com/en/articles/-/59247"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "trends": [],
+ "alerts": [],
+ "prices": [],
+ "sources": [
+  {
+   "title": "The FPS Review",
+   "url": "https://www.thefpsreview.com/2026/12/21/bracing-for-impact-amd-board-partners-reportedly-agree-to-pause-price-increases-for-now-ahead-of-major-hikes-in-the-new-year/"
+  },
+  {
+   "title": "Guru3D",
+   "url": "https://guru3d.com/story/amd-radeon-rx-9000-price-increases-reportedly-delayed-until-january-2027"
+  },
+  {
+   "title": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/finance/2026/12/21/dram-prices-seen-surging-41-percent-on-hbm-long-term-deals"
+  },
+  {
+   "title": "The Edge Malaysia",
+   "url": "https://theedgemalaysia.com/node/830396"
+  },
+  {
+   "title": "CBS Austin",
+   "url": "https://cbsaustin.com/news/nation-world/commerce-adds-47-foreign-entities-to-export-blacklist-amid-chip-smuggling-concerns"
+  },
+  {
+   "title": "Nippon.com (Jiji)",
+   "url": "https://www.nippon.com/en/articles/-/59247"
+  }
+ ]
+}
