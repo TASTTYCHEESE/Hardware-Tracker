@@ -72,7 +72,660 @@
  ],
  "trends": [],
  "alerts": [],
- "prices": [],
+ "prices": [
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 6995,
+   "date": "2026-12-14",
+   "source": "Aliteq, quoting Tom's Hardware's price tracker of 14 Dec",
+   "msrp": 1999
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 2099,
+   "date": "2026-12-14",
+   "source": "Aliteq, quoting Tom's Hardware's price tracker of 14 Dec",
+   "msrp": 999
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1399,
+   "date": "2026-12-14",
+   "source": "Aliteq, quoting Tom's Hardware's price tracker of 14 Dec",
+   "msrp": 749
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 899,
+   "date": "2026-12-14",
+   "source": "Aliteq, quoting Tom's Hardware's price tracker of 14 Dec",
+   "msrp": 549
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 799,
+   "date": "2026-12-14",
+   "source": "Aliteq, quoting Tom's Hardware's price tracker of 14 Dec",
+   "msrp": 429
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 509,
+   "date": "2026-12-14",
+   "source": "Aliteq, quoting Tom's Hardware's price tracker of 14 Dec",
+   "msrp": 379
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 461,
+   "date": "2026-12-14",
+   "source": "Aliteq, quoting Tom's Hardware's price tracker of 14 Dec",
+   "msrp": 299
+  },
+  {
+   "model": "RTX 5050",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 419,
+   "date": "2026-12-14",
+   "source": "Aliteq, quoting Tom's Hardware's price tracker of 14 Dec",
+   "msrp": 249
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1034,
+   "date": "2026-12-14",
+   "source": "Aliteq, quoting Tom's Hardware's price tracker of 14 Dec",
+   "msrp": 599
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 869,
+   "date": "2026-12-14",
+   "source": "Aliteq, quoting Tom's Hardware's price tracker of 14 Dec",
+   "msrp": 549
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 739,
+   "date": "2026-12-14",
+   "source": "Aliteq, quoting Tom's Hardware's price tracker of 14 Dec",
+   "msrp": 349
+  },
+  {
+   "model": "RX 9060 XT 8GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 509,
+   "date": "2026-12-14",
+   "source": "Aliteq, quoting Tom's Hardware's price tracker of 14 Dec",
+   "msrp": 299
+  },
+  {
+   "model": "Arc B580",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 643,
+   "date": "2026-12-14",
+   "source": "Aliteq, quoting Tom's Hardware's price tracker of 14 Dec",
+   "msrp": 249
+  },
+  {
+   "model": "Ryzen 9 9950X3D2",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 769,
+   "date": "2026-12-22",
+   "source": "bytesizeddeals.com price checker (Newegg, with code)"
+  },
+  {
+   "model": "Ryzen 9 9950X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 579,
+   "date": "2026-12-22",
+   "source": "bytesizeddeals.com price checker (Amazon)"
+  },
+  {
+   "model": "Ryzen 7 9850X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 429,
+   "date": "2026-12-22",
+   "source": "bytesizeddeals.com price checker (Newegg with code, Amazon with coupon)"
+  },
+  {
+   "model": "Ryzen 7 9800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 399,
+   "date": "2026-12-22",
+   "source": "bytesizeddeals.com price checker (Amazon)"
+  },
+  {
+   "model": "Ryzen 9 9950X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 489,
+   "date": "2026-12-22",
+   "source": "bytesizeddeals.com price checker (Newegg with code, Amazon with coupon)"
+  },
+  {
+   "model": "Ryzen 9 9900X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 329,
+   "date": "2026-12-22",
+   "source": "bytesizeddeals.com price checker (Newegg with code, Amazon with coupon)"
+  },
+  {
+   "model": "Ryzen 7 9700X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 264.99,
+   "date": "2026-12-22",
+   "source": "bytesizeddeals.com price checker (Amazon)"
+  },
+  {
+   "model": "Ryzen 5 9600X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 175.94,
+   "date": "2026-12-22",
+   "source": "bytesizeddeals.com price checker (Amazon)"
+  },
+  {
+   "model": "Ryzen 7 7800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 329.8,
+   "date": "2026-12-22",
+   "source": "bytesizeddeals.com price checker (Amazon)"
+  },
+  {
+   "model": "Core Ultra 9 285K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 399.99,
+   "date": "2026-12-22",
+   "source": "bytesizeddeals.com price checker (Amazon)"
+  },
+  {
+   "model": "Core Ultra 7 270K Plus",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 289.99,
+   "date": "2026-12-22",
+   "source": "bytesizeddeals.com price checker (Amazon with coupon, Newegg with code)"
+  },
+  {
+   "model": "Core Ultra 5 250K Plus",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 206.37,
+   "date": "2026-12-22",
+   "source": "bytesizeddeals.com price checker (Amazon)"
+  },
+  {
+   "model": "Core Ultra 5 245K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 177.98,
+   "date": "2026-12-22",
+   "source": "bytesizeddeals.com price checker (Walmart)"
+  },
+  {
+   "model": "DDR5-6000 2x16GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 439.99,
+   "date": "2026-12-21",
+   "source": "maxmybuild.com tracker (V-Color Manta XSky CL30)"
+  },
+  {
+   "model": "DDR5-6000 2x16GB CL30",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 439.99,
+   "date": "2026-12-21",
+   "source": "maxmybuild.com tracker (V-Color Manta XSky)"
+  },
+  {
+   "model": "DDR5-5600 2x16GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 469.99,
+   "date": "2026-12-21",
+   "source": "maxmybuild.com tracker (PNY Performance CL46)"
+  },
+  {
+   "model": "DDR5-6400 2x16GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 469.99,
+   "date": "2026-12-21",
+   "source": "maxmybuild.com tracker (Patriot Viper Venom CL38)"
+  },
+  {
+   "model": "DDR5 2x32GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 869.99,
+   "date": "2026-12-21",
+   "source": "maxmybuild.com tracker (Corsair Vengeance DDR5-4800)"
+  },
+  {
+   "model": "DDR5-5600 2x32GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 949.99,
+   "date": "2026-12-21",
+   "source": "maxmybuild.com tracker (Patriot Viper Venom CL38)"
+  },
+  {
+   "model": "DDR4-3200 2x8GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 119,
+   "date": "2026-12-21",
+   "source": "maxmybuild.com tracker (Corsair Vengeance LPX)"
+  },
+  {
+   "model": "DDR4-3200 2x16GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 183.99,
+   "date": "2026-12-21",
+   "source": "maxmybuild.com tracker (GeiL Orion)"
+  },
+  {
+   "model": "DDR4-3600 2x16GB CL18",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 249,
+   "date": "2026-12-21",
+   "source": "maxmybuild.com tracker (Corsair Vengeance LPX)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 7499,
+   "date": "2026-12-22",
+   "source": "elitegear.io (cheapest on Geizhals)"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1949,
+   "date": "2026-12-22",
+   "source": "elitegear.io (cheapest on Geizhals)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1514.56,
+   "date": "2026-12-22",
+   "source": "elitegear.io (cheapest on Geizhals)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 899.99,
+   "date": "2026-12-22",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 828.9,
+   "date": "2026-12-22",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 525.9,
+   "date": "2026-12-22",
+   "source": "elitegear.io (cheapest on Geizhals) (alza.de)"
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 499.99,
+   "date": "2026-12-22",
+   "source": "elitegear.io (cheapest on Geizhals)"
+  },
+  {
+   "model": "RTX 5050",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 439.9,
+   "date": "2026-12-22",
+   "source": "elitegear.io (cheapest on Geizhals)"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 969.9,
+   "date": "2026-12-22",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 919.9,
+   "date": "2026-12-22",
+   "source": "elitegear.io (cheapest on Geizhals)"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 687.9,
+   "date": "2026-12-22",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9060 XT 8GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 579.3,
+   "date": "2026-12-21",
+   "source": "hardwareloadout.at (Geizhals, average of the 3 cheapest)"
+  },
+  {
+   "model": "Arc B580",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 530.33,
+   "date": "2026-12-21",
+   "source": "hardwareloadout.at (Geizhals, average of the 3 cheapest)"
+  },
+  {
+   "model": "Arc B570",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 374.3,
+   "date": "2026-12-21",
+   "source": "hardwareloadout.at (Geizhals, average of the 3 cheapest)"
+  },
+  {
+   "model": "Core i5-12400F",
+   "category": "CPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 113.77,
+   "date": "2026-12-22",
+   "source": "hoteudeals.com (cheapest German shop), tray"
+  },
+  {
+   "model": "DDR5-6000 2x16GB CL30",
+   "category": "RAM",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 622.9,
+   "date": "2026-12-22",
+   "source": "elitegear.io (cheapest on Geizhals) (Kingston Fury Beast 32 GB, alza.de)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 1280000,
+   "date": "2026-12-21",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 316162,
+   "date": "2026-12-21",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 229800,
+   "date": "2026-12-21",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 147000,
+   "date": "2026-12-21",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 143800,
+   "date": "2026-12-21",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 89800,
+   "date": "2026-12-21",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 79763,
+   "date": "2026-12-21",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 149800,
+   "date": "2026-12-21",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 129980,
+   "date": "2026-12-21",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 89980,
+   "date": "2026-12-21",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9060 XT 8GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 74800,
+   "date": "2026-12-21",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 1569.99,
+   "date": "2026-12-22",
+   "source": "plasico.bg (Gainward Phoenix-S GS)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 1035,
+   "date": "2026-12-22",
+   "source": "pcbuild.bg (PNY Triple Fan, in stock)"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 869.99,
+   "date": "2026-12-22",
+   "source": "plasico.bg (ASUS Dual OC)"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 727,
+   "date": "2026-12-22",
+   "source": "pcbuild.bg (Palit RiTONA OC)"
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 638,
+   "date": "2026-12-22",
+   "source": "pcbuild.bg (ASUS Dual OC)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 9389,
+   "date": "2026-12-22",
+   "source": "pcbuild.bg (ASUS ROG Astral)"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 1049.99,
+   "date": "2026-12-22",
+   "source": "plasico.bg (ASUS Prime OC)"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 749.99,
+   "date": "2026-12-22",
+   "source": "plasico.bg (ASRock Challenger OC)"
+  },
+  {
+   "model": "RX 7600",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 448,
+   "date": "2026-12-22",
+   "source": "pcbuild.bg (Biostar)"
+  }
+ ],
  "sources": [
   {
    "title": "The FPS Review",

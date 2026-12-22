@@ -32,6 +32,22 @@ Regions: country codes from `src/lib/regions.ts` (US, CA, BR, UK, DE, FR, IT, ES
 identical across recaps (e.g. "RTX 5080", "RX 9070 XT",
 "DDR5-6000 2x16GB (cheapest)") so the Prices page can draw history lines.
 
+### Prices
+
+Only what a shop asks now for a new product, with the day it was seen and where. Never a launch price
+(MSRP), and never an older price with a new date. The app counts a price as current for 30 days, so every
+product on the list needs a fresh one at least weekly, better daily.
+
+Pages that could be read on 22 Dec 2026 (try each once; never work around a block):
+
+- US graphics cards: Tom's Hardware's and PC Gamer's price trackers (check the date, copies can be weeks old), aliteq.com/gpu-price-surge
+- US processors: bytesizeddeals.com/cpu/price-checker, Tom's Hardware "lowest priced CPUs"
+- US memory: maxmybuild.com/ram/prices, Tom's Hardware RAM price index
+- Germany: elitegear.io (Geizhals, daily), hoteudeals.com/hardware/gpu, /cpu and /ram (take the German shops), hardwareloadout.at/gpu-preisindex (average of the 3 cheapest)
+- Japan: kakaku.com/pc/videocard/ranking_0550/
+- Bulgaria: plasico.bg graphics card filters sorted by price, pcbuild.bg/c-video-karti (newest first, so not always the lowest)
+- UK: PC Gamer's UK price tracker, Scan
+
 ## Fact checks and follow-ups
 
 Every item is fact checked before the recap is saved: `"confirmed"` needs two independent reliable
