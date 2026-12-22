@@ -48,6 +48,10 @@ Pages that could be read on 22 Dec 2026 (try each once; never work around a bloc
 - Bulgaria: plasico.bg graphics card filters sorted by price, pcbuild.bg/c-video-karti (newest first, so not always the lowest)
 - UK: PC Gamer's UK price tracker, Scan
 
+Used prices (`prices/used.json`): with every weekly recap, copy the medians of finished US eBay sales from
+gpusold.com (graphics cards) and gpusold.com/part (processors) and set `updated`. The app uses them for 60 days,
+then falls back to estimates. Keep the model names that are in the file.
+
 ## Fact checks and follow-ups
 
 Every item is fact checked before the recap is saved: `"confirmed"` needs two independent reliable
