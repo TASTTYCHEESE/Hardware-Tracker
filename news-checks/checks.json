@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:10:00Z",
+  "updated": "2026-12-22T00:12:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -8117,9 +8117,9 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Superheat is a real company (its H1C water heater was covered by Tom's Hardware), but only Tom's Hardware found for this prototype and the $799 monthly fee; it is the company's own claim.",
-      "checked": "2026-12-16",
+      "checked": "2026-12-22",
       "first": "2026-12-16",
       "sources": [
         {
@@ -8127,20 +8127,32 @@
           "url": "https://www.tomshardware.com/tech-industry/cryptomining/bitcoin-mining-water-heater-firm-says-its-usd2-000-product-can-rake-back-usd1-000-a-year-in-btc-and-claims-it-can-offset-up-to-80-percent-of-electricity-and-water-costs"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-16",
+          "verdict": "rumor",
+          "note": "Superheat is a real company (its H1C water heater was covered by Tom's Hardware), but only Tom's Hardware found for this prototype and the $799 monthly fee; it is the company's own claim."
+        }
+      ]
     },
     "https://wccftech.com/nzxt-rma-ordeal-96gb-ddr5-workstation-used-hardware-refund/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "One customer's account of the NZXT warranty dispute and $2,900 refund; no NZXT statement or second report found.",
-      "checked": "2026-12-16",
+      "checked": "2026-12-22",
       "first": "2026-12-16",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-16",
+          "verdict": "rumor",
+          "note": "One customer's account of the NZXT warranty dispute and $2,900 refund; no NZXT statement or second report found."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Analysis piece; the general picture (CXL expansion in use, pooling still limited) matches other 2026 coverage, but the specific claims (no certified switches, one confirmed pooling deployment) were found only here.",
-      "checked": "2026-12-16",
+      "checked": "2026-12-22",
       "first": "2026-12-16",
       "sources": [
         {
@@ -8148,12 +8160,18 @@
           "url": "https://servermall.com/en-us/blog/cxl-in-2026-memory-expansion-and-pooling/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-16",
+          "verdict": "rumor",
+          "note": "Analysis piece; the general picture (CXL expansion in use, pooling still limited) matches other 2026 coverage, but the specific claims (no certified switches, one confirmed pooling deployment) were found only here."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Micron SSD firmware bugs tied to power-on hours are documented (Micron 5200 case), but the specific 65,535-hour 16-bit counter detail was found only in this report.",
-      "checked": "2026-12-16",
+      "checked": "2026-12-22",
       "first": "2026-12-16",
       "sources": [
         {
@@ -8161,12 +8179,18 @@
           "url": "https://community.veeam.com/blogs-and-podcasts-57/two-weeks-chasing-a-ghost-how-a-micron-5200-firmware-bug-almost-ate-two-production-sites-13988"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-16",
+          "verdict": "rumor",
+          "note": "Micron SSD firmware bugs tied to power-on hours are documented (Micron 5200 case), but the specific 65,535-hour 16-bit counter detail was found only in this report."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Backblaze's own Q3 2026 drive stats post was not found in search; earlier Backblaze reports show the trend toward 20TB+ drives (92% of new deployments in Q1 2026).",
-      "checked": "2026-12-16",
+      "checked": "2026-12-22",
       "first": "2026-12-16",
       "sources": [
         {
@@ -8174,15 +8198,27 @@
           "url": "https://www.nasdaq.com/press-release/backblaze-publishes-q1-2026-drive-stats-reliability-improves-as-92-new-deployments"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-16",
+          "verdict": "rumor",
+          "note": "Backblaze's own Q3 2026 drive stats post was not found in search; earlier Backblaze reports show the trend toward 20TB+ drives (92% of new deployments in Q1 2026)."
+        }
+      ]
     },
     "https://wccftech.com/nvidia-ceo-jensen-attend-ces-2027-featured-guest-attends-trumps-mar-a-lago-dinner/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "No second source or official CES announcement found.",
-      "checked": "2026-12-16",
+      "checked": "2026-12-22",
       "first": "2026-12-16",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-16",
+          "verdict": "rumor",
+          "note": "No second source or official CES announcement found."
+        }
+      ]
     },
     "https://wccftech.com/amd-is-teaming-up-with-startup-sabi-on-a-thought-to-text-beanie-and-both-companies-will-show-it-together-at-ces-2027-in-january/": {
       "verdict": "confirmed",
@@ -8198,12 +8234,18 @@
       "history": []
     },
     "https://wccftech.com/nvidia-expected-to-launch-shield-tv-2-soon-featuring-4-gb-ram/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Leak; no other report or Nvidia announcement found.",
-      "checked": "2026-12-16",
+      "checked": "2026-12-22",
       "first": "2026-12-16",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-16",
+          "verdict": "rumor",
+          "note": "Leak; no other report or Nvidia announcement found."
+        }
+      ]
     },
     "https://wccftech.com/samsung-unveils-ufs-5-0-storage-10-8-gbs-speeds-ces-2027-honoree/": {
       "verdict": "confirmed",
@@ -8227,9 +8269,9 @@
       "history": []
     },
     "https://wccftech.com/leaked-table-reveals-intel-prepared-h910/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Intel 900-series chipsets for Nova Lake are widely leaked, but the H910 entry itself came only from this leaked table.",
-      "checked": "2026-12-16",
+      "checked": "2026-12-22",
       "first": "2026-12-16",
       "sources": [
         {
@@ -8237,7 +8279,13 @@
           "url": "https://www.tomshardware.com/pc-components/chipsets/intels-new-platform-for-nova-lake-chips-leaked-up-to-48-pcie-lanes-and-all-new-chipset-900-series-motherboards-with-lga1954-socket-arrive-in-late-2026"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-16",
+          "verdict": "rumor",
+          "note": "Intel 900-series chipsets for Nova Lake are widely leaked, but the H910 entry itself came only from this leaked table."
+        }
+      ]
     },
     "https://wccftech.com/amd-reveals-serious-security-flaws-affecting-radeon-rx-5000-rx-6000-rx-7000-gpus-but-older-cards-wont-receive-fixes/": {
       "verdict": "confirmed",
@@ -8257,12 +8305,18 @@
       "history": []
     },
     "https://wccftech.com/nvidia-gives-relief-ai-customers-amazon-meta-one-year-payments/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Reports of Nvidia stretching customer payment terms exist, but the Amazon/Meta one-year window was not confirmed elsewhere.",
-      "checked": "2026-12-16",
+      "checked": "2026-12-22",
       "first": "2026-12-16",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-16",
+          "verdict": "rumor",
+          "note": "Reports of Nvidia stretching customer payment terms exist, but the Amazon/Meta one-year window was not confirmed elsewhere."
+        }
+      ]
     },
     "https://wccftech.com/nvidia-prepares-limited-return-of-rtx-3070-ti-8-gb-gpu/": {
       "verdict": "confirmed",
@@ -8355,9 +8409,9 @@
       "history": []
     },
     "https://www.computerbase.de/news/arbeitsspeicher/chip-subventionen-sk-hynix-plant-test-und-packaging-in-japan.100826/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "TrendForce reported in September that SK hynix weighs a Japan plant; no official confirmation of test and packaging there.",
-      "checked": "2026-12-16",
+      "checked": "2026-12-22",
       "first": "2026-12-16",
       "sources": [
         {
@@ -8365,12 +8419,18 @@
           "url": "https://www.trendforce.com/news/2026/09/02/news-sk-hynix-reportedly-weighs-japan-memory-plant-u-s-pressure-korean-approval-could-complicate-plans/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-16",
+          "verdict": "rumor",
+          "note": "TrendForce reported in September that SK hynix weighs a Japan plant; no official confirmation of test and packaging there."
+        }
+      ]
     },
     "https://www.computerbase.de/news/storage/samsung-v-nand-weil-v10-humpelt-erhalten-v8-und-v9-ein-high-speed-upgrade.100822/": {
-      "verdict": "rumor",
+      "verdict": "unverified",
       "note": "Industry-report claim that V10 is delayed and V8/V9 get faster variants; no official Samsung statement.",
-      "checked": "2026-12-16",
+      "checked": "2026-12-22",
       "first": "2026-12-16",
       "sources": [
         {
@@ -8378,7 +8438,13 @@
           "url": "https://cryptobriefing.com/samsung-high-speed-v8-v9-nand-v10-delay/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-16",
+          "verdict": "rumor",
+          "note": "Industry-report claim that V10 is delayed and V8/V9 get faster variants; no official Samsung statement."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles": {
       "verdict": "rumor",
@@ -9603,6 +9669,112 @@
           "url": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps"
         }
       ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions": {
+      "verdict": "confirmed",
+      "note": "Bloomberg Government and SCMP also report China threatening countermeasures over the US chip/AI export-control bills.",
+      "checked": "2026-12-22",
+      "first": "2026-12-22",
+      "sources": [
+        {
+          "title": "Bloomberg Government: China Vows Retaliation Over US Chip, AI Curbs in Defense Bill",
+          "url": "https://news.bgov.com/international-trade/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill"
+        },
+        {
+          "title": "SCMP: China threatens countermeasures if US passes sweeping new tech controls",
+          "url": "https://www.scmp.com/economy/china-economy/article/3377635/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/halo-is-officially-getting-its-own-feature-film-in-partnership-with-skydance/": {
+      "verdict": "confirmed",
+      "note": "Xbox and Skydance announced the Halo film and a Warcraft TV series; many outlets report it.",
+      "checked": "2026-12-22",
+      "first": "2026-12-22",
+      "sources": [
+        {
+          "title": "Beebom: Xbox Announces New Halo Movie in Partnership with Skydance",
+          "url": "https://beebom.com/xbox-skydance-halo-movie-announced/"
+        },
+        {
+          "title": "Dot Esports: Halo and Warcraft adaptations",
+          "url": "https://dotesports.com/general/news/halo-warcraft-adaptation-film-tv-skydance-xbox"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model": {
+      "verdict": "rumor",
+      "note": "OpenAI-AMD chip-design work (14% PPA gain) is reported elsewhere, but no second source found for the Voyager program or GPT-Ada model.",
+      "checked": "2026-12-22",
+      "first": "2026-12-22",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100": {
+      "verdict": "rumor",
+      "note": "Similar voltage-glitch unlock of the CMP 170HX is documented, but no second report of the A30X 56-to-112 SM mod found.",
+      "checked": "2026-12-22",
+      "first": "2026-12-22",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-22",
+      "first": "2026-12-22",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/desktops/mini-pcs/acemagics-new-retro-5-mini-pc-is-already-usd200-off-at-amazon-solid-performance-in-a-nostalgic-shell": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-22",
+      "first": "2026-12-22",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-22",
+      "first": "2026-12-22",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/halo-franchise-confirmed-to-have-sold-a-total-of-90-million-units/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-22",
+      "first": "2026-12-22",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/v-rising-studio-sunlock-offers-first-look-at-the-teams-next-game/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-22",
+      "first": "2026-12-22",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-21-win-a-gskill-wigidash/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-22",
+      "first": "2026-12-22",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/desktop-pc/gaming-rig/james-dawson/msi-call-of-duty-modern-warfare-4-featured-build/": {
+      "verdict": "rumor",
+      "note": "Single outlet so far; no independent second source found.",
+      "checked": "2026-12-22",
+      "first": "2026-12-22",
+      "sources": [],
       "history": []
     }
   }
