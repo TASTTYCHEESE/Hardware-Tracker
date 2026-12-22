@@ -1,6 +1,6 @@
 {
- "version": "2026-12-21T0441",
- "updated": "2026-12-21T04:41Z",
+ "version": "2026-12-22T0554",
+ "updated": "2026-12-22T05:54Z",
  "categories": [
   {
    "id": "cpu",
@@ -79,10 +79,13 @@
    "name": "Power supplies (PSU)",
    "group": "hardware",
    "description": "ATX, SFX and other power supplies.",
-   "count": 3364,
+   "count": 3366,
    "makers": 106,
-   "years": null,
-   "bytes": 703663,
+   "years": [
+    2026,
+    2026
+   ],
+   "bytes": 704690,
    "file": "power-supply.json"
   },
   {
@@ -233,13 +236,13 @@
    "name": "Monitors",
    "group": "peripherals",
    "description": "Gaming, office and professional monitors.",
-   "count": 4932,
+   "count": 4933,
    "makers": 72,
    "years": [
     2026,
     2026
    ],
-   "bytes": 1702946,
+   "bytes": 1703330,
    "file": "monitor.json"
   },
   {
