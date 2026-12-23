@@ -1,0 +1,1017 @@
+{
+ "id": "daily-2026-12-23",
+ "type": "daily",
+ "date": "2026-12-23",
+ "title": "Congress sends China chip curbs to Trump; US graphics card prices mostly flat at high levels",
+ "summary": "Congress passed the China AI chip export package and China threatens countermeasures. Longsys announced a pluggable LPDDR5X memory module and a Radeon driver update is causing video stutter. No price drop of 10% or more was found: Tom's Hardware's US tracker has most cards flat to slightly higher than a week earlier.",
+ "takeaways": [
+  "No real price drops yet. In the US the RTX 5080 is $100 lower than on 14 Dec ($1,999), while the RX 9060 XT 8GB and Arc B580 are higher.",
+  "Bulgaria: cheapest RTX 5070 seen is €1,019.99 (plasico.bg, with the online price).",
+  "If videos stutter on a Radeon card after Adrenalin 26.12.1, try the previous driver."
+ ],
+ "sections": [
+  {
+   "category": "GPU",
+   "items": [
+    {
+     "headline": "Radeon driver Adrenalin 26.12.1 can make videos stutter and loop",
+     "detail": "TechPowerUp and Notebookcheck report users seeing stuttering and looping video after the update (TechPowerUp's headline names Radeon RX 7000 cards).",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TechPowerUp: AMD patches Radeon SSD write bug in 26.11.1",
+       "url": "https://techpowerup.com/354756/amd-patches-radeon-ssd-write-bug-in-adrenalin-26-11-1-optional-driver"
+      },
+      {
+       "title": "ComputerBase: Adrenalin 26.12.1 fixes SSD write bug on old graphics cards",
+       "url": "https://www.computerbase.de/news/grafikkarten/adrenalin-26-12-1-amd-fixt-ssd-schreibbug-jetzt-auch-auf-alten-grafikkarten.100656/"
+      }
+     ]
+    },
+    {
+     "headline": "MSI reportedly adds RTX 3070 Ti Ventus 3X Plus cards",
+     "detail": "Wccftech reports Ventus 3X Plus and OC models with a higher power rating. TweakTown had reported MSI preparing 3070 Ti cards, but these exact models are not confirmed.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/msi-adds-rtx-3070-ti-ventus-3x-plus-and-oc-gpus/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "CPU",
+   "items": [
+    {
+     "headline": "AMD's EPYC 9006 SP8 server chips reportedly in full production",
+     "detail": "Wccftech reports up to 128 Zen 6 cores on the mainstream SP8 platform entering full production. The EPYC 9006 lineup is official; the production status has one source.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/amd-epyc-9006-sp8-server-cpus-enter-full-production-128-zen-6-cores-mainstream/"
+      },
+      {
+       "title": "AMD: EPYC 9006 series",
+       "url": "https://www.amd.com/ja/products/processors/server/epyc/9006-series.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "RAM",
+   "items": [
+    {
+     "headline": "Longsys announces LPDIMM: LPDDR5X on SODIMM-style modules",
+     "detail": "A new pluggable memory form factor aimed at the memory shortage. The performance, power and cost gains are Longsys's own claims.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Longsys announcement",
+       "url": "https://www.longsys.com/about-longsys/news/7763.html"
+      }
+     ]
+    },
+    {
+     "headline": "German DDR5 prices reportedly at 614% of July 2025 level",
+     "detail": "Wccftech reports a new record for the German DDR5 price index. Only one source for this exact figure.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/ddr5-memory-prices-in-germany-hit-a-record-614-of-july-2025-levels/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Industry",
+   "items": [
+    {
+     "headline": "Congress passes China AI chip export package and sends it to Trump",
+     "detail": "The House passed the package on 21 December after the Senate. It targets Nvidia Blackwell-class chips and chipmaking tools and adds anti-smuggling steps. It is not law until signed.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "NBC News: House passes AI chip export restrictions, sending bill to Trump's desk",
+       "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+      },
+      {
+       "title": "Axios: House sends China chip sales crackdown to Trump's desk",
+       "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+      },
+      {
+       "title": "SCMP: US Senate passes chip export restrictions",
+       "url": "https://scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal"
+      }
+     ]
+    },
+    {
+     "headline": "China threatens countermeasures over the US chip and AI curbs",
+     "detail": "Reported by Bloomberg Government and SCMP as the bills moved through Congress.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Bloomberg Government: China Vows Retaliation Over US Chip, AI Curbs in Defense Bill",
+       "url": "https://news.bgov.com/international-trade/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill"
+      },
+      {
+       "title": "SCMP: China threatens countermeasures if US passes sweeping new tech controls",
+       "url": "https://www.scmp.com/economy/china-economy/article/3377635/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Other",
+   "items": [
+    {
+     "headline": "Palit announces its first mini PC with Nvidia RTX Spark",
+     "detail": "A small PC built on Nvidia's RTX Spark platform, reported by TechPowerUp and Guru3D.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TechPowerUp: Palit announces its first mini PC with RTX Spark",
+       "url": "https://www.techpowerup.com/355794/palit-announces-its-first-mini-pc-powered-by-nvidia-rtx-spark"
+      },
+      {
+       "title": "Guru3D: Palit's first RTX Spark mini PC",
+       "url": "https://www.guru3d.com/story/palit-announces-its-first-mini-pc-with-nvidia-rtx-spark-n1x/"
+      }
+     ]
+    },
+    {
+     "headline": "15 indicted over a computer component theft ring",
+     "detail": "A federal indictment covers thefts from California warehouses and trucks, with about $8.2 million in losses.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed"
+      },
+      {
+       "title": "Truck News",
+       "url": "https://www.trucknews.com/security/fifteen-indicted-in-cargo-theft-robbery-scheme-involving-8-2-million-in-losses/1003226484/"
+      },
+      {
+       "title": "Yahoo News",
+       "url": "https://www.yahoo.com/news/us/articles/federal-grand-jury-indicts-15-163600104.html"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "category": "GPU",
+   "region": "US",
+   "direction": "flat",
+   "change": "14 to 21 Dec",
+   "note": "Tom's Hardware tracker: 5080 -$100, 9070 XT -$35, 5070 +$20, 9060 XT 8GB +$170, Arc B580 +$86; the rest about unchanged."
+  }
+ ],
+ "alerts": [],
+ "prices": [
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 6999,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1999,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1399,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 919,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 829,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 529,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 461,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RTX 5050",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 419,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 999,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 869,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 739,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RX 9060 XT 8GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 679,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "Arc B580",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 729,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RTX 4090",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 4799,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RTX 4070 SUPER",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1055,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RTX 4060",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 599,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RX 7600",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 429,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware lowest GPU prices tracker"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 6290,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 1690,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 1320,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 800,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 717,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 500,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 450,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "RTX 5050",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 390,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 900,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 876,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 699,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "RX 9060 XT 8GB",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 500,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "Arc B580",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 500,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "Arc B570",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 350,
+   "date": "2026-12-18",
+   "source": "PC Gamer UK price watch"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 7699,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1975,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1499,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 899.99,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 828.9,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 525.9,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 500.9,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 969.9,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 920,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 687.9,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "Arc B580",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 437,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 1280000,
+   "date": "2026-12-23",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 316162,
+   "date": "2026-12-23",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 233800,
+   "date": "2026-12-23",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 147799,
+   "date": "2026-12-23",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 143800,
+   "date": "2026-12-23",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 89800,
+   "date": "2026-12-23",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 149800,
+   "date": "2026-12-23",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 129980,
+   "date": "2026-12-23",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 90442,
+   "date": "2026-12-23",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9060 XT 8GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 74800,
+   "date": "2026-12-23",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 1019.99,
+   "date": "2026-12-23",
+   "source": "plasico.bg (online/code price)"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 869.99,
+   "date": "2026-12-23",
+   "source": "plasico.bg (online/code price)"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 649.99,
+   "date": "2026-12-23",
+   "source": "plasico.bg (online/code price)"
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 529.99,
+   "date": "2026-12-23",
+   "source": "plasico.bg (online/code price)"
+  },
+  {
+   "model": "RTX 5050",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 419.99,
+   "date": "2026-12-23",
+   "source": "plasico.bg (online/code price)"
+  },
+  {
+   "model": "RX 9060 XT 8GB",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 519.99,
+   "date": "2026-12-23",
+   "source": "plasico.bg (online/code price)"
+  },
+  {
+   "model": "RX 7600",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 448.99,
+   "date": "2026-12-23",
+   "source": "plasico.bg (online/code price)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 9389,
+   "date": "2026-12-23",
+   "source": "pcbuild.bg (ASUS ROG Astral)"
+  },
+  {
+   "model": "Ryzen 9 9950X3D2",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 769,
+   "date": "2026-12-23",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 579,
+   "date": "2026-12-23",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9850X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 429,
+   "date": "2026-12-23",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 399,
+   "date": "2026-12-23",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 489,
+   "date": "2026-12-23",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9900X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 329,
+   "date": "2026-12-23",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9700X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 269,
+   "date": "2026-12-23",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 5 9600X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 179,
+   "date": "2026-12-23",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 7800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 329,
+   "date": "2026-12-23",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 9 285K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 399.99,
+   "date": "2026-12-23",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 7 270K Plus",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 289.99,
+   "date": "2026-12-23",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 5 245K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 177.98,
+   "date": "2026-12-23",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 7800X3D",
+   "category": "CPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 307.08,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing; tray except 7800X3D boxed)"
+  },
+  {
+   "model": "Ryzen 5 9600X",
+   "category": "CPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 174.98,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing; tray except 7800X3D boxed)"
+  },
+  {
+   "model": "Ryzen 5 7600X",
+   "category": "CPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 139.99,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing; tray except 7800X3D boxed)"
+  },
+  {
+   "model": "Ryzen 9 9900X",
+   "category": "CPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 332.97,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing; tray except 7800X3D boxed)"
+  },
+  {
+   "model": "Core i5-12400F",
+   "category": "CPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 113.74,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing; tray except 7800X3D boxed)"
+  },
+  {
+   "model": "DDR5-6000 2x16GB (cheapest)",
+   "category": "RAM",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 524,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "DDR5-5600 2x16GB",
+   "category": "RAM",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 672,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "DDR4-3200 2x8GB",
+   "category": "RAM",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 120.9,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  },
+  {
+   "model": "DDR4-3200 2x16GB",
+   "category": "RAM",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 240.9,
+   "date": "2026-12-23",
+   "source": "hoteudeals.com (cheapest German listing)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "TechPowerUp: AMD patches Radeon SSD write bug in 26.11.1",
+   "url": "https://techpowerup.com/354756/amd-patches-radeon-ssd-write-bug-in-adrenalin-26-11-1-optional-driver"
+  },
+  {
+   "title": "ComputerBase: Adrenalin 26.12.1 fixes SSD write bug on old graphics cards",
+   "url": "https://www.computerbase.de/news/grafikkarten/adrenalin-26-12-1-amd-fixt-ssd-schreibbug-jetzt-auch-auf-alten-grafikkarten.100656/"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/msi-adds-rtx-3070-ti-ventus-3x-plus-and-oc-gpus/"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/amd-epyc-9006-sp8-server-cpus-enter-full-production-128-zen-6-cores-mainstream/"
+  },
+  {
+   "title": "AMD: EPYC 9006 series",
+   "url": "https://www.amd.com/ja/products/processors/server/epyc/9006-series.html"
+  },
+  {
+   "title": "Longsys announcement",
+   "url": "https://www.longsys.com/about-longsys/news/7763.html"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/ddr5-memory-prices-in-germany-hit-a-record-614-of-july-2025-levels/"
+  },
+  {
+   "title": "NBC News: House passes AI chip export restrictions, sending bill to Trump's desk",
+   "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+  },
+  {
+   "title": "Axios: House sends China chip sales crackdown to Trump's desk",
+   "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+  },
+  {
+   "title": "SCMP: US Senate passes chip export restrictions",
+   "url": "https://scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal"
+  },
+  {
+   "title": "Bloomberg Government: China Vows Retaliation Over US Chip, AI Curbs in Defense Bill",
+   "url": "https://news.bgov.com/international-trade/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill"
+  },
+  {
+   "title": "SCMP: China threatens countermeasures if US passes sweeping new tech controls",
+   "url": "https://www.scmp.com/economy/china-economy/article/3377635/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls"
+  },
+  {
+   "title": "TechPowerUp: Palit announces its first mini PC with RTX Spark",
+   "url": "https://www.techpowerup.com/355794/palit-announces-its-first-mini-pc-powered-by-nvidia-rtx-spark"
+  },
+  {
+   "title": "Guru3D: Palit's first RTX Spark mini PC",
+   "url": "https://www.guru3d.com/story/palit-announces-its-first-mini-pc-with-nvidia-rtx-spark-n1x/"
+  },
+  {
+   "title": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed"
+  },
+  {
+   "title": "Truck News",
+   "url": "https://www.trucknews.com/security/fifteen-indicted-in-cargo-theft-robbery-scheme-involving-8-2-million-in-losses/1003226484/"
+  },
+  {
+   "title": "Yahoo News",
+   "url": "https://www.yahoo.com/news/us/articles/federal-grand-jury-indicts-15-163600104.html"
+  },
+  {
+   "title": "Tom's Hardware lowest GPU prices (updated 21 Dec)",
+   "url": "https://www.tomshardware.com/news/lowest-gpu-prices"
+  },
+  {
+   "title": "hoteudeals.com GPU prices (23 Dec)",
+   "url": "https://hoteudeals.com/hardware/gpu"
+  },
+  {
+   "title": "hoteudeals.com RAM prices (23 Dec)",
+   "url": "https://hoteudeals.com/hardware/ram"
+  },
+  {
+   "title": "hoteudeals.com CPU prices (23 Dec)",
+   "url": "https://hoteudeals.com/hardware/cpu"
+  },
+  {
+   "title": "kakaku.com graphics card ranking",
+   "url": "https://kakaku.com/pc/videocard/ranking_0550/"
+  },
+  {
+   "title": "plasico.bg RTX 50 graphics cards",
+   "url": "https://plasico.bg/komponenti/video-karti/filter-195875"
+  },
+  {
+   "title": "pcbuild.bg graphics cards",
+   "url": "https://pcbuild.bg/c-video-karti"
+  },
+  {
+   "title": "PC Gamer UK price watch (updated 18 Dec)",
+   "url": "https://www.pcgamer.com/cheap-graphics-card-deals-today-uk"
+  },
+  {
+   "title": "bytesizeddeals.com CPU price checker",
+   "url": "https://bytesizeddeals.com/cpu/price-checker"
+  }
+ ]
+}
