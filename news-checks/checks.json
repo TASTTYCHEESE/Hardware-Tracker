@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:12:32Z",
+  "updated": "2026-12-23T12:12:34Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -9102,13 +9102,28 @@
       "history": []
     },
     "https://www.computerbase.de/news/netzpolitik/eu-kommission-1-9-milliarden-euro-strafe-fuer-tiktoks-doomscrolling-algorithmus.100883/": {
-      "verdict": "rumor",
+      "verdict": "confirmed",
       "title": "EU-Kommission: 1,9 Milliarden Euro Strafe fuer TikToks Doomscrolling-Algorithmus",
-      "note": "Only the Feb 2026 preliminary finding was found in search; no source confirming a 1.9B EUR fine yet.",
-      "checked": "2026-12-18",
+      "note": "The European Commission fined TikTok about 1.9 billion euros under the DSA on Dec 17.",
+      "checked": "2026-12-23",
       "first": "2026-12-18",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "European Commission press release",
+          "url": "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2854_en.pdf"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "verdict": "rumor",
+          "note": "Only the Feb 2026 preliminary finding was found in search; no source confirming a 1.9B EUR fine yet."
+        }
+      ]
     },
     "https://www.computerbase.de/news/smartphones/samsung-galaxy-s28-galaxy-flaggschiffe-moeglicherweise-weltweit-ohne-snapdragon.100884/": {
       "verdict": "rumor",
@@ -9391,11 +9406,27 @@
       ]
     },
     "https://www.computerbase.de/news/smart-home/angriff-auf-shelly-cloud-smart-home-hersteller-fordert-nutzer-zum-passwortwechsel-auf.100917/": {
-      "verdict": "rumor",
-      "note": "Only ComputerBase found; a search turned up no second report or Shelly statement on the cloud attack.",
-      "checked": "2026-12-20",
+      "verdict": "confirmed",
+      "note": "Unauthorised access to Shelly Cloud and the password reset are reported independently.",
+      "checked": "2026-12-23",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [
+        {
+          "title": "Cybernews",
+          "url": "https://cybernews.com/security/shelly-cloud-data-breach-password-reset/"
+        },
+        {
+          "title": "Deskmodder",
+          "url": "https://www.deskmodder.de/blog/2026/12/20/shelly-unbefugter-zugriff-auf-cloud-infrastruktur-nutzer-muessen-passwort-aendern/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Only ComputerBase found; a search turned up no second report or Shelly statement on the cloud attack."
+        }
+      ]
     },
     "https://wccftech.com/system-integrators-begin-pushing-8-gb-ram-and-4-gb-gpus-in-sub-1000-pre-built-gaming-pcs/": {
       "verdict": "rumor",
@@ -9896,14 +9927,21 @@
       "sources": []
     },
     "https://wccftech.com/amd-epyc-9006-sp8-server-cpus-enter-full-production-128-zen-6-cores-mainstream/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: the EPYC 9006 SP7/SP8 lineup is official, but no second report of SP8 entering full production was found.",
-      "checked": "2026-12-22",
+      "verdict": "confirmed",
+      "note": "AMD's own blog says the EPYC 9006 SP8 CPUs are in production.",
+      "checked": "2026-12-23",
       "first": "2026-12-22",
       "sources": [
         {
-          "title": "AMD: EPYC 9006 series",
-          "url": "https://www.amd.com/ja/products/processors/server/epyc/9006-series.html"
+          "title": "AMD blog: EPYC 9006 SP8 now in production",
+          "url": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Only one source so far: the EPYC 9006 SP7/SP8 lineup is official, but no second report of SP8 entering full production was found."
         }
       ]
     },
@@ -10162,6 +10200,236 @@
           "url": "https://www.kitguru.net/components/cases/james-dawson/nzxt-s5-rgb-case-review/"
         }
       ]
+    },
+    "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/nvidia-overlay-screenshot-bug-triggers-full-gallery-reindex/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/samsung-5200-nit-qd-oled-panel-with-next-gen-nano-gap-tech-83-inch-designs/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/roundup/fable-everything-we-know-reboot-rpg-pc-ps5-xbox/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/harvard-researcher-demolishes-anthropics-claude-conjecture-163-over-basic-cell-biology-flaws/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/microsoft-isnt-done-cutting-windows-11s-ram-usage-with-more-optimizations-coming-in-january-2027-alongside-welcome-quality-of-life-improvements/": {
+      "verdict": "confirmed",
+      "note": "Microsoft's plan for Insider testing in January 2027 is reported independently.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Neowin",
+          "url": "https://neowin.net/news/windows-11-is-getting-another-major-ram-improvement-soon"
+        },
+        {
+          "title": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/Windows-Software-277633/News/RAM-usage-Shell-update-January-2027-1562994/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/155k-parameter-llm-runs-on-casio-calculator/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/epic-daniel-vogel-ai-gpt-ada-male-maldives-gta-6/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/review/iqunix-ev63-edition-review/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/rtx-4090-rma-nightmare-pny-denies-vram-error-checks/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/lg-2027-gram-pro-packs-panther-lake-and-oled-display-under-1-kg/": {
+      "verdict": "confirmed",
+      "note": "LG announced the gram Pro 2027; reported independently.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Money Today (Korea)",
+          "url": "https://www.mt.co.kr/en/industry/2026/12/20/2026122009385271601"
+        },
+        {
+          "title": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/LG-announces-ultra-lightweight-16-inch-OLED-laptop-with-up-to-26-hours-of-battery-life.1484578.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/universal-mfg-unlocker-1-8-0-brings-dlss-sr-dlaa-up-to-6x-multi-frame-generation-to-unsupported-games-we-tested-it-in-dark-souls-iii/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/snapdragon-870-smartphone-standalone-ai-chat-device-qwen35-08b/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/killzone-2-gets-an-unofficial-native-pc-port-running-at-over-200-fps-at-4k-on-an-rtx-3080-without-emulation/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/xbox-ausfall-anmeldung-und-zugriff-auf-viele-spiele-gestoert.100956/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/the-legend-of-zelda-nintendo-zeigt-ersten-trailer-zum-live-action-film.100958/": {
+      "verdict": "confirmed",
+      "note": "Nintendo released the trailer; reported independently.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer"
+        },
+        {
+          "title": "Deadline",
+          "url": "https://deadline.com/2026/12/the-legend-of-zelda-nintendo-trailer-sam-neill-1237256509/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/monitore/31-5-und-26-5-zoll-asus-zeigt-fuenf-neue-gaming-monitore-mit-rgb-qd-oled.100957/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gehaeuse/comeback-fuer-2000er-gehaeuse-thermaltake-remastered-gaming-tower-xaser-ii.100947/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/audio-video-foto/svt-av2-erster-quelloffener-av2-encoder-verfuegbar.100955/": {
+      "verdict": "confirmed",
+      "note": "SVT-AV2 is publicly available for testing.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Phoronix",
+          "url": "https://phoronix.com/news/SVT-AV2-Available"
+        },
+        {
+          "title": "Tom's Hardware",
+          "url": "https://tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/stuttometer-open-source-tool-fahndet-nach-ursachen-von-mikrorucklern.100954/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/match-act-und-co-sind-gesetz-neue-china-sanktionen-treffen-asml-und-japanische-firmen.100951/": {
+      "verdict": "corrected",
+      "title": "US Congress passes MATCH Act: new China chip sanctions targeting ASML and Japanese firms await Trump's signature",
+      "note": "Congress passed the MATCH Act, but Trump had not signed it, so it is not law yet. ComputerBase's own article says the signature is still missing.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Manufacturing Dive: Congress passes chip export bill",
+          "url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/"
+        },
+        {
+          "title": "SMM: Trump stops short of committing to sign",
+          "url": "https://news.metal.com/newscontent/XLMG6TMCQ76EGS53V54ZHGJFMDJMCKATLMVQTFI-trump-makes-first-comments-on-chip-export-control-bill-stops-short-of-committing-to-sign"
+        }
+      ],
+      "history": []
     }
   }
 }
