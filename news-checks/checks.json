@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:15:22Z",
+  "updated": "2026-12-23T00:12:32Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -8447,9 +8447,9 @@
       ]
     },
     "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a leaked benchmark of the Core Ultra 7 4850K; other Nova Lake leaks (Core Ultra 9 4950K) exist but nothing independent for this chip.",
-      "checked": "2026-12-17",
+      "verdict": "unverified",
+      "note": "No second independent source found within 5 days.",
+      "checked": "2026-12-23",
       "first": "2026-12-17",
       "sources": [
         {
@@ -8457,7 +8457,13 @@
           "url": "https://wccftech.com/intel-core-ultra-9-4950k-obtains-up-to-13-percent-lead-over-285k-9950x/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-17",
+          "verdict": "rumor",
+          "note": "Only one source so far: a leaked benchmark of the Core Ultra 7 4850K; other Nova Lake leaks (Core Ultra 9 4950K) exist but nothing independent for this chip."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations": {
       "verdict": "confirmed",
@@ -8517,12 +8523,18 @@
       "history": []
     },
     "https://www.kitguru.net/components/cases/joao-silva/inwin-launches-w21-with-wraparound-glass-design/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no other report or InWin page for the W21 found.",
-      "checked": "2026-12-17",
+      "verdict": "unverified",
+      "note": "No second independent source found within 5 days.",
+      "checked": "2026-12-23",
       "first": "2026-12-17",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-17",
+          "verdict": "rumor",
+          "note": "Only one source so far: no other report or InWin page for the W21 found."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab": {
       "verdict": "confirmed",
@@ -8542,9 +8554,9 @@
       "history": []
     },
     "https://wccftech.com/amd-brings-fsr-4-1-2-to-unity-with-new-open-source-plugin-supporting-radeon-rx-6000-rx-7000-rx-9000-gpus-and-gaming-handhelds/": {
-      "verdict": "rumor",
-      "note": "Only Wccftech found for the Unity plugin; searches show AMD's FSR 4.1.2 plugin for Unreal Engine 5 (OC3D), not yet a second source for Unity.",
-      "checked": "2026-12-17",
+      "verdict": "unverified",
+      "note": "No second independent source found within 5 days.",
+      "checked": "2026-12-23",
       "first": "2026-12-17",
       "sources": [
         {
@@ -8552,12 +8564,18 @@
           "url": "https://overclock3d.net/news/software/amd-brings-fsr-4-1-2-to-unreal-engine-5-with-an-official-plugin/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-17",
+          "verdict": "rumor",
+          "note": "Only Wccftech found for the Unity plugin; searches show AMD's FSR 4.1.2 plugin for Unreal Engine 5 (OC3D), not yet a second source for Unity."
+        }
+      ]
     },
     "https://wccftech.com/nvidia-chip-heist-worth-200-million-unravels-after-one-stolen-tractor-trailer-leads-police-to-two-more-trucks-and-a-sophisticated-criminal-syndicate/": {
-      "verdict": "rumor",
-      "note": "No second source found for the $200M recovery; earlier Nvidia cargo thefts (Oakland $11.4M, sand trailers) are different incidents.",
-      "checked": "2026-12-17",
+      "verdict": "unverified",
+      "note": "No second independent source found within 5 days.",
+      "checked": "2026-12-23",
       "first": "2026-12-17",
       "sources": [
         {
@@ -8565,7 +8583,13 @@
           "url": "https://techspot.com/news/114482-thieves-steal-114-million-nvidia-equipment-ai-hardware.html"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-17",
+          "verdict": "rumor",
+          "note": "No second source found for the $200M recovery; earlier Nvidia cargo thefts (Oakland $11.4M, sand trailers) are different incidents."
+        }
+      ]
     },
     "https://www.computerbase.de/news/wirtschaft/mega-investition-samsung-baut-drei-neue-fabs-fuer-75-mrd-usd-in-den-usa.100869/": {
       "verdict": "confirmed",
@@ -8591,9 +8615,9 @@
       ]
     },
     "https://wccftech.com/intel-nova-lake-desktop-cpu-die-shot-next-gen-28-core-chip-with-bfc-cache/": {
-      "verdict": "rumor",
-      "note": "Nova Lake 28-core with BFC cache is leak-based; consistent with earlier Core Ultra 9 4950K leaks but no official source.",
-      "checked": "2026-12-17",
+      "verdict": "unverified",
+      "note": "No second independent source found within 5 days.",
+      "checked": "2026-12-23",
       "first": "2026-12-17",
       "sources": [
         {
@@ -8601,7 +8625,13 @@
           "url": "https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-17",
+          "verdict": "rumor",
+          "note": "Nova Lake 28-core with BFC cache is leak-based; consistent with earlier Core Ultra 9 4950K leaks but no official source."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed": {
       "verdict": "corrected",
@@ -9836,11 +9866,27 @@
       ]
     },
     "https://wccftech.com/lpdimm-memory-lpddr5-dram-pluggable-sodimm-sticks-lower-cost-better-performance/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of LPDIMM or its cost and power figures.",
-      "checked": "2026-12-22",
+      "verdict": "confirmed",
+      "note": "Longsys's official announcement of Dec 22 confirms LPDIMM. The performance, power and cost gains are the company's own claims.",
+      "checked": "2026-12-23",
       "first": "2026-12-22",
-      "sources": []
+      "sources": [
+        {
+          "title": "Longsys announcement",
+          "url": "https://www.longsys.com/about-longsys/news/7763.html"
+        },
+        {
+          "title": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report of LPDIMM or its cost and power figures."
+        }
+      ]
     },
     "https://wccftech.com/modder-uses-5-raspberry-pi-to-double-nvidia-a30x-gpus-cuda-core-count-to-7168-unlocking-more-cores-than-an-a100/": {
       "verdict": "rumor",
@@ -9916,11 +9962,27 @@
       "sources": []
     },
     "https://www.computerbase.de/news/grafikkarten/adrenalin-26-12-1-macht-aerger-videos-haengen-nach-treiber-update-in-endlosschleifen.100940/": {
-      "verdict": "rumor",
-      "note": "User complaints reported by ComputerBase; no second source checked and no AMD confirmation seen.",
-      "checked": "2026-12-22",
+      "verdict": "confirmed",
+      "note": "TechPowerUp and Notebookcheck also report users seeing stuttering and looping video after Adrenalin 26.12.1.",
+      "checked": "2026-12-23",
       "first": "2026-12-22",
-      "sources": []
+      "sources": [
+        {
+          "title": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355971/amd-adrenalin-26-12-1-bug-makes-videos-stutter-and-loop-on-radeon-rx-7000-cards"
+        },
+        {
+          "title": "Notebookcheck",
+          "url": "https://notebookcheck.net/AMD-Radeon-users-report-video-stuttering-and-looping-after-Adrenalin-26-12-1-update.1483789.0.html"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "User complaints reported by ComputerBase; no second source checked and no AMD confirmation seen."
+        }
+      ]
     },
     "https://www.computerbase.de/news/wirtschaft/300-mm-wafer-es-passiert-extrem-selten-dass-wir-komplett-ausverkauft-sind.100931/": {
       "verdict": "rumor",
@@ -9958,6 +10020,146 @@
         {
           "title": "Tagesspiegel Background: Telekom will KI-Gigafabrik in Bayern bauen",
           "url": "https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/telekom-will-ki-gigafabrik-in-bayern-bauen"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed": {
+      "verdict": "confirmed",
+      "note": "Other outlets report the same federal indictment of 15 people (about $8.2 million in losses).",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Truck News",
+          "url": "https://www.trucknews.com/security/fifteen-indicted-in-cargo-theft-robbery-scheme-involving-8-2-million-in-losses/1003226484/"
+        },
+        {
+          "title": "Yahoo News",
+          "url": "https://www.yahoo.com/news/us/articles/federal-grand-jury-indicts-15-163600104.html"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules": {
+      "verdict": "confirmed",
+      "note": "Matches Longsys's official announcement.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Longsys announcement",
+          "url": "https://www.longsys.com/about-longsys/news/7763.html"
+        }
+      ]
+    },
+    "https://www.kitguru.net/gaming/joao-silva/samsung-and-nvidia-are-bringing-hdr10-gaming-to-geforce-now-in-2027/": {
+      "verdict": "confirmed",
+      "note": "Samsung's newsroom announced it.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Samsung Newsroom",
+          "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
+        },
+        {
+          "title": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355935/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/ram/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware's own review; its test results are not checked elsewhere.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/pc-components/ram/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning": {
+      "verdict": "rumor",
+      "note": "Only one source so far: search found earlier GPU side-channel research but no second report of GPUScope.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness": {
+      "verdict": "rumor",
+      "note": "Only one source so far: no Asus page or second report of this teaser found.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/software/linux/linux-7-5": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report found.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/software/linux/linux-7-5"
+        }
+      ]
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/analysts-share-the-most-pre-ordered-ps5-games-of-2027-so-far/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report found.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.kitguru.net/tech-news/mustafa-mahmoud/analysts-share-the-most-pre-ordered-ps5-games-of-2027-so-far/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/previously-announced-hellblade-2-physical-release-has-officially-been-cancelled/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report found.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.kitguru.net/tech-news/mustafa-mahmoud/previously-announced-hellblade-2-physical-release-has-officially-been-cancelled/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-22-win-a-huge-corsair-hardware-bundle/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report found.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-22-win-a-huge-corsair-hardware-bundle/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/components/cases/james-dawson/nzxt-s5-rgb-case-review/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report found.",
+      "checked": "2026-12-23",
+      "first": "2026-12-23",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.kitguru.net/components/cases/james-dawson/nzxt-s5-rgb-case-review/"
         }
       ]
     }
