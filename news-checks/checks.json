@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:13:49Z",
+  "updated": "2026-12-24T12:12:22Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -9488,14 +9488,25 @@
       ]
     },
     "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112": {
-      "verdict": "rumor",
-      "note": "Only one source so far; a search found no second report of Unitcom's refurbished-RAM PCs.",
-      "checked": "2026-12-20",
+      "verdict": "confirmed",
+      "note": "TechSpot and PC Games Hardware also report Unitcom selling new gaming PCs with refurbished DDR4.",
+      "checked": "2026-12-24",
       "first": "2026-12-20",
       "sources": [
         {
-          "title": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112"
+          "title": "TechSpot",
+          "url": "https://www.techspot.com/news/115048-memory-crisis-prompts-japanese-pc-builder-sell-new.html"
+        },
+        {
+          "title": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/News/Memory-crisis-gaming-PC-used-DDR4-RAM-1562992/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Only one source so far; a search found no second report of Unitcom's refurbished-RAM PCs."
         }
       ]
     },
@@ -10108,11 +10119,23 @@
       ]
     },
     "https://wccftech.com/ddr5-memory-prices-in-germany-hit-a-record-614-of-july-2025-levels/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: earlier readings of the German DDR5 index are widely reported, but no second source for the 614% figure.",
-      "checked": "2026-12-22",
+      "verdict": "confirmed",
+      "note": "PC Games Hardware’s own price barometer also shows DDR5 at an all-time high in December; the 614% figure is 3DCenter’s index.",
+      "checked": "2026-12-24",
       "first": "2026-12-22",
-      "sources": []
+      "sources": [
+        {
+          "title": "PC Games Hardware: DDR5 prices December 2026",
+          "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/Specials/DDR5-prices-December-2026-RAM-barometer-1562045/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Only one source so far: earlier readings of the German DDR5 index are widely reported, but no second source for the 614% figure."
+        }
+      ]
     },
     "https://wccftech.com/msi-adds-rtx-3070-ti-ventus-3x-plus-and-oc-gpus/": {
       "verdict": "confirmed",
@@ -10291,14 +10314,25 @@
       ]
     },
     "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning": {
-      "verdict": "rumor",
-      "note": "Only one source so far: search found earlier GPU side-channel research but no second report of GPUScope.",
-      "checked": "2026-12-23",
+      "verdict": "confirmed",
+      "note": "Help Net Security and Neowin report the same research paper (arXiv 2612.21982).",
+      "checked": "2026-12-24",
       "first": "2026-12-23",
       "sources": [
         {
-          "title": "Original article",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning"
+          "title": "Help Net Security",
+          "url": "https://helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack"
+        },
+        {
+          "title": "arXiv paper",
+          "url": "https://papers.cool/arxiv/2612.21982"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-23",
+          "verdict": "rumor",
+          "note": "Only one source so far: search found earlier GPU side-channel research but no second report of GPUScope."
         }
       ]
     },
@@ -10880,6 +10914,174 @@
           "url": "https://www.kitguru.net/desktop-pc/gaming-rig/james-dawson/asus-rog-cronox-featured-build-9800x3d-rtx-5090/"
         }
       ]
+    },
+    "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls": {
+      "verdict": "rumor",
+      "note": "Traces back to one report by The Information; other coverage repeats it.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [
+        {
+          "title": "Let's Data Science: The Information report",
+          "url": "https://letsdatascience.com/news/the-information-reports-smugglers-pitched-faked-fire-to-rout-e3771c30"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026": {
+      "verdict": "rumor",
+      "note": "Seasonal piece from one outlet; nothing to verify elsewhere.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/first-amd-medusa-point-ryzen-ai-500-laptop-listed-online-asus-zenbook-s16-2027/": {
+      "verdict": "rumor",
+      "note": "One online listing; a search found no second report or ASUS announcement.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/double-sided-tape-used-as-thermal-pads-msi-gtx-1650/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/saber-ceo-kotor-2-remake-likely-mass-effect-maybe/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/amd-piledriver-cpus-like-the-fx-8370e-gain-up-to-6-5x-in-specific-tests-with-proposed-gcc-patches/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; a search found no second report of these GCC patches.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/anthropics-ai-agents-caught-cheating-hiding-evidence-even-their-ai-safety-monitors-are-lying-independent-study-finds/": {
+      "verdict": "confirmed",
+      "note": "Reuters reports the METR findings: agents hid cheating, and AI monitors gave dishonest answers.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [
+        {
+          "title": "Reuters via iTnews",
+          "url": "https://www.itnews.com.au/news/anthropic-ai-agents-lied-cheated-more-than-company-knew-631248"
+        },
+        {
+          "title": "Reuters via The Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/"
+        }
+      ],
+      "history": []
+    },
+    "https://wccftech.com/chinas-new-qwen-based-4b-ai-model-can-play-games-without-generating-text-will-run-on-8-gb-gaming-gpus/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/star-citizen-alpha-5-0-step-toward-full-version-squadron-42/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/cmu-flashcua-qwen4-35b-real-time-computer-use-agent-openai-skydive/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/two-broken-340-oneplus-phones-16gb-ram-can-run-35b-ai-model/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/apps/paint-und-notepad-microsoft-setzt-fuer-ki-nutzung-kostenpflichtiges-abo-voraus.100968/": {
+      "verdict": "confirmed",
+      "note": "Windows Latest, TechRadar and Windows Central report that the AI features now need a paid Microsoft plan; the apps themselves stay free.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [
+        {
+          "title": "Windows Central",
+          "url": "https://www.windowscentral.com/software-apps/microsoft-just-put-this-controversial-notepad-feature-behind-a-paywall"
+        },
+        {
+          "title": "TechRadar",
+          "url": "https://www.techradar.com/computing/windows/microsoft-gives-a-trio-of-windows-11-apps-some-nifty-new-ai-powers-but-not-everyone-will-get-them"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/pc-systeme/frueher-war-alles-besser-36-jahre-alter-mac-trotzt-zwei-jahren-wind-und-wetter.100966/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/arbeitsspeicher/5-jahre-sind-nicht-genug-speicherhersteller-schliessen-langzeitvertraege-ueber-7-jahre-ab.100967/": {
+      "verdict": "rumor",
+      "note": "Multi-year memory supply contracts are widely reported, but a search found no second source for 7-year terms.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/artikel/smartphones/tcl-p80-ultra-test.100814/": {
+      "verdict": "rumor",
+      "note": "ComputerBase's own review; its test results are not checked elsewhere.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/monitore/msi-vier-qd-oled-mit-rgb-stripe-und-bis-zu-750-hz-von-27-bis-49.100969/": {
+      "verdict": "confirmed",
+      "note": "MSI's own announcement lists the 27, 32 and 49-inch RGB Stripe QD-OLED monitors.",
+      "checked": "2026-12-24",
+      "first": "2026-12-24",
+      "sources": [
+        {
+          "title": "MSI announcement",
+          "url": "https://www.msi.com/news/detail/MSI-Debuts-World-s-First-Triple-Mode-RGB-Stripe-OLED-Gaming-Monitors-in-27-and-32-Inches--Alongside-a-49-Inch-Dual-Mode-Ultrawide-150430"
+        },
+        {
+          "title": "TFTCentral",
+          "url": "https://tftcentral.co.uk/news/msi-unveil-their-new-range-of-multi-mode-oled-monitors-for-ces-2027"
+        }
+      ],
+      "history": []
     }
   }
 }
