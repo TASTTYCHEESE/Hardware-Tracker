@@ -1,6 +1,6 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "entries": [
     {
       "date": "2026-12",
@@ -172,6 +172,15 @@
       "status": "rumor",
       "note": "Reportedly pulled forward about three months (Seoul Economic Daily).",
       "source": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Low-profile Radeon RX 9050 8GB (Japan)",
+      "category": "GPU",
+      "maker": "AMD",
+      "status": "rumor",
+      "note": "Reportedly on sale in Japan at about $300.",
+      "source": "https://www.tweaktown.com/news/115363/low-profile-rx-9050-8gb-reportedly-launching-in-japan-on-the-25th-for-just-under-dollars300/index.html"
     }
   ]
 }

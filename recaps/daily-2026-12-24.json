@@ -1,0 +1,466 @@
+{
+ "id": "daily-2026-12-24",
+ "type": "daily",
+ "date": "2026-12-24",
+ "title": "DDR5 spot prices slide; Trump holds off on the chip bill",
+ "summary": "A quiet Christmas Eve. TrendForce puts DDR5 chip spot prices 16% lower since early December, Trump has not said whether he will sign the China chip export bill, and Intel reportedly lined up large Chinese AI chip commitments. No notable new CPU news was confirmed.",
+ "takeaways": [
+  "Falling chip spot prices have not yet shown up as cheap RAM kits: 32GB DDR5-6000 still starts around $439 in the US.",
+  "The Ryzen 7 9850X3D is at $399.99 and Japan's cheapest listed RX 9070 XT fell to ¥134,979."
+ ],
+ "sections": [
+  {
+   "category": "GPU",
+   "items": [
+    {
+     "headline": "Free NoExcuse mod adds up to 6x ML frame generation to RX 6000 and 7000 cards",
+     "detail": "An independent developer's mod brings machine-learning multi-frame generation to Radeon RX 6000, 7000 and 9000 cards in compatible DirectX 12 games. AMD limits its own ML version to RDNA 4. Latency and frame pacing have no independent tests yet, and Wccftech advises against using it in multiplayer games with anti-cheat.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Tom's Hardware: NoExcuse mod",
+       "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too"
+      },
+      {
+       "title": "Wccftech: up to 6x MFG on RX 6000/7000/9000",
+       "url": "https://wccftech.com/amd-fsr-4-mod-brings-up-to-6x-multi-frame-generation-to-radeon-rx-6000-rx-7000-rx-9000-gpus-no-optiscaler-required/"
+      }
+     ]
+    },
+    {
+     "headline": "Low-profile Radeon RX 9050 8GB reportedly goes on sale in Japan on 25 December",
+     "detail": "TweakTown and VideoCardz report a low-profile RX 9050 8GB for Japan at about $300. No official shop listing or vendor announcement for the Japanese launch was checked.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "TweakTown: low-profile RX 9050 reportedly launching in Japan",
+       "url": "https://www.tweaktown.com/news/115363/low-profile-rx-9050-8gb-reportedly-launching-in-japan-on-the-25th-for-just-under-dollars300/index.html"
+      },
+      {
+       "title": "VideoCardz: RX 9050 8GB low profile in Japan",
+       "url": "https://videocardz.com/newz/radeon-rx-9050-8gb-low-profile-launches-in-japan-for-296"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "RAM",
+   "items": [
+    {
+     "headline": "DDR5 chip spot prices down 16% since early December",
+     "detail": "TrendForce says DDR5 2Gx8 spot prices fell 16% from early December to 22 December, and mainstream DDR4 1Gx8 slipped 3.12% in the latest week. Trading is thin as buyers wait for more cuts. These are chip spot prices, not shop prices for kits.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TrendForce: memory spot price update, 23 Dec",
+       "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Industry",
+   "items": [
+    {
+     "headline": "Trump has not said whether he will sign the China chip export bill",
+     "detail": "Asked about the bill Congress passed, Trump said \"We'll see\" and warned it could push chip stocks down. He has 10 days to decide.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "CNBC: Trump leaves open whether he'll sign",
+       "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+      },
+      {
+       "title": "Business Standard (Reuters): 'We'll see'",
+       "url": "https://www.business-standard.com/amp/world-news/we-ll-see-trump-on-bill-seeking-curbs-on-ai-chip-exports-to-china-126122300235_1.html"
+      }
+     ]
+    },
+    {
+     "headline": "Intel reportedly has Chinese commitments for over 2 million Crescent Island AI chips",
+     "detail": "A Reuters exclusive citing unnamed people says ByteDance, Alibaba and Tencent committed to more than 2 million chips, possibly worth over $20 billion, while Nvidia's RTX Pro 5500 shipments to China are paused. There are no firm orders yet, and mass production is expected in Q2 2027. All coverage traces to the one Reuters report.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Taipei Times (Reuters)",
+       "url": "https://taipeitimes.com/News/biz/archives/2026/12/23/2003869932"
+      },
+      {
+       "title": "TrendForce: Intel reportedly secures China commitments",
+       "url": "https://www.trendforce.com/news/2026/12/22/news-intel-reportedly-secures-up-to-us22b-in-china-ai-chip-commitments-amid-nvidia-shipment-disruptions"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "category": "RAM",
+   "region": "Global",
+   "direction": "down",
+   "change": "DDR5 2Gx8 spot -16% since early December",
+   "note": "TrendForce chip spot prices, not retail kits."
+  }
+ ],
+ "alerts": [
+  {
+   "region": "JP",
+   "item": "RX 9070 XT",
+   "category": "GPU",
+   "currency": "JPY",
+   "from": 149800,
+   "to": 134979,
+   "note": "About 10% under yesterday's lowest (Gigabyte Gaming OC on kakaku's ranking), a new low in these recaps.",
+   "source": {
+    "title": "kakaku.com graphics card ranking",
+    "url": "https://kakaku.com/pc/videocard/ranking_0550/"
+   }
+  },
+  {
+   "region": "US",
+   "item": "Ryzen 7 9850X3D",
+   "category": "CPU",
+   "currency": "USD",
+   "from": 429,
+   "to": 399.99,
+   "note": "New low in these recaps (Amazon).",
+   "source": {
+    "title": "bytesizeddeals.com price checker",
+    "url": "https://bytesizeddeals.com/cpu/price-checker"
+   }
+  }
+ ],
+ "prices": [
+  {
+   "model": "Ryzen 9 9950X3D2",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 769,
+   "date": "2026-12-24",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 579,
+   "date": "2026-12-24",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9850X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 399.99,
+   "date": "2026-12-24",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 399,
+   "date": "2026-12-24",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 489,
+   "date": "2026-12-24",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9900X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 329,
+   "date": "2026-12-24",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9700X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 269,
+   "date": "2026-12-24",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 5 9600X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 179,
+   "date": "2026-12-24",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 7800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 329.8,
+   "date": "2026-12-24",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 9 285K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 469.99,
+   "date": "2026-12-24",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 7 270K Plus",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 289.99,
+   "date": "2026-12-24",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 5 250K Plus",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 209.99,
+   "date": "2026-12-24",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 5 245K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 177.98,
+   "date": "2026-12-24",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "DDR5-6000 2x16GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 439,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware RAM price index"
+  },
+  {
+   "model": "DDR5 2x32GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 926,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware RAM price index"
+  },
+  {
+   "model": "DDR5-5600 2x16GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 459,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware RAM price index"
+  },
+  {
+   "model": "DDR5-6000 2x48GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 2049,
+   "date": "2026-12-21",
+   "source": "Tom's Hardware RAM price index"
+  },
+  {
+   "model": "DDR5-6400 2x16GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 583.61,
+   "date": "2026-12-22",
+   "source": "maxmybuild.com tracker"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 1280000,
+   "date": "2026-12-24",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 312417,
+   "date": "2026-12-24",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 233800,
+   "date": "2026-12-24",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 147799,
+   "date": "2026-12-24",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 143800,
+   "date": "2026-12-24",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 89800,
+   "date": "2026-12-24",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 134979,
+   "date": "2026-12-24",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 129980,
+   "date": "2026-12-24",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 90445,
+   "date": "2026-12-24",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9060 XT 8GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 74800,
+   "date": "2026-12-24",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 9362,
+   "date": "2026-12-24",
+   "source": "pcbuild.bg (ASUS ROG Astral)"
+  },
+  {
+   "model": "RX 7600",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 448,
+   "date": "2026-12-24",
+   "source": "pcbuild.bg (Biostar)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Tom's Hardware: NoExcuse mod",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too"
+  },
+  {
+   "title": "Wccftech: up to 6x MFG on RX 6000/7000/9000",
+   "url": "https://wccftech.com/amd-fsr-4-mod-brings-up-to-6x-multi-frame-generation-to-radeon-rx-6000-rx-7000-rx-9000-gpus-no-optiscaler-required/"
+  },
+  {
+   "title": "TweakTown: low-profile RX 9050 reportedly launching in Japan",
+   "url": "https://www.tweaktown.com/news/115363/low-profile-rx-9050-8gb-reportedly-launching-in-japan-on-the-25th-for-just-under-dollars300/index.html"
+  },
+  {
+   "title": "VideoCardz: RX 9050 8GB low profile in Japan",
+   "url": "https://videocardz.com/newz/radeon-rx-9050-8gb-low-profile-launches-in-japan-for-296"
+  },
+  {
+   "title": "TrendForce: memory spot price update, 23 Dec",
+   "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december"
+  },
+  {
+   "title": "CNBC: Trump leaves open whether he'll sign",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+  },
+  {
+   "title": "Business Standard (Reuters): 'We'll see'",
+   "url": "https://www.business-standard.com/amp/world-news/we-ll-see-trump-on-bill-seeking-curbs-on-ai-chip-exports-to-china-126122300235_1.html"
+  },
+  {
+   "title": "Taipei Times (Reuters)",
+   "url": "https://taipeitimes.com/News/biz/archives/2026/12/23/2003869932"
+  },
+  {
+   "title": "TrendForce: Intel reportedly secures China commitments",
+   "url": "https://www.trendforce.com/news/2026/12/22/news-intel-reportedly-secures-up-to-us22b-in-china-ai-chip-commitments-amid-nvidia-shipment-disruptions"
+  },
+  {
+   "title": "bytesizeddeals.com CPU prices",
+   "url": "https://bytesizeddeals.com/cpu/price-checker"
+  },
+  {
+   "title": "Tom's Hardware RAM price index",
+   "url": "https://www.tomshardware.com/gift-guides-seasonal-sales/the-lowest-priced-ram-in-2026-price-tracking-on-ddr5-and-ddr4-memory-of-all-capacities"
+  },
+  {
+   "title": "maxmybuild.com RAM prices",
+   "url": "https://www.maxmybuild.com/ram/prices"
+  },
+  {
+   "title": "kakaku.com ranking",
+   "url": "https://kakaku.com/pc/videocard/ranking_0550/"
+  },
+  {
+   "title": "pcbuild.bg graphics cards",
+   "url": "https://pcbuild.bg/c-pc-komponenti/c-video-karti"
+  }
+ ]
+}
