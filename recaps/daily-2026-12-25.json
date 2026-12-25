@@ -1,0 +1,508 @@
+{
+  "id": "daily-2026-12-25",
+  "type": "daily",
+  "date": "2026-12-25",
+  "title": "Trump says he will sign the chip export bill; a quiet Christmas for hardware",
+  "summary": "A short Christmas recap. Trump now says he will sign the China AI chip export bill, SK hynix is putting $10 billion into an AI fund, and a leaked Nova Lake score leads Intel's current chips mostly in single-core. A low-profile RX 9050 goes on sale in Japan; no confirmed RAM product news and no price drop of 10% or more.",
+  "takeaways": [
+    "No price alert today: nothing we could check fell 10% or more. US graphics card prices had no fresh dated source, so the RTX 5070 Ti and 5090 were not updated.",
+    "US 32GB DDR5-6000 starts at $469.99 on maxmybuild (23 December), so falling chip spot prices have not reached kits.",
+    "Japan: yesterday's ¥134,979 RX 9070 XT is no longer in kakaku's ranking; the cheapest listed there is ¥159,800."
+  ],
+  "sections": [
+    {
+      "category": "GPU",
+      "items": [
+        {
+          "headline": "Low-profile Radeon RX 9050 8GB goes on sale in Japan today",
+          "detail": "CFD's Crowxis CXA-RX9050-8G/TF/LP/BK, a two-slot, three-fan low-profile card with 8GB GDDR6, is due in Japan on 25 December at an expected ¥47,800 including tax.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "CFD Sales press release (GDM)",
+              "url": "https://www.gdm.or.jp/pressrelease/2026/1218/665734"
+            },
+            {
+              "title": "gaming-st: RX 9050 low profile in Japan",
+              "url": "https://gaming-st.com/gpu/powercolor-rx9050-low-profile-specs-power-japan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "CPU",
+      "items": [
+        {
+          "headline": "Leak: Core Ultra 9 4950K (Nova Lake) about 12% ahead of 270K Plus in single-core",
+          "detail": "A Geekbench 6 listing shows 3,695 single-core and 23,804 multi-core for the 28-core chip, against 3,311 and 23,318 for the Core Ultra 7 270K Plus in Club386's review. Multi-core is only about 2% higher. Pre-release hardware, one database entry.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "TweakTown",
+              "url": "https://www.tweaktown.com/news/115457/intel-core-ultra-9-4950k-beats-arrow-lake-refresh-by-12-percent-in-leaked-geekbench-6-single-core-test/index.html"
+            },
+            {
+              "title": "TechPowerUp",
+              "url": "https://www.techpowerup.com/356095/early-geekbench-6-runs-put-intel-nova-lake-s-up-against-arrow-lake-s-and-amd-zen-6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Industry",
+      "items": [
+        {
+          "headline": "Trump says he will sign the China AI chip export bill",
+          "detail": "On 24 December Trump said he will sign the bill Congress passed unanimously. It bars export licences to China for the top tier of AI chips (including Blackwell) and requires notice to Congress for H200-class licences. It had not been reported signed at the time of writing.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "ABC News",
+              "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+            },
+            {
+              "title": "Axios",
+              "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+            }
+          ]
+        },
+        {
+          "headline": "SK hynix commits $10 billion to an AI and chip investment fund",
+          "detail": "A regulatory filing on 24 December says SK hynix will pay $10 billion in cash, in instalments, into an AI and semiconductor fund over one year. Amount and timing can still change.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "The Korea Times",
+              "url": "https://www.koreatimes.co.kr/business/20261224/sk-hynix-to-invest-10-bil-in-ai-semiconductor-fund"
+            },
+            {
+              "title": "eToday",
+              "url": "https://www.etoday.co.kr/news/view/2664898"
+            }
+          ]
+        },
+        {
+          "headline": "Samsung and SK hynix China fab tool licences run out on 31 December",
+          "detail": "The US licences that let both send chipmaking tools to their memory fabs in China were granted for 2026 only. No renewal or refusal for 2027 has been reported.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "Tom's Hardware: 2026 China tool licences",
+              "url": "https://www.tomshardware.com/tech-industry/us-grants-samsung-and-sk-hynix-2026-licenses-for-chipmaking-tool-shipments-to-china"
+            },
+            {
+              "title": "vlsi.kr daily, 24 Dec",
+              "url": "https://vlsi.kr/en/daily-silicon-2026-12-24-en"
+            }
+          ]
+        },
+        {
+          "headline": "SpaceX reportedly on track to buy about $250 billion of Nvidia chips in 2027",
+          "detail": "The New York Times, citing unnamed people, reports the figure. No contract has been announced, and the other reports trace back to the Times.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "CNA (Taiwan), citing the New York Times",
+              "url": "https://www.cna.com.tw/news/aopl/202612240005.aspx"
+            },
+            {
+              "title": "Express Tribune: SpaceX and Nvidia",
+              "url": "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "alerts": [],
+  "prices": [
+    {
+      "model": "Ryzen 9 9950X3D2",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 769,
+      "date": "2026-12-25",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 9 9950X3D",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 579,
+      "date": "2026-12-25",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 7 9850X3D",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 429,
+      "date": "2026-12-25",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 7 9800X3D",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 399,
+      "date": "2026-12-25",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 9 9950X",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 489,
+      "date": "2026-12-25",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 9 9900X",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 329,
+      "date": "2026-12-25",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 7 9700X",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 269,
+      "date": "2026-12-25",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 5 9600X",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 179,
+      "date": "2026-12-25",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 7 7800X3D",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 329.79,
+      "date": "2026-12-25",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Core Ultra 9 285K",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 469.99,
+      "date": "2026-12-25",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Core Ultra 7 270K Plus",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 289.99,
+      "date": "2026-12-25",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Core Ultra 5 250K Plus",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 209.05,
+      "date": "2026-12-25",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Core Ultra 5 245K",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 177.98,
+      "date": "2026-12-25",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "DDR5-6000 2x16GB (cheapest)",
+      "category": "RAM",
+      "region": "US",
+      "currency": "USD",
+      "price": 469.99,
+      "date": "2026-12-23",
+      "source": "maxmybuild.com tracker"
+    },
+    {
+      "model": "DDR5 2x32GB (cheapest)",
+      "category": "RAM",
+      "region": "US",
+      "currency": "USD",
+      "price": 869.99,
+      "date": "2026-12-23",
+      "source": "maxmybuild.com tracker"
+    },
+    {
+      "model": "DDR5-5600 2x16GB",
+      "category": "RAM",
+      "region": "US",
+      "currency": "USD",
+      "price": 474.99,
+      "date": "2026-12-23",
+      "source": "maxmybuild.com tracker"
+    },
+    {
+      "model": "DDR5-6400 2x16GB",
+      "category": "RAM",
+      "region": "US",
+      "currency": "USD",
+      "price": 469.99,
+      "date": "2026-12-23",
+      "source": "maxmybuild.com tracker"
+    },
+    {
+      "model": "RTX 5090",
+      "category": "GPU",
+      "region": "DE",
+      "currency": "EUR",
+      "price": 7699,
+      "date": "2026-12-24",
+      "source": "hoteudeals.com (cheapest German listing)"
+    },
+    {
+      "model": "RTX 5080",
+      "category": "GPU",
+      "region": "DE",
+      "currency": "EUR",
+      "price": 1929,
+      "date": "2026-12-24",
+      "source": "hoteudeals.com (cheapest German listing)"
+    },
+    {
+      "model": "RTX 5070 Ti",
+      "category": "GPU",
+      "region": "DE",
+      "currency": "EUR",
+      "price": 1469,
+      "date": "2026-12-24",
+      "source": "hoteudeals.com (cheapest German listing)"
+    },
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "DE",
+      "currency": "EUR",
+      "price": 885.9,
+      "date": "2026-12-24",
+      "source": "hoteudeals.com (cheapest German listing)"
+    },
+    {
+      "model": "RX 9070 XT",
+      "category": "GPU",
+      "region": "DE",
+      "currency": "EUR",
+      "price": 990.9,
+      "date": "2026-12-24",
+      "source": "hoteudeals.com (cheapest German listing)"
+    },
+    {
+      "model": "RX 9070",
+      "category": "GPU",
+      "region": "DE",
+      "currency": "EUR",
+      "price": 920,
+      "date": "2026-12-24",
+      "source": "hoteudeals.com (cheapest German listing)"
+    },
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "BG",
+      "currency": "EUR",
+      "price": 1035,
+      "date": "2026-12-25",
+      "source": "pcbuild.bg (PNY Triple Fan)"
+    },
+    {
+      "model": "RTX 5090",
+      "category": "GPU",
+      "region": "BG",
+      "currency": "EUR",
+      "price": 9379,
+      "date": "2026-12-25",
+      "source": "pcbuild.bg (ASUS ROG Astral)"
+    },
+    {
+      "model": "RTX 5090",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 1297999,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking, cheapest listed"
+    },
+    {
+      "model": "RTX 5080",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 312064,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking, cheapest listed"
+    },
+    {
+      "model": "RTX 5070 Ti",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 233800,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking, cheapest listed"
+    },
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 147698,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking, cheapest listed"
+    },
+    {
+      "model": "RTX 5060 Ti 16GB",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 143800,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking, cheapest listed"
+    },
+    {
+      "model": "RTX 5060 Ti 8GB",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 89800,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking, cheapest listed"
+    },
+    {
+      "model": "RX 9070 XT",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 159800,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking, cheapest listed"
+    },
+    {
+      "model": "RX 9070",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 143500,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking, cheapest listed"
+    },
+    {
+      "model": "RX 9060 XT 16GB",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 96800,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking, cheapest listed"
+    },
+    {
+      "model": "RX 9060 XT 8GB",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 74800,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking, cheapest listed"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CFD Sales press release (GDM)",
+      "url": "https://www.gdm.or.jp/pressrelease/2026/1218/665734"
+    },
+    {
+      "title": "gaming-st: RX 9050 low profile in Japan",
+      "url": "https://gaming-st.com/gpu/powercolor-rx9050-low-profile-specs-power-japan/"
+    },
+    {
+      "title": "TweakTown",
+      "url": "https://www.tweaktown.com/news/115457/intel-core-ultra-9-4950k-beats-arrow-lake-refresh-by-12-percent-in-leaked-geekbench-6-single-core-test/index.html"
+    },
+    {
+      "title": "TechPowerUp",
+      "url": "https://www.techpowerup.com/356095/early-geekbench-6-runs-put-intel-nova-lake-s-up-against-arrow-lake-s-and-amd-zen-6"
+    },
+    {
+      "title": "ABC News",
+      "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+    },
+    {
+      "title": "Axios",
+      "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+    },
+    {
+      "title": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/20261224/sk-hynix-to-invest-10-bil-in-ai-semiconductor-fund"
+    },
+    {
+      "title": "eToday",
+      "url": "https://www.etoday.co.kr/news/view/2664898"
+    },
+    {
+      "title": "Tom's Hardware: 2026 China tool licences",
+      "url": "https://www.tomshardware.com/tech-industry/us-grants-samsung-and-sk-hynix-2026-licenses-for-chipmaking-tool-shipments-to-china"
+    },
+    {
+      "title": "vlsi.kr daily, 24 Dec",
+      "url": "https://vlsi.kr/en/daily-silicon-2026-12-24-en"
+    },
+    {
+      "title": "CNA (Taiwan), citing the New York Times",
+      "url": "https://www.cna.com.tw/news/aopl/202612240005.aspx"
+    },
+    {
+      "title": "Express Tribune: SpaceX and Nvidia",
+      "url": "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report"
+    },
+    {
+      "title": "bytesizeddeals.com CPU price checker",
+      "url": "https://bytesizeddeals.com/cpu/price-checker"
+    },
+    {
+      "title": "maxmybuild.com RAM prices",
+      "url": "https://maxmybuild.com/ram/prices"
+    },
+    {
+      "title": "hoteudeals.com GPU prices",
+      "url": "https://hoteudeals.com/hardware/gpu"
+    },
+    {
+      "title": "pcbuild.bg graphics cards",
+      "url": "https://pcbuild.bg/c-video-karti"
+    },
+    {
+      "title": "kakaku.com GPU ranking",
+      "url": "https://kakaku.com/pc/videocard/ranking_0550/"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "id": "crowxis-cxa-rx9050-8g-tf-lp-bk",
+   "name": "Crowxis CXA-RX9050-8G/TF/LP/BK",
+   "maker": "Crowxis",
+   "year": 2026,
+   "date": "2026-12-25",
+   "chipset": "Radeon RX 9050",
+   "memory": "8 GB",
+   "length_mm": 205
+  },
+  {
+   "id": "msi-geforce-rtx-3070-ti-ventus-3x-plus-8g-oc",
+   "name": "MSI GeForce RTX 3070 Ti VENTUS 3X PLUS 8G OC",
+   "maker": "MSI",
+   "year": 2026,
+   "chipset": "GeForce RTX 3070 Ti",
+   "memory": "8 GB",
+   "boost_clock": 1800,
+   "length_mm": 305,
+   "tdp_w": 320
+  }
+ ]
+}

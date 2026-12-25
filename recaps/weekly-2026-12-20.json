@@ -16,7 +16,7 @@
         {
           "headline": "RTX 3070 Ti 'restart' disputed: cards may use old 2022 GA102 silicon",
           "detail": "A Chinese modder says Nvidia did not restart production: a large buyer never took delivery of Ampere GA102 dies (some from week 14 of 2022) and Nvidia offered them to board partners (Gigabyte, MSI, Palit per BenchLife). MSI and Gigabyte cards may ship in December, Palit in January 2027. A one-off batch will not lower GPU prices.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "Tom's Hardware",
@@ -26,7 +26,12 @@
               "title": "TechPowerUp (original restart rumor)",
               "url": "https://www.techpowerup.com/355681/nvidia-rumored-to-restart-geforce-rtx-3070-ti-production"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-25",
+            "from": "rumor",
+            "note": "After 5 days the explanation that these are leftover 2022 chips and not restarted production still rests on one Chinese modder. We stop following it."
+          }
         },
         {
           "headline": "PowerColor reveals Radeon RX 9070 XT Red Devil Relics Edition",
@@ -128,13 +133,18 @@
         {
           "headline": "Samsung reportedly pulls 48GB 12-high HBM4E mass production forward to March 2027",
           "detail": "Seoul Economic Daily (14 Dec) says Samsung told partners it will start mass production about three months early. SK hynix says it shipped 12-high HBM4E samples in June 2026 and targets 2027 mass production. Nvidia reportedly cut Rubin Ultra to 8-high stacks.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "Tom's Hardware (citing Seoul Economic Daily)",
               "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-25",
+            "from": "rumor",
+            "note": "After 5 days every report of the March 2027 date still traces to Seoul Economic Daily; Samsung has not confirmed it. We stop following it."
+          }
         },
         {
           "headline": "German DDR5 kits hit an all-time high in December",

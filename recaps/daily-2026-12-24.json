@@ -30,7 +30,7 @@
     {
      "headline": "Low-profile Radeon RX 9050 8GB reportedly goes on sale in Japan on 25 December",
      "detail": "TweakTown and VideoCardz report a low-profile RX 9050 8GB for Japan at about $300. No official shop listing or vendor announcement for the Japanese launch was checked.",
-     "status": "rumor",
+     "status": "confirmed",
      "sources": [
       {
        "title": "TweakTown: low-profile RX 9050 reportedly launching in Japan",
@@ -40,7 +40,12 @@
        "title": "VideoCardz: RX 9050 8GB low profile in Japan",
        "url": "https://videocardz.com/newz/radeon-rx-9050-8gb-low-profile-launches-in-japan-for-296"
       }
-     ]
+     ],
+     "update": {
+      "date": "2026-12-25",
+      "from": "rumor",
+      "note": "CFD Sales' own press release confirms its Crowxis low-profile RX 9050 8GB for 25 December at about ¥47,800: https://www.gdm.or.jp/pressrelease/2026/1218/665734"
+     }
     }
    ]
   },

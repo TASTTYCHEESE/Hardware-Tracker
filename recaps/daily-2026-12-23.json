@@ -31,13 +31,18 @@
     {
      "headline": "MSI reportedly adds RTX 3070 Ti Ventus 3X Plus cards",
      "detail": "Wccftech reports Ventus 3X Plus and OC models with a higher power rating. TweakTown had reported MSI preparing 3070 Ti cards, but these exact models are not confirmed.",
-     "status": "rumor",
+     "status": "confirmed",
      "sources": [
       {
        "title": "Wccftech",
        "url": "https://wccftech.com/msi-adds-rtx-3070-ti-ventus-3x-plus-and-oc-gpus/"
       }
-     ]
+     ],
+     "update": {
+      "date": "2026-12-25",
+      "from": "rumor",
+      "note": "MSI's own product page lists the RTX 3070 Ti Ventus 3X Plus 8G OC at 320 W: https://www.msi.com/Graphics-Card/GeForce-RTX-3070-Ti-VENTUS-3X-PLUS-8G-OC/Specification"
+     }
     }
    ]
   },
@@ -47,7 +52,7 @@
     {
      "headline": "AMD's EPYC 9006 SP8 server chips reportedly in full production",
      "detail": "Wccftech reports up to 128 Zen 6 cores on the mainstream SP8 platform entering full production. The EPYC 9006 lineup is official; the production status has one source.",
-     "status": "rumor",
+     "status": "confirmed",
      "sources": [
       {
        "title": "Wccftech",
@@ -57,7 +62,12 @@
        "title": "AMD: EPYC 9006 series",
        "url": "https://www.amd.com/ja/products/processors/server/epyc/9006-series.html"
       }
-     ]
+     ],
+     "update": {
+      "date": "2026-12-25",
+      "from": "rumor",
+      "note": "AMD's blog of 21 December says EPYC 9006 SP8 is in production, with partner platforms due in the first half of 2027: https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html"
+     }
     }
    ]
   },

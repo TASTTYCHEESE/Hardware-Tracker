@@ -1,6 +1,6 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "entries": [
     {
       "date": "2026-12",
@@ -178,9 +178,26 @@
       "title": "Low-profile Radeon RX 9050 8GB (Japan)",
       "category": "GPU",
       "maker": "AMD",
-      "status": "rumor",
-      "note": "Reportedly on sale in Japan at about $300.",
-      "source": "https://www.tweaktown.com/news/115363/low-profile-rx-9050-8gb-reportedly-launching-in-japan-on-the-25th-for-just-under-dollars300/index.html"
+      "status": "confirmed",
+      "note": "Crowxis (CFD) card on sale in Japan at about ¥47,800.",
+      "source": "https://www.gdm.or.jp/pressrelease/2026/1218/665734"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Samsung and SK hynix China fab tool licences expire",
+      "category": "RAM",
+      "status": "event",
+      "note": "US annual licences for 2026 run out; 2027 renewal not yet reported.",
+      "source": "https://www.tomshardware.com/tech-industry/us-grants-samsung-and-sk-hynix-2026-licenses-for-chipmaking-tool-shipments-to-china"
+    },
+    {
+      "date": "2027-06",
+      "title": "AMD EPYC 9006 SP8 partner platforms",
+      "category": "CPU",
+      "maker": "AMD",
+      "status": "confirmed",
+      "note": "AMD says platforms ship in the first half of 2027.",
+      "source": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html"
     }
   ]
 }
