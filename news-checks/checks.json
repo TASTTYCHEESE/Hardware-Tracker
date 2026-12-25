@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:12:22Z",
+  "updated": "2026-12-25T00:12:23Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -9341,9 +9341,9 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement": {
-      "verdict": "rumor",
-      "note": "Huang's reinstatement by the board (Nov 23) is confirmed by AP, but the contents of the board letter to Congress are only reported by Tom's Hardware so far.",
-      "checked": "2026-12-19",
+      "verdict": "unverified",
+      "note": "Still only one source after five days.",
+      "checked": "2026-12-25",
       "first": "2026-12-19",
       "sources": [
         {
@@ -9351,7 +9351,13 @@
           "url": "https://www.atlantanewsfirst.com/2026/11/23/nvidia-board-unanimously-reinstates-jensen-huang-ceo-chairman/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-19",
+          "verdict": "rumor",
+          "note": "Huang's reinstatement by the board (Nov 23) is confirmed by AP, but the contents of the board letter to Congress are only reported by Tom's Hardware so far."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix": {
       "verdict": "confirmed",
@@ -9377,12 +9383,18 @@
       ]
     },
     "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result": {
-      "verdict": "rumor",
-      "note": "Wccftech, ComputerBase and Tom's all repeat one Geekbench listing: one source.",
-      "checked": "2026-12-19",
+      "verdict": "unverified",
+      "note": "Still only one source after five days.",
+      "checked": "2026-12-25",
       "first": "2026-12-19",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-19",
+          "verdict": "rumor",
+          "note": "Wccftech, ComputerBase and Tom's all repeat one Geekbench listing: one source."
+        }
+      ]
     },
     "https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909/": {
       "verdict": "confirmed",
@@ -9436,26 +9448,40 @@
       ]
     },
     "https://www.computerbase.de/news/gaming/grafikdemo-into-the-woods-nvidia-rendert-60-millionen-animierte-baeume-in-nur-6-gb-vram.100902/": {
-      "verdict": "rumor",
-      "note": "Nvidia tech demo; only ComputerBase found, not independently verified.",
-      "checked": "2026-12-19",
+      "verdict": "unverified",
+      "note": "Still only one source after five days.",
+      "checked": "2026-12-25",
       "first": "2026-12-19",
       "sources": [
         {
           "title": "ComputerBase",
           "url": "https://www.computerbase.de/news/gaming/grafikdemo-into-the-woods-nvidia-rendert-60-millionen-animierte-baeume-in-nur-6-gb-vram.100902/"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "verdict": "rumor",
+          "note": "Nvidia tech demo; only ComputerBase found, not independently verified."
+        }
       ]
     },
     "https://wccftech.com/custom-c-cuda-engine-nibbler-pushes-qwen4-35b-to-1249-tokens-per-second-on-nvidias-rtx-spark-windows-on-arm-laptops-up-to-15x-faster-than-llama-cpp/": {
-      "verdict": "rumor",
-      "note": "Self-reported benchmark from the developer; single source.",
-      "checked": "2026-12-19",
+      "verdict": "unverified",
+      "note": "Still only one source after five days.",
+      "checked": "2026-12-25",
       "first": "2026-12-19",
       "sources": [
         {
           "title": "Wccftech",
           "url": "https://wccftech.com/custom-c-cuda-engine-nibbler-pushes-qwen4-35b-to-1249-tokens-per-second-on-nvidias-rtx-spark-windows-on-arm-laptops-up-to-15x-faster-than-llama-cpp/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "verdict": "rumor",
+          "note": "Self-reported benchmark from the developer; single source."
         }
       ]
     },
@@ -9476,14 +9502,21 @@
       ]
     },
     "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores": {
-      "verdict": "rumor",
-      "note": "Only one source so far; a search found no second report of the Dec 31 closure, only older coverage of the 2019 store opening.",
-      "checked": "2026-12-20",
+      "verdict": "confirmed",
+      "note": "Raspberry Pi's own store page says the Cambridge store closes on 31 December.",
+      "checked": "2026-12-25",
       "first": "2026-12-20",
       "sources": [
         {
-          "title": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores"
+          "title": "Raspberry Pi Store (official)",
+          "url": "https://www.raspberrypi.com/raspberry-pi-store/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Only one source so far; a search found no second report of the Dec 31 closure, only older coverage of the 2019 store opening."
         }
       ]
     },
@@ -9637,11 +9670,23 @@
       "sources": []
     },
     "https://wccftech.com/red-dead-redemption-fan-spends-three-years-remastering-rockstars-classic-adding-volumetric-clouds-smarter-npcs-improved-graphics-and-more/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-20",
+      "verdict": "confirmed",
+      "note": "ComputerBase also reports the finished fan remaster.",
+      "checked": "2026-12-25",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [
+        {
+          "title": "ComputerBase: Reality Redemption",
+          "url": "https://www.computerbase.de/news/gaming/reality-redemption-nach-3-jahren-ist-das-fan-remaster-von-red-dead-redemption-fertig.100970/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://wccftech.com/god-of-war-laufey-1-most-pre-ordered-playstation-5-2027/": {
       "verdict": "rumor",
@@ -10161,11 +10206,27 @@
       ]
     },
     "https://wccftech.com/amd-fsr-4-mod-brings-up-to-6x-multi-frame-generation-to-radeon-rx-6000-rx-7000-rx-9000-gpus-no-optiscaler-required/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of this mod.",
-      "checked": "2026-12-22",
+      "verdict": "confirmed",
+      "note": "PC Games Hardware and Tomshw.it also report the NoExcuse FSR 4 frame generation mod.",
+      "checked": "2026-12-25",
       "first": "2026-12-22",
-      "sources": []
+      "sources": [
+        {
+          "title": "PC Games Hardware: FSR 4 with 6x MFG mod",
+          "url": "https://www.pcgameshardware.de/FidelityFX-Super-Resolution-Software-277617/News/FSR-4-Multi-Frame-Generation-Mod-Radeon-RX-6000-7000-9000-1563073/"
+        },
+        {
+          "title": "Tomshw.it: NoExcuse FG",
+          "url": "https://www.tomshw.it/hardware/noexcuse-fg-porta-su-radeon-la-generazione-di-frame-fino-a-6-in-dx12"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report of this mod."
+        }
+      ]
     },
     "https://wccftech.com/asus-rog-zephyrus-ces-2027-teaser-nova-lake-medusa-point/": {
       "verdict": "rumor",
@@ -10184,7 +10245,7 @@
     "https://wccftech.com/huawei-ascend-960-ai-chip-leak-vllm/": {
       "verdict": "rumor",
       "note": "Details read from vLLM source code; not announced by Huawei.",
-      "checked": "2026-12-22",
+      "checked": "2026-12-25",
       "first": "2026-12-22",
       "sources": []
     },
@@ -11053,7 +11114,7 @@
     "https://www.computerbase.de/news/arbeitsspeicher/5-jahre-sind-nicht-genug-speicherhersteller-schliessen-langzeitvertraege-ueber-7-jahre-ab.100967/": {
       "verdict": "rumor",
       "note": "Multi-year memory supply contracts are widely reported, but a search found no second source for 7-year terms.",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "first": "2026-12-24",
       "sources": [],
       "history": []
@@ -11079,6 +11140,184 @@
         {
           "title": "TFTCentral",
           "url": "https://tftcentral.co.uk/news/msi-unveil-their-new-range-of-multi-mode-oled-monitors-for-ces-2027"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers": {
+      "verdict": "rumor",
+      "note": "Other outlets (The Next Web, Newsquawk) repeat one report by The Information; no independent confirmation.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [
+        {
+          "title": "The Next Web: B300s go up for sale after US chip rule",
+          "url": "https://thenextweb.com/news/nvidia-b300-resale-us-remote-access-rule-shenzhen"
+        },
+        {
+          "title": "Newsquawk, citing The Information",
+          "url": "https://www.newsquawk.com/headlines/some-nvidia-nvda-servers-are-piling-up-and-rental-rates-are-falling-the-information-reports"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips": {
+      "verdict": "rumor",
+      "note": "Long-term memory contracts are widely reported, but the 7-year terms trace to one report.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [
+        {
+          "title": "Wccftech: AI giants sign years-long memory contracts",
+          "url": "https://wccftech.com/ai-giants-are-entering-into-years-long-memory-contracts-proving-to-be-the-best-case-scenario-for-suppliers/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads": {
+      "verdict": "rumor",
+      "note": "One owner's teardown; Wccftech reports the same case, not an independent one.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of the flash wear.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders": {
+      "verdict": "confirmed",
+      "note": "VideoCardz and Hardware Busters also report Microsoft's confirmation of the native NVMe driver for Windows 11.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [
+        {
+          "title": "VideoCardz: Microsoft confirms Native NVMe driver for Windows 11",
+          "url": "https://videocardz.com/newz/microsoft-confirms-native-nvme-driver-for-windows-11"
+        },
+        {
+          "title": "Hardware Busters: Native NVMe driver officially coming",
+          "url": "https://hwbusters.com/news/windows-11-native-nvme-driver-is-officially-coming-but-microsofts-2026-preview-builds-are-already-done/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges": {
+      "verdict": "rumor",
+      "note": "The surge is widely reported (about 42% on the first day), but the 110% total was not found elsewhere.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [
+        {
+          "title": "TechStartups: Xerox up 42%",
+          "url": "https://techstartups.com/2026/12/22/companies-are-reportedly-turning-back-to-paper-based-records-amid-ai-cyberattacks-sending-xerox-stock-up-42/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver": {
+      "verdict": "confirmed",
+      "note": "The US defense law bars military purchases of 3D printers from China, Russia, Iran and North Korea, which covers these Chinese brands.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [
+        {
+          "title": "3D Printing Industry: US blocks Chinese-made AM systems from defense procurement",
+          "url": "https://3dprintingindustry.com/news/u-s-blocks-additive-manufacturing-systems-tied-to-china-russia-iran-and-north-korea-from-defense-procurement-247868/"
+        },
+        {
+          "title": "Fabbaloo: NDAA 2026 bans Chinese-made AM equipment",
+          "url": "https://www.fabbaloo.com/news/ndaa-2026-expands-additive-manufacturing-mandates-while-banning-use-of-chinese-made-am-equipment"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/peripherals/monitors/joao-silva/aoc-unveils-new-agon-pro-gaming-monitor-with-native-620hz-refresh-rate/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of this 620Hz model.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/joao-silva/hollow-knight-silksongs-next-free-expansion-steelslayer-launches-in-2027/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found only older coverage of the previous expansion, Sea of Sorrow.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/peripherals/headphones/joao-silva/dark-project-unveils-eteron-wireless-headset-with-hot-swappable-batteries/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/pearl-abyss-confirms-the-team-is-working-on-a-brand-new-mmo-in-the-crimson-black-desert-universe/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/lifestyle/mobile/apple/mustafa-mahmoud/netflix-exclusive-mobile-port-for-monster-hunter-rise-is-being-delisted-next-week/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/sekiro-no-defeat-anime-gets-new-trailer-ahead-of-january-release-date/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/developing-a-kotor-ii-remake-would-be-a-very-logical-next-move-for-us-claims-saber-ceo/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-24-win-an-msi-hardware-bundle/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/streit-mit-epic-games-apple-weist-vorwuerfe-zu-zurueckgehaltenen-dokumenten-zurueck.100972/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/reality-redemption-nach-3-jahren-ist-das-fan-remaster-von-red-dead-redemption-fertig.100970/": {
+      "verdict": "confirmed",
+      "note": "ComputerBase and Wccftech both report the finished fan remaster.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [
+        {
+          "title": "Wccftech: Red Dead Redemption fan remaster",
+          "url": "https://wccftech.com/red-dead-redemption-fan-spends-three-years-remastering-rockstars-classic-adding-volumetric-clouds-smarter-npcs-improved-graphics-and-more/"
         }
       ],
       "history": []
