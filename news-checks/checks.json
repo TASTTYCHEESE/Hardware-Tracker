@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:12:23Z",
+  "updated": "2026-12-25T12:11:00Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -9821,18 +9821,50 @@
       "sources": []
     },
     "https://www.kitguru.net/peripherals/monitors/joao-silva/msi-reveals-triple-mode-qd-oled-monitors-ahead-of-ces-2027/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "confirmed",
+      "note": "MSI announced the monitors; TFTCentral and Club386 report it.",
+      "checked": "2026-12-25",
       "first": "2026-12-21",
-      "sources": []
+      "sources": [
+        {
+          "title": "TFTCentral",
+          "url": "https://tftcentral.co.uk/news/msi-unveil-their-new-range-of-multi-mode-oled-monitors-for-ces-2027"
+        },
+        {
+          "title": "Club386",
+          "url": "https://www.club386.com/msi-rgb-stripe-qd-oled-multi-mode-ces-2027/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.kitguru.net/components/graphic-cards/joao-silva/powercolor-unveils-uv-reactive-rx-9070-xt-red-devil-relics-edition/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "confirmed",
+      "note": "TechPowerUp and Notebookcheck report PowerColor's announcement; Scan lists the card.",
+      "checked": "2026-12-25",
       "first": "2026-12-21",
-      "sources": []
+      "sources": [
+        {
+          "title": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355939/powercolor-unveils-red-devil-the-devil-relics-radeon-rx-9070-xt-edition"
+        },
+        {
+          "title": "Notebookcheck",
+          "url": "https://notebookcheck.net/PowerColor-s-new-Radeon-card-hides-a-secret-that-only-shows-up-under-UV-light.1483594.0.html"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.kitguru.net/peripherals/keyboards/joao-silva/8bitdo-unveils-gamecube-inspired-retro-68he-keyboard/": {
       "verdict": "rumor",
@@ -11320,6 +11352,69 @@
           "url": "https://wccftech.com/red-dead-redemption-fan-spends-three-years-remastering-rockstars-classic-adding-volumetric-clouds-smarter-npcs-improved-graphics-and-more/"
         }
       ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/apps/intel-macs-openai-beendet-mitte-januar-support-fuer-chatgpt-und-codex.100978/": {
+      "verdict": "confirmed",
+      "note": "OpenAI's help article and Borncity report that ChatGPT and Codex support for Intel Macs ends on 15 January 2027.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [
+        {
+          "title": "OpenAI Help",
+          "url": "https://help.openai.com/en/articles/20001756"
+        },
+        {
+          "title": "Borncity",
+          "url": "https://borncity.com/news/intel-macs-openai-beendet-chatgpt-und-codex-support-am-15-januar/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/betriebssysteme/steamos-3-10-spiele-laufen-auf-geforce-rtx-ohne-zusatztreiber.100971/": {
+      "verdict": "confirmed",
+      "note": "Tom's Hardware and HWBusters report the SteamOS 3.10 preview running games on GeForce cards with built-in drivers.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [
+        {
+          "title": "Tom's Hardware",
+          "url": "https://tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process"
+        },
+        {
+          "title": "HWBusters",
+          "url": "https://hwbusters.com/news/steamos-on-nvidia-hits-160-fps-with-built-in-drivers-but-installing-it-took-a-second-pc/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/apps/windows-installationsassistent-ntlite-erhaelt-ki-steuerung-und-reparatur-von-windows-updates.100975/": {
+      "verdict": "confirmed",
+      "note": "NTLite's official changelog lists 2026.12.13757 with AI agent control and Windows Update repair.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [
+        {
+          "title": "NTLite changelog",
+          "url": "https://www.ntlite.com/changelog"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/path-of-exile-2-grosses-update-staerkt-armbrueste-fallen-und-nahkaempfer.100977/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of this update.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/duke-nukem-3d-pathtracing-mod-0-7-0-fuer-rtx-remix-veroeffentlicht.100974/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: earlier reports cover the mod, but not version 0.7.0.",
+      "checked": "2026-12-25",
+      "first": "2026-12-25",
+      "sources": [],
       "history": []
     }
   }
