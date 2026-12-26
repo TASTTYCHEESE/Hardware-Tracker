@@ -78,13 +78,18 @@
         {
           "headline": "Leak: AMD 22-core Medusa Point APU with Radeon 960M beats Ryzen AI 400 by 30%",
           "detail": "A single Geekbench listing of a Zen 6 engineering sample, repeated by Wccftech, ComputerBase and Tom's Hardware. Engineering samples are not final.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "ComputerBase",
               "url": "https://www.computerbase.de/news/prozessoren/big-medusa-point-amds-22-kern-apu-zeigt-sich-im-geekbench.100887/"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-26",
+            "from": "rumor",
+            "note": "Still only the one Geekbench listing after 5 days; AMD has not confirmed it."
+          }
         }
       ]
     },

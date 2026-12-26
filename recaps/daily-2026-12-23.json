@@ -88,13 +88,26 @@
     {
      "headline": "German DDR5 prices reportedly at 614% of July 2025 level",
      "detail": "Wccftech reports a new record for the German DDR5 price index. Only one source for this exact figure.",
-     "status": "rumor",
+     "status": "confirmed",
      "sources": [
       {
        "title": "Wccftech",
        "url": "https://wccftech.com/ddr5-memory-prices-in-germany-hit-a-record-614-of-july-2025-levels/"
+      },
+      {
+       "title": "3DCenter price index",
+       "url": "https://www.3dcenter.org/artikel/speicherkrise-preisindex-dezember-2026"
+      },
+      {
+       "title": "Pause Hardware",
+       "url": "https://pausehardware.com/ddr5-prix-allemagne-record-decembre-2026/"
       }
-     ]
+     ],
+     "update": {
+      "date": "2026-12-26",
+      "from": "rumor",
+      "note": "The figure is from 3DCenter's own December price index, which is the primary source; Pause Hardware reports the same 614% and cites it."
+     }
     }
    ]
   },

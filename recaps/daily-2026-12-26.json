@@ -1,0 +1,380 @@
+{
+  "id": "daily-2026-12-26",
+  "type": "daily",
+  "date": "2026-12-26",
+  "title": "Quiet Boxing Day: SteamOS edges toward GeForce, China memory buyers reportedly pull back",
+  "summary": "Very little new over Christmas. A SteamOS preview now runs games on a GeForce card with its built-in drivers, Chinese tech giants reportedly want smaller memory contracts, and TrendForce expects Samsung to lead HBM revenue in 2027. No CPU news worth adding and no price drop of 10% or more.",
+  "takeaways": [
+    "No price alert today: nothing we could compare fell 10% or more.",
+    "The German RTX 5080 starts at EUR 1,859 (EUR 1,929 on 24 December, a different tracker). The Bulgarian RTX 5070 is unchanged at EUR 1,035.",
+    "US RTX 5070 Ti and RTX 5090 prices were not updated: the newest dated source we found is from 14 December."
+  ],
+  "sections": [
+    {
+      "category": "GPU",
+      "items": [
+        {
+          "headline": "SteamOS 3.10 preview can run games on GeForce RTX cards with its built-in drivers",
+          "detail": "Valve's 3.10.3 preview mentions NVIDIA stability and performance fixes. In one user's test with an RTX 4060, games ran on the built-in open-source driver at an estimated 70-90% of NVIDIA's own Linux driver. Installing it needs a workaround, frame generation did not work, and Valve has given no date for official GeForce support.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "ComputerBase",
+              "url": "https://www.computerbase.de/news/betriebssysteme/steamos-3-10-spiele-laufen-auf-geforce-rtx-ohne-zusatztreiber.100971/"
+            },
+            {
+              "title": "HWBusters",
+              "url": "https://hwbusters.com/news/steamos-on-nvidia-hits-160-fps-with-built-in-drivers-but-installing-it-took-a-second-pc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "RAM",
+      "items": [
+        {
+          "headline": "Chinese tech giants reportedly ask Samsung and SK hynix for smaller, cheaper memory deals",
+          "detail": "The Information, citing unnamed people, reported earlier this week that Alibaba, ByteDance and Tencent want lower volumes, and in some cases lower prices, in multiyear memory contracts. TrendForce repeated it on 25 December. All reports trace back to the one story, and it concerns server memory, not shop prices.",
+          "status": "rumor",
+          "sources": [
+            {
+              "title": "TrendForce",
+              "url": "https://www.trendforce.com/news/2026/12/25/deep-dive-demand-and-policy-risks-mount-mapping-the-china-footprints-of-samsung-sk-hynix-and-micron"
+            },
+            {
+              "title": "TechTimes",
+              "url": "https://www.techtimes.com/articles/332816/20261221/memory-chip-contracts-under-strain-alibaba-bytedance-tencent-reportedly-seek-cuts.htm"
+            }
+          ]
+        },
+        {
+          "headline": "TrendForce forecasts Samsung will retake the HBM revenue lead in 2027",
+          "detail": "In its 24 December forecast, Samsung's share of HBM revenue (the stacked memory on AI chips) rises from 34% to 40%, SK hynix falls from 45% to 32% and Micron rises from 21% to 23%. This is a forecast, not a result.",
+          "status": "confirmed",
+          "sources": [
+            {
+              "title": "TrendForce press release",
+              "url": "https://trendforce.com/presscenter/news/20261224-13372.html"
+            },
+            {
+              "title": "EE Times Japan",
+              "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news040.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "alerts": [],
+  "prices": [
+    {
+      "model": "DDR5-6000 2x16GB (cheapest)",
+      "category": "RAM",
+      "region": "US",
+      "currency": "USD",
+      "price": 469.99,
+      "date": "2026-12-24",
+      "source": "maxmybuild.com tracker"
+    },
+    {
+      "model": "DDR5-5600 2x16GB",
+      "category": "RAM",
+      "region": "US",
+      "currency": "USD",
+      "price": 474.99,
+      "date": "2026-12-24",
+      "source": "maxmybuild.com tracker"
+    },
+    {
+      "model": "DDR5-6400 2x16GB",
+      "category": "RAM",
+      "region": "US",
+      "currency": "USD",
+      "price": 469.99,
+      "date": "2026-12-24",
+      "source": "maxmybuild.com tracker"
+    },
+    {
+      "model": "Ryzen 9 9950X3D2",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 769,
+      "date": "2026-12-26",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 9 9950X3D",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 579,
+      "date": "2026-12-26",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 7 9850X3D",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 429,
+      "date": "2026-12-26",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 7 9800X3D",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 399,
+      "date": "2026-12-26",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 9 9950X",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 489,
+      "date": "2026-12-26",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 9 9900X",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 329,
+      "date": "2026-12-26",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 7 9700X",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 269,
+      "date": "2026-12-26",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 5 9600X",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 179,
+      "date": "2026-12-26",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Ryzen 7 7800X3D",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 329.79,
+      "date": "2026-12-26",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Core Ultra 9 285K",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 469.99,
+      "date": "2026-12-26",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Core Ultra 7 270K Plus",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 289.99,
+      "date": "2026-12-26",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Core Ultra 5 250K Plus",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 209.99,
+      "date": "2026-12-26",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "Core Ultra 5 245K",
+      "category": "CPU",
+      "region": "US",
+      "currency": "USD",
+      "price": 177.99,
+      "date": "2026-12-26",
+      "source": "bytesizeddeals.com price checker"
+    },
+    {
+      "model": "RTX 5080",
+      "category": "GPU",
+      "region": "DE",
+      "currency": "EUR",
+      "price": 1859,
+      "date": "2026-12-26",
+      "source": "hardwaredealz.com (Geizhals prices)"
+    },
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "BG",
+      "currency": "EUR",
+      "price": 1035,
+      "date": "2026-12-26",
+      "source": "pcbuild.bg (PNY Triple Fan)"
+    },
+    {
+      "model": "RTX 5090",
+      "category": "GPU",
+      "region": "BG",
+      "currency": "EUR",
+      "price": 9412,
+      "date": "2026-12-26",
+      "source": "pcbuild.bg (ASUS ROG Astral)"
+    },
+    {
+      "model": "RTX 5090",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 1297999,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking"
+    },
+    {
+      "model": "RTX 5080",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 312064,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking"
+    },
+    {
+      "model": "RTX 5070 Ti",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 233800,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking"
+    },
+    {
+      "model": "RTX 5070",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 147698,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking"
+    },
+    {
+      "model": "RTX 5060 Ti 16GB",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 143800,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking"
+    },
+    {
+      "model": "RTX 5060 Ti 8GB",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 89800,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking"
+    },
+    {
+      "model": "RX 9070 XT",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 159800,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking"
+    },
+    {
+      "model": "RX 9070",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 143500,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking"
+    },
+    {
+      "model": "RX 9060 XT 16GB",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 96800,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking"
+    },
+    {
+      "model": "RX 9060 XT 8GB",
+      "category": "GPU",
+      "region": "JP",
+      "currency": "JPY",
+      "price": 74800,
+      "date": "2026-12-25",
+      "source": "kakaku.com ranking"
+    }
+  ],
+  "sources": [
+    {
+      "title": "maxmybuild RAM prices",
+      "url": "https://www.maxmybuild.com/ram/prices"
+    },
+    {
+      "title": "bytesizeddeals CPU price checker",
+      "url": "https://bytesizeddeals.com/cpu/price-checker"
+    },
+    {
+      "title": "hardwaredealz RTX 5080",
+      "url": "https://www.hardwaredealz.com/hardware/gpu/nvidia-geforce-rtx-5080-16gb"
+    },
+    {
+      "title": "pcbuild.bg graphics cards",
+      "url": "https://pcbuild.bg/c-video-karti"
+    },
+    {
+      "title": "kakaku.com ranking",
+      "url": "https://kakaku.com/pc/videocard/ranking_0550/"
+    },
+    {
+      "title": "ComputerBase",
+      "url": "https://www.computerbase.de/news/betriebssysteme/steamos-3-10-spiele-laufen-auf-geforce-rtx-ohne-zusatztreiber.100971/"
+    },
+    {
+      "title": "HWBusters",
+      "url": "https://hwbusters.com/news/steamos-on-nvidia-hits-160-fps-with-built-in-drivers-but-installing-it-took-a-second-pc/"
+    },
+    {
+      "title": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/25/deep-dive-demand-and-policy-risks-mount-mapping-the-china-footprints-of-samsung-sk-hynix-and-micron"
+    },
+    {
+      "title": "TechTimes",
+      "url": "https://www.techtimes.com/articles/332816/20261221/memory-chip-contracts-under-strain-alibaba-bytedance-tencent-reportedly-seek-cuts.htm"
+    },
+    {
+      "title": "TrendForce press release",
+      "url": "https://trendforce.com/presscenter/news/20261224-13372.html"
+    },
+    {
+      "title": "EE Times Japan",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news040.html"
+    }
+  ]
+}
