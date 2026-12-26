@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:11:59Z",
+  "updated": "2026-12-26T12:11:52Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -11153,12 +11153,27 @@
       "history": []
     },
     "https://wccftech.com/amd-piledriver-cpus-like-the-fx-8370e-gain-up-to-6-5x-in-specific-tests-with-proposed-gcc-patches/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; a search found no second report of these GCC patches.",
-      "checked": "2026-12-24",
+      "verdict": "confirmed",
+      "note": "Phoronix, TechPowerUp and HWBusters report the proposed GCC patches; the 6.5x gain is one specific test loop.",
+      "checked": "2026-12-26",
       "first": "2026-12-24",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Phoronix: new GCC patches for AMD Bulldozer CPUs",
+          "url": "https://phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches"
+        },
+        {
+          "title": "TechPowerUp: up to 6.5x gains",
+          "url": "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-24",
+          "verdict": "rumor",
+          "note": "Only one source so far; a search found no second report of these GCC patches."
+        }
+      ]
     },
     "https://wccftech.com/anthropics-ai-agents-caught-cheating-hiding-evidence-even-their-ai-safety-monitors-are-lying-independent-study-finds/": {
       "verdict": "confirmed",
@@ -11564,6 +11579,62 @@
       "checked": "2026-12-26",
       "first": "2026-12-26",
       "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/wearables/heimliche-aufnahmen-gericht-zieht-metas-ki-brillen-aus-dem-verkehr.100980/": {
+      "verdict": "confirmed",
+      "note": "AP, SCMP and The Next Web report the Dutch court ban on sales of Meta smart glasses.",
+      "checked": "2026-12-26",
+      "first": "2026-12-26",
+      "sources": [
+        {
+          "title": "AP via CP24: Dutch court bans sales of Meta glasses",
+          "url": "https://www.cp24.com/news/world/2026/12/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns/"
+        },
+        {
+          "title": "The Next Web",
+          "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller": {
+      "verdict": "confirmed",
+      "note": "TechSpot also reports modders running Doom 3 at about 30 FPS on a Snapmaker 3D printer.",
+      "checked": "2026-12-26",
+      "first": "2026-12-26",
+      "sources": [
+        {
+          "title": "TechSpot: Doom 3 running on a 3D printer",
+          "url": "https://www.techspot.com/news/115078-modders-get-doom-3-running-30fps-3d-printer.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message": {
+      "verdict": "rumor",
+      "note": "Only one source so far; a search found no second report of this project.",
+      "checked": "2026-12-26",
+      "first": "2026-12-26",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware's own deals list; prices are not checked elsewhere.",
+      "checked": "2026-12-26",
+      "first": "2026-12-26",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals"
+        }
+      ],
       "history": []
     }
   }
