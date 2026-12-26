@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:11:00Z",
+  "updated": "2026-12-26T00:11:59Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
       "verdict": "confirmed",
@@ -9635,39 +9635,74 @@
       ]
     },
     "https://wccftech.com/system-integrators-begin-pushing-8-gb-ram-and-4-gb-gpus-in-sub-1000-pre-built-gaming-pcs/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-20",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-26",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://wccftech.com/hp-omen-max-refund-legion-pro-7/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-20",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-26",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://wccftech.com/corsair-adds-retention-springs-to-its-updated-nautilus-ii-rs-mounting-brackets/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-20",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-26",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://wccftech.com/hedgehogwsi-reduces-macos-gaming-input-lag-72-percent/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-20",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-26",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://wccftech.com/super-mario-galaxy-2-gets-a-native-pc-port-with-path-tracing-nvidia-dlss-ray-reconstruction-hdr-and-uncapped-fps/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-20",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-26",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://wccftech.com/red-dead-redemption-fan-spends-three-years-remastering-rockstars-classic-adding-volumetric-clouds-smarter-npcs-improved-graphics-and-more/": {
       "verdict": "confirmed",
@@ -9689,60 +9724,116 @@
       ]
     },
     "https://wccftech.com/god-of-war-laufey-1-most-pre-ordered-playstation-5-2027/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-20",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-26",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-20",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-26",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-20",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-26",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.computerbase.de/news/wirtschaft/website-von-retro-gamer-gehackt-angreifer-erbeutet-adressen-aber-keine-zahlungsmittel.100919/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-20",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-26",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.computerbase.de/news/apps/adobe-creative-cloud-photoshop-und-lightroom-lassen-generative-ki-abschalten.100918/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-20",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-26",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.computerbase.de/news/grafikkarten/physx-ohne-geforce-unhobblex-verteilt-physikeffekte-auf-bis-zu-32-cpu-threads.100914/": {
-      "verdict": "rumor",
-      "note": "Wccftech's PhysX CPU-bottleneck fix and this ComputerBase item cover the same developer tool; one origin, no independent confirmation.",
-      "checked": "2026-12-20",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-26",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Wccftech's PhysX CPU-bottleneck fix and this ComputerBase item cover the same developer tool; one origin, no independent confirmation."
+        }
+      ]
     },
     "https://www.computerbase.de/news/apps/sichere-verschluesselung-microsoft-forciert-umstieg-auf-post-quanten-kryptografie.100915/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-20",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-26",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.computerbase.de/news/netzpolitik/datendiebstahl-bei-mydealz-angreifer-erbeutet-e-mail-adressen-und-passwort-hashes.100913/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-20",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-26",
       "first": "2026-12-20",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.kitguru.net/peripherals/monitors/joao-silva/lg-unveils-brighter-45-inch-ultragear-gx9-oled-monitor/": {
       "verdict": "confirmed",
@@ -9998,7 +10089,7 @@
     "https://wccftech.com/intel-nova-lake-expected-to-have-eclk-exclusive-to-the-main-compute-tile/": {
       "verdict": "rumor",
       "note": "Single outlet so far; no independent second source found. Leaker claim.",
-      "checked": "2026-12-21",
+      "checked": "2026-12-26",
       "first": "2026-12-21",
       "sources": [],
       "history": []
@@ -10277,7 +10368,7 @@
     "https://wccftech.com/huawei-ascend-960-ai-chip-leak-vllm/": {
       "verdict": "rumor",
       "note": "Details read from vLLM source code; not announced by Huawei.",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "first": "2026-12-22",
       "sources": []
     },
@@ -11040,7 +11131,7 @@
     "https://wccftech.com/first-amd-medusa-point-ryzen-ai-500-laptop-listed-online-asus-zenbook-s16-2027/": {
       "verdict": "rumor",
       "note": "One online listing; a search found no second report or ASUS announcement.",
-      "checked": "2026-12-24",
+      "checked": "2026-12-26",
       "first": "2026-12-24",
       "sources": [],
       "history": []
@@ -11179,7 +11270,7 @@
     "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers": {
       "verdict": "rumor",
       "note": "Other outlets (The Next Web, Newsquawk) repeat one report by The Information; no independent confirmation.",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         {
@@ -11196,7 +11287,7 @@
     "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips": {
       "verdict": "rumor",
       "note": "Long-term memory contracts are widely reported, but the 7-year terms trace to one report.",
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         {
@@ -11240,17 +11331,27 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges": {
-      "verdict": "rumor",
-      "note": "The surge is widely reported (about 42% on the first day), but the 110% total was not found elsewhere.",
-      "checked": "2026-12-25",
+      "verdict": "confirmed",
+      "note": "Confirmed: Xerox shares more than doubled over a few days (the one-day jump was about 42%); StockAnalysis and 24/7 Wall St. report it.",
+      "checked": "2026-12-26",
       "first": "2026-12-25",
       "sources": [
         {
-          "title": "TechStartups: Xerox up 42%",
-          "url": "https://techstartups.com/2026/12/22/companies-are-reportedly-turning-back-to-paper-based-records-amid-ai-cyberattacks-sending-xerox-stock-up-42/"
+          "title": "StockAnalysis: Xerox shares more than double in five days",
+          "url": "https://stockanalysis.com/news/xerox-kodak-surge-cyberattack-paper-microfilm/"
+        },
+        {
+          "title": "24/7 Wall St.: Xerox stock is up 127% in 4 days",
+          "url": "https://247wallst.com/investing/2026/12/23/xerox-stock-is-up-127-in-4-days-as-ai-hackers-make-paper-cool-again/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-25",
+          "verdict": "rumor",
+          "note": "The surge is widely reported (about 42% on the first day), but the 110% total was not found elsewhere."
+        }
+      ]
     },
     "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver": {
       "verdict": "confirmed",
@@ -11414,6 +11515,54 @@
       "note": "Only one source so far: earlier reports cover the mod, but not version 0.7.0.",
       "checked": "2026-12-25",
       "first": "2026-12-25",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of this homemade system.",
+      "checked": "2026-12-26",
+      "first": "2026-12-26",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware's own review; its test results are not checked elsewhere.",
+      "checked": "2026-12-26",
+      "first": "2026-12-26",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/wccftechs-best-action-games-of-2026-open-world-new-ips-and-remakes-dominate-a-stacked-year/": {
+      "verdict": "rumor",
+      "note": "Wccftech's own opinion list; nothing to verify elsewhere.",
+      "checked": "2026-12-26",
+      "first": "2026-12-26",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/amd-ryzen-receive-performance-boost-on-linux-with-removal-of-67-lines-of-redundant-code/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: the article relies on a Phoronix report of the patch (Zen 1 to Zen 4 under a specific mitigation); no independent second report found.",
+      "checked": "2026-12-26",
+      "first": "2026-12-26",
+      "sources": [],
+      "history": []
+    },
+    "https://wccftech.com/claude-opus-5-5-gigabyte-oled-mod-path-of-exile-2/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of this monitor mod.",
+      "checked": "2026-12-26",
+      "first": "2026-12-26",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-25-win-an-nvidia-rtx-5070-ti/": {
+      "verdict": "rumor",
+      "note": "KitGuru's own giveaway; no second source expected.",
+      "checked": "2026-12-26",
+      "first": "2026-12-26",
       "sources": [],
       "history": []
     }
