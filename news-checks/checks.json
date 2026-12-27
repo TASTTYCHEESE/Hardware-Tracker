@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:15:21Z",
+  "updated": "2026-12-27T12:12:21Z",
   "items": {
     "https://wccftech.com/export-banned-nvidia-blackwell-b300-servers-openly-sold-china-3-4-million/": {
       "verdict": "unverified",
@@ -9868,17 +9868,32 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model": {
-      "verdict": "rumor",
-      "note": "OpenAI-AMD chip-design work (14% PPA gain) is reported elsewhere, but no second source found for the Voyager program or GPT-Ada model.",
-      "checked": "2026-12-22",
+      "verdict": "confirmed",
+      "note": "OpenAI announced Voyager and GPT-Ada on December 21; Digital Trends names AMD and Epic Games among the first collaborators.",
+      "checked": "2026-12-27",
       "first": "2026-12-22",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Digital Trends: GPT-Ada can build chips, robots and games",
+          "url": "https://digitaltrends.com/computing/gpt-ada-can-build-chips-robots-and-games-openai-just-wont-let-you-near-it"
+        },
+        {
+          "title": "TechNews: Introducing OpenAI Voyager",
+          "url": "https://technews.tw/2026/12/22/introducing-openai-voyager/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "OpenAI-AMD chip-design work (14% PPA gain) is reported elsewhere, but no second source found for the Voyager program or GPT-Ada model."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100": {
       "verdict": "rumor",
       "note": "Similar voltage-glitch unlock of the CMP 170HX is documented, but no second report of the A30X 56-to-112 SM mod found.",
-      "checked": "2026-12-22",
+      "checked": "2026-12-27",
       "first": "2026-12-22",
       "sources": [],
       "history": []
@@ -9981,7 +9996,7 @@
     "https://wccftech.com/modder-uses-5-raspberry-pi-to-double-nvidia-a30x-gpus-cuda-core-count-to-7168-unlocking-more-cores-than-an-a100/": {
       "verdict": "rumor",
       "note": "Only one source so far: Wccftech and Tom's Hardware both report the same modder's claim; no independent test.",
-      "checked": "2026-12-22",
+      "checked": "2026-12-27",
       "first": "2026-12-22",
       "sources": []
     },
@@ -10688,7 +10703,7 @@
     "https://www.computerbase.de/news/grafikkarten/hardware-hack-5-euro-raspberry-pi-verdoppelt-nvidias-cuda-kerne.100959/": {
       "verdict": "rumor",
       "note": "Same modder's claim that Tom's Hardware and Wccftech report; no independent test.",
-      "checked": "2026-12-24",
+      "checked": "2026-12-27",
       "first": "2026-12-24",
       "sources": [
         {
@@ -10849,7 +10864,7 @@
     "https://wccftech.com/first-amd-medusa-point-ryzen-ai-500-laptop-listed-online-asus-zenbook-s16-2027/": {
       "verdict": "rumor",
       "note": "One online listing; a search found no second report or ASUS announcement.",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "first": "2026-12-24",
       "sources": [],
       "history": []
@@ -10970,7 +10985,7 @@
     "https://www.computerbase.de/news/arbeitsspeicher/5-jahre-sind-nicht-genug-speicherhersteller-schliessen-langzeitvertraege-ueber-7-jahre-ab.100967/": {
       "verdict": "rumor",
       "note": "Multi-year memory supply contracts are widely reported, but a search found no second source for 7-year terms.",
-      "checked": "2026-12-25",
+      "checked": "2026-12-27",
       "first": "2026-12-24",
       "sources": [],
       "history": []
@@ -11020,7 +11035,7 @@
     "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips": {
       "verdict": "rumor",
       "note": "Long-term memory contracts are widely reported, but the 7-year terms trace to one report.",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "first": "2026-12-25",
       "sources": [
         {
@@ -11291,12 +11306,27 @@
       "history": []
     },
     "https://wccftech.com/amd-ryzen-receive-performance-boost-on-linux-with-removal-of-67-lines-of-redundant-code/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: the article relies on a Phoronix report of the patch (Zen 1 to Zen 4 under a specific mitigation); no independent second report found.",
-      "checked": "2026-12-26",
+      "verdict": "confirmed",
+      "note": "The patch is merged into the Linux 7.5 development tree (kernel commit 909bdfd52e61); Tom's Hardware and Phoronix report it. It applies to Zen 1 to Zen 4, and real-world gains are still unclear.",
+      "checked": "2026-12-27",
       "first": "2026-12-26",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Tom's Hardware: AMD Zen 1 to Zen 4 CPUs to get performance boost",
+          "url": "https://tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added"
+        },
+        {
+          "title": "Phoronix: 67 lines of code deleted in Linux 7.5",
+          "url": "https://phoronix.com/news/Linux-7.5-x86-mm"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "verdict": "rumor",
+          "note": "Only one source so far: the article relies on a Phoronix report of the patch (Zen 1 to Zen 4 under a specific mitigation); no independent second report found."
+        }
+      ]
     },
     "https://wccftech.com/claude-opus-5-5-gigabyte-oled-mod-path-of-exile-2/": {
       "verdict": "rumor",
@@ -11523,6 +11553,87 @@
         {
           "title": "KitGuru",
           "url": "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-26-win-a-huge-be-quiet-hardware-bundle/"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of this developer's project.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": []
+    },
+    "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks": {
+      "verdict": "rumor",
+      "note": "The developer's own claim; Wccftech and others repeat it, but nobody has tested the 60 FPS figure independently.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Wccftech: Indie dev showcases real-time neural path tracing at 60 FPS",
+          "url": "https://wccftech.com/indie-dev-showcases-real-time-neural-path-tracing-at-60-fps-on-an-rtx-4070-using-tiny-neural-networks/"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of DOS95.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/gaming/anyway-steckmodul-macht-den-game-boy-zum-mobilen-mp3-player.100986/": {
+      "verdict": "confirmed",
+      "note": "The anyway Game Boy music cartridge is reported independently by Sonicstate, Synthtopia and WinFuture.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Sonicstate: Music cartridge for Game Boy",
+          "url": "https://sonicstate.com/news/2026/12/22/music-cartridge-for-game-boy/"
+        },
+        {
+          "title": "Synthtopia: New cartridge turns your Game Boy into a portable music player",
+          "url": "https://www.synthtopia.com/content/2026/12/24/new-cartridge-turns-your-boy-new-into-a-portable-music-player/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/gaming/350-stunden-arbeit-fan-spendiert-dem-ersten-fallout-ein-hd-remaster.100983/": {
+      "verdict": "confirmed",
+      "note": "The fan-made Fallout HD remaster demo is reported elsewhere. The recommended RTX 3060 and the 350 hours of work were not checked.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "ixbt.games: Demo of the Fallout HD remaster released",
+          "url": "https://ixbt.games/en/news/2026/12/24/a-demo-of-the-fallout-hd-remaster-with-improved-graphics-has-been-released.html"
+        },
+        {
+          "title": "VGTimes: Fan remaster demo of the first Fallout",
+          "url": "https://vgtimes.ru/gaming-news/178657-na-pk-vyshla-demoversiya-fanatskogo-remastera-pervoy-fallout-s-uluchshennoy-grafikoy.html"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/gaming/skyrim-nanite-mod-verbessert-die-fernsicht-bei-the-elder-scrolls-v-skyrim.100985/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of this mod.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/betriebssysteme/windows-11-nativer-nvme-treiber-soll-ssds-um-bis-zu-34-prozent-beschleunigen.100984/": {
+      "verdict": "confirmed",
+      "note": "Microsoft's native NVMe driver is coming to Windows 11. The up to 34% figure (random reads) comes from Microsoft's Windows Server tests, not from Windows 11.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Tom's Hardware: Microsoft to bring native NVMe driver to Windows 11",
+          "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+        },
+        {
+          "title": "Windows Latest: native NVMe driver, 34% faster reads in Server tests",
+          "url": "https://windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests"
         }
       ]
     }
