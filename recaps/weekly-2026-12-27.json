@@ -483,20 +483,6 @@
       }
     },
     {
-      "category": "CPU",
-      "region": "UK",
-      "direction": "flat",
-      "change": "no data",
-      "note": "No UK CPU price data was read this week."
-    },
-    {
-      "category": "RAM",
-      "region": "UK",
-      "direction": "flat",
-      "change": "no data",
-      "note": "No UK memory price data was read this week."
-    },
-    {
       "category": "GPU",
       "region": "JP",
       "direction": "up",
@@ -519,13 +505,6 @@
       }
     },
     {
-      "category": "RAM",
-      "region": "JP",
-      "direction": "flat",
-      "change": "no data",
-      "note": "No Japanese memory price data was read this week."
-    },
-    {
       "category": "GPU",
       "region": "BG",
       "direction": "flat",
@@ -535,20 +514,6 @@
         "title": "pcbuild.bg",
         "url": "https://pcbuild.bg/c-video-karti"
       }
-    },
-    {
-      "category": "CPU",
-      "region": "BG",
-      "direction": "flat",
-      "change": "no data",
-      "note": "No Bulgarian CPU price data was read this week."
-    },
-    {
-      "category": "RAM",
-      "region": "BG",
-      "direction": "flat",
-      "change": "no data",
-      "note": "No Bulgarian memory price data was read this week."
     },
     {
       "category": "RAM",
