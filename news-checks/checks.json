@@ -1,379 +1,6 @@
 {
-  "updated": "2026-12-26T12:11:52Z",
+  "updated": "2026-12-27T00:15:21Z",
   "items": {
-    "https://www.kitguru.net/components/graphic-cards/joao-silva/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-at-4-8ghz/": {
-      "verdict": "confirmed",
-      "note": "Confirmed: 4,837 MHz on liquid nitrogen, revealed by AMD's Jack Huynh, with GPU-Z screenshots from Skatterbencher; Wccftech reports the same 4.837 GHz. The article calls the old record 4,789 MHz, but February's record was 4,769 MHz (Wccftech, TechSpot).",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "Wccftech: RX 9060 XT 4.769 GHz record (Feb 2026, previous record)",
-          "url": "https://wccftech.com/amd-breaks-gpu-frequency-overlocking-world-record-by-pushing-radeon-rx-9060-xt-to-4-769-ghz/"
-        },
-        {
-          "title": "TechSpot: RX 9060 XT 4,769 MHz record",
-          "url": "https://www.techspot.com/news/111422-300-radeon-rx-9060-xt-smashed-world-gpu.html"
-        }
-      ],
-      "history": []
-    },
-    "https://www.kitguru.net/channel/generaltech/matthew-wilson/thermal-grizzly-expands-enthusiast-toolkit-with-new-delid-heat-mate-and-tg-padmate/": {
-      "verdict": "confirmed",
-      "note": "TweakTown also reports the TG PadMate kit; Thermal Grizzly lists its tools on its own site.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "TweakTown: Thermal Grizzly introduces TG PadMate",
-          "url": "https://www.tweaktown.com/news/114731/thermal-grizzly-introduces-tgpadmate-kit-for-replacing-thermal-pads-on-graphics-cards-and-ssds/index.html"
-        },
-        {
-          "title": "Thermal Grizzly tools",
-          "url": "https://www.thermal-grizzly.com/en/products/tools"
-        }
-      ],
-      "history": []
-    },
-    "https://www.kitguru.net/peripherals/mouse/joao-silva/zowie-brings-8000hz-wireless-and-a-display-equipped-receiver-to-its-esports-mouse-lineup/": {
-      "verdict": "confirmed",
-      "note": "Confirmed: Zowie's own press release announces the EW mice with 8K wireless polling and a receiver with a display.",
-      "checked": "2026-11-27",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "ZOWIE press release: New EW version gaming mice",
-          "url": "https://zowie.benq.com/en-us/news/2026/zowie-ew-mice-press-release.html"
-        },
-        {
-          "title": "Funky Kit: ZOWIE announces EW version of its gaming mice with 8K polling rate",
-          "url": "https://www.funkykit.com/news/zowie-announces-ew-version-of-its-gaming-mice-with-8k-polling-rate"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "verdict": "rumor",
-          "note": "Only one source so far: no other report or Zowie page found yet."
-        }
-      ]
-    },
-    "https://www.kitguru.net/components/cooling/joao-silva/geometric-future-launches-colour-matched-psus-and-fans-for-themed-pc-builds/": {
-      "verdict": "confirmed",
-      "note": "Confirmed: TechPowerUp and eTeknix also report the Alpha series PSUs and Squama 3005 fans in matching colours.",
-      "checked": "2026-11-27",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "TechPowerUp: Geometric Future debuts a color-matching PSU and fan lineup",
-          "url": "https://www.techpowerup.com/355159/geometric-future-debuts-a-color-matching-psu-and-fan-lineup-alpha-series-and-squama-3005"
-        },
-        {
-          "title": "eTeknix: Geometric Future launches colourful PSU and fan series",
-          "url": "https://www.eteknix.com/geometric-future-launches-colourful-power-supply-and-fan-series/"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "verdict": "rumor",
-          "note": "Only one source so far."
-        }
-      ]
-    },
-    "https://wccftech.com/tsmc-plans-22-6-billion-chip-fab-with-2nm-tech-in-brazos-county-texas-with-construction-from-2027-to-2031-and-2099-jobs-filings-show/": {
-      "verdict": "confirmed",
-      "note": "Confirmed: TSMC applied for a Texas tax abatement for a US$22.6 billion fab in Brazos County (2nm and beyond, building 2027 to 2031), reported from the filing by the Taipei Times and TrendForce. It's a filing, not a final decision on the site.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "Taipei Times: TSMC applies for tax abatement for Texas fab",
-          "url": "https://taipeitimes.com/News/biz/archives/2026/11/26/2003868388"
-        },
-        {
-          "title": "TrendForce: TSMC reportedly eyes US$22.6B fab in Brazos County",
-          "url": "https://www.trendforce.com/news/2026/11/24/news-tsmc-reportedly-eyes-us22-6b-fab-for-2nm-and-beyond-in-brazos-county-texas-targeting-2031-completion/"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "verdict": "rumor",
-          "note": "Based on Texas filings; TSMC hasn't announced it, and other reports name different sites and amounts."
-        }
-      ]
-    },
-    "https://wccftech.com/nvidia-notifies-board-partners-of-20-30-reduction-in-gaming-gpu-supply/": {
-      "verdict": "unverified",
-      "note": "Unverified: still only one source after 5 days of follow-up. Still one source: everything traces back to one post on a Chinese distribution forum. KitGuru points out that the post is about supply for China, and it is unclear whether other regions are affected. Nvidia hasn't commented.",
-      "checked": "2026-12-03",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "TechPowerUp (January report, up to 20%)",
-          "url": "https://www.techpowerup.com/345244/nvidia-reportedly-cuts-aic-partner-gpu-supply-by-up-to-20"
-        },
-        {
-          "title": "VideoCardz: Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-          "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"
-        },
-        {
-          "title": "TechPowerUp: Nvidia cuts RTX 50-series supply, per reports",
-          "url": "https://www.techpowerup.com/355196/nvidia-cuts-rtx-50-series-supply-as-rtx-60-series-faces-possible-delay-per-reports"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-28",
-          "verdict": "rumor",
-          "note": "Still one source: everything traces back to one post on a Chinese distribution forum. KitGuru points out that the post is about supply for China, and it is unclear whether other regions are affected. Nvidia hasn't commented."
-        }
-      ]
-    },
-    "https://wccftech.com/nvidia-faces-booming-demand-despite-woes-as-b300-lead-times-reportedly-stretch-to-40-weeks-for-new-orders-gb300-buyers-now-face-14-to-26-weeks-says-report/": {
-      "verdict": "unverified",
-      "note": "Unverified: still only one source after 5 days of follow-up. Still one source: a single Taiwanese media report, repeated by other sites. Nvidia hasn't confirmed lead times.",
-      "checked": "2026-12-03",
-      "first": "2026-11-26",
-      "sources": [],
-      "history": [
-        {
-          "date": "2026-11-28",
-          "verdict": "rumor",
-          "note": "Still one source: a single Taiwanese media report, repeated by other sites. Nvidia hasn't confirmed lead times."
-        }
-      ]
-    },
-    "https://wccftech.com/intel-core-ultra-9-4970k-bfc-reportedly-gets-5-5-ghz-turbo-clock-alongside-144-mb-llc-cache/": {
-      "verdict": "unverified",
-      "note": "Unverified: still only one source after 5 days of follow-up. A leak, not an Intel announcement. Tom's Hardware, TechPowerUp and Notebookcheck report the same leaked spec list (up to 5.5 GHz, 144 MB cache, February 2027), so the leak is real, but the specs aren't confirmed.",
-      "checked": "2026-12-03",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "Tom's Hardware (October leak)",
-          "url": "https://www.tomshardware.com/pc-components/cpus/rumored-intel-nova-lake-table-lists-three-bfc-chips-with-up-to-144mb-of-l3-next-gen-cpu-lineup-takes-shape-with-up-to-28-cores-in-core-ultra-9-4970k-bfc"
-        },
-        {
-          "title": "Tom's Hardware: 7 Nova Lake-S CPUs detailed in new leak",
-          "url": "https://www.tomshardware.com/pc-components/cpus/7-new-intel-nova-lake-s-core-ultra-4000-series-cpus-detailed-in-new-leak-lineup-includes-5-5ghz-ultra-9-4970k-bfc-ahead-of-the-expected-february-2027-release"
-        },
-        {
-          "title": "TechPowerUp: Core Ultra 4000 Nova Lake-S preliminary specs leaked",
-          "url": "https://www.techpowerup.com/355195/intel-core-ultra-4000-nova-lake-s-preliminary-specs-leaked"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-28",
-          "verdict": "rumor",
-          "note": "A leak, not an Intel announcement. Tom's Hardware, TechPowerUp and Notebookcheck report the same leaked spec list (up to 5.5 GHz, 144 MB cache, February 2027), so the leak is real, but the specs aren't confirmed."
-        }
-      ]
-    },
-    "https://wccftech.com/nvidia-rtx-5070s-cheapest-listing-in-japan-climbs-44-in-four-months/": {
-      "verdict": "unverified",
-      "note": "Unverified: still only one source after 5 days of follow-up. Only one report so far.",
-      "checked": "2026-12-03",
-      "first": "2026-11-26",
-      "sources": [],
-      "history": [
-        {
-          "date": "2026-11-28",
-          "verdict": "rumor",
-          "note": "Only one report so far."
-        }
-      ]
-    },
-    "https://wccftech.com/your-chrome-extensions-could-be-silently-wearing-out-your-ssd-adobe-acrobat-extension-implicated-in-over-300gb-of-write-activity-in-just-three-days/": {
-      "verdict": "unverified",
-      "note": "Unverified: still only one source after 5 days of follow-up. Still one source: one user's measurement, repeated by other sites. Adobe hasn't commented and no outlet has reproduced it.",
-      "checked": "2026-12-03",
-      "first": "2026-11-26",
-      "sources": [],
-      "history": [
-        {
-          "date": "2026-11-28",
-          "verdict": "rumor",
-          "note": "Still one source: one user's measurement, repeated by other sites. Adobe hasn't commented and no outlet has reproduced it."
-        }
-      ]
-    },
-    "https://www.computerbase.de/news/arbeitsspeicher/sk-hynix-3d-dram-soll-bis-2031-mit-100-layern-in-serie-gehen.100524/": {
-      "verdict": "confirmed",
-      "note": "Confirmed as SK hynix's target: TheElec and DigiTimes report the plan for about 100-layer 3D DRAM in mass production around 2031. It's a plan, not a product.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "TheElec: SK hynix targets 100-layer 3D DRAM production within five years",
-          "url": "https://www.thelec.net/news/articleView.html?idxno=15925"
-        },
-        {
-          "title": "DigiTimes: SK Hynix eyes 100-layer 3D DRAM production by 2031",
-          "url": "https://www.digitimes.com/news/a20261126VL216/dram-sk-hynix-3d-production-manufacturing.html"
-        }
-      ],
-      "history": []
-    },
-    "https://www.computerbase.de/news/wirtschaft/mitarbeiterkonto-kompromittiert-angreifer-gelangen-bei-1password-an-kundendaten-und-quellcode.100526/": {
-      "verdict": "confirmed",
-      "note": "Confirmed by 1Password: an attacker used an employee's GitHub account and took customer records and internal source code. BleepingComputer and SecurityWeek report the same.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "1Password: update on a security incident",
-          "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
-        },
-        {
-          "title": "BleepingComputer: 1Password customer data stolen after employee GitHub account breach",
-          "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/"
-        }
-      ],
-      "history": []
-    },
-    "https://www.computerbase.de/news/prozessoren/intel-core-ultra-4000-bfc-geruechte-melden-start-mit-nur-max-5-5-ghz-im-februar-2027.100515/": {
-      "verdict": "unverified",
-      "note": "Unverified: still only one source after 5 days of follow-up. A leak, as the headline says. Several outlets report the same leaked list; Intel hasn't announced specs or a date.",
-      "checked": "2026-12-03",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "Tom's Hardware: 7 Nova Lake-S CPUs detailed in new leak",
-          "url": "https://www.tomshardware.com/pc-components/cpus/7-new-intel-nova-lake-s-core-ultra-4000-series-cpus-detailed-in-new-leak-lineup-includes-5-5ghz-ultra-9-4970k-bfc-ahead-of-the-expected-february-2027-release"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-28",
-          "verdict": "rumor",
-          "note": "A leak, as the headline says. Several outlets report the same leaked list; Intel hasn't announced specs or a date."
-        }
-      ]
-    },
-    "https://www.computerbase.de/news/apps/3dmark-cpu-rumble-neuer-benchmark-misst-cpu-leistung-in-spielen.100521/": {
-      "verdict": "confirmed",
-      "note": "Confirmed by UL. Note it's a benchmark for Android and iOS phones and tablets, not for PCs.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "UL: Announcing 3DMark CPU Rumble",
-          "url": "https://benchmarks.ul.com/news/announcing-cpu-rumble"
-        },
-        {
-          "title": "VideoCardz: 3DMark launches CPU Rumble for Android and iOS",
-          "url": "https://videocardz.com/newz/3dmark-launches-cpu-rumble-a-new-gaming-cpu-benchmark-for-android-and-ios"
-        }
-      ],
-      "history": []
-    },
-    "https://www.computerbase.de/news/storage/xl-flash-gen-3-kioxias-spezial-nand-beschleunigt-lesezugriffe-auf-3-mikrosekunden.100516/": {
-      "verdict": "confirmed",
-      "note": "Confirmed by Kioxia's announcement: XL-FLASH Gen 3 with about 3 µs read latency, shown at the KIOXIA Forum. igor'sLAB and Guru3D report the same.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "igor'sLAB: Kioxia XL-FLASH Gen 3, 3 µs latency",
-          "url": "https://www.igorslab.de/en/kioxia-third-generation-xl-flash-3-microsecond-read-latency-70-percent-higher-bit-density/"
-        },
-        {
-          "title": "Guru3D: Kioxia previews XL-FLASH Gen 3",
-          "url": "https://www.guru3d.com/story/kioxia-previews-xlflash-gen-3-as-a-lowlatency-memory-tier-between-dram-and-ssds/"
-        }
-      ],
-      "history": []
-    },
-    "https://www.computerbase.de/news/grafikkarten/geforce-rtx-5090-mehr-ware-senkt-preise-im-handel-unter-8-000-euro.100509/": {
-      "verdict": "confirmed",
-      "note": "Confirmed: GameStar's price comparison also shows RTX 5090 prices in Germany falling. The cheapest cards are still far above the €2,099 launch price.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "GameStar: RTX 5090 wird günstiger",
-          "url": "https://www.gamestar.de/artikel/rtx-5090-preis-sinkt-grafikkarten-preisvergleich,3463873.html"
-        }
-      ],
-      "history": []
-    },
-    "https://www.tomshardware.com/pc-components/cooling/new-delidding-tool-helps-you-bake-your-cpu-in-the-oven-to-remove-heatspreader-delid-heat-mate-complements-delid-die-mate-reducing-mechanical-stress-on-the-cpu": {
-      "verdict": "confirmed",
-      "note": "Thermal Grizzly's Delid-Heat-Mate is real: an oven tray that heats the CPU upside down until the indium solder melts, reported by TechPowerUp and Wccftech from Thermal Grizzly's launch.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "TechPowerUp: Thermal Grizzly Launches Delid Heat Mate",
-          "url": "https://www.techpowerup.com/355224/thermal-grizzly-launches-delid-heat-mate-for-lower-risk-diy-cpu-delidding"
-        },
-        {
-          "title": "Wccftech: Thermal Grizzly launches Delid-Heat-Mate",
-          "url": "https://wccftech.com/thermal-grizzly-launches-delid-heat-mate/"
-        }
-      ],
-      "history": []
-    },
-    "https://www.tomshardware.com/tech-industry/photonics/inside-the-indium-phosphide-squeeze-and-the-optical-boom-inp-remains-tightly-constrained-as-the-demand-from-ai-puts-the-entire-supply-chain-under-pressure": {
-      "verdict": "confirmed",
-      "note": "The indium phosphide shortage for AI optical parts is also reported by TrendForce, and Lumentum's CEO has warned about it.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "TrendForce: InP shortage emerges as AI optical interconnect bottleneck",
-          "url": "https://www.trendforce.com/news/2026/08/06/news-inp-shortage-emerges-as-ai-optical-interconnect-bottleneck/"
-        }
-      ],
-      "history": []
-    },
-    "https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license": {
-      "verdict": "confirmed",
-      "note": "Confirmed by two separate reports: the Financial Times and, separately, the Wall Street Journal (cited by TechCrunch) both say Nvidia told partners such as Dell and Super Micro to pause server shipments to four Southeast Asian countries. Nvidia hasn't commented publicly.",
-      "checked": "2026-11-27",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "Benzinga: Nvidia pauses server shipments to 4 Southeast Asian nations (report)",
-          "url": "https://www.benzinga.com/markets/tech/26/11/63661506/nvidia-pauses-server-shipments-to-4-southeast-asian-nations-as-us-tightens-china-ai-chip-controls-report"
-        },
-        {
-          "title": "US News (Reuters): Nvidia halts server shipments to four Southeast Asian countries, FT reports",
-          "url": "https://www.usnews.com/news/top-news/articles/2026-11-26/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports"
-        },
-        {
-          "title": "TechCrunch (citing the Wall Street Journal): Nvidia hits pause on chip shipments to Southeast Asia",
-          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "verdict": "rumor",
-          "note": "Widely repeated, but all of it traces back to one Financial Times report. Nvidia and the US Commerce Department haven't confirmed it yet."
-        }
-      ]
-    },
-    "https://www.tomshardware.com/tech-industry/big-tech/dennys-touts-renewed-support-for-nvidia-ceo-jensen-huang-following-reinstatement-says-some-things-you-just-dont-take-off-the-menu": {
-      "verdict": "confirmed",
-      "note": "Denny's posted the statement welcoming Jensen Huang back as Nvidia CEO, reported by CNBC and Kotaku.",
-      "checked": "2026-11-26",
-      "first": "2026-11-26",
-      "sources": [
-        {
-          "title": "CNBC: Denny's welcomes Jensen Huang back as Nvidia CEO",
-          "url": "https://www.cnbc.com/2026/11/26/dennys-jensen-huang-nvidia.html"
-        },
-        {
-          "title": "Kotaku: Denny's posts statement celebrating Jensen Huang's return",
-          "url": "https://kotaku.com/dennys-posts-statement-celebrating-jensen-huangs-return-as-nvidia-ceo-some-things-you-just-dont-take-off-the-menu-2001000521"
-        }
-      ],
-      "history": []
-    },
     "https://wccftech.com/export-banned-nvidia-blackwell-b300-servers-openly-sold-china-3-4-million/": {
       "verdict": "unverified",
       "note": "Unverified: still only one source after 5 days of follow-up. Repeated by Tom's Hardware and others, but all of them trace back to the same report of Shenzhen sellers. Nvidia hasn't confirmed it.",
@@ -9891,25 +9518,46 @@
       ]
     },
     "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.tomshardware.com/3d-printing/axiloop-mc8-hands-on-usd1-499-eight-tool-klipper-3d-printer-undercuts-bambu-labs-h3c-by-usd1-000": {
-      "verdict": "rumor",
-      "note": "Hands-on of an early alpha unit; price and specs from the Kickstarter, no second outlet found.",
-      "checked": "2026-12-21",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Hands-on of an early alpha unit; price and specs from the Kickstarter, no second outlet found."
+        }
+      ]
     },
     "https://wccftech.com/used-rtx-4090-furmark-trap-memtest-vulkan/": {
-      "verdict": "rumor",
-      "note": "One buyer's account; Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "One buyer's account; Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.kitguru.net/peripherals/monitors/joao-silva/msi-reveals-triple-mode-qd-oled-monitors-ahead-of-ces-2027/": {
       "verdict": "confirmed",
@@ -9958,32 +9606,60 @@
       ]
     },
     "https://www.kitguru.net/peripherals/keyboards/joao-silva/8bitdo-unveils-gamecube-inspired-retro-68he-keyboard/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.kitguru.net/components/cases/joao-silva/lian-li-tidies-up-o11-vision-compact-builds-with-new-stealth-kits/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.kitguru.net/components/cooling/joao-silva/origin-code-enters-pc-cooling-with-vector-120-fan-and-stella-360-aio/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.kitguru.net/components/cooling/joao-silva/esgaming-unveils-torrent-pro-aio-cooler-series/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking": {
       "verdict": "confirmed",
@@ -10030,12 +9706,18 @@
       "history": []
     },
     "https://www.tomshardware.com/software/windows/modder-gets-windows-xp-and-longhorn-running-on-an-emulated-40-mhz-intel-386-install-took-12-hours-and-the-os-still-detects-the-1985-cpu": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://wccftech.com/amd-board-partners-reportedly-put-a-hold-on-radeon-rx-9000-series-price-hike-temporarily/": {
       "verdict": "confirmed",
@@ -10055,52 +9737,88 @@
       "history": []
     },
     "https://wccftech.com/review/klevv-cras-v-rgb-32-gb-ddr5-6000-cl28-memory-review/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://wccftech.com/mit-study-ai-data-center-pollution-19x-colossus-2/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://wccftech.com/how-to/how-to-check-and-stop-nvidia-drivers-from-excessively-writing-to-your-ssd/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://wccftech.com/japanese-retailer-surprises-customers-by-dropping-radeon-rx-9060-xt-16-gb-to-just-246/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://wccftech.com/intel-nova-lake-expected-to-have-eclk-exclusive-to-the-main-compute-tile/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found. Leaker claim.",
-      "checked": "2026-12-26",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-26",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found. Leaker claim."
+        }
+      ]
     },
     "https://www.computerbase.de/news/storage/50-tbyte-in-cloud-geiselhaft-fernsehsender-muss-fuer-seine-eigenen-daten-vor-gericht.100924/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-21",
+      "verdict": "unverified",
+      "note": "Still only one source after 5 days.",
+      "checked": "2026-12-27",
       "first": "2026-12-21",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-21",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.computerbase.de/news/grafikkarten/752-watt-phantomverbrauch-entwickler-befreit-geforce-gpus-aus-der-210-mhz-falle.100923/": {
       "verdict": "confirmed",
@@ -11386,12 +11104,27 @@
       "history": []
     },
     "https://www.kitguru.net/peripherals/monitors/joao-silva/aoc-unveils-new-agon-pro-gaming-monitor-with-native-620hz-refresh-rate/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of this 620Hz model.",
-      "checked": "2026-12-25",
+      "verdict": "confirmed",
+      "note": "Confirmed: PCVenus separately reports AOC's 620Hz AGON AGP257FK6, announced December 21; it does not say whether 620Hz is native.",
+      "checked": "2026-12-27",
       "first": "2026-12-25",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "KitGuru",
+          "url": "https://www.kitguru.net/peripherals/monitors/joao-silva/aoc-unveils-new-agon-pro-gaming-monitor-with-native-620hz-refresh-rate/"
+        },
+        {
+          "title": "PCVenus",
+          "url": "https://pcvenus.com/aoc-announced-agon-agp257fk6-with-620hz-fast-ips-display/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report of this 620Hz model."
+        }
+      ]
     },
     "https://www.kitguru.net/gaming/joao-silva/hollow-knight-silksongs-next-free-expansion-steelslayer-launches-in-2027/": {
       "verdict": "rumor",
@@ -11636,6 +11369,162 @@
         }
       ],
       "history": []
+    },
+    "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware's own deal post; the price is not checked elsewhere.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card": {
+      "verdict": "rumor",
+      "note": "Only one source read so far: another listing of the bracket turned up in search but could not be opened.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware's own review; its test results are not checked elsewhere.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware's own deal post; the price is not checked elsewhere.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount"
+        }
+      ]
+    },
+    "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75/": {
+      "verdict": "rumor",
+      "note": "An estimate by one site, Boiling Steam, from Steam sales rankings (not Valve figures); other coverage repeats it. The article's body says 79%.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75/"
+        }
+      ]
+    },
+    "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p/"
+        }
+      ]
+    },
+    "https://wccftech.com/claude-ai-16-combat-shortcuts-final-fantasy-vii-rebirth-shader-injector-3-0-remasters/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/claude-ai-16-combat-shortcuts-final-fantasy-vii-rebirth-shader-injector-3-0-remasters/"
+        }
+      ]
+    },
+    "https://wccftech.com/overclocker-pushes-ryzen-5-3500x-to-4825-mhz-on-asrock-b450-pro4/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/overclocker-pushes-ryzen-5-3500x-to-4825-mhz-on-asrock-b450-pro4/"
+        }
+      ]
+    },
+    "https://wccftech.com/skyrim-path-tracing-mod-rtx-5080-dlss-performance/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/skyrim-path-tracing-mod-rtx-5080-dlss-performance/"
+        }
+      ]
+    },
+    "https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/"
+        }
+      ]
+    },
+    "https://wccftech.com/razer-blade-18-cooling-mod-custom-waterloop-drops-gpu-temps-30c/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/razer-blade-18-cooling-mod-custom-waterloop-drops-gpu-temps-30c/"
+        }
+      ]
+    },
+    "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-26-win-a-huge-be-quiet-hardware-bundle/": {
+      "verdict": "rumor",
+      "note": "KitGuru's own giveaway; no second source expected.",
+      "checked": "2026-12-27",
+      "first": "2026-12-27",
+      "sources": [
+        {
+          "title": "KitGuru",
+          "url": "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-26-win-a-huge-be-quiet-hardware-bundle/"
+        }
+      ]
     }
   }
 }
