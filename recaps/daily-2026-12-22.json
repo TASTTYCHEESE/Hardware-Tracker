@@ -15,7 +15,7 @@
     {
      "headline": "AMD board partners reportedly hold Radeon RX 9000 price rises until January",
      "detail": "A Chinese supply-chain report (ChannelGate), relayed by Wccftech and others, says partners are pausing further RX 9000 increases for now and expect larger ones in January 2027 as GDDR6 costs climb. AMD has not commented. The outlets all trace to supply-chain reporting.",
-     "status": "rumor",
+     "status": "unverified",
      "sources": [
       {
        "title": "The FPS Review",
@@ -25,7 +25,12 @@
        "title": "Guru3D",
        "url": "https://guru3d.com/story/amd-radeon-rx-9000-price-increases-reportedly-delayed-until-january-2027"
       }
-     ]
+     ],
+     "update": {
+      "date": "2026-12-27",
+      "from": "rumor",
+      "note": "After 5 days every report of the pause and the January increases still traces to supply-chain reporting; AMD has not confirmed it. We stop following it."
+     }
     }
    ]
   },
