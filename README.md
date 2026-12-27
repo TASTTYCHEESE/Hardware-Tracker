@@ -9,7 +9,7 @@ Runs on Windows, Mac and Linux, on Android as an app, and on iPhone (or any brow
 | --- | --- |
 | **iPhone / iPad** | Open the web app **[tasttycheese.github.io/Hardware-Tracker](https://tasttycheese.github.io/Hardware-Tracker/)** in Safari, then Share → **Add to Home Screen** |
 | **Android** | `HardwareTracker-<version>-android.apk` from the [latest release](https://github.com/TASTTYCHEESE/Hardware-Tracker/releases/latest) (or use the [web app](https://tasttycheese.github.io/Hardware-Tracker/)) |
-| **Windows** | `HardwareTracker-Setup-<version>.exe` from the [latest release](https://github.com/TASTTYCHEESE/Hardware-Tracker/releases/latest) |
+| **Windows** | `HardwareTracker-Setup-<version>.exe` from the [latest release](https://github.com/TASTTYCHEESE/Hardware-Tracker/releases/latest). Windows shows a warning first: [how to install](#install-windows) |
 | **Mac** | `HardwareTracker-<version>-mac-arm64.dmg` (Apple Silicon) or `-mac-x64.dmg` (Intel) from the [latest release](https://github.com/TASTTYCHEESE/Hardware-Tracker/releases/latest) |
 | **Linux** | `HardwareTracker-<version>-linux-x86_64.AppImage` or `.deb` from the [latest release](https://github.com/TASTTYCHEESE/Hardware-Tracker/releases/latest) |
 | **Any browser** | [tasttycheese.github.io/Hardware-Tracker](https://tasttycheese.github.io/Hardware-Tracker/) |
@@ -30,9 +30,29 @@ Setup details for each one are further down.
 
 ## Install (Windows)
 
-1. Download `HardwareTracker-Setup-<version>.exe` from the [latest release](https://github.com/TASTTYCHEESE/Hardware-Tracker/releases/latest) and run it (installs for your user, no admin needed). It updates itself from then on.
-2. Windows SmartScreen may warn because the app isn't code-signed yet: click **More info → Run anyway**.
-3. New daily and weekly recaps download automatically every hour from `recaps/` in this repo. They're stored in `Documents\Hardware Tracker`.
+1. Download `HardwareTracker-Setup-<version>.exe` from the [latest release](https://github.com/TASTTYCHEESE/Hardware-Tracker/releases/latest). If your browser says the file "isn't commonly downloaded", keep it. In Microsoft Edge: open the downloads list (Ctrl+J), click **…** next to the file, then **Keep → Show more → Keep anyway**.
+2. Open the file. When the blue **"Windows protected your PC"** window appears, click **More info**, then **Run anyway**. The next section explains why it appears.
+3. The app installs for your Windows user only, no admin password needed. From then on it updates itself.
+
+New daily and weekly recaps download automatically every hour from `recaps/` in this repo. They're stored in `Documents\Hardware Tracker`.
+
+### Why does Windows warn me? Is it safe?
+
+Windows shows the blue window for every app it doesn't know yet. It means "not many people have downloaded this file, and it isn't signed with a paid certificate". It doesn't mean that a virus was found. This is a free hobby project without such a certificate, and for unsigned apps Windows [starts from zero with every new version](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
+
+You don't have to take our word for it:
+
+- **The code is public.** Everything the app does is in this repository.
+- **The download is built from that code by GitHub**, not on someone's own PC. You can see the builds under [Actions](https://github.com/TASTTYCHEESE/Hardware-Tracker/actions/workflows/release.yml).
+- **You can check that your file is the original.** The release page shows a SHA-256 code next to each file. Open PowerShell, run `Get-FileHash` followed by the file's path, and compare the two codes.
+- **You can scan it** with your own antivirus or on [VirusTotal](https://www.virustotal.com/) before you open it.
+
+When you should stop:
+
+- You got the file from anywhere else. Only download the app from this GitHub page.
+- The window is red, or your antivirus names an actual virus. Don't click past it: [open an issue](https://github.com/TASTTYCHEESE/Hardware-Tracker/issues) and tell us what it said.
+
+**No "Run anyway" button?** Then Windows 11's Smart App Control is blocking the app, and it [can't make an exception for one app](https://support.microsoft.com/windows/smart-app-control-faq-285ea03d-fa88-4d56-882e-6698afdb7003). Leave it on and use the [web app](https://tasttycheese.github.io/Hardware-Tracker/) instead, it needs no installation.
 
 ## Install (Mac)
 
