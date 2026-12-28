@@ -1,0 +1,509 @@
+{
+ "id": "daily-2026-12-28",
+ "type": "daily",
+ "date": "2026-12-28",
+ "title": "Chip export bill to become law unsigned; SK hynix starts HBM4E production",
+ "summary": "Trump reversed himself and will let the China AI chip export bill become law on 1 January without signing it. SK hynix says 8-high HBM4E is in mass production. It was otherwise a quiet weekend, with no price drop of 10% or more.",
+ "takeaways": [
+  "No price alert today: nothing we could compare fell 10% or more.",
+  "The German RTX 5080 still starts at EUR 1,859, and the Bulgarian RTX 5070 at EUR 1,035.",
+  "If you use the Nvidia App overlay, keep an eye on SSD writes; the bug is reported by one user so far.",
+  "US RTX 5070 Ti and RTX 5090 prices were not updated: the price page we could read today was an old copy."
+ ],
+ "sections": [
+  {
+   "category": "GPU",
+   "items": [
+    {
+     "headline": "Nvidia App bug reportedly writes about 30 GB to SSDs at a time",
+     "detail": "A user found that the overlay in Nvidia App 11.0.9.603 can rebuild its gallery index after a boot or wake, writing about 30 GB each time. The reported workaround is to make a short video clip the last capture before closing the overlay. We saw no reply from Nvidia; all of this traces to one user's report.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "TechSpot",
+       "url": "https://www.techspot.com/news/115107-nvidia-app-bug-reportedly-hammering-ssds-gigabytes-needless.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "CPU",
+   "items": [
+    {
+     "headline": "Linux patch speeds up memory freeing on Zen 1 to Zen 4 Ryzen chips",
+     "detail": "A change that removes 67 lines of code freed memory up to 8% faster in early testing in a virtual machine on Zen 4, and about 6% for normal application memory. It is expected in Linux 7.5 around late February. It is not an 8% speedup for the whole PC; Zen 5 is unaffected.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TechSpot",
+       "url": "https://www.techspot.com/news/115116-linux-gives-older-ryzen-chips-speed-boost-removing.html"
+      },
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/amd-ryzen-receive-performance-boost-on-linux-with-removal-of-67-lines-of-redundant-code/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "RAM",
+   "items": [
+    {
+     "headline": "SK hynix starts mass production of 8-high HBM4E",
+     "detail": "The first version is a 32 GB stack on 1c DRAM with more than 16 Gbps per pin and over 20% better power efficiency than HBM4 (company figures). SK hynix says customer demand is moving to 8-high; the 48 GB 12-high version has been sampling since June. Korean reports link the shift to changed Nvidia requirements, which is not confirmed.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TrendForce, citing SK hynix's press release",
+       "url": "https://www.trendforce.com/news/2026/12/28/news-sk-hynix-hits-hbm4e-mass-production-milestone-betting-on-8-high-over-12-high-as-nvidia-demand-reportedly-shifts/"
+      },
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Industry",
+   "items": [
+    {
+     "headline": "Trump will not sign the China AI chip export bill but will let it become law on 1 January",
+     "detail": "In a reversal of his 24 December statement, Trump said on 27 December that he will neither sign nor veto the bill, which he called \"bad and dangerous\". It becomes law without his signature on 1 January. It effectively bars exports of Nvidia's B200 and B300 and comparable AMD chips to China-linked companies.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "NBC News",
+       "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+      },
+      {
+       "title": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/"
+      },
+      {
+       "title": "TrendForce",
+       "url": "https://www.trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1/"
+      }
+     ]
+    },
+    {
+     "headline": "ASUS, Acer and MSI inventories reportedly up about 140% in a year",
+     "detail": "TechNews figures, repeated by TrendForce, put the three companies' combined stock at NT$645.4 billion at the end of Q3, with ASUS alone up 189%. The reports tie it to component stockpiling and weak PC demand. We did not check the company filings.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "TrendForce",
+       "url": "https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/"
+      },
+      {
+       "title": "TechNews (Chinese)",
+       "url": "https://technews.tw/2026/12/24/asus-acer-msi-pc-inventory-level/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "trends": [],
+ "alerts": [],
+ "prices": [
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 7699,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1859,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1499,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 899.99,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 848,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 523.9,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 500.9,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 990.9,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 920,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 687.9,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "Arc B580",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 435,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 1035,
+   "date": "2026-12-27",
+   "source": "pcbuild.bg (PNY Triple Fan)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 9412,
+   "date": "2026-12-27",
+   "source": "pcbuild.bg (ASUS ROG Astral)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 1297999,
+   "date": "2026-12-27",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 311145,
+   "date": "2026-12-27",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 233800,
+   "date": "2026-12-27",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 147800,
+   "date": "2026-12-27",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 143800,
+   "date": "2026-12-27",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 159800,
+   "date": "2026-12-27",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 131000,
+   "date": "2026-12-27",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 96800,
+   "date": "2026-12-27",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "DDR5-6000 2x16GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 469.99,
+   "date": "2026-12-26",
+   "source": "maxmybuild.com tracker"
+  },
+  {
+   "model": "DDR5-6400 2x16GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 469.99,
+   "date": "2026-12-26",
+   "source": "maxmybuild.com tracker"
+  },
+  {
+   "model": "DDR5-5600 2x16GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 474.99,
+   "date": "2026-12-26",
+   "source": "maxmybuild.com tracker"
+  },
+  {
+   "model": "DDR5-5600 2x32GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 999.99,
+   "date": "2026-12-26",
+   "source": "maxmybuild.com tracker"
+  },
+  {
+   "model": "DDR4-3200 2x16GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 183.99,
+   "date": "2026-12-26",
+   "source": "maxmybuild.com tracker"
+  },
+  {
+   "model": "Ryzen 9 9950X3D2",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 899.99,
+   "date": "2026-12-27",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 624,
+   "date": "2026-12-28",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9850X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 454,
+   "date": "2026-12-28",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 444,
+   "date": "2026-12-28",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 499,
+   "date": "2026-12-28",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9900X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 369,
+   "date": "2026-12-28",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9700X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 282.45,
+   "date": "2026-12-27",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 5 9600X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 181.65,
+   "date": "2026-12-28",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 7800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 348,
+   "date": "2026-12-28",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 7 270K Plus",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 299.99,
+   "date": "2026-12-28",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 5 245K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 177.99,
+   "date": "2026-12-27",
+   "source": "bytesizeddeals.com price checker"
+  }
+ ],
+ "sources": [
+  {
+   "title": "TechSpot",
+   "url": "https://www.techspot.com/news/115107-nvidia-app-bug-reportedly-hammering-ssds-gigabytes-needless.html"
+  },
+  {
+   "title": "TechSpot",
+   "url": "https://www.techspot.com/news/115116-linux-gives-older-ryzen-chips-speed-boost-removing.html"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/amd-ryzen-receive-performance-boost-on-linux-with-removal-of-67-lines-of-redundant-code/"
+  },
+  {
+   "title": "TrendForce, citing SK hynix's press release",
+   "url": "https://www.trendforce.com/news/2026/12/28/news-sk-hynix-hits-hbm4e-mass-production-milestone-betting-on-8-high-over-12-high-as-nvidia-demand-reportedly-shifts/"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps/"
+  },
+  {
+   "title": "NBC News",
+   "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+  },
+  {
+   "title": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/"
+  },
+  {
+   "title": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1/"
+  },
+  {
+   "title": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand/"
+  },
+  {
+   "title": "TechNews (Chinese)",
+   "url": "https://technews.tw/2026/12/24/asus-acer-msi-pc-inventory-level/"
+  },
+  {
+   "title": "hoteudeals.com GPU prices",
+   "url": "https://hoteudeals.com/hardware/gpu"
+  },
+  {
+   "title": "pcbuild.bg",
+   "url": "https://pcbuild.bg/c-video-karti"
+  },
+  {
+   "title": "kakaku.com ranking",
+   "url": "https://kakaku.com/pc/videocard/ranking_0550/"
+  },
+  {
+   "title": "maxmybuild.com RAM prices",
+   "url": "https://maxmybuild.com/ram/prices"
+  },
+  {
+   "title": "bytesizeddeals CPU price checker",
+   "url": "https://bytesizeddeals.com/cpu/price-checker"
+  }
+ ]
+}
