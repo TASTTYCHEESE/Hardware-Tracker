@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:13:13Z",
+  "updated": "2026-12-28T12:12:40Z",
   "items": {
     "https://www.kitguru.net/components/graphic-cards/matthew-wilson/rumoured-nvidia-gpu-supply-cuts-appear-to-be-limited-to-china/": {
       "verdict": "unverified",
@@ -10249,12 +10249,27 @@
       "history": []
     },
     "https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-23",
+      "verdict": "confirmed",
+      "note": "Windows Central and gHacks also report Qualcomm's Adreno driver 2026.12.1, which fixes the local AI slowdown on Snapdragon X2.",
+      "checked": "2026-12-28",
       "first": "2026-12-23",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Windows Central: Snapdragon X2 driver update fixes a local AI slowdown",
+          "url": "https://www.windowscentral.com/hardware/qualcomm/snapdragon-x2-pcs-just-got-a-critical-driver-update-that-fixes-a-major-local-ai-slowdown-with-gaming-improvements-too"
+        },
+        {
+          "title": "gHacks: Snapdragon X2 Adreno Driver 32.0.187.1 Fixes a Local AI Slowdown",
+          "url": "https://www.ghacks.net/2026/12/25/snapdragon-x2-adreno-driver-local-ai-fix/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-23",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://wccftech.com/microsoft-isnt-done-cutting-windows-11s-ram-usage-with-more-optimizations-coming-in-january-2027-alongside-welcome-quality-of-life-improvements/": {
       "verdict": "confirmed",
@@ -10347,12 +10362,27 @@
       "history": []
     },
     "https://www.computerbase.de/news/gaming/xbox-ausfall-anmeldung-und-zugriff-auf-viele-spiele-gestoert.100956/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-23",
+      "verdict": "confirmed",
+      "note": "Other outlets (Engadget, Windows Report) independently report the Xbox sign-in and game outage.",
+      "checked": "2026-12-28",
       "first": "2026-12-23",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Engadget: An Xbox outage stopped users from playing 'most games'",
+          "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/"
+        },
+        {
+          "title": "Windows Report: Xbox Network is down in a major outage",
+          "url": "https://windowsreport.com/xbox-network-is-down-in-a-major-outage-today-sign-in-app-and-online-games-not-working-right-now/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-23",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://www.computerbase.de/news/gaming/the-legend-of-zelda-nintendo-zeigt-ersten-trailer-zum-live-action-film.100958/": {
       "verdict": "confirmed",
@@ -10395,12 +10425,27 @@
       ]
     },
     "https://www.computerbase.de/news/gehaeuse/comeback-fuer-2000er-gehaeuse-thermaltake-remastered-gaming-tower-xaser-ii.100947/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-23",
+      "verdict": "confirmed",
+      "note": "TechPowerUp reports Thermaltake's launch of the Xaser II Heritage mid-tower.",
+      "checked": "2026-12-28",
       "first": "2026-12-23",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "TechPowerUp: Thermaltake Launches Xaser II Heritage Mid-Tower Chassis",
+          "url": "https://www.techpowerup.com/356019/thermaltake-launches-xaser-ii-heritage-mid-tower-chassis"
+        },
+        {
+          "title": "ThinkComputers: Thermaltake Revives the Xaser II With Modern Hardware Support",
+          "url": "https://thinkcomputers.org/thermaltake-revives-the-xaser-ii-with-modern-hardware-support/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-23",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://www.computerbase.de/news/audio-video-foto/svt-av2-erster-quelloffener-av2-encoder-verfuegbar.100955/": {
       "verdict": "confirmed",
@@ -11806,6 +11851,90 @@
         {
           "title": "Original article",
           "url": "https://www.kitguru.net/components/cooling/joao-silva/esgaming-unveils-nebula550-aio-cooler-with-5-5-inch-magnetic-lcd/"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions": {
+      "verdict": "rumor",
+      "note": "The original ASUS tease of next-generation graphics cards is widely reported (TechPowerUp, Guru3D), but only this article reports that the wording was removed.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/pc-systeme/comeback-auf-arm-bastler-bringt-macos-auf-128-kern-cpu-und-radeon-gpu.100989/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: eGPU drivers for Apple Silicon Macs are widely reported (compute only), but a search found no reliable second report of this project.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.computerbase.de/news/pc-systeme/comeback-auf-arm-bastler-bringt-macos-auf-128-kern-cpu-und-radeon-gpu.100989/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/gaming/nintendo-switch-2-akkus-ab-sofort-ab-24-99-euro-im-nintendo-shop-erhaeltlich.100993/": {
+      "verdict": "rumor",
+      "note": "Nintendo documents the user-replaceable battery, but a search found no second source for the shop sale or the 24.99 euro price.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.computerbase.de/news/gaming/nintendo-switch-2-akkus-ab-sofort-ab-24-99-euro-im-nintendo-shop-erhaeltlich.100993/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/gaming/spiele-des-jahres-ihr-waehlt-eure-gaming-highlights-2026.100991/": {
+      "verdict": "rumor",
+      "note": "ComputerBase's own reader poll; no second source expected.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.computerbase.de/news/gaming/spiele-des-jahres-ihr-waehlt-eure-gaming-highlights-2026.100991/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/gaming/steamgrator-modder-bringt-steam-und-pc-spiele-auf-die-switch-2.100988/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of this mod.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.computerbase.de/news/gaming/steamgrator-modder-bringt-steam-und-pc-spiele-auf-die-switch-2.100988/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/gaming/medieval-dynasty-mod-sorgt-fuer-hoeheren-holzertrag-bei-grossen-baeumen.100992/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.computerbase.de/news/gaming/medieval-dynasty-mod-sorgt-fuer-hoeheren-holzertrag-bei-grossen-baeumen.100992/"
         }
       ]
     }
