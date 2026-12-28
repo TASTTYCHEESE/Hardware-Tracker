@@ -1,247 +1,6 @@
 {
-  "updated": "2026-12-27T12:12:21Z",
+  "updated": "2026-12-28T00:13:13Z",
   "items": {
-    "https://wccftech.com/export-banned-nvidia-blackwell-b300-servers-openly-sold-china-3-4-million/": {
-      "verdict": "unverified",
-      "note": "Unverified: still only one source after 5 days of follow-up. Repeated by Tom's Hardware and others, but all of them trace back to the same report of Shenzhen sellers. Nvidia hasn't confirmed it.",
-      "checked": "2026-12-03",
-      "first": "2026-11-27",
-      "sources": [
-        {
-          "title": "Chip Dispatch: Nvidia B300 servers sold in Shenzhen despite export ban",
-          "url": "https://chipdispatch.com/articles/export-banned-nvidia-b300-servers-sell-openly-in-shenzhen-at-3-4-million"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-28",
-          "verdict": "rumor",
-          "note": "Repeated by Tom's Hardware and others, but all of them trace back to the same report of Shenzhen sellers. Nvidia hasn't confirmed it."
-        }
-      ]
-    },
-    "https://www.computerbase.de/news/prozessoren/tau-scaling-cpus-huawei-entwickelt-eigene-eda-werkzeuge.100550/": {
-      "verdict": "confirmed",
-      "note": "SCMP and Digital Today also report Chinese EDA software firms working with Huawei on chip-design tools for its Tau Scaling approach.",
-      "checked": "2026-11-27",
-      "first": "2026-11-27",
-      "sources": [
-        {
-          "title": "South China Morning Post",
-          "url": "https://www.scmp.com/tech/big-tech/article/3356853/chinas-chip-software-firms-back-huaweis-new-scaling-law-can-they-catch-us-rivals"
-        },
-        {
-          "title": "Digital Today",
-          "url": "https://www.digitaltoday.co.kr/en/view/63321/chinas-eda-industry-joins-huaweis-tau-scaling-3d-chip-push-commercialisation-seen-4-to-5-years-away"
-        }
-      ],
-      "history": []
-    },
-    "https://www.tomshardware.com/tech-industry/big-tech/nvidia-agrees-to-usd290-million-settlement-over-2018-crypto-mining-gpu-sales-ends-eight-year-investor-lawsuit-without-admitting-wrongdoing": {
-      "verdict": "confirmed",
-      "note": "Confirmed: Reuters (cited by ComputerBase), Law360 and VideoCardz all report the $290 million settlement of the 2018 shareholder class action. The court still has to approve it.",
-      "checked": "2026-11-27",
-      "first": "2026-11-27",
-      "sources": [
-        {
-          "title": "The Block: class certified",
-          "url": "https://www.theblock.co/news/regulation/2026-03-26-nvidia-faces-certified-class-action-over-crypto-revenue-disclosures-395248"
-        },
-        {
-          "title": "Law360: Nvidia to exit investors' crypto chips case for $290M",
-          "url": "https://law360.com/articles/2559852/nvidia-to-exit-investors-crypto-chips-case-for-290m"
-        },
-        {
-          "title": "ComputerBase (citing Reuters): Nvidia stimmt Vergleich über 290 Millionen US-Dollar zu",
-          "url": "https://www.computerbase.de/news/wirtschaft/kryptomining-nvidia-stimmt-vergleich-ueber-290-millionen-us-dollar-zu.100535/"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-27",
-          "verdict": "rumor",
-          "note": "The class action itself is well documented (class certified in March 2026), but no second source for the $290 million settlement was found yet."
-        }
-      ]
-    },
-    "https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival": {
-      "verdict": "confirmed",
-      "note": "Local TV and DatacenterDynamics also report Texas regulators (TCEQ) resuming data center permits after the governor's pause.",
-      "checked": "2026-11-27",
-      "first": "2026-11-27",
-      "sources": [
-        {
-          "title": "DatacenterDynamics",
-          "url": "https://datacenterdynamics.com/en/news/texas-environmental-regulator-resumes-data-center-permitting-following-ercot-review"
-        },
-        {
-          "title": "CBS Austin",
-          "url": "https://cbsaustin.com/news/local/governor-abbott-tceq-resume-data-center-permitting-after-moratorium-ends"
-        }
-      ],
-      "history": []
-    },
-    "https://www.tomshardware.com/pc-components/external-hdds/20tb-wd-elements-external-hdd-is-at-its-lowest-price-this-year-usd549-storage-drive-is-2-75-cents-per-gb": {
-      "verdict": "unverified",
-      "note": "Unverified: still only one source after 5 days of follow-up. Only a Slickdeals post also shows the $549.99 price; the live Amazon listing was not checked. Deal prices change quickly.",
-      "checked": "2026-12-03",
-      "first": "2026-11-27",
-      "sources": [
-        {
-          "title": "Slickdeals",
-          "url": "https://slickdeals.net/f/20111139-wd-20tb-elements-desktop-external-hard-drive-usb-3-0-drive-for-plug-and-play-storage-wdbwlg0200hbk-nesn-549-99"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-28",
-          "verdict": "rumor",
-          "note": "Only a Slickdeals post also shows the $549.99 price; the live Amazon listing was not checked. Deal prices change quickly."
-        }
-      ]
-    },
-    "https://wccftech.com/analyst-jeff-pu-says-dram-prices-could-halve-in-2028-as-the-ai-memory-boom-cools-but-cheaper-ram-isnt-coming-next-year/": {
-      "verdict": "unverified",
-      "note": "Unverified: still only one source after 5 days of follow-up. An analyst's forecast, and only one report of it so far: the other sites found just repeat Wccftech. A separate Bernstein forecast from July also expected DRAM prices to fall by about half in 2028.",
-      "checked": "2026-12-03",
-      "first": "2026-11-27",
-      "sources": [
-        {
-          "title": "Notebookcheck: Bernstein expects DRAM prices to drop about 53% in 2028 (July 2026)",
-          "url": "https://www.notebookcheck.net/DRAM-crisis-Analysts-expect-drastic-price-drop-in-2028.1337992.0.html"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-28",
-          "verdict": "rumor",
-          "note": "An analyst's forecast, and only one report of it so far: the other sites found just repeat Wccftech. A separate Bernstein forecast from July also expected DRAM prices to fall by about half in 2028."
-        }
-      ]
-    },
-    "https://wccftech.com/hpe-ceo-antonio-neri-says-ai-cloud-companies-are-not-a-use-of-our-capital-and-sales-to-them-require-guarantees-and-prepayments/": {
-      "verdict": "confirmed",
-      "note": "Said on HPE's Q4 earnings call. Stocktwits and TIKR also report that HPE won't finance 'neocloud or high-risk customers'.",
-      "checked": "2026-11-27",
-      "first": "2026-11-27",
-      "sources": [
-        {
-          "title": "Stocktwits (Yahoo Finance): Hewlett Packard steers clear of financing 'neocloud or high-risk customers'",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hewlett-packard-steers-clear-financing-055850464.html"
-        },
-        {
-          "title": "TIKR: HPE won't finance 'neocloud or high-risk customers'",
-          "url": "https://www.tikr.com/blog/hpe-wont-finance-neocloud-or-high-risk-customers-dell-carries-4-4-billion-of-lower-grade-receivables"
-        }
-      ],
-      "history": []
-    },
-    "https://wccftech.com/nvidia-profile-inspector-creator-releases-g-sync-tweaks-tackling-oled-vrr-flicker-annoying-60-fps-stutter/": {
-      "verdict": "confirmed",
-      "note": "TweakTown and El Chapuzas Informático also report the free 'G-SYNC Tweaks' tool from the NVIDIA Profile Inspector developer (Orbmu2k). It makes low frame rate compensation start near the monitor's minimum refresh rate instead of about 60 Hz, which reduces flicker on OLED monitors.",
-      "checked": "2026-11-27",
-      "first": "2026-11-27",
-      "sources": [
-        {
-          "title": "TweakTown: New 'GSYNC Tweaks' app fixes LFC kicking in at 60Hz",
-          "url": "https://www.tweaktown.com/news/114773/new-gsync-tweaks-app-fixes-lfc-kicking-in-at-60hz-on-240hz-g-sync-monitors-app-built-by-nvidia-profile-inspector-developer/index.html"
-        },
-        {
-          "title": "El Chapuzas Informático: G-SYNC Tweaks",
-          "url": "https://elchapuzasinformatico.com/2026/11/nvidia-g-sync-tweaks/"
-        }
-      ],
-      "history": []
-    },
-    "https://wccftech.com/flextailgear-mb200-electric-air-duster-black-friday-deal/": {
-      "verdict": "unverified",
-      "note": "Unverified: still only one source after 5 days of follow-up. A shopping deal. The Amazon price wasn't checked, and deal prices change quickly.",
-      "checked": "2026-12-03",
-      "first": "2026-11-27",
-      "sources": [],
-      "history": [
-        {
-          "date": "2026-11-28",
-          "verdict": "rumor",
-          "note": "A shopping deal. The Amazon price wasn't checked, and deal prices change quickly."
-        }
-      ]
-    },
-    "https://www.tomshardware.com/peripherals/gaming-chairs/grab-a-new-secretlab-gaming-chair-or-desk-to-upgrade-your-setup-in-its-black-friday-sale-with-up-to-usd537-off-individual-discounts-and-big-bundle-deals-mean-you-can-score-huge-savings-on-top-models-including-the-titan-evo-and-magnus-pro": {
-      "verdict": "unverified",
-      "note": "Unverified: still only one source after 5 days of follow-up. A shopping deal. The store prices weren't checked, and deal prices change quickly.",
-      "checked": "2026-12-03",
-      "first": "2026-11-27",
-      "sources": [],
-      "history": [
-        {
-          "date": "2026-11-28",
-          "verdict": "rumor",
-          "note": "A shopping deal. The store prices weren't checked, and deal prices change quickly."
-        }
-      ]
-    },
-    "https://www.tomshardware.com/pc-components/this-clever-usd11-external-pc-power-switch-lets-you-boot-your-rig-without-reaching-under-your-desk-this-must-buy-upgrade-for-your-desk-has-rgb-mechanical-keys-and-a-two-meter-cable-a-perfect-gift-for-a-techie": {
-      "verdict": "unverified",
-      "note": "Unverified: still only one source after 5 days of follow-up. A shopping deal. The store price wasn't checked, and deal prices change quickly.",
-      "checked": "2026-12-03",
-      "first": "2026-11-27",
-      "sources": [],
-      "history": [
-        {
-          "date": "2026-11-28",
-          "verdict": "rumor",
-          "note": "A shopping deal. The store price wasn't checked, and deal prices change quickly."
-        }
-      ]
-    },
-    "https://www.computerbase.de/news/grafikkarten/gpu-demo-gallery-36-klassische-grafikkarten-demos-laufen-jetzt-im-browser.100554/": {
-      "verdict": "confirmed",
-      "note": "Hardware Busters and other sites also report the gallery of 36 classic GPU tech demos (from 3dfx to NVIDIA's Dawn) ported to the browser by developer Archit Khode.",
-      "checked": "2026-11-27",
-      "first": "2026-11-27",
-      "sources": [
-        {
-          "title": "Hardware Busters: 36 classic GPU tech demos now run in a browser tab",
-          "url": "https://hwbusters.com/news/36-classic-gpu-tech-demos-from-3dfxs-demoroom-to-nvidias-dawn-now-run-in-a-browser-tab/"
-        },
-        {
-          "title": "Digital Today: Classic GPU demos run in browser",
-          "url": "https://www.digitaltoday.co.kr/en/view/131780/classic-gpu-demos-run-in-browser-show-30-years-of-graphics-tech-progress"
-        }
-      ],
-      "history": []
-    },
-    "https://www.computerbase.de/news/apps/google-play-weltweite-offenlegung-von-entwicklerdaten-sorgt-fuer-kritik.100553/": {
-      "verdict": "confirmed",
-      "note": "heise also reports that Google is making app developers worldwide show their address in the Play Store, and that the change is being criticized.",
-      "checked": "2026-11-27",
-      "first": "2026-11-27",
-      "sources": [
-        {
-          "title": "heise: Play Store: Weltweite Offenlegung von Entwickleradressen stößt auf Kritik",
-          "url": "https://www.heise.de/news/Play-Store-Google-zwingt-App-Entwickler-weltweit-zur-Angabe-ihrer-Adresse-11540239.html"
-        }
-      ],
-      "history": []
-    },
-    "https://www.computerbase.de/news/wirtschaft/ransomwarehelp-datenretter-sollen-heimlich-loesegeld-an-hacker-gezahlt-haben.100538/": {
-      "verdict": "confirmed",
-      "note": "The US Justice Department announced the indictment of RansomwareHelp's CTO, and Krebs on Security reports it too. These are charges, not a conviction, as the headline's 'sollen' says.",
-      "checked": "2026-11-27",
-      "first": "2026-11-27",
-      "sources": [
-        {
-          "title": "US DOJ press release: indictment in scheme to defraud ransomware victims",
-          "url": "https://www.justice.gov/opa/pr/colombian-national-indicted-scheme-defraud-victims-ransomware-attacks"
-        },
-        {
-          "title": "Krebs on Security: CTO of RansomwareHelp indicted for wire fraud",
-          "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
-        }
-      ],
-      "history": []
-    },
     "https://www.kitguru.net/components/graphic-cards/matthew-wilson/rumoured-nvidia-gpu-supply-cuts-appear-to-be-limited-to-china/": {
       "verdict": "unverified",
       "note": "Not confirmed by a second independent source within 5 days. Still one source: the report traces back to a single post on a Chinese distribution forum (via VideoCardz), which talks about allocations for China. Other sites repeat it; Nvidia hasn't commented.",
@@ -9891,68 +9650,116 @@
       ]
     },
     "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100": {
-      "verdict": "rumor",
-      "note": "Similar voltage-glitch unlock of the CMP 170HX is documented, but no second report of the A30X 56-to-112 SM mod found.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Similar voltage-glitch unlock of the CMP 170HX is documented, but no second report of the A30X 56-to-112 SM mod found."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-22",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.tomshardware.com/desktops/mini-pcs/acemagics-new-retro-5-mini-pc-is-already-usd200-off-at-amazon-solid-performance-in-a-nostalgic-shell": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-22",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-22",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.kitguru.net/tech-news/mustafa-mahmoud/halo-franchise-confirmed-to-have-sold-a-total-of-90-million-units/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-22",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.kitguru.net/tech-news/mustafa-mahmoud/v-rising-studio-sunlock-offers-first-look-at-the-teams-next-game/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-22",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-21-win-a-gskill-wigidash/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-22",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.kitguru.net/desktop-pc/gaming-rig/james-dawson/msi-call-of-duty-modern-warfare-4-featured-build/": {
-      "verdict": "rumor",
-      "note": "Single outlet so far; no independent second source found.",
-      "checked": "2026-12-22",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Single outlet so far; no independent second source found."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power": {
       "verdict": "confirmed",
@@ -9994,11 +9801,18 @@
       ]
     },
     "https://wccftech.com/modder-uses-5-raspberry-pi-to-double-nvidia-a30x-gpus-cuda-core-count-to-7168-unlocking-more-cores-than-an-a100/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: Wccftech and Tom's Hardware both report the same modder's claim; no independent test.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Only one source so far: Wccftech and Tom's Hardware both report the same modder's claim; no independent test."
+        }
+      ]
     },
     "https://wccftech.com/amd-epyc-9006-sp8-server-cpus-enter-full-production-128-zen-6-cores-mainstream/": {
       "verdict": "confirmed",
@@ -10085,32 +9899,60 @@
       ]
     },
     "https://wccftech.com/asus-rog-zephyrus-ces-2027-teaser-nova-lake-medusa-point/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: no second report of a Zephyrus teaser found; the CPU options are expectations, not announced.",
-      "checked": "2026-12-22",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Only one source so far: no second report of a Zephyrus teaser found; the CPU options are expectations, not announced."
+        }
+      ]
     },
     "https://wccftech.com/gigabyte-aero-aion-gaming-laptop-ces-2027-leak/": {
-      "verdict": "rumor",
-      "note": "Leaked images; not announced by Gigabyte.",
-      "checked": "2026-12-22",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Leaked images; not announced by Gigabyte."
+        }
+      ]
     },
     "https://wccftech.com/huawei-ascend-960-ai-chip-leak-vllm/": {
-      "verdict": "rumor",
-      "note": "Details read from vLLM source code; not announced by Huawei.",
-      "checked": "2026-12-26",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "verdict": "rumor",
+          "note": "Details read from vLLM source code; not announced by Huawei."
+        }
+      ]
     },
     "https://wccftech.com/epic-games-coo-says-game-development-will-never-be-the-same-as-openai-gpt-ada-builds-a-3d-platformer-in-2-weeks/": {
-      "verdict": "rumor",
-      "note": "No second source checked for this quote.",
-      "checked": "2026-12-22",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "No second source checked for this quote."
+        }
+      ]
     },
     "https://www.computerbase.de/news/grafikkarten/adrenalin-26-12-1-macht-aerger-videos-haengen-nach-treiber-update-in-endlosschleifen.100940/": {
       "verdict": "confirmed",
@@ -10136,11 +9978,18 @@
       ]
     },
     "https://www.computerbase.de/news/wirtschaft/300-mm-wafer-es-passiert-extrem-selten-dass-wir-komplett-ausverkauft-sind.100931/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: other outlets report tight 300 mm wafer supply, but the quote itself was not found elsewhere.",
-      "checked": "2026-12-22",
+      "verdict": "unverified",
+      "note": "Unverified: still only one source after 5 days of follow-up.",
+      "checked": "2026-12-28",
       "first": "2026-12-22",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "verdict": "rumor",
+          "note": "Only one source so far: other outlets report tight 300 mm wafer supply, but the quote itself was not found elsewhere."
+        }
+      ]
     },
     "https://www.computerbase.de/news/pc-systeme/mini-pcs-statt-grafikkarten-palit-bringt-kleine-pcs-mit-nvidia-rtx-spark-und-amd-chips.100935/": {
       "verdict": "confirmed",
@@ -10361,12 +10210,27 @@
       "history": []
     },
     "https://wccftech.com/samsung-5200-nit-qd-oled-panel-with-next-gen-nano-gap-tech-83-inch-designs/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-23",
+      "verdict": "confirmed",
+      "note": "Now confirmed: Samsung Display's CES 2027 announcement of the 5,200-nit and 83-inch QD-OLED panels is reported by several outlets.",
+      "checked": "2026-12-28",
       "first": "2026-12-23",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261223/samsung-display-to-unveil-5200-nit-qd-oled-panel-at-ces-2027"
+        },
+        {
+          "title": "TFTCentral",
+          "url": "https://tftcentral.co.uk/news/samsung-display-announce-5200-nits-qd-oled-tv-panels-for-ces-2027"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-23",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://wccftech.com/roundup/fable-everything-we-know-reboot-rpg-pc-ps5-xbox/": {
       "verdict": "rumor",
@@ -11634,6 +11498,314 @@
         {
           "title": "Windows Latest: native NVMe driver, 34% faster reads in Server tests",
           "url": "https://windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress": {
+      "verdict": "confirmed",
+      "note": "TechCrunch, Political Wire and others report the same message from Trump to Republicans about the chip export bill and a Chinese attack on Taiwan.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "TechCrunch: chip export bill would make attack on Taiwan inevitable",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        },
+        {
+          "title": "Political Wire",
+          "url": "https://politicalwire.com/2026/12/27/trump-warns-chinese-invasion-of-taiwan-inevitable/"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware's own deal post; the price is not checked elsewhere.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of the EZTV hijack.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027"
+        }
+      ]
+    },
+    "https://wccftech.com/huawei-1-4nm-sasp-patent-dry-arf/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of this patent.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://wccftech.com/huawei-1-4nm-sasp-patent-dry-arf/"
+        }
+      ]
+    },
+    "https://wccftech.com/final-fantasy-7-rebirth-path-tracing-mod-rtx-5090-60-fps/": {
+      "verdict": "rumor",
+      "note": "The mod is covered elsewhere, but a search found no second source for the 60 FPS result.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://wccftech.com/final-fantasy-7-rebirth-path-tracing-mod-rtx-5090-60-fps/"
+        }
+      ]
+    },
+    "https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of these Linux 7.5 results.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads/"
+        }
+      ]
+    },
+    "https://wccftech.com/after-gainward-galax-introduces-rtx-3070-ti-fire-at-536/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of GALAX's model; the wider RTX 3070 Ti return is reported elsewhere.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://wccftech.com/after-gainward-galax-introduces-rtx-3070-ti-fire-at-536/"
+        }
+      ]
+    },
+    "https://wccftech.com/modder-uses-chatgpt-codex-to-unlock-hidden-msi-qd-oled-monitor-features-tripling-sdr-highlight-brightness-reducing-vrr-flicker/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://wccftech.com/modder-uses-chatgpt-codex-to-unlock-hidden-msi-qd-oled-monitor-features-tripling-sdr-highlight-brightness-reducing-vrr-flicker/"
+        }
+      ]
+    },
+    "https://wccftech.com/intel-open-image-denoise-3-gets-unofficial-vulkan-port-with-optimized-ai-ray-reconstruction-model-running-up-to-3x-faster/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://wccftech.com/intel-open-image-denoise-3-gets-unofficial-vulkan-port-with-optimized-ai-ray-reconstruction-model-running-up-to-3x-faster/"
+        }
+      ]
+    },
+    "https://wccftech.com/fallout-4-decompiled-dx12-dlss-ray-tracing-hdr10/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://wccftech.com/fallout-4-decompiled-dx12-dlss-ray-tracing-hdr10/"
+        }
+      ]
+    },
+    "https://wccftech.com/flextailgear-mb200-electric-air-duster-39-99-amazon/": {
+      "verdict": "rumor",
+      "note": "Wccftech's own deal post; the price is not checked elsewhere.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://wccftech.com/flextailgear-mb200-electric-air-duster-39-99-amazon/"
+        }
+      ]
+    },
+    "https://wccftech.com/review/blacklyte-kraken-pro-review-a-kraken-good-seat/": {
+      "verdict": "rumor",
+      "note": "Wccftech's own review; not checked elsewhere.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://wccftech.com/review/blacklyte-kraken-pro-review-a-kraken-good-seat/"
+        }
+      ]
+    },
+    "https://wccftech.com/naughty-dog-intergalactic-the-heretic-prophet-fall-2027/": {
+      "verdict": "rumor",
+      "note": "A release-window rumour; Naughty Dog has not announced a date.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://wccftech.com/naughty-dog-intergalactic-the-heretic-prophet-fall-2027/"
+        }
+      ]
+    },
+    "https://wccftech.com/samsung-displays-premium-monitors-1100hz-5k-panels-head-to-ces-2027/": {
+      "verdict": "confirmed",
+      "note": "Samsung Display's own announcement of the 1,100Hz and 5K QD-OLED panels.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Samsung Display newsroom",
+          "url": "https://global.samsungdisplay.com/31509"
+        },
+        {
+          "title": "TFTCentral",
+          "url": "https://tftcentral.co.uk/news/samsung-display-announce-new-qd-oled-panels-reaching-up-to-1100hz-and-5k"
+        }
+      ]
+    },
+    "https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps/": {
+      "verdict": "confirmed",
+      "note": "SK hynix announced mass production of 8-high 32GB HBM4E; Seoul Economic Daily reports it too.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/business/2026/12/27/sk-hynix-lifts-hbm-output-up-to-50-percent-with-early-8"
+        },
+        {
+          "title": "Wccftech, citing SK hynix release",
+          "url": "https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps/"
+        }
+      ]
+    },
+    "https://wccftech.com/geforce-rtx-4050-laptop-delivers-up-to-15-45x-faster-local-ai-document-queries/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://wccftech.com/geforce-rtx-4050-laptop-delivers-up-to-15-45x-faster-local-ai-document-queries/"
+        }
+      ]
+    },
+    "https://wccftech.com/alienware-gaming-laptop-replacement-arrived-bent-chassis/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://wccftech.com/alienware-gaming-laptop-replacement-arrived-bent-chassis/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/components/ssd-drives/joao-silva/windows-11-is-getting-native-nvme-support-after-years-of-relying-on-scsi/": {
+      "verdict": "confirmed",
+      "note": "Microsoft's plan to bring its native NVMe driver to Windows 11 is reported by several outlets.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "TechPowerUp",
+          "url": "https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027"
+        },
+        {
+          "title": "Neowin",
+          "url": "https://www.neowin.net/news/windows-11-27h2-getting-native-nvme-and-more-ssd-features-bringing-big-performance-benefits/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/peripherals/monitors/joao-silva/tcl-to-showcase-worlds-first-sqd-mini-led-monitor-at-ces-2027/": {
+      "verdict": "confirmed",
+      "note": "TCL's own CES 2027 teaser of the monitor, reported by several outlets.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Guru3D",
+          "url": "https://www.guru3d.com/story/tcl-teases-sqdmini-led-desktop-monitor-ahead-of-ces-2027/"
+        },
+        {
+          "title": "HWBusters",
+          "url": "https://hwbusters.com/news/tcl-115-inch-sqd-mini-led-tv-monitor-ces-2027/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/components/cooling/joao-silva/esgaming-unveils-nebula550-aio-cooler-with-5-5-inch-magnetic-lcd/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-28",
+      "first": "2026-12-28",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.kitguru.net/components/cooling/joao-silva/esgaming-unveils-nebula550-aio-cooler-with-5-5-inch-magnetic-lcd/"
         }
       ]
     }
