@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T00:13:05Z",
+  "updated": "2026-12-29T12:12:33Z",
   "items": {
     "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits": {
       "verdict": "unverified",
@@ -10458,7 +10458,7 @@
     "https://www.computerbase.de/news/arbeitsspeicher/5-jahre-sind-nicht-genug-speicherhersteller-schliessen-langzeitvertraege-ueber-7-jahre-ab.100967/": {
       "verdict": "rumor",
       "note": "Multi-year memory supply contracts are widely reported, but a search found no second source for 7-year terms.",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "first": "2026-12-24",
       "sources": [],
       "history": []
@@ -10508,7 +10508,7 @@
     "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips": {
       "verdict": "rumor",
       "note": "Long-term memory contracts are widely reported, but the 7-year terms trace to one report.",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "first": "2026-12-25",
       "sources": [
         {
@@ -10924,7 +10924,7 @@
     "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75/": {
       "verdict": "rumor",
       "note": "An estimate by one site, Boiling Steam, from Steam sales rankings (not Valve figures); other coverage repeats it. The article's body says 79%.",
-      "checked": "2026-12-27",
+      "checked": "2026-12-29",
       "first": "2026-12-27",
       "sources": [
         {
@@ -11421,7 +11421,7 @@
     "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions": {
       "verdict": "rumor",
       "note": "The original ASUS tease of next-generation graphics cards is widely reported (TechPowerUp, Guru3D), but only this article reports that the wording was removed.",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "first": "2026-12-28",
       "sources": [
         {
@@ -11859,6 +11859,218 @@
         {
           "title": "Wccftech: Final Fantasy VI HD-2D fan remaster",
           "url": "https://wccftech.com/claude-ai-clues-debate-final-fantasy-vi-hd-2d-pc-remaster/"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of a new Korean smuggling route; Tom's Hardware itself earlier reported Korean retail RTX 5090s on sale in China.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent": {
+      "verdict": "rumor",
+      "note": "The project's own battery-life claim; not independently tested.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries": {
+      "verdict": "rumor",
+      "note": "The developer's own benchmark; Wccftech repeats it, but nobody has tested it independently.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries"
+        }
+      ]
+    },
+    "https://www.kitguru.net/peripherals/monitors/joao-silva/samsung-display-unveils-1100hz-qd-oled-panel-ahead-of-ces-2027/": {
+      "verdict": "confirmed",
+      "note": "Confirmed: TFTCentral, TechPowerUp and others report Samsung Display's announcement of a 1,100Hz QD-OLED monitor panel for CES 2027.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "TechPowerUp",
+          "url": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027"
+        },
+        {
+          "title": "TFTCentral",
+          "url": "https://tftcentral.co.uk/news/samsung-display-announce-new-qd-oled-panels-reaching-up-to-1100hz-and-5k"
+        }
+      ]
+    },
+    "https://www.kitguru.net/gaming/console-desktop-pc/joao-silva/steam-deck-sales-estimated-to-have-fallen-by-76-in-2026/": {
+      "verdict": "rumor",
+      "note": "An estimate by one site, Boiling Steam (not Valve figures); other outlets repeat it.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.kitguru.net/gaming/console-desktop-pc/joao-silva/steam-deck-sales-estimated-to-have-fallen-by-76-in-2026/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/saber-confirms-kotor-remake-is-its-most-expensive-project-yet/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.kitguru.net/gaming/matthew-wilson/saber-confirms-kotor-remake-is-its-most-expensive-project-yet/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/bungie-plans-to-put-destiny-back-at-the-centre-of-development-in-2027/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.kitguru.net/gaming/matthew-wilson/bungie-plans-to-put-destiny-back-at-the-centre-of-development-in-2027/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/gta-vi-may-finally-let-players-reduce-its-heavy-vignette-effect/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.kitguru.net/gaming/matthew-wilson/gta-vi-may-finally-let-players-reduce-its-heavy-vignette-effect/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/peripherals/monitors/matthew-wilson/asrock-unveils-480hz-oled-and-520hz-ips-gaming-monitors-ahead-of-ces-2027/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of these new models (only coverage of earlier ASRock monitors).",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.kitguru.net/peripherals/monitors/matthew-wilson/asrock-unveils-480hz-oled-and-520hz-ips-gaming-monitors-ahead-of-ces-2027/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/insiders-claim-intergalactic-the-heretic-prophet-is-targeting-a-fall-2027-release-window/": {
+      "verdict": "rumor",
+      "note": "A release-window rumour; Naughty Dog has not announced a date.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.kitguru.net/tech-news/mustafa-mahmoud/insiders-claim-intergalactic-the-heretic-prophet-is-targeting-a-fall-2027-release-window/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/internet/mediatek-wlan-treiber-zehn-jahre-alte-luecke-ermoeglicht-router-uebernahme.101013/": {
+      "verdict": "confirmed",
+      "note": "The MediaTek Wi-Fi driver flaw is real: ISPreview reports that a nearby attacker can join WPA2/WPA3 networks without the password. The 'ten years old' age was not seen in a second source.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "ISPreview",
+          "url": "https://www.ispreview.co.uk/index.php/2026/12/mediatek-based-routers-from-asus-tp-link-and-more-exposed-to-password-bypass.html"
+        },
+        {
+          "title": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Wi-Fi-password-may-not-protect-some-MediaTek-routers.1476091.0.html"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/smart-home/1-euro-esp32-c3-forscher-machen-wlan-chip-zum-entfernungsmesser.101004/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.computerbase.de/news/smart-home/1-euro-esp32-c3-forscher-machen-wlan-chip-zum-entfernungsmesser.101004/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/audio-video-foto/samsung-galaxy-studio-leak-zeigt-over-ear-kopfhoerer-mit-touch-und-klinke.101012/": {
+      "verdict": "rumor",
+      "note": "A leak, as the headline says; Samsung has not announced these headphones.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.computerbase.de/news/audio-video-foto/samsung-galaxy-studio-leak-zeigt-over-ear-kopfhoerer-mit-touch-und-klinke.101012/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/smartphones/samsung-isocell-hpu-200-mp-kamerasensor-wechselt-ins-1-1-1-zoll-format.101011/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report or Samsung announcement of an ISOCELL HPU.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.computerbase.de/news/smartphones/samsung-isocell-hpu-200-mp-kamerasensor-wechselt-ins-1-1-1-zoll-format.101011/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/apps/claude-desktop-anthropic-soll-heimlich-nutzer-pc-durchleuchtet-haben.101005/": {
+      "verdict": "rumor",
+      "note": "An allegation; Wccftech reports the same finding, and a search found no independent verification or Anthropic statement.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.computerbase.de/news/apps/claude-desktop-anthropic-soll-heimlich-nutzer-pc-durchleuchtet-haben.101005/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/prozessoren/huawei-patent-ausweichplan-fuer-1-4-nm-chips-mit-aelterer-lithografie-skizziert.101002/": {
+      "verdict": "rumor",
+      "note": "A patent filing also covered by Wccftech; not independently checked, and a patent does not show production plans.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.computerbase.de/news/prozessoren/huawei-patent-ausweichplan-fuer-1-4-nm-chips-mit-aelterer-lithografie-skizziert.101002/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/gaming/atari-2600-plus-und-7800-plus-fan-patch-ermoeglicht-auf-retro-konsole-spiele-per-usb.101001/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-29",
+      "first": "2026-12-29",
+      "sources": [
+        {
+          "title": "Original article",
+          "url": "https://www.computerbase.de/news/gaming/atari-2600-plus-und-7800-plus-fan-patch-ermoeglicht-auf-retro-konsole-spiele-per-usb.101001/"
         }
       ]
     }
