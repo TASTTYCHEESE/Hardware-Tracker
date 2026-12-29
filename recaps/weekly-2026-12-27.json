@@ -95,9 +95,9 @@
           ]
         },
         {
-          "headline": "Moore Threads reportedly to present its Lushan gaming GPU on 29 December",
-          "detail": "The Chinese vendor has teased Lushan with very large VRAM and big gains over its MTT S80. The performance figures are the company's claims, and no official date announcement was checked.",
-          "status": "rumor",
+          "headline": "Moore Threads launches the MTT S180 gaming and AI card with 96 GB",
+          "detail": "At its 29 December developer conference Moore Threads announced the MTT S180 with 96 GB of memory, up to 920 GB/s, aimed at games and local AI. No price or sale date yet; performance figures are the company's claims.",
+          "status": "corrected",
           "sources": [
             {
               "title": "Born City",
@@ -106,8 +106,21 @@
             {
               "title": "Tom's Hardware: Lushan teaser",
               "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-next-lushan-gaming-gpu-could-pack-a-record-64gb-of-vram-doubles-the-rtx-5090s-32gb-lofty-claims-of-15x-gaming-and-50x-ray-tracing-over-mtt-s80"
+            },
+            {
+              "title": "IT Home (Chinese)",
+              "url": "https://www.ithome.com/1/048/936.htm"
+            },
+            {
+              "title": "MyDrivers (Chinese)",
+              "url": "https://news.mydrivers.com/1/1176/1176716.htm"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-29",
+            "from": "rumor",
+            "note": "The 29 December event happened and a gaming-capable card launched, but it is the MTT S180 (96 GB). The launch reports we read do not call it or its chip Lushan."
+          }
         }
       ]
     },
@@ -322,7 +335,7 @@
         {
           "headline": "Intel reportedly has Chinese commitments for over 2 million Crescent Island AI chips",
           "detail": "A Reuters exclusive citing unnamed people says ByteDance, Alibaba and Tencent committed to more than 2 million chips, possibly worth over $20 billion, while Nvidia's RTX Pro 5500 shipments to China are paused. There are no firm orders yet, and mass production is expected in Q2 2027. All coverage traces to the one Reuters report.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "Taipei Times (Reuters)",
@@ -332,7 +345,12 @@
               "title": "TrendForce: Intel reportedly secures China commitments",
               "url": "https://www.trendforce.com/news/2026/12/22/news-intel-reportedly-secures-up-to-us22b-in-china-ai-chip-commitments-amid-nvidia-shipment-disruptions"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-29",
+            "from": "rumor",
+            "note": "Still only Reuters' unnamed sources after five days; other reports repeat it."
+          }
         },
         {
           "headline": "SpaceX reportedly on track to buy about $250 billion of Nvidia chips in 2027",

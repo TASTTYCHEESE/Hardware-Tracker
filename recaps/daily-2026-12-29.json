@@ -1,0 +1,455 @@
+{
+ "id": "daily-2026-12-29",
+ "type": "daily",
+ "date": "2026-12-29",
+ "title": "Moore Threads launches a 96 GB graphics card; a quiet day elsewhere",
+ "summary": "China's Moore Threads announced the MTT S180, a 96 GB card for games and local AI, without a price or sale date. Intel's new Linux compiler gives Arc cards a solid speedup. We saw no price drop of 10% or more.",
+ "takeaways": [
+  "No price alert today: nothing we could compare fell 10% or more.",
+  "In Bulgaria the cheapest RTX 5070 on pcbuild.bg's RTX 5070 page is EUR 994.",
+  "Some US Ryzen prices are up since yesterday's check: the 9700X shows $359 (was $282) and the 9600X $209 (was $182), from one tracker.",
+  "The US graphics card prices are from 26 December and the German ones from 28 December."
+ ],
+ "sections": [
+  {
+   "category": "GPU",
+   "items": [
+    {
+     "headline": "Moore Threads launches the MTT S180 graphics card with 96 GB of memory",
+     "detail": "Announced today at the company's Beijing developer conference: 96 GB, up to 920 GB/s, and (company figures) 57.6 TFLOPS rendering and 920 TFLOPS AI compute, with hardware ray tracing and frame generation. It is pitched at both games and local AI. No price, power figure or sale date was given, and we saw no independent tests.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "IT Home (Chinese)",
+       "url": "https://www.ithome.com/1/048/936.htm"
+      },
+      {
+       "title": "MyDrivers (Chinese)",
+       "url": "https://news.mydrivers.com/1/1176/1176716.htm"
+      },
+      {
+       "title": "Geekiki",
+       "url": "https://geekiki.com/blog/moore-threads-mtt-s180-96gb-ia-local-games-aaa-mdc-2026?lang=en"
+      }
+     ]
+    },
+    {
+     "headline": "Intel's new Linux shader compiler lifts Arc game performance by up to about 20%",
+     "detail": "Phoronix tested the 'Jay' compiler, on by default in Mesa 26.3 for Arc Xe2 and newer: on an Arc Pro B70 at 4K, HITMAN 3 went from 80 to 96 FPS and Cyberpunk 2077 gained 13-17%, while other tests gained 2-6%. Linux only; Windows drivers are unaffected.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Phoronix",
+       "url": "https://phoronix.com/review/intel-jay-linux"
+      },
+      {
+       "title": "Phoronix, Mesa 26.3 enables Jay",
+       "url": "https://www.phoronix.com/news/Mesa-26.3-Intel-Jay-Compiler"
+      },
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/intel-arc-pro-b70-jumps-from-79-99-to-95-57-fps-in-hitman-3-at-4k/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "CPU",
+   "items": [
+    {
+     "headline": "ASRock reportedly reveals its Z990 motherboard line-up for Nova Lake",
+     "detail": "Wccftech, citing an ASRock news post, lists Z990 Taichi (including OCF, White and Creator), Nova, Steel Legend, Challenger, Pro and mini-ITX boards for the LGA 1954 socket, ahead of CES. No detailed specs or prices. We did not see ASRock's post ourselves.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/asrock-introduces-four-z990-motherboards-under-taichi-series/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "RAM",
+   "items": [
+    {
+     "headline": "SK hynix reportedly plans DRAM stacked directly on the GPU, with a prototype in 2027",
+     "detail": "Korea's Hankyung, citing unnamed industry sources, says SK hynix calls the design 'sHBM', with commercial use estimated around 2030. The company has not announced it. Samsung and Micron have shown related ideas. This is for AI chips, not gaming cards.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "VLSI Korea, citing Hankyung",
+       "url": "https://www.vlsi.kr/en/sk-hynix-shbm-3d-dram-gpu-stack-en/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Industry",
+   "items": [
+    {
+     "headline": "CES preview: Jensen Huang reportedly holding a separate Nvidia event on 5 January",
+     "detail": "TrendForce expects Nvidia to focus on AI and robotics, AMD's and Intel's CEOs to appear at Lenovo's event on 6 January, and Intel's desktop Nova Lake possibly to wait for a late-February event in Berlin. CES runs 6-9 January. None of the plans for new chips are official.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "TrendForce",
+       "url": "https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "trends": [],
+ "alerts": [],
+ "prices": [
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 994,
+   "date": "2026-12-29",
+   "source": "pcbuild.bg (Inno3D Twin X2 OC)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 9389,
+   "date": "2026-12-29",
+   "source": "pcbuild.bg (ASUS ROG Astral)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 7000,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1900,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1450,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 910,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 7699,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1859,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1499,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 900,
+   "date": "2026-12-28",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 1297999,
+   "date": "2026-12-28",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 319800,
+   "date": "2026-12-28",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 237800,
+   "date": "2026-12-28",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 147800,
+   "date": "2026-12-28",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 143800,
+   "date": "2026-12-28",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 89800,
+   "date": "2026-12-28",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 159800,
+   "date": "2026-12-28",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 158000,
+   "date": "2026-12-28",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 96800,
+   "date": "2026-12-28",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "DDR5-6000 2x16GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 469.99,
+   "date": "2026-12-27",
+   "source": "maxmybuild.com tracker"
+  },
+  {
+   "model": "Ryzen 9 9950X3D2",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 899.99,
+   "date": "2026-12-28",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 624,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9850X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 454,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 434,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 499,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9900X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 369,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9700X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 359,
+   "date": "2026-12-28",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 5 9600X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 209,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 7800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 348,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 7 270K Plus",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 299.99,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 5 245K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 177.99,
+   "date": "2026-12-28",
+   "source": "bytesizeddeals.com price checker"
+  }
+ ],
+ "sources": [
+  {
+   "title": "IT Home (Chinese)",
+   "url": "https://www.ithome.com/1/048/936.htm"
+  },
+  {
+   "title": "MyDrivers (Chinese)",
+   "url": "https://news.mydrivers.com/1/1176/1176716.htm"
+  },
+  {
+   "title": "Geekiki",
+   "url": "https://geekiki.com/blog/moore-threads-mtt-s180-96gb-ia-local-games-aaa-mdc-2026?lang=en"
+  },
+  {
+   "title": "Phoronix",
+   "url": "https://phoronix.com/review/intel-jay-linux"
+  },
+  {
+   "title": "Phoronix, Mesa 26.3 enables Jay",
+   "url": "https://www.phoronix.com/news/Mesa-26.3-Intel-Jay-Compiler"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/intel-arc-pro-b70-jumps-from-79-99-to-95-57-fps-in-hitman-3-at-4k/"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/asrock-introduces-four-z990-motherboards-under-taichi-series/"
+  },
+  {
+   "title": "VLSI Korea, citing Hankyung",
+   "url": "https://www.vlsi.kr/en/sk-hynix-shbm-3d-dram-gpu-stack-en/"
+  },
+  {
+   "title": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/"
+  },
+  {
+   "title": "pcbuild.bg RTX 5070",
+   "url": "https://pcbuild.bg/c-video-karti/rtx-5070"
+  },
+  {
+   "title": "pcbuild.bg",
+   "url": "https://pcbuild.bg/c-video-karti"
+  },
+  {
+   "title": "PC Gamer price watch",
+   "url": "https://www.pcgamer.com/best-graphics-card-deals-today"
+  },
+  {
+   "title": "hoteudeals.com GPU prices",
+   "url": "https://hoteudeals.com/hardware/gpu"
+  },
+  {
+   "title": "kakaku.com ranking",
+   "url": "https://kakaku.com/pc/videocard/ranking_0550/"
+  },
+  {
+   "title": "maxmybuild.com RAM prices",
+   "url": "https://maxmybuild.com/ram/prices"
+  },
+  {
+   "title": "bytesizeddeals CPU price checker",
+   "url": "https://bytesizeddeals.com/cpu/price-checker"
+  }
+ ]
+}

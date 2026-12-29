@@ -86,7 +86,7 @@
     {
      "headline": "Intel reportedly has Chinese commitments for over 2 million Crescent Island AI chips",
      "detail": "A Reuters exclusive citing unnamed people says ByteDance, Alibaba and Tencent committed to more than 2 million chips, possibly worth over $20 billion, while Nvidia's RTX Pro 5500 shipments to China are paused. There are no firm orders yet, and mass production is expected in Q2 2027. All coverage traces to the one Reuters report.",
-     "status": "rumor",
+     "status": "unverified",
      "sources": [
       {
        "title": "Taipei Times (Reuters)",
@@ -96,7 +96,12 @@
        "title": "TrendForce: Intel reportedly secures China commitments",
        "url": "https://www.trendforce.com/news/2026/12/22/news-intel-reportedly-secures-up-to-us22b-in-china-ai-chip-commitments-amid-nvidia-shipment-disruptions"
       }
-     ]
+     ],
+     "update": {
+      "date": "2026-12-29",
+      "from": "rumor",
+      "note": "Still only Reuters' unnamed sources after five days; other reports repeat it."
+     }
     }
    ]
   }

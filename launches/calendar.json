@@ -1,6 +1,6 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "entries": [
     {
       "date": "2026-12",
@@ -27,11 +27,12 @@
       "note": "Reportedly cancelled; Battlemage stays on sale."
     },
     {
-      "date": "2027-01",
+      "date": "2027-01-06",
       "title": "CES 2027 (Las Vegas)",
       "category": "Other",
       "status": "event",
-      "note": "The usual stage for new laptop chips and GPU announcements."
+      "note": "6-9 January. The usual stage for new laptop chips and GPU announcements.",
+      "source": "https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/"
     },
     {
       "date": "2027-01",
@@ -201,12 +202,12 @@
     },
     {
       "date": "2026-12-29",
-      "title": "Moore Threads MDC 2026 (Lushan GPU teased)",
+      "title": "Moore Threads MDC 2026 (MTT S180 launched)",
       "category": "GPU",
       "maker": "Moore Threads",
       "status": "event",
-      "note": "Developer conference in Beijing, 29-30 December. Posters hint at the Lushan graphics chip; a launch is not formally confirmed.",
-      "source": "https://www.qbitai.com/2026/12/518942.html"
+      "note": "Developer conference in Beijing, 29-30 December. The 96 GB MTT S180 was announced on the 29th; no price or sale date.",
+      "source": "https://www.ithome.com/1/048/936.htm"
     },
     {
       "date": "2027-01-01",
@@ -215,6 +216,15 @@
       "status": "event",
       "note": "Trump said on 27 December he will let the bill become law without his signature.",
       "source": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+      "date": "2027-01-05",
+      "title": "Nvidia CES media event (Jensen Huang)",
+      "category": "Industry",
+      "maker": "NVIDIA",
+      "status": "rumor",
+      "note": "TrendForce: a separate media and analyst event, not on the official CES schedule; AI and robotics expected.",
+      "source": "https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/"
     }
   ]
 }
