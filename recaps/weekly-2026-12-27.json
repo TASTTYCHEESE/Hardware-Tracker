@@ -145,7 +145,7 @@
         {
           "headline": "Leak: Core Ultra 9 4950K (Nova Lake) about 12% ahead of 270K Plus in single-core",
           "detail": "A Geekbench 6 listing shows 3,695 single-core and 23,804 multi-core for the 28-core chip, against 3,311 and 23,318 for the Core Ultra 7 270K Plus in Club386's review. Multi-core is only about 2% higher. Pre-release hardware, one database entry.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "TweakTown",
@@ -155,7 +155,12 @@
               "title": "TechPowerUp",
               "url": "https://www.techpowerup.com/356095/early-geekbench-6-runs-put-intel-nova-lake-s-up-against-arrow-lake-s-and-amd-zen-6"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-30",
+            "from": "rumor",
+            "note": "Five days on, this still rests on one Geekbench database entry. We are no longer following it."
+          }
         },
         {
           "headline": "US desktop CPU prices jump after the holiday deals",
@@ -355,7 +360,7 @@
         {
           "headline": "SpaceX reportedly on track to buy about $250 billion of Nvidia chips in 2027",
           "detail": "The New York Times, citing unnamed people, reports the figure. No contract has been announced, and the other reports trace back to the Times.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "CNA (Taiwan), citing the New York Times",
@@ -365,7 +370,12 @@
               "title": "Express Tribune: SpaceX and Nvidia",
               "url": "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-30",
+            "from": "rumor",
+            "note": "Five days on, all reports still trace back to the New York Times; no confirmation from SpaceX or Nvidia was found. We are no longer following it."
+          }
         }
       ]
     },

@@ -58,15 +58,24 @@
    "category": "CPU",
    "items": [
     {
-     "headline": "ASRock reportedly reveals its Z990 motherboard line-up for Nova Lake",
-     "detail": "Wccftech, citing an ASRock news post, lists Z990 Taichi (including OCF, White and Creator), Nova, Steel Legend, Challenger, Pro and mini-ITX boards for the LGA 1954 socket, ahead of CES. No detailed specs or prices. We did not see ASRock's post ourselves.",
-     "status": "rumor",
+     "headline": "ASRock announces its Z990 motherboard line-up for Nova Lake",
+     "detail": "ASRock's CES 2027 press release lists Z990 Taichi OCF, Taichi Creator, Taichi, Taichi White and Taichi Lite, Nova WiFi, Steel Legend WiFi, Challenger WiFi (and White), Pro RS WiFi, Pro-A WiFi and the mini-ITX Z990I WiFi. No detailed specs or prices.",
+     "status": "confirmed",
      "sources": [
       {
        "title": "Wccftech",
        "url": "https://wccftech.com/asrock-introduces-four-z990-motherboards-under-taichi-series/"
+      },
+      {
+       "title": "ASRock press release (PR Newswire via Morningstar)",
+       "url": "https://www.morningstar.com/news/pr-newswire/20261228hk26484/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
       }
-     ]
+     ],
+     "update": {
+      "date": "2026-12-30",
+      "from": "rumor",
+      "note": "Confirmed by ASRock's own press release."
+     }
     }
    ]
   },

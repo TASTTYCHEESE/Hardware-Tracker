@@ -1,6 +1,6 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "entries": [
     {
       "date": "2026-12",
@@ -225,6 +225,15 @@
       "status": "rumor",
       "note": "TrendForce: a separate media and analyst event, not on the official CES schedule; AI and robotics expected.",
       "source": "https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/"
+    },
+    {
+      "date": "2027-01-14",
+      "title": "TSMC Q4 2026 earnings call",
+      "category": "Industry",
+      "maker": "TSMC",
+      "status": "event",
+      "note": "Date as given by TrendForce; 2027 spending guidance and any word on advanced-node pricing expected.",
+      "source": "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call"
     }
   ]
 }

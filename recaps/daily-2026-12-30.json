@@ -1,0 +1,519 @@
+{
+ "id": "daily-2026-12-30",
+ "type": "daily",
+ "date": "2026-12-30",
+ "title": "PC memory contracts seen nearly flat in early 2027; TSMC price rise reported",
+ "summary": "TrendForce expects only a marginal rise in PC memory contract prices in early 2027 and falling SSD prices. The Pentagon took Chinese DRAM maker CXMT off its military list. TSMC is reportedly raising advanced chip prices, and a US tracker shows the Core Ultra 7 270K Plus down about 17%.",
+ "takeaways": [
+  "The Core Ultra 7 270K Plus is $249.98 at Amazon on one tracker, down from $299.99.",
+  "Contract forecasts are not shop prices: in our checks, cheap DDR5-6000 32GB kits are still $469.99 in the US.",
+  "In Germany the cheapest listed RTX 5080 and RTX 5070 are higher than yesterday's check (EUR 1,975 and 938).",
+  "The UK graphics card prices are from 26 December."
+ ],
+ "sections": [
+  {
+   "category": "GPU",
+   "items": [
+    {
+     "headline": "RTX 5090 prices in South Korea reportedly reach about $12,000 as cards are diverted to China",
+     "detail": "Korea's ETNews reports new retail prices of up to 16 million won (about $12,000), against an average of 5.4 million won in the first half of 2026, and Korean-labelled cards on sale in Shenzhen. It links the jump partly to smuggling; supply limits also play a part. Both reports we read rely on ETNews, and the number of cards leaving Korea is unknown.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Wccftech, citing ETNews",
+       "url": "https://wccftech.com/nvidia-geforce-rtx-5090-prices-explode-12000-south-korea-smugglers/"
+      },
+      {
+       "title": "TweakTown, citing ETNews",
+       "url": "https://www.tweaktown.com/news/115492/nvidia-geforce-rtx-5090-prices-hit-dollars12000-in-south-korea-amid-reports-of-diversion-to-china/index.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "CPU",
+   "items": [
+    {
+     "headline": "UK shop lists Nova Lake Core Ultra 9 4970K BFC at £669.59 including VAT",
+     "detail": "LambdaTek lists the 28-core, 144 MB cache 4970K BFC at £557.99 before VAT and the 24-core Core Ultra 7 4870K BFC at £399.94 before VAT (£479.93 with). These may be placeholders: Intel has announced no prices and the chips cannot be confirmed as available. All reports trace to this one shop's listing.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "TweakTown",
+       "url": "https://www.tweaktown.com/news/115479/intel-nova-lake-4970k-and-4870k-bfc-cpus-listed-with-144mb-of-l3-cache-starting-at-pounds400/index.html"
+      },
+      {
+       "title": "HWBusters",
+       "url": "https://hwbusters.com/news/nova-lake-price-leak-puts-the-28-core-flagship-at-558-but-uk-buyers-would-pay-670/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "RAM",
+   "items": [
+    {
+     "headline": "TrendForce: PC memory contract prices to rise only marginally in early 2027, SSD prices to fall",
+     "detail": "For Q1 2027 TrendForce forecasts conventional DRAM contract prices up 3-8% on the quarter, with PC and graphics DRAM up only slightly and server DRAM still rising. NAND flash is forecast down 3-8%, including client SSDs. These are prices between makers and large buyers, not shop prices.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TrendForce press release",
+       "url": "https://trendforce.com/presscenter/news/20261229-13376.html"
+      }
+     ]
+    },
+    {
+     "headline": "Pentagon removes Chinese DRAM maker CXMT from its military-company list",
+     "detail": "The notice, dated 23 December and made public on 28 December, follows a court ruling in a case brought by another Chinese company. It eases one obstacle to PC makers using CXMT memory, though a separate US federal purchasing ban on its chips is due to take effect in December 2027.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "The Next Web",
+       "url": "https://thenextweb.com/news/us-removes-cxmt-pentagon-chinese-military-list"
+      },
+      {
+       "title": "TrendForce",
+       "url": "https://www.trendforce.com/news/2026/12/29/news-cxmts-surprise-pentagon-delisting-implications-for-apple-global-memory-sourcing-and-its-growth-prospects/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Industry",
+   "items": [
+    {
+     "headline": "TSMC reportedly plans 5-10% price increases for advanced chips from Q1 2027",
+     "detail": "Taiwan's Commercial Times and Economic Daily News report the rise, which may vary by process node and order size. TSMC declined to comment. Advanced nodes are used for current and next-generation GPUs and CPUs.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "TrendForce, citing Taiwanese reports",
+       "url": "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "category": "RAM",
+   "region": "Global",
+   "direction": "up",
+   "change": "+3-8% QoQ forecast (Q1 2027)",
+   "note": "TrendForce conventional DRAM contract forecast; PC DRAM only marginally."
+  }
+ ],
+ "alerts": [
+  {
+   "region": "US",
+   "item": "Core Ultra 7 270K Plus",
+   "category": "CPU",
+   "currency": "USD",
+   "from": 299.99,
+   "to": 249.98,
+   "note": "Amazon price on one tracker, about 17% below yesterday's check.",
+   "source": {
+    "title": "bytesizeddeals CPU price checker",
+    "url": "https://bytesizeddeals.com/cpu/price-checker"
+   }
+  }
+ ],
+ "prices": [
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 994,
+   "date": "2026-12-30",
+   "source": "pcbuild.bg (Inno3D Twin X2 OC White)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 9384,
+   "date": "2026-12-30",
+   "source": "pcbuild.bg (ASUS ROG Astral)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 7699,
+   "date": "2026-12-29",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1975,
+   "date": "2026-12-29",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1499,
+   "date": "2026-12-29",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 938,
+   "date": "2026-12-29",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 848,
+   "date": "2026-12-29",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1029,
+   "date": "2026-12-29",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 920,
+   "date": "2026-12-29",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 703,
+   "date": "2026-12-29",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "Arc B580",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 435,
+   "date": "2026-12-29",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 6290,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 1690,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 1320,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 800,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 717,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 500,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 440,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RTX 5050",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 390,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 935,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 876,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 699,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "RX 9060 XT 8GB",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 480,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "Arc B580",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 500,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "Arc B570",
+   "category": "GPU",
+   "region": "UK",
+   "currency": "GBP",
+   "price": 341,
+   "date": "2026-12-26",
+   "source": "PC Gamer price watch"
+  },
+  {
+   "model": "DDR5-6000 2x16GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 469.99,
+   "date": "2026-12-28",
+   "source": "maxmybuild.com tracker"
+  },
+  {
+   "model": "Ryzen 9 9950X3D2",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 899.99,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 604,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9850X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 454,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 444,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 499,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9900X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 389.99,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9700X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 339.99,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 5 9600X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 201.99,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 7800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 348,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 7 270K Plus",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 249.98,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 5 245K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 177.99,
+   "date": "2026-12-29",
+   "source": "bytesizeddeals.com price checker"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wccftech, citing ETNews",
+   "url": "https://wccftech.com/nvidia-geforce-rtx-5090-prices-explode-12000-south-korea-smugglers/"
+  },
+  {
+   "title": "TweakTown, citing ETNews",
+   "url": "https://www.tweaktown.com/news/115492/nvidia-geforce-rtx-5090-prices-hit-dollars12000-in-south-korea-amid-reports-of-diversion-to-china/index.html"
+  },
+  {
+   "title": "TweakTown",
+   "url": "https://www.tweaktown.com/news/115479/intel-nova-lake-4970k-and-4870k-bfc-cpus-listed-with-144mb-of-l3-cache-starting-at-pounds400/index.html"
+  },
+  {
+   "title": "HWBusters",
+   "url": "https://hwbusters.com/news/nova-lake-price-leak-puts-the-28-core-flagship-at-558-but-uk-buyers-would-pay-670/"
+  },
+  {
+   "title": "TrendForce press release",
+   "url": "https://trendforce.com/presscenter/news/20261229-13376.html"
+  },
+  {
+   "title": "The Next Web",
+   "url": "https://thenextweb.com/news/us-removes-cxmt-pentagon-chinese-military-list"
+  },
+  {
+   "title": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/12/29/news-cxmts-surprise-pentagon-delisting-implications-for-apple-global-memory-sourcing-and-its-growth-prospects/"
+  },
+  {
+   "title": "TrendForce, citing Taiwanese reports",
+   "url": "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call"
+  },
+  {
+   "title": "pcbuild.bg RTX 5070",
+   "url": "https://pcbuild.bg/c-video-karti/rtx-5070"
+  },
+  {
+   "title": "pcbuild.bg",
+   "url": "https://pcbuild.bg/c-video-karti"
+  },
+  {
+   "title": "hoteudeals.com GPU prices",
+   "url": "https://hoteudeals.com/hardware/gpu"
+  },
+  {
+   "title": "PC Gamer price watch",
+   "url": "https://www.pcgamer.com/best-graphics-card-deals-today"
+  },
+  {
+   "title": "maxmybuild.com RAM prices",
+   "url": "https://maxmybuild.com/ram/prices"
+  },
+  {
+   "title": "bytesizeddeals CPU price checker",
+   "url": "https://bytesizeddeals.com/cpu/price-checker"
+  }
+ ]
+}
