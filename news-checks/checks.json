@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:12:16Z",
+  "updated": "2026-12-30T12:13:11Z",
   "items": {
     "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits": {
       "verdict": "unverified",
@@ -12238,12 +12238,23 @@
       "history": []
     },
     "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found earlier Moore Threads Lushan teasers but no second report of an S180. The RTX 5080-class figure is the maker's claim, not tested.",
+      "verdict": "confirmed",
+      "note": "ComputerBase independently reports the MTT S180 with 96 GB. The RTX 5080-class claim is not borne out so far: its later 3DMark test put the card near an RTX 5060.",
       "checked": "2026-12-30",
       "first": "2026-12-30",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "ComputerBase",
+          "url": "https://www.computerbase.de/news/grafikkarten/mtt-s180-moore-threads-neue-allzweck-grafikkarte-hat-96-gb-speicher.101018/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found earlier Moore Threads Lushan teasers but no second report of an S180. The RTX 5080-class figure is the maker's claim, not tested."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/samsungs-speedy-32-inch-odyssey-g7-gaming-monitor-is-an-incredible-usd400-off-an-all-time-low-upgrade-to-a-dual-mode-165-330hz-oled-display-only-usd599": {
       "verdict": "rumor",
@@ -12439,6 +12450,197 @@
       "history": []
     },
     "https://wccftech.com/resistance-fall-of-man-native-pc-port-240-fps-dlss/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception": {
+      "verdict": "confirmed",
+      "note": "Loudoun County residents' class action against Vantage Data Centers is also reported by Bloomberg Law and local outlets. The claims themselves are allegations.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [
+        {
+          "title": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/environment-and-energy/virginians-launch-noise-air-pollution-suit-against-data-centers"
+        },
+        {
+          "title": "Northern Virginia Magazine",
+          "url": "https://northernvirginiamag.com/news/2026/12/23/loudoun-county-residents-file-class-action-lawsuit-against-data-center-developer/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen": {
+      "verdict": "rumor",
+      "note": "Only one source read so far: a search found no second report or Google announcement of this.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/components/cooling/joao-silva/asrock-previews-z990-motherboards-and-more-ahead-of-ces-2027/": {
+      "verdict": "confirmed",
+      "note": "ASRock's own CES 2027 press release announces the Z990 boards.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [
+        {
+          "title": "ASRock press release (PR Newswire)",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261228hk26484/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/components/graphic-cards/joao-silva/modders-unlock-disabled-cuda-cores-on-nvidia-rtx-40-gpus/": {
+      "verdict": "rumor",
+      "note": "A community tool's results, repeated by several sites; nobody has independently tested the figures.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [
+        {
+          "title": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Free-tool-unlocks-256-disabled-CUDA-cores-on-the-Nvidia-GeForce-RTX-4080-without-a-BIOS-flash.1490308.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/grafikkarten/jetzt-auch-fuer-geforce-modder-schalten-bis-zu-20-prozent-mehr-cuda-kerne-frei.101014/": {
+      "verdict": "rumor",
+      "note": "A community tool's results, repeated by several sites; nobody has independently tested the figures.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [
+        {
+          "title": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Free-tool-unlocks-256-disabled-CUDA-cores-on-the-Nvidia-GeForce-RTX-4080-without-a-BIOS-flash.1490308.0.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/audio-video-foto/ohne-neue-hardware-radeon-rx-7900-xt-dekodiert-av2-in-4k-mit-189-fps.101022/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of this AV2 result.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/grafikkarten/neue-grafikkarten-auch-intel-druid-mit-xe4-soll-nicht-fuer-gamer-kommen.101027/": {
+      "verdict": "rumor",
+      "note": "A leaker's claim, also covered by Wccftech from the same leak; Intel has not announced it.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/intel-xe4-druid-consumer-gaming-cards-wont-likely-see-a-launch/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/prozessoren/nova-lake-und-zen-6-intel-und-amd-oeffnen-npu-tuning-fuer-anwender.101026/": {
+      "verdict": "rumor",
+      "note": "NPU tuning on Nova Lake and Zen 6 is not announced by Intel or AMD; a search found no independent second source.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/apps/tpm-schwachstellen-windows-hello-pin-in-40-stunden-geknackt.101023/": {
+      "verdict": "confirmed",
+      "note": "TU Berlin research; The Hacker News reports the same 40-hour worst case for a four-digit PIN. It needs physical access to the PC.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [
+        {
+          "title": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html"
+        }
+      ],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gehaeuse/goldenes-gehaeuse-cooler-master-vergoldet-das-masterframe-400-doppelt.101024/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [],
+      "history": []
+    },
+    "https://www.computerbase.de/news/gaming/killzone-3-inoffizieller-pc-port-mit-4k-und-120-fps-erschienen.101019/": {
+      "verdict": "rumor",
+      "note": "Also covered by Wccftech; the port itself is not independently checked.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/killzone-3-native-pc-port-120-fps-hdr-ultrawide/"
+        }
+      ],
+      "history": []
+    },
+    "https://www.kitguru.net/peripherals/monitors/dominic-moass/msi-meg-x-monitor-review-ai-powered-qd-oled-ultrawide/": {
+      "verdict": "rumor",
+      "note": "KitGuru's own review; its test results are not checked elsewhere.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/mustafa-mahmoud/kitguru-games-cyberpunk-2-wishlist-beyond-the-blackwall/": {
+      "verdict": "rumor",
+      "note": "KitGuru's own opinion piece; nothing to verify elsewhere.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/tech-news/mustafa-mahmoud/playground-games-explains-how-marriage-will-work-in-fable/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/silent-hill-producer-teases-more-games-as-konami-plans-next-wave/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/persona-and-metaphor-refantazio-director-is-working-on-a-new-rpg/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/kingdom-hearts-4-director-says-game-will-release-in-2027/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/brotatos-steam-workshop-suspended-following-surge-in-malicious-mods/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-30",
+      "first": "2026-12-30",
+      "sources": [],
+      "history": []
+    },
+    "https://www.kitguru.net/gaming/joao-silva/rgg-studios-stranger-than-heaven-surpasses-1-5-million-wishlists-ahead-of-launch/": {
       "verdict": "rumor",
       "note": "Only one source so far; no independent second report checked.",
       "checked": "2026-12-30",
