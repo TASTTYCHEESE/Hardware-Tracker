@@ -12043,29 +12043,14 @@
       ]
     },
     "https://wccftech.com/modder-unlocks-additional-256-cuda-cores-on-nvidia-geforce-rtx-4080/": {
-      "verdict": "confirmed",
-      "note": "The unlock tool and extra cores are reported by several outlets from users' GitHub test reports (RTX 4080: +256 cores, about 2.6% in one compute test).",
+      "verdict": "rumor",
+      "note": "All reports go back to users' results with one community tool (RTX 4080: 256 more cores, about 2.6% more compute speed). Notebookcheck says it hasn't tested the tool itself.",
       "checked": "2026-12-31",
       "first": "2026-12-29",
       "sources": [
         {
           "title": "Wccftech: Modder unlocks CUDA cores on RTX 4080",
           "url": "https://wccftech.com/modder-unlocks-additional-256-cuda-cores-on-nvidia-geforce-rtx-4080/"
-        },
-        {
-          "title": "Free tool unlocks 256 disabled CUDA cores on RTX 4080",
-          "url": "https://www.notebookcheck.net/Free-tool-unlocks-256-disabled-CUDA-cores-on-the-Nvidia-GeForce-RTX-4080-without-a-BIOS-flash.1490308.0.html"
-        },
-        {
-          "title": "RTX 4080 core unlock",
-          "url": "https://hwbusters.com/news/rtx-4080-core-unlock-wakes-256-cuda-cores-nvidia-switched-off-but-the-gain-is-just-2-6/"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-29",
-          "verdict": "rumor",
-          "note": "Only one source so far; no independent second report checked."
         }
       ]
     },
@@ -12665,50 +12650,30 @@
       "history": []
     },
     "https://www.kitguru.net/components/graphic-cards/joao-silva/modders-unlock-disabled-cuda-cores-on-nvidia-rtx-40-gpus/": {
-      "verdict": "confirmed",
-      "note": "The unlock tool and extra cores are reported by several outlets from users' GitHub test reports (RTX 4080: +256 cores, about 2.6% in one compute test).",
+      "verdict": "rumor",
+      "note": "All reports go back to users' results with one community tool (RTX 4080: 256 more cores, about 2.6% more compute speed). Notebookcheck says it hasn't tested the tool itself.",
       "checked": "2026-12-31",
       "first": "2026-12-30",
       "sources": [
         {
           "title": "Notebookcheck",
           "url": "https://www.notebookcheck.net/Free-tool-unlocks-256-disabled-CUDA-cores-on-the-Nvidia-GeForce-RTX-4080-without-a-BIOS-flash.1490308.0.html"
-        },
-        {
-          "title": "RTX 4080 core unlock",
-          "url": "https://hwbusters.com/news/rtx-4080-core-unlock-wakes-256-cuda-cores-nvidia-switched-off-but-the-gain-is-just-2-6/"
         }
       ],
-      "history": [
-        {
-          "date": "2026-12-30",
-          "verdict": "rumor",
-          "note": "A community tool's results, repeated by several sites; nobody has independently tested the figures."
-        }
-      ]
+      "history": []
     },
     "https://www.computerbase.de/news/grafikkarten/jetzt-auch-fuer-geforce-modder-schalten-bis-zu-20-prozent-mehr-cuda-kerne-frei.101014/": {
-      "verdict": "confirmed",
-      "note": "The unlock tool and extra cores are reported by several outlets from users' GitHub test reports (RTX 4080: +256 cores, about 2.6% in one compute test).",
+      "verdict": "rumor",
+      "note": "All reports go back to users' results with one community tool (RTX 4080: 256 more cores, about 2.6% more compute speed). Notebookcheck says it hasn't tested the tool itself.",
       "checked": "2026-12-31",
       "first": "2026-12-30",
       "sources": [
         {
           "title": "Notebookcheck",
           "url": "https://www.notebookcheck.net/Free-tool-unlocks-256-disabled-CUDA-cores-on-the-Nvidia-GeForce-RTX-4080-without-a-BIOS-flash.1490308.0.html"
-        },
-        {
-          "title": "RTX 4080 core unlock",
-          "url": "https://hwbusters.com/news/rtx-4080-core-unlock-wakes-256-cuda-cores-nvidia-switched-off-but-the-gain-is-just-2-6/"
         }
       ],
-      "history": [
-        {
-          "date": "2026-12-30",
-          "verdict": "rumor",
-          "note": "A community tool's results, repeated by several sites; nobody has independently tested the figures."
-        }
-      ]
+      "history": []
     },
     "https://www.computerbase.de/news/audio-video-foto/ohne-neue-hardware-radeon-rx-7900-xt-dekodiert-av2-in-4k-mit-189-fps.101022/": {
       "verdict": "rumor",
