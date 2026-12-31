@@ -1,0 +1,484 @@
+{
+ "id": "daily-2026-12-31",
+ "type": "daily",
+ "date": "2026-12-31",
+ "title": "China fab licences run out today; early Nova Lake and dual RTX 5090 leaks",
+ "summary": "A quiet year-end day. The US licences for Samsung's and SK hynix's China memory fabs expire today, with no 2027 approval reported yet. The rest is single-source: Nova Lake benchmark leaks, a claimed dual RTX 5090 unlock and a lawsuit allegation involving an Nvidia employee.",
+ "takeaways": [
+  "No notable price drops today; US, German and Japanese checks show only small moves.",
+  "The cheapest DDR5-6000 32GB kit on the US tracker is still $469.99.",
+  "US graphics card prices were not refreshed: the newest reading we have is from 26 December.",
+  "Intel's CES event on 5 January is the next place for official Nova Lake news."
+ ],
+ "sections": [
+  {
+   "category": "GPU",
+   "items": [
+    {
+     "headline": "Enthusiast reportedly gets two RTX 5090s working together without an NVLink bridge",
+     "detail": "An overclocker posting as Madness! reports a 3DMark Time Spy Extreme score of 40,160 (graphics 55,507) with two liquid-cooled ASUS RTX 5090s and a Core i9-14900K. The method has not been disclosed, Nvidia has not commented, and RTX 5090 cards have no official SLI support. Do not expect this to work in your games.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/"
+      }
+     ]
+    },
+    {
+     "headline": "Moore Threads MTT S180 reportedly scores near an RTX 4060 Ti in 3DMark Speed Way",
+     "detail": "A leaked 3DMark result puts the newly launched 96 GB Chinese card near an RTX 4060 Ti, far below an RTX 5080. It is a single early result and driver maturity is unknown.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/moore-threads-mtt-s180-3dmark-speed-way-rtx-4060-ti/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "CPU",
+   "items": [
+    {
+     "headline": "Nova Lake laptop chip Core Ultra 9 4950H appears on Geekbench",
+     "detail": "A listing from a Dell Pro Precision laptop shows 16 cores, boost up to about 5.2 GHz, 2,676 single-core and 16,766 multi-core in Geekbench 6. The single-core score is below current Core Ultra 200H and 300 results; early samples often improve.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Wccftech",
+       "url": "https://wccftech.com/intel-16-core-ultra-9-4950h-cpu-surfaces-on-geekbench/"
+      }
+     ]
+    },
+    {
+     "headline": "Leaked CPU-Z screenshots show the 52-core Core Ultra 9 4990X BFC",
+     "detail": "The screenshots suggest a 16+32+4 core layout, over 1,000 points single-core in CPU-Z and high power draw. Intel has not announced the chip, and screenshots can be faked or taken from engineering samples.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Wccftech: core layout",
+       "url": "https://wccftech.com/leaked-cpu-z-screenshot-confirms-16324-core-configuration-for-flagship-ultra-9-4990x-bfc/"
+      },
+      {
+       "title": "Wccftech: CPU-Z scores",
+       "url": "https://wccftech.com/intel-flagship-nova-lake-core-ultra-9-4990x-bfc-dismantles-ryzen-9-9950x3d2/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "RAM",
+   "items": [
+    {
+     "headline": "Samsung and SK hynix China fab licences expire today with no 2027 approval reported yet",
+     "detail": "The annual US licences for shipping chipmaking tools to their Chinese memory fabs end on 31 December. ETNews reported on 30 December that the 2027 approval had not arrived; last year's came one day before expiry. Installed equipment can keep running, so a short gap would not stop production.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "ETNews",
+       "url": "https://www.etnews.com/20261230000306"
+      },
+      {
+       "title": "TechTimes",
+       "url": "https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Industry",
+   "items": [
+    {
+     "headline": "Investor lawsuit against Supermicro reportedly alleges an Nvidia employee was paid to pass server inspections",
+     "detail": "CBS News reports that the shareholder complaint in San Francisco federal court says the payment helped restricted AI servers reach China. The claim rests on anonymous former employees and is unproven; Nvidia declined to comment. The defendants are Supermicro and current and former executives.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Dukagjini, citing CBS News",
+       "url": "https://dukagjini.com/en/2026/12/lawsuit-alleges-nvidia-inspector-was-paid-off-prosecutors-cite-2-5-billion"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Other",
+   "items": [
+    {
+     "headline": "Samsung and SK hynix reportedly favour NAND upgrades over new capacity in 2027",
+     "detail": "Korean reports say both will mainly upgrade existing flash lines to newer layer counts as oversupply risk grows. TrendForce separately forecasts NAND contract prices down 3-8% in Q1 2027.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "TrendForce, citing Korean reports",
+       "url": "https://www.trendforce.com/news/2026/12/31/news-samsung-sk-hynix-reportedly-favor-nand-upgrades-over-new-capacity-in-2027-amid-oversupply-risks/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "trends": [],
+ "alerts": [],
+ "prices": [
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 994,
+   "date": "2026-12-31",
+   "source": "pcbuild.bg (Inno3D Twin X2 OC)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 7699,
+   "date": "2026-12-30",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1976,
+   "date": "2026-12-30",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1499,
+   "date": "2026-12-30",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 940,
+   "date": "2026-12-30",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 848,
+   "date": "2026-12-30",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 526,
+   "date": "2026-12-30",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 501,
+   "date": "2026-12-30",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1029,
+   "date": "2026-12-30",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 946,
+   "date": "2026-12-30",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 703,
+   "date": "2026-12-30",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "Arc B580",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 435,
+   "date": "2026-12-30",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 1280000,
+   "date": "2026-12-30",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 319800,
+   "date": "2026-12-30",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 234800,
+   "date": "2026-12-30",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 144980,
+   "date": "2026-12-30",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 142800,
+   "date": "2026-12-30",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 89800,
+   "date": "2026-12-30",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 159800,
+   "date": "2026-12-30",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 96800,
+   "date": "2026-12-30",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "DDR5-6000 2x16GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 469.99,
+   "date": "2026-12-29",
+   "source": "maxmybuild.com tracker (V-Color Manta XSky, Newegg)"
+  },
+  {
+   "model": "Ryzen 9 9950X3D2",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 899.99,
+   "date": "2026-12-30",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 622.99,
+   "date": "2026-12-30",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9850X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 454,
+   "date": "2026-12-30",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 444,
+   "date": "2026-12-30",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 499,
+   "date": "2026-12-30",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9900X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 389.99,
+   "date": "2026-12-30",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9700X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 339.99,
+   "date": "2026-12-30",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 5 9600X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 209,
+   "date": "2026-12-30",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 7800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 348,
+   "date": "2026-12-30",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 9 285K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 489.99,
+   "date": "2026-12-30",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 7 270K Plus",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 249.98,
+   "date": "2026-12-30",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 5 245K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 169.99,
+   "date": "2026-12-30",
+   "source": "bytesizeddeals.com price checker"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/moore-threads-mtt-s180-3dmark-speed-way-rtx-4060-ti/"
+  },
+  {
+   "title": "Wccftech",
+   "url": "https://wccftech.com/intel-16-core-ultra-9-4950h-cpu-surfaces-on-geekbench/"
+  },
+  {
+   "title": "Wccftech: core layout",
+   "url": "https://wccftech.com/leaked-cpu-z-screenshot-confirms-16324-core-configuration-for-flagship-ultra-9-4990x-bfc/"
+  },
+  {
+   "title": "Wccftech: CPU-Z scores",
+   "url": "https://wccftech.com/intel-flagship-nova-lake-core-ultra-9-4990x-bfc-dismantles-ryzen-9-9950x3d2/"
+  },
+  {
+   "title": "ETNews",
+   "url": "https://www.etnews.com/20261230000306"
+  },
+  {
+   "title": "TechTimes",
+   "url": "https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm"
+  },
+  {
+   "title": "Dukagjini, citing CBS News",
+   "url": "https://dukagjini.com/en/2026/12/lawsuit-alleges-nvidia-inspector-was-paid-off-prosecutors-cite-2-5-billion"
+  },
+  {
+   "title": "TrendForce, citing Korean reports",
+   "url": "https://www.trendforce.com/news/2026/12/31/news-samsung-sk-hynix-reportedly-favor-nand-upgrades-over-new-capacity-in-2027-amid-oversupply-risks/"
+  },
+  {
+   "title": "pcbuild.bg RTX 5070",
+   "url": "https://pcbuild.bg/c-video-karti/rtx-5070"
+  },
+  {
+   "title": "hoteudeals.com GPU prices",
+   "url": "https://hoteudeals.com/hardware/gpu"
+  },
+  {
+   "title": "kakaku.com video card ranking",
+   "url": "https://kakaku.com/pc/videocard/ranking_0550/"
+  },
+  {
+   "title": "maxmybuild.com RAM prices",
+   "url": "https://maxmybuild.com/ram/prices"
+  },
+  {
+   "title": "bytesizeddeals CPU price checker",
+   "url": "https://bytesizeddeals.com/cpu/price-checker"
+  }
+ ]
+}

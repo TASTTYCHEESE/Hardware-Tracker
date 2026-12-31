@@ -36,7 +36,7 @@
         {
           "headline": "Chinese tech giants reportedly ask Samsung and SK hynix for smaller, cheaper memory deals",
           "detail": "The Information, citing unnamed people, reported earlier this week that Alibaba, ByteDance and Tencent want lower volumes, and in some cases lower prices, in multiyear memory contracts. TrendForce repeated it on 25 December. All reports trace back to the one story, and it concerns server memory, not shop prices.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "TrendForce",
@@ -46,7 +46,12 @@
               "title": "TechTimes",
               "url": "https://www.techtimes.com/articles/332816/20261221/memory-chip-contracts-under-strain-alibaba-bytedance-tencent-reportedly-seek-cuts.htm"
             }
-          ]
+          ],
+          "update": {
+            "date": "2026-12-31",
+            "from": "rumor",
+            "note": "After 5 days every report still traces back to the one story by The Information; we have stopped following it."
+          }
         },
         {
           "headline": "TrendForce forecasts Samsung will retake the HBM revenue lead in 2027",

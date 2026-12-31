@@ -1,6 +1,6 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "entries": [
     {
       "date": "2026-12",
@@ -157,15 +157,6 @@
       "source": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"
     },
     {
-      "date": "2026-12",
-      "title": "RTX 3070 Ti China-only batch (GA102)",
-      "category": "GPU",
-      "maker": "NVIDIA",
-      "status": "confirmed",
-      "note": "On sale in China at about $544 (ComputerBase, Wccftech); built on relabeled RTX 3080 Ti (GA102) silicon per HWBusters.",
-      "source": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order"
-    },
-    {
       "date": "2027-03",
       "title": "Samsung 48GB 12-high HBM4E mass production",
       "category": "RAM",
@@ -175,21 +166,12 @@
       "source": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"
     },
     {
-      "date": "2026-12-25",
-      "title": "Low-profile Radeon RX 9050 8GB (Japan)",
-      "category": "GPU",
-      "maker": "AMD",
-      "status": "confirmed",
-      "note": "Crowxis (CFD) card on sale in Japan at about ¥47,800.",
-      "source": "https://www.gdm.or.jp/pressrelease/2026/1218/665734"
-    },
-    {
       "date": "2026-12-31",
       "title": "Samsung and SK hynix China fab tool licences expire",
       "category": "RAM",
       "status": "event",
-      "note": "US annual licences for 2026 run out; 2027 renewal not yet reported.",
-      "source": "https://www.tomshardware.com/tech-industry/us-grants-samsung-and-sk-hynix-2026-licenses-for-chipmaking-tool-shipments-to-china"
+      "note": "US annual licences for 2026 run out; ETNews reported on 30 December that 2027 approval had not arrived.",
+      "source": "https://www.etnews.com/20261230000306"
     },
     {
       "date": "2027-06",
@@ -199,15 +181,6 @@
       "status": "confirmed",
       "note": "AMD says platforms ship in the first half of 2027.",
       "source": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Moore Threads MDC 2026 (MTT S180 launched)",
-      "category": "GPU",
-      "maker": "Moore Threads",
-      "status": "event",
-      "note": "Developer conference in Beijing, 29-30 December. The 96 GB MTT S180 was announced on the 29th; no price or sale date.",
-      "source": "https://www.ithome.com/1/048/936.htm"
     },
     {
       "date": "2027-01-01",
