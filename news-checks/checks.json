@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:12:40Z",
+  "updated": "2026-12-31T12:13:47Z",
   "items": {
     "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits": {
       "verdict": "unverified",
@@ -11439,8 +11439,8 @@
     },
     "https://wccftech.com/huawei-1-4nm-sasp-patent-dry-arf/": {
       "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of this patent.",
-      "checked": "2026-12-28",
+      "note": "Only one source so far: a search found no second report of this patent. Searched again 2026-12-31 midday: still no independent second source.",
+      "checked": "2026-12-31",
       "first": "2026-12-28",
       "sources": [
         {
@@ -11658,14 +11658,29 @@
       ]
     },
     "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions": {
-      "verdict": "rumor",
-      "note": "The original ASUS tease of next-generation graphics cards is widely reported (TechPowerUp, Guru3D), but only this article reports that the wording was removed.",
-      "checked": "2026-12-29",
+      "verdict": "confirmed",
+      "note": "TechSpot also reports that ASUS changed the wording of its CES 2027 teaser.",
+      "checked": "2026-12-31",
       "first": "2026-12-28",
       "sources": [
         {
           "title": "Original article",
           "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions"
+        },
+        {
+          "title": "Asus quietly removes next-generation graphics cards",
+          "url": "https://techspot.com/news/115132-asus-quietly-removes-next-generation-graphics-cards-ces.html"
+        },
+        {
+          "title": "ASUS removes next-generation graphics cards from teaser",
+          "url": "https://www.guru3d.com/story/asus-removes-nextgeneration-graphics-cards-from-its-ces-2027-rog-teaser/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "verdict": "rumor",
+          "note": "The original ASUS tease of next-generation graphics cards is widely reported (TechPowerUp, Guru3D), but only this article reports that the wording was removed."
         }
       ]
     },
@@ -11786,20 +11801,31 @@
       ]
     },
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found earlier Chinese AI law drafts but no second report of this 81-article bill.",
-      "checked": "2026-12-29",
+      "verdict": "confirmed",
+      "note": "China Daily reports the 81-article draft AI law and its call for international cooperation.",
+      "checked": "2026-12-31",
       "first": "2026-12-29",
       "sources": [
         {
           "title": "Tom's Hardware: China calls for international cooperation in 81-article AI bill",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017"
+        },
+        {
+          "title": "China's draft AI law",
+          "url": "https://global.chinadaily.com.cn/a/202612/28/WS6b31ec00e4b03ebf851a4bc2.html"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found earlier Chinese AI law drafts but no second report of this 81-article bill."
         }
       ]
     },
     "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo": {
       "verdict": "rumor",
-      "note": "An allegation from one report; a search found other Nvidia smuggling cases but no second report of this one. Searched again 2026-12-31: other outlets, including CNA, only repeat the same British report.",
+      "note": "An allegation from one report; a search found other Nvidia smuggling cases but no second report of this one. Searched again 2026-12-31: other outlets, including CNA, only repeat the same British report. Searched again 2026-12-31 midday: still no independent second source.",
       "checked": "2026-12-31",
       "first": "2026-12-29",
       "sources": [
@@ -11947,8 +11973,8 @@
     },
     "https://wccftech.com/intel-xe4-druid-consumer-gaming-cards-wont-likely-see-a-launch/": {
       "verdict": "rumor",
-      "note": "A leaker's claim. Earlier reports called Druid gaming cards uncertain; nothing official from Intel.",
-      "checked": "2026-12-29",
+      "note": "A leaker's claim. Earlier reports called Druid gaming cards uncertain; nothing official from Intel. Searched again 2026-12-31 midday: still no independent second source.",
+      "checked": "2026-12-31",
       "first": "2026-12-29",
       "sources": [
         {
@@ -11958,14 +11984,25 @@
       ]
     },
     "https://wccftech.com/anthropics-claude-desktop-caught-probing-pcs-with-hidden-device-check-module-153-system-queries-uncovered-before-company-pulls-the-plug/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report.",
-      "checked": "2026-12-29",
+      "verdict": "confirmed",
+      "note": "CyberInsider reports the hidden Umber Finch check and Anthropic staff confirming it was a test, now turned off.",
+      "checked": "2026-12-31",
       "first": "2026-12-29",
       "sources": [
         {
           "title": "Wccftech: Claude Desktop hidden device check module",
           "url": "https://wccftech.com/anthropics-claude-desktop-caught-probing-pcs-with-hidden-device-check-module-153-system-queries-uncovered-before-company-pulls-the-plug/"
+        },
+        {
+          "title": "Anthropic Claude Desktop device fingerprinting",
+          "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report."
         }
       ]
     },
@@ -12006,14 +12043,29 @@
       ]
     },
     "https://wccftech.com/modder-unlocks-additional-256-cuda-cores-on-nvidia-geforce-rtx-4080/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-29",
+      "verdict": "confirmed",
+      "note": "The unlock tool and extra cores are reported by several outlets from users' GitHub test reports (RTX 4080: +256 cores, about 2.6% in one compute test).",
+      "checked": "2026-12-31",
       "first": "2026-12-29",
       "sources": [
         {
           "title": "Wccftech: Modder unlocks CUDA cores on RTX 4080",
           "url": "https://wccftech.com/modder-unlocks-additional-256-cuda-cores-on-nvidia-geforce-rtx-4080/"
+        },
+        {
+          "title": "Free tool unlocks 256 disabled CUDA cores on RTX 4080",
+          "url": "https://www.notebookcheck.net/Free-tool-unlocks-256-disabled-CUDA-cores-on-the-Nvidia-GeForce-RTX-4080-without-a-BIOS-flash.1490308.0.html"
+        },
+        {
+          "title": "RTX 4080 core unlock",
+          "url": "https://hwbusters.com/news/rtx-4080-core-unlock-wakes-256-cuda-cores-nvidia-switched-off-but-the-gain-is-just-2-6/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
         }
       ]
     },
@@ -12103,8 +12155,8 @@
     },
     "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers": {
       "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of a new Korean smuggling route; Tom's Hardware itself earlier reported Korean retail RTX 5090s on sale in China.",
-      "checked": "2026-12-29",
+      "note": "Only one source so far: a search found no second report of a new Korean smuggling route; Tom's Hardware itself earlier reported Korean retail RTX 5090s on sale in China. Searched again 2026-12-31 midday: still no independent second source.",
+      "checked": "2026-12-31",
       "first": "2026-12-29",
       "sources": [
         {
@@ -12278,14 +12330,25 @@
       ]
     },
     "https://www.computerbase.de/news/apps/claude-desktop-anthropic-soll-heimlich-nutzer-pc-durchleuchtet-haben.101005/": {
-      "verdict": "rumor",
-      "note": "An allegation; Wccftech reports the same finding, and a search found no independent verification or Anthropic statement.",
-      "checked": "2026-12-29",
+      "verdict": "confirmed",
+      "note": "CyberInsider reports the hidden Umber Finch check and Anthropic staff confirming it was a test, now turned off.",
+      "checked": "2026-12-31",
       "first": "2026-12-29",
       "sources": [
         {
           "title": "Original article",
           "url": "https://www.computerbase.de/news/apps/claude-desktop-anthropic-soll-heimlich-nutzer-pc-durchleuchtet-haben.101005/"
+        },
+        {
+          "title": "Anthropic Claude Desktop device fingerprinting",
+          "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "verdict": "rumor",
+          "note": "An allegation; Wccftech reports the same finding, and a search found no independent verification or Anthropic statement."
         }
       ]
     },
@@ -12314,12 +12377,23 @@
       ]
     },
     "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks": {
-      "verdict": "rumor",
-      "note": "Only one source so far for Musk's denial: a search found coverage of the discount report it answers, not a second report of the denial.",
-      "checked": "2026-12-30",
+      "verdict": "confirmed",
+      "note": "IBTimes Australia quotes Musk's own post on X with the denial.",
+      "checked": "2026-12-31",
       "first": "2026-12-30",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Musk denies SpaceX Nvidia chip discounts",
+          "url": "https://www.ibtimes.com.au/musk-denies-spacex-nvidia-chip-discounts-1882265"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "verdict": "rumor",
+          "note": "Only one source so far for Musk's denial: a search found coverage of the discount report it answers, not a second report of the denial."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai": {
       "verdict": "confirmed",
@@ -12471,7 +12545,7 @@
     },
     "https://wccftech.com/after-amd-and-nvidia-intels-optional-telemetry-software-is-reportedly-writing-11-5-gb-of-data-to-ssds-every-day/": {
       "verdict": "rumor",
-      "note": "Only one source so far: a search found the earlier AMD and NVIDIA SSD-write bugs, but no second report about Intel's software. Searched again 2026-12-31: no second report of the Intel write volume.",
+      "note": "Only one source so far: a search found the earlier AMD and NVIDIA SSD-write bugs, but no second report about Intel's software. Searched again 2026-12-31: no second report of the Intel write volume. Searched again 2026-12-31 midday: still no independent second source.",
       "checked": "2026-12-31",
       "first": "2026-12-30",
       "sources": [],
@@ -12503,7 +12577,7 @@
     },
     "https://wccftech.com/sk-hynix-intel-shbm-3d-stacked-dram-coral-rapids-cpus/": {
       "verdict": "rumor",
-      "note": "A report, not announced by Intel or SK hynix. Guru3D also covers the idea, but no independent second source was found. Searched again 2026-12-31: sHBM reports repeat one report; nothing from Intel or SK hynix.",
+      "note": "A report, not announced by Intel or SK hynix. Guru3D also covers the idea, but no independent second source was found. Searched again 2026-12-31: sHBM reports repeat one report; nothing from Intel or SK hynix. Searched again 2026-12-31 midday: still no independent second source.",
       "checked": "2026-12-31",
       "first": "2026-12-30",
       "sources": [],
@@ -12559,12 +12633,23 @@
       "history": []
     },
     "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen": {
-      "verdict": "rumor",
-      "note": "Only one source read so far: a search found no second report or Google announcement of this. Searched again 2026-12-31: no second report or Google announcement.",
+      "verdict": "confirmed",
+      "note": "BleepingComputer reports Google's SEC filing confirming that code of two Gemini 4 models was stolen.",
       "checked": "2026-12-31",
       "first": "2026-12-30",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Google confirms hackers stole Gemini 4 AI model code",
+          "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Only one source read so far: a search found no second report or Google announcement of this. Searched again 2026-12-31: no second report or Google announcement."
+        }
+      ]
     },
     "https://www.kitguru.net/components/cooling/joao-silva/asrock-previews-z990-motherboards-and-more-ahead-of-ces-2027/": {
       "verdict": "confirmed",
@@ -12580,30 +12665,50 @@
       "history": []
     },
     "https://www.kitguru.net/components/graphic-cards/joao-silva/modders-unlock-disabled-cuda-cores-on-nvidia-rtx-40-gpus/": {
-      "verdict": "rumor",
-      "note": "A community tool's results, repeated by several sites; nobody has independently tested the figures.",
-      "checked": "2026-12-30",
+      "verdict": "confirmed",
+      "note": "The unlock tool and extra cores are reported by several outlets from users' GitHub test reports (RTX 4080: +256 cores, about 2.6% in one compute test).",
+      "checked": "2026-12-31",
       "first": "2026-12-30",
       "sources": [
         {
           "title": "Notebookcheck",
           "url": "https://www.notebookcheck.net/Free-tool-unlocks-256-disabled-CUDA-cores-on-the-Nvidia-GeForce-RTX-4080-without-a-BIOS-flash.1490308.0.html"
+        },
+        {
+          "title": "RTX 4080 core unlock",
+          "url": "https://hwbusters.com/news/rtx-4080-core-unlock-wakes-256-cuda-cores-nvidia-switched-off-but-the-gain-is-just-2-6/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-30",
+          "verdict": "rumor",
+          "note": "A community tool's results, repeated by several sites; nobody has independently tested the figures."
+        }
+      ]
     },
     "https://www.computerbase.de/news/grafikkarten/jetzt-auch-fuer-geforce-modder-schalten-bis-zu-20-prozent-mehr-cuda-kerne-frei.101014/": {
-      "verdict": "rumor",
-      "note": "A community tool's results, repeated by several sites; nobody has independently tested the figures.",
-      "checked": "2026-12-30",
+      "verdict": "confirmed",
+      "note": "The unlock tool and extra cores are reported by several outlets from users' GitHub test reports (RTX 4080: +256 cores, about 2.6% in one compute test).",
+      "checked": "2026-12-31",
       "first": "2026-12-30",
       "sources": [
         {
           "title": "Notebookcheck",
           "url": "https://www.notebookcheck.net/Free-tool-unlocks-256-disabled-CUDA-cores-on-the-Nvidia-GeForce-RTX-4080-without-a-BIOS-flash.1490308.0.html"
+        },
+        {
+          "title": "RTX 4080 core unlock",
+          "url": "https://hwbusters.com/news/rtx-4080-core-unlock-wakes-256-cuda-cores-nvidia-switched-off-but-the-gain-is-just-2-6/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-30",
+          "verdict": "rumor",
+          "note": "A community tool's results, repeated by several sites; nobody has independently tested the figures."
+        }
+      ]
     },
     "https://www.computerbase.de/news/audio-video-foto/ohne-neue-hardware-radeon-rx-7900-xt-dekodiert-av2-in-4k-mit-189-fps.101022/": {
       "verdict": "rumor",
@@ -12796,11 +12901,23 @@
       "sources": []
     },
     "https://wccftech.com/samsung-brings-upgraded-2027-odyssey-lineup-with-57-inch-dual-mode-neo-g9-monitor/": {
-      "verdict": "rumor",
-      "note": "A search found only Samsung's gamescom 2026 announcement, not this 2027 lineup.",
+      "verdict": "confirmed",
+      "note": "Asiae reports Samsung's 2027 lineup announcement including the 57-inch dual-mode Neo G9.",
       "checked": "2026-12-31",
       "first": "2026-12-31",
-      "sources": []
+      "sources": [
+        {
+          "title": "Samsung Electronics Unveils 2027 Odyssey Monitors",
+          "url": "https://view.asiae.co.kr/en/article/2026123008194327616"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "A search found only Samsung's gamescom 2026 announcement, not this 2027 lineup."
+        }
+      ]
     },
     "https://wccftech.com/playstation-6-chip-b0-revision-major-step/": {
       "verdict": "rumor",
@@ -12825,7 +12942,7 @@
     },
     "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/": {
       "verdict": "rumor",
-      "note": "A search found no second report of SLI being unlocked on RTX 50 cards.",
+      "note": "A search found no second report of SLI being unlocked on RTX 50 cards. Searched again 2026-12-31 midday: still no independent second source.",
       "checked": "2026-12-31",
       "first": "2026-12-31",
       "sources": []
@@ -12867,14 +12984,14 @@
     },
     "https://wccftech.com/leaked-cpu-z-screenshot-confirms-16324-core-configuration-for-flagship-ultra-9-4990x-bfc/": {
       "verdict": "rumor",
-      "note": "A leaked screenshot. The 4990X BFC name and 52 cores were reported as leaks earlier; Intel has not confirmed them.",
+      "note": "A leaked screenshot. The 4990X BFC name and 52 cores were reported as leaks earlier; Intel has not confirmed them. ComputerBase and PC Games Hardware consider the CPU-Z screenshot/result likely fake (not proven).",
       "checked": "2026-12-31",
       "first": "2026-12-31",
       "sources": []
     },
     "https://wccftech.com/intel-flagship-nova-lake-core-ultra-9-4990x-bfc-dismantles-ryzen-9-9950x3d2/": {
       "verdict": "rumor",
-      "note": "Based on one leaked CPU-Z screenshot; no independent benchmarks exist and Intel has not announced the chip.",
+      "note": "Based on one leaked CPU-Z screenshot; no independent benchmarks exist and Intel has not announced the chip. ComputerBase and PC Games Hardware consider the CPU-Z screenshot/result likely fake (not proven).",
       "checked": "2026-12-31",
       "first": "2026-12-31",
       "sources": []
@@ -12906,6 +13023,203 @@
       "checked": "2026-12-31",
       "first": "2026-12-31",
       "sources": []
+    },
+    "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second": {
+      "verdict": "rumor",
+      "note": "Only one source so far; a search found no independent second report.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links": {
+      "verdict": "confirmed",
+      "note": "SpaceX's FCC request for a 605-satellite Lunarlink network is widely reported. It is a proposal, not yet approved.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": [
+        {
+          "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+          "url": "https://virginiabusiness.com/spacex-seeks-fcc-approval-for-605-satellite-lunarlink-moon-network/"
+        },
+        {
+          "title": "SpaceX seeks to bring high-speed internet to the Moon with 605 satellites",
+          "url": "https://www.aerotime.aero/articles/spacex-lunarlink-moon-internet-605-satellites/amp"
+        }
+      ]
+    },
+    "https://www.kitguru.net/components/cases/matthew-wilson/esgaming-introduces-float-m240-panoramic-micro-atx-case/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found the larger FLOAT M360 but no second report of the M240.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://www.kitguru.net/peripherals/keyboards/joao-silva/wooting-announces-full-size-100he-gaming-keyboard-for-q4-2027/": {
+      "verdict": "rumor",
+      "note": "A search found no Wooting page or second reliable report of the 100HE.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://www.kitguru.net/gaming/matthew-wilson/actor-sues-rockstar-over-alleged-misuse-of-his-likeness-in-gta-6/": {
+      "verdict": "confirmed",
+      "note": "Several outlets report the lawsuit. The claim itself is not decided.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": [
+        {
+          "title": "The 'Florida Joker' ... now wants millions from Rockstar",
+          "url": "https://techradar.com/gaming/pc-gaming/the-florida-joker-from-the-gta-6-trailer-now-wants-millions-from-rockstar-after-claiming-yall-took-my-likeness"
+        },
+        {
+          "title": "GTA 6 actor sues Rockstar for using his likeness",
+          "url": "https://dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862"
+        }
+      ]
+    },
+    "https://www.kitguru.net/peripherals/monitors/joao-silva/samsung-unveils-2027-odyssey-gaming-monitors-with-refresh-rates-up-to-720hz/": {
+      "verdict": "confirmed",
+      "note": "Asiae reports Samsung's 2027 lineup announcement, with 720Hz as the highest rate (49-inch OLED G9, Dual HD mode).",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": [
+        {
+          "title": "Samsung Electronics Unveils 2027 Odyssey Monitors",
+          "url": "https://view.asiae.co.kr/en/article/2026123008194327616"
+        },
+        {
+          "title": "Kitguru",
+          "url": "https://www.kitguru.net/peripherals/monitors/joao-silva/samsung-unveils-2027-odyssey-gaming-monitors-with-refresh-rates-up-to-720hz/"
+        }
+      ]
+    },
+    "https://www.kitguru.net/desktop-pc/mustafa-mahmoud/valve-shares-its-list-of-the-highest-grossing-steam-games-of-2026/": {
+      "verdict": "confirmed",
+      "note": "Valve's 2026 top-seller list is reported by other sites too.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": [
+        {
+          "title": "Steam's top sellers of 2026",
+          "url": "https://playday.one/2026/12/29/counter-strike-2-warframe-forza-horizon-lined-steams-top-sellers-of-2026/"
+        },
+        {
+          "title": "Highest grossing 2026 games on Steam",
+          "url": "https://tech4gamers.com/highest-grossing-steam-games-2026/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/audio-video-foto/sparen-statt-store-librecodec-liefert-hevc-und-co-gratis-fuer-windows-11.101046/": {
+      "verdict": "confirmed",
+      "note": "Other sites report LibreCodec 0.13.0 adding free HEVC/HEIC support on Windows.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": [
+        {
+          "title": "LibreCodec 0.13.0",
+          "url": "https://borncity.com/news/librecodec-0-13-0-mehr-hevc-und-heic-formate-fuer-windows-10-und-11/"
+        },
+        {
+          "title": "LibreCodec 0.13.0 expands media-format support",
+          "url": "https://helpdeskgeek.com/librecodec-0-13-0-expands-media-format-support-on-windows-10-and-11/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/apps/ladybird-alternativer-browser-mit-eigener-engine-erreicht-windows.101047/": {
+      "verdict": "rumor",
+      "note": "A search found only an earlier teaser of a Windows version, no second report that it has arrived.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/apps/claude-desktop-hinweise-auf-zwei-weitere-fingerprinting-verfahren-bei-anthropic.101045/": {
+      "verdict": "rumor",
+      "note": "CyberInsider mentions Apple DeviceCheck and App Attest in the macOS app, but it is not checked that these are the two methods meant.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/prozessoren/medusa-point-amds-44-thread-monster-kommt-zur-ces.101042/": {
+      "verdict": "rumor",
+      "note": "The 22-core Medusa Point rests on leaks; AMD has not announced that this chip comes at CES.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/prozessoren/core-ultra-9-4990-k-x-bfc-fake-screenshots-aber-vorserienmodelle-unterwegs.101034/": {
+      "verdict": "confirmed",
+      "note": "ComputerBase and PC Games Hardware both judge the CPU-Z screenshot/result as likely fake. Not proven; Intel has not commented.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": [
+        {
+          "title": "Core Ultra 9 4990X BFC CPU-Z result likely fake",
+          "url": "https://www.pcgameshardware.de/Nova-Lake-S-Codename-285922/News/Intel-Core-Ultra-9-4990X-BFC-CPU-Z-Benchmark-Fake-1563583/"
+        },
+        {
+          "title": "ComputerBase",
+          "url": "https://www.computerbase.de/news/prozessoren/core-ultra-9-4990-k-x-bfc-fake-screenshots-aber-vorserienmodelle-unterwegs.101034/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/grafikkarten/ampere-comeback-die-geforce-rtx-3070-ti-8-gb-ist-auch-in-deutschland-zurueck.101033/": {
+      "verdict": "confirmed",
+      "note": "The RTX 3070 Ti's return to European shops is also reported by TechPowerUp.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": [
+        {
+          "title": "Gigabyte's revived RTX 3070 Ti shows up in Europe",
+          "url": "https://www.techpowerup.com/355970/gigabytes-revived-rtx-3070-ti-shows-up-in-europe-at-eur-707"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/wirtschaft/fuer-mehr-ram-sk-hynix-kauft-fuer-6-53-mrd-euro-duv-system-bei-asml-ein.101031/": {
+      "verdict": "confirmed",
+      "note": "SK hynix's order of ASML DUV scanners for about 6.5 billion euros is widely reported.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": [
+        {
+          "title": "SK Hynix to buy $6.9 billion of ASML DUV scanners",
+          "url": "https://finance.yahoo.com/technology/articles/sk-hynix-buy-6-9-091107732.html"
+        },
+        {
+          "title": "SK Hynix buys €6.5B of ASML scanners",
+          "url": "https://thenextweb.com/news/sk-hynix-asml-duv-scanners-6-5bn-order"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/apps/googel-gehackt-angreifer-kopieren-code-von-gemini-4-modellen.101030/": {
+      "verdict": "confirmed",
+      "note": "Google disclosed the theft of code of two Gemini 4 models in an SEC filing.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": [
+        {
+          "title": "Google confirms hackers stole Gemini 4 AI model code",
+          "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/apps/libreoffice-dokumentvorschau-ermoeglicht-code-ausfuehrung.101037/": {
+      "verdict": "rumor",
+      "note": "The count of 13 vulnerabilities and the preview attack were not confirmed by a second source (libreoffice.org's page was read only in part).",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/apps/mariadb-ki-darf-programmieren-der-mensch-haftet-allerdings-dafuer.101039/": {
+      "verdict": "confirmed",
+      "note": "MariaDB's official AI contribution policy says the contributor is fully responsible.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": [
+        {
+          "title": "MariaDB AI Policy",
+          "url": "https://mariadb.org/?p=40507"
+        }
+      ]
     }
   }
 }
