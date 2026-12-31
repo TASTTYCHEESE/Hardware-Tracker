@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:13:11Z",
+  "updated": "2026-12-31T00:12:40Z",
   "items": {
     "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits": {
       "verdict": "unverified",
@@ -10644,9 +10644,9 @@
       "history": []
     },
     "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers": {
-      "verdict": "rumor",
-      "note": "Other outlets (The Next Web, Newsquawk) repeat one report by The Information; no independent confirmation.",
-      "checked": "2026-12-26",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [
         {
@@ -10658,12 +10658,18 @@
           "url": "https://www.newsquawk.com/headlines/some-nvidia-nvda-servers-are-piling-up-and-rental-rates-are-falling-the-information-reports"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Other outlets (The Next Web, Newsquawk) repeat one report by The Information; no independent confirmation."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips": {
-      "verdict": "rumor",
-      "note": "Long-term memory contracts are widely reported, but the 7-year terms trace to one report.",
-      "checked": "2026-12-29",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [
         {
@@ -10671,23 +10677,41 @@
           "url": "https://wccftech.com/ai-giants-are-entering-into-years-long-memory-contracts-proving-to-be-the-best-case-scenario-for-suppliers/"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Long-term memory contracts are widely reported, but the 7-year terms trace to one report."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads": {
-      "verdict": "rumor",
-      "note": "One owner's teardown; Wccftech reports the same case, not an independent one.",
-      "checked": "2026-12-25",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "One owner's teardown; Wccftech reports the same case, not an independent one."
+        }
+      ]
     },
     "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of the flash wear.",
-      "checked": "2026-12-25",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report of the flash wear."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders": {
       "verdict": "confirmed",
@@ -10770,68 +10794,116 @@
       ]
     },
     "https://www.kitguru.net/gaming/joao-silva/hollow-knight-silksongs-next-free-expansion-steelslayer-launches-in-2027/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found only older coverage of the previous expansion, Sea of Sorrow.",
-      "checked": "2026-12-25",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found only older coverage of the previous expansion, Sea of Sorrow."
+        }
+      ]
     },
     "https://www.kitguru.net/peripherals/headphones/joao-silva/dark-project-unveils-eteron-wireless-headset-with-hot-swappable-batteries/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-25",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://www.kitguru.net/tech-news/mustafa-mahmoud/pearl-abyss-confirms-the-team-is-working-on-a-brand-new-mmo-in-the-crimson-black-desert-universe/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-25",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://www.kitguru.net/lifestyle/mobile/apple/mustafa-mahmoud/netflix-exclusive-mobile-port-for-monster-hunter-rise-is-being-delisted-next-week/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-25",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://www.kitguru.net/tech-news/mustafa-mahmoud/sekiro-no-defeat-anime-gets-new-trailer-ahead-of-january-release-date/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-25",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://www.kitguru.net/tech-news/mustafa-mahmoud/developing-a-kotor-ii-remake-would-be-a-very-logical-next-move-for-us-claims-saber-ceo/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-25",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-24-win-an-msi-hardware-bundle/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-25",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://www.computerbase.de/news/wirtschaft/streit-mit-epic-games-apple-weist-vorwuerfe-zu-zurueckgehaltenen-dokumenten-zurueck.100972/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-25",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://www.computerbase.de/news/gaming/reality-redemption-nach-3-jahren-ist-das-fan-remaster-von-red-dead-redemption-fertig.100970/": {
       "verdict": "confirmed",
@@ -10894,20 +10966,32 @@
       "history": []
     },
     "https://www.computerbase.de/news/gaming/path-of-exile-2-grosses-update-staerkt-armbrueste-fallen-und-nahkaempfer.100977/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of this update.",
-      "checked": "2026-12-25",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report of this update."
+        }
+      ]
     },
     "https://www.computerbase.de/news/gaming/duke-nukem-3d-pathtracing-mod-0-7-0-fuer-rtx-remix-veroeffentlicht.100974/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: earlier reports cover the mod, but not version 0.7.0.",
-      "checked": "2026-12-25",
+      "verdict": "unverified",
+      "note": "Still only one original source after several days; treat as unconfirmed.",
+      "checked": "2026-12-31",
       "first": "2026-12-25",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Only one source so far: earlier reports cover the mod, but not version 0.7.0."
+        }
+      ]
     },
     "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters": {
       "verdict": "rumor",
@@ -11715,8 +11799,8 @@
     },
     "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo": {
       "verdict": "rumor",
-      "note": "An allegation from one report; a search found other Nvidia smuggling cases but no second report of this one.",
-      "checked": "2026-12-29",
+      "note": "An allegation from one report; a search found other Nvidia smuggling cases but no second report of this one. Searched again 2026-12-31: other outlets, including CNA, only repeat the same British report.",
+      "checked": "2026-12-31",
       "first": "2026-12-29",
       "sources": [
         {
@@ -11959,8 +12043,8 @@
     },
     "https://wccftech.com/nvidia-2t-parameter-nemotron-model-2027-launch/": {
       "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-29",
+      "note": "Only one source so far; no independent second report checked. Searched again 2026-12-31: other sites repeat one researcher remark; no Nvidia announcement.",
+      "checked": "2026-12-31",
       "first": "2026-12-29",
       "sources": [
         {
@@ -12274,8 +12358,8 @@
     },
     "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed": {
       "verdict": "rumor",
-      "note": "Only one source so far for these cases: a search found an aggregator's note on a Korea JoongAng Daily report and an earlier Korean RAM theft covered by TechRadar, but no second reliable report of these thefts.",
-      "checked": "2026-12-30",
+      "note": "Only one source so far for these cases: a search found an aggregator's note on a Korea JoongAng Daily report and an earlier Korean RAM theft covered by TechRadar, but no second reliable report of these thefts. Searched again 2026-12-31: memory thefts are reported elsewhere, mostly repeating Korean media; the full set of cases was not independently verified.",
+      "checked": "2026-12-31",
       "first": "2026-12-30",
       "sources": [],
       "history": []
@@ -12387,8 +12471,8 @@
     },
     "https://wccftech.com/after-amd-and-nvidia-intels-optional-telemetry-software-is-reportedly-writing-11-5-gb-of-data-to-ssds-every-day/": {
       "verdict": "rumor",
-      "note": "Only one source so far: a search found the earlier AMD and NVIDIA SSD-write bugs, but no second report about Intel's software.",
-      "checked": "2026-12-30",
+      "note": "Only one source so far: a search found the earlier AMD and NVIDIA SSD-write bugs, but no second report about Intel's software. Searched again 2026-12-31: no second report of the Intel write volume.",
+      "checked": "2026-12-31",
       "first": "2026-12-30",
       "sources": [],
       "history": []
@@ -12419,8 +12503,8 @@
     },
     "https://wccftech.com/sk-hynix-intel-shbm-3d-stacked-dram-coral-rapids-cpus/": {
       "verdict": "rumor",
-      "note": "A report, not announced by Intel or SK hynix. Guru3D also covers the idea, but no independent second source was found.",
-      "checked": "2026-12-30",
+      "note": "A report, not announced by Intel or SK hynix. Guru3D also covers the idea, but no independent second source was found. Searched again 2026-12-31: sHBM reports repeat one report; nothing from Intel or SK hynix.",
+      "checked": "2026-12-31",
       "first": "2026-12-30",
       "sources": [],
       "history": []
@@ -12476,8 +12560,8 @@
     },
     "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen": {
       "verdict": "rumor",
-      "note": "Only one source read so far: a search found no second report or Google announcement of this.",
-      "checked": "2026-12-30",
+      "note": "Only one source read so far: a search found no second report or Google announcement of this. Searched again 2026-12-31: no second report or Google announcement.",
+      "checked": "2026-12-31",
       "first": "2026-12-30",
       "sources": [],
       "history": []
@@ -12647,6 +12731,181 @@
       "first": "2026-12-30",
       "sources": [],
       "history": []
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted": {
+      "verdict": "rumor",
+      "note": "One recruitment firm's own figures. Only one source so far; no independent second report checked.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test": {
+      "verdict": "rumor",
+      "note": "An early benchmark score; a search found no independent test of the S180.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://www.tomshardware.com/monitors/gaming-monitors/get-usd220-off-this-32-inch-samsung-4-5-star-4k-qd-oled-gaming-monitor-240-hz-odyssey-oled-g8-g80sh-drops-to-usd679-at-woot": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware's own deal post; the price is not checked elsewhere.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://www.tomshardware.com/peripherals/docking-stations-hubs/wavlink-wl-utd62m-15-port-thunderbolt-5-dock-review": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware's own review; its test results are not checked elsewhere.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme": {
+      "verdict": "rumor",
+      "note": "The developer's own results. Only one source so far; no independent second report checked.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/intel-16-core-ultra-9-4950h-cpu-surfaces-on-geekbench/": {
+      "verdict": "rumor",
+      "note": "A benchmark-database leak; Intel has not announced this chip. Only one source so far; no independent second report checked.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/wccftech-best-platform-games-2026/": {
+      "verdict": "rumor",
+      "note": "Wccftech's own opinion list; nothing to verify elsewhere.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/samsung-brings-upgraded-2027-odyssey-lineup-with-57-inch-dual-mode-neo-g9-monitor/": {
+      "verdict": "rumor",
+      "note": "A search found only Samsung's gamescom 2026 announcement, not this 2027 lineup.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/playstation-6-chip-b0-revision-major-step/": {
+      "verdict": "rumor",
+      "note": "A leak; a search found older PS6 chip leaks but no second report of a B0 revision, and nothing from Sony.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/savemyframes-is-a-free-pc-gaming-optimization-hub-that-helps-you-boost-fps-without-sacrificing-visual-quality/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/nvidia-gpu-unlocking-craze-continues-gtx-1650-gets-71-more-cuda-cores-rtx-4050-laptop-gpu-doubles-ai-compute-throughput/": {
+      "verdict": "rumor",
+      "note": "A community tool's results; unlocking is widely reported, but nobody has independently tested these figures.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/": {
+      "verdict": "rumor",
+      "note": "A search found no second report of SLI being unlocked on RTX 50 cards.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/final-fantasy-vii-remake-ray-tracing-mod-lighting-shadows-reflections/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/razer-viper-pro-v2-usb-c-melting-fire-hazard/": {
+      "verdict": "rumor",
+      "note": "A user's report. Only one source so far; no independent second report checked.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/final-fantasy-tactics-advance-square-enix-unofficial-hd-2d-overhaul/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/tsmc-captures-90-percent-q4-2026-foundry-growth/": {
+      "verdict": "rumor",
+      "note": "Q4 2026 has not ended; a search found only earlier-quarter figures, nothing backing the 90% share of Q4 growth.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/fromsoftware-elden-ring-expansion-the-long-night-dark-souls-nightreign/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/leaked-cpu-z-screenshot-confirms-16324-core-configuration-for-flagship-ultra-9-4990x-bfc/": {
+      "verdict": "rumor",
+      "note": "A leaked screenshot. The 4990X BFC name and 52 cores were reported as leaks earlier; Intel has not confirmed them.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/intel-flagship-nova-lake-core-ultra-9-4990x-bfc-dismantles-ryzen-9-9950x3d2/": {
+      "verdict": "rumor",
+      "note": "Based on one leaked CPU-Z screenshot; no independent benchmarks exist and Intel has not announced the chip.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/nvidia-patents-ai-controlled-swiveling-coolant-nozzles-to-snipe-hotspots-that-liquid-baths-miss-preventing-server-meltdowns/": {
+      "verdict": "rumor",
+      "note": "A patent filing, not a product. Only one source so far; no independent second report checked.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/star-citizen-full-focus-after-squadron-42-rtgi-maelstrom/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/moore-threads-mtt-s180-3dmark-speed-way-rtx-4060-ti/": {
+      "verdict": "rumor",
+      "note": "An early benchmark score; a search found no independent test of the S180.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
+    },
+    "https://wccftech.com/meta-ai-chief-alexandr-wang-leaked-audio-apology/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2026-12-31",
+      "first": "2026-12-31",
+      "sources": []
     }
   }
 }
