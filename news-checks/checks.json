@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T12:13:47Z",
+  "updated": "2027-01-01T00:12:52Z",
   "items": {
     "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits": {
       "verdict": "unverified",
@@ -10994,28 +10994,46 @@
       ]
     },
     "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of this homemade system.",
-      "checked": "2026-12-26",
+      "verdict": "unverified",
+      "note": "No independent second source appeared within five days.",
+      "checked": "2027-01-01",
       "first": "2026-12-26",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-26",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report of this homemade system."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review": {
-      "verdict": "rumor",
-      "note": "Tom's Hardware's own review; its test results are not checked elsewhere.",
-      "checked": "2026-12-26",
+      "verdict": "unverified",
+      "note": "No independent second source appeared within five days.",
+      "checked": "2027-01-01",
       "first": "2026-12-26",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-26",
+          "verdict": "rumor",
+          "note": "Tom's Hardware's own review; its test results are not checked elsewhere."
+        }
+      ]
     },
     "https://wccftech.com/wccftechs-best-action-games-of-2026-open-world-new-ips-and-remakes-dominate-a-stacked-year/": {
-      "verdict": "rumor",
-      "note": "Wccftech's own opinion list; nothing to verify elsewhere.",
-      "checked": "2026-12-26",
+      "verdict": "unverified",
+      "note": "No independent second source appeared within five days.",
+      "checked": "2027-01-01",
       "first": "2026-12-26",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-26",
+          "verdict": "rumor",
+          "note": "Wccftech's own opinion list; nothing to verify elsewhere."
+        }
+      ]
     },
     "https://wccftech.com/amd-ryzen-receive-performance-boost-on-linux-with-removal-of-67-lines-of-redundant-code/": {
       "verdict": "confirmed",
@@ -11041,20 +11059,32 @@
       ]
     },
     "https://wccftech.com/claude-opus-5-5-gigabyte-oled-mod-path-of-exile-2/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of this monitor mod.",
-      "checked": "2026-12-26",
+      "verdict": "unverified",
+      "note": "No independent second source appeared within five days.",
+      "checked": "2027-01-01",
       "first": "2026-12-26",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-26",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report of this monitor mod."
+        }
+      ]
     },
     "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-25-win-an-nvidia-rtx-5070-ti/": {
-      "verdict": "rumor",
-      "note": "KitGuru's own giveaway; no second source expected.",
-      "checked": "2026-12-26",
+      "verdict": "unverified",
+      "note": "No independent second source appeared within five days.",
+      "checked": "2027-01-01",
       "first": "2026-12-26",
       "sources": [],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-26",
+          "verdict": "rumor",
+          "note": "KitGuru's own giveaway; no second source expected."
+        }
+      ]
     },
     "https://www.computerbase.de/news/wearables/heimliche-aufnahmen-gericht-zieht-metas-ki-brillen-aus-dem-verkehr.100980/": {
       "verdict": "confirmed",
@@ -11087,9 +11117,9 @@
       "history": []
     },
     "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message": {
-      "verdict": "rumor",
-      "note": "Only one source so far; a search found no second report of this project.",
-      "checked": "2026-12-26",
+      "verdict": "unverified",
+      "note": "No independent second source appeared within five days.",
+      "checked": "2027-01-01",
       "first": "2026-12-26",
       "sources": [
         {
@@ -11097,12 +11127,18 @@
           "url": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-26",
+          "verdict": "rumor",
+          "note": "Only one source so far; a search found no second report of this project."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals": {
-      "verdict": "rumor",
-      "note": "Tom's Hardware's own deals list; prices are not checked elsewhere.",
-      "checked": "2026-12-26",
+      "verdict": "unverified",
+      "note": "No independent second source appeared within five days.",
+      "checked": "2027-01-01",
       "first": "2026-12-26",
       "sources": [
         {
@@ -11110,7 +11146,13 @@
           "url": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals"
         }
       ],
-      "history": []
+      "history": [
+        {
+          "date": "2026-12-26",
+          "verdict": "rumor",
+          "note": "Tom's Hardware's own deals list; prices are not checked elsewhere."
+        }
+      ]
     },
     "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k": {
       "verdict": "rumor",
@@ -11162,8 +11204,8 @@
     },
     "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75/": {
       "verdict": "rumor",
-      "note": "An estimate by one site, Boiling Steam, from Steam sales rankings (not Valve figures); other coverage repeats it. The article's body says 79%.",
-      "checked": "2026-12-29",
+      "note": "An estimate by one site, Boiling Steam, from Steam sales rankings (not Valve figures); other coverage repeats it. The article's body says 79%. Searched again 2027-01-01: estimates trace to third-party guesses from Steam rankings, no Valve figures.",
+      "checked": "2027-01-01",
       "first": "2026-12-27",
       "sources": [
         {
@@ -11973,8 +12015,8 @@
     },
     "https://wccftech.com/intel-xe4-druid-consumer-gaming-cards-wont-likely-see-a-launch/": {
       "verdict": "rumor",
-      "note": "A leaker's claim. Earlier reports called Druid gaming cards uncertain; nothing official from Intel. Searched again 2026-12-31 midday: still no independent second source.",
-      "checked": "2026-12-31",
+      "note": "A leaker's claim. Earlier reports called Druid gaming cards uncertain; nothing official from Intel. Searched again 2026-12-31 midday: still no independent second source. Searched again 2027-01-01: all reports go back to the same leaker.",
+      "checked": "2027-01-01",
       "first": "2026-12-29",
       "sources": [
         {
@@ -12192,8 +12234,8 @@
     },
     "https://www.kitguru.net/gaming/console-desktop-pc/joao-silva/steam-deck-sales-estimated-to-have-fallen-by-76-in-2026/": {
       "verdict": "rumor",
-      "note": "An estimate by one site, Boiling Steam (not Valve figures); other outlets repeat it.",
-      "checked": "2026-12-29",
+      "note": "An estimate by one site, Boiling Steam (not Valve figures); other outlets repeat it. Searched again 2027-01-01: estimates trace to third-party guesses from Steam rankings, no Valve figures.",
+      "checked": "2027-01-01",
       "first": "2026-12-29",
       "sources": [
         {
@@ -12490,8 +12532,8 @@
     },
     "https://wccftech.com/samsung-980-pro-ssd-hits-premature-failure-locking-itself-into-read-only-mode/": {
       "verdict": "rumor",
-      "note": "One user's report. Only one source so far; no independent second report checked.",
-      "checked": "2026-12-30",
+      "note": "One user's report. Only one source so far; no independent second report checked. Searched again 2027-01-01: no second report of this case.",
+      "checked": "2027-01-01",
       "first": "2026-12-30",
       "sources": [],
       "history": []
@@ -12530,8 +12572,8 @@
     },
     "https://wccftech.com/after-amd-and-nvidia-intels-optional-telemetry-software-is-reportedly-writing-11-5-gb-of-data-to-ssds-every-day/": {
       "verdict": "rumor",
-      "note": "Only one source so far: a search found the earlier AMD and NVIDIA SSD-write bugs, but no second report about Intel's software. Searched again 2026-12-31: no second report of the Intel write volume. Searched again 2026-12-31 midday: still no independent second source.",
-      "checked": "2026-12-31",
+      "note": "Only one source so far: a search found the earlier AMD and NVIDIA SSD-write bugs, but no second report about Intel's software. Searched again 2026-12-31: no second report of the Intel write volume. Searched again 2026-12-31 midday: still no independent second source. Searched again 2027-01-01: others repeat one developer's finding.",
+      "checked": "2027-01-01",
       "first": "2026-12-30",
       "sources": [],
       "history": []
@@ -12562,8 +12604,8 @@
     },
     "https://wccftech.com/sk-hynix-intel-shbm-3d-stacked-dram-coral-rapids-cpus/": {
       "verdict": "rumor",
-      "note": "A report, not announced by Intel or SK hynix. Guru3D also covers the idea, but no independent second source was found. Searched again 2026-12-31: sHBM reports repeat one report; nothing from Intel or SK hynix. Searched again 2026-12-31 midday: still no independent second source.",
-      "checked": "2026-12-31",
+      "note": "A report, not announced by Intel or SK hynix. Guru3D also covers the idea, but no independent second source was found. Searched again 2026-12-31: sHBM reports repeat one report; nothing from Intel or SK hynix. Searched again 2026-12-31 midday: still no independent second source. Searched again 2027-01-01: no second source for the Intel link.",
+      "checked": "2027-01-01",
       "first": "2026-12-30",
       "sources": [],
       "history": []
@@ -12685,8 +12727,8 @@
     },
     "https://www.computerbase.de/news/grafikkarten/neue-grafikkarten-auch-intel-druid-mit-xe4-soll-nicht-fuer-gamer-kommen.101027/": {
       "verdict": "rumor",
-      "note": "A leaker's claim, also covered by Wccftech from the same leak; Intel has not announced it.",
-      "checked": "2026-12-30",
+      "note": "A leaker's claim, also covered by Wccftech from the same leak; Intel has not announced it. Searched again 2027-01-01: all reports go back to the same leaker.",
+      "checked": "2027-01-01",
       "first": "2026-12-30",
       "sources": [
         {
@@ -12935,8 +12977,8 @@
     },
     "https://wccftech.com/tsmc-captures-90-percent-q4-2026-foundry-growth/": {
       "verdict": "rumor",
-      "note": "Q4 2026 has not ended; a search found only earlier-quarter figures, nothing backing the 90% share of Q4 growth.",
-      "checked": "2026-12-31",
+      "note": "Q4 2026 has not ended; a search found only earlier-quarter figures, nothing backing the 90% share of Q4 growth. Searched again 2027-01-01: only Q3 figures published.",
+      "checked": "2027-01-01",
       "first": "2026-12-31",
       "sources": []
     },
@@ -12983,11 +13025,23 @@
       "sources": []
     },
     "https://wccftech.com/meta-ai-chief-alexandr-wang-leaked-audio-apology/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-31",
+      "verdict": "confirmed",
+      "note": "Wang apologised publicly in a post on X; Tom's Hardware and Wccftech both report it.",
+      "checked": "2027-01-01",
       "first": "2026-12-31",
-      "sources": []
+      "sources": [
+        {
+          "title": "Tom's Hardware: Wang apologises",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second": {
       "verdict": "rumor",
@@ -13185,6 +13239,71 @@
           "url": "https://mariadb.org/?p=40507"
         }
       ]
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio": {
+      "verdict": "confirmed",
+      "note": "Wang apologised publicly in a post on X; Tom's Hardware and Wccftech both report it.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": [
+        {
+          "title": "Wccftech: Wang apologises",
+          "url": "https://wccftech.com/meta-ai-chief-alexandr-wang-leaked-audio-apology/"
+        },
+        {
+          "title": "Engadget: the leaked comments",
+          "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027": {
+      "verdict": "confirmed",
+      "note": "US agencies' joint statement (NIST is among the signers of the 30 December follow-up, per Tom's Hardware). The March 2027 date is the browsers' own, not the government's.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": [
+        {
+          "title": "ComplexDiscovery: the agencies' earlier joint statement",
+          "url": "https://complexdiscovery.com/nsa-cisa-and-the-white-house-cyber-office-say-ai-firms-disclosed-discoveries-affecting-some-cryptography-in-use/"
+        },
+        {
+          "title": "BleepingComputer: AI firms confirm flaws in cryptography",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect": {
+      "verdict": "confirmed",
+      "note": "WEMU public radio also reports that a judge put the Saline Township tax break on hold.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": [
+        {
+          "title": "WEMU: Judge puts Saline Township data center tax break on hold",
+          "url": "https://wemu.org/wemu-news/2026-12-30/judge-puts-saline-township-data-center-tax-break-on-hold"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27": {
+      "verdict": "rumor",
+      "note": "Only one source so far for the lawsuit: a search found no second report or court filing. \"Functioned as spyware\" is a claim, not a finding.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process": {
+      "verdict": "rumor",
+      "note": "Only one source so far for the 2.5% frequency gain. Other outlets report the earlier Samsung, imec and ASML curved-pattern demonstration, not this design study.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of this project.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
     }
   }
 }
