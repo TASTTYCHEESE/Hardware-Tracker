@@ -1,0 +1,620 @@
+{
+ "id": "daily-2027-01-01",
+ "type": "daily",
+ "date": "2027-01-01",
+ "title": "New year: China fab licences lapse and a chip export law arrives",
+ "summary": "Samsung's and SK hynix's US licences for their China memory fabs expired with no 2027 approval reported, and the China AI chip export law is due to take effect today. Chip news is thin before CES: single-source reports on Intel's Arc plans and an AMD laptop chip. Two US CPUs got cheaper.",
+ "takeaways": [
+  "CES is days away (Intel's event is on 5 January), so wait if you are shopping for a new laptop.",
+  "US buyers: the Ryzen 5 9600X is $184.49 and the Core Ultra 5 245K $159.99 on one price tracker.",
+  "The cheapest DDR5-6000 32GB kit on the US tracker slipped to $459.99.",
+  "UK prices were not refreshed: the tracker copy we could read was from October."
+ ],
+ "sections": [
+  {
+   "category": "GPU",
+   "items": [
+    {
+     "headline": "Intel reportedly won't make Xe4 'Druid' Arc gaming cards",
+     "detail": "Leaker Jaykihn says Xe4 'Druid' is unlikely to reach consumer Arc graphics cards, because Intel cannot hit its target margins. Xe3P was already reported to skip gaming cards. Intel has not confirmed this, and all reports we saw go back to this one leaker.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Guru3D",
+       "url": "https://www.guru3d.com/story/intel-reportedly-plans-to-skip-xe4-druid-arc-consumer-gaming-graphics-cards/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "CPU",
+   "items": [
+    {
+     "headline": "Laptop maker Mechrevo teases a 44-thread AMD chip before CES",
+     "detail": "Chinese brand Mechrevo posted a teaser that points to a 44-thread processor, likely the top 22-core Zen 6 'Medusa Point' laptop chip. AMD has not confirmed that chip or its specs. It is one company's teaser, which news sites repeated.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "ComputerBase (German)",
+       "url": "https://computerbase.de/news/prozessoren/medusa-point-amds-44-thread-monster-kommt-zur-ces.101042"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "RAM",
+   "items": [
+    {
+     "headline": "Samsung's and SK hynix's China fab licences expired with no 2027 approval reported",
+     "detail": "The 2026 US licences for shipping chipmaking tools to their Chinese memory fabs ran out on 31 December. Korean reports that day said 2027 approval had not arrived. Without it, each tool shipment needs its own licence; we saw no report that production has stopped. A late approval is still possible.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "inews24 (Korean)",
+       "url": "https://m.inews24.com/view/9994181"
+      },
+      {
+       "title": "XenoSpectrum",
+       "url": "https://xenospectrum.com/en/samsung-sk-hynix-china-fab-license/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Industry",
+   "items": [
+    {
+     "headline": "China AI chip export law is due to take effect today",
+     "detail": "Trump said he would let the Export Controls Modernization Act become law on 1 January without signing it. It raises penalties and gives Commerce 60 days to write rules on remote access to restricted chips. We had not seen an official notice that it is now law.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "TechTimes",
+       "url": "https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm"
+      },
+      {
+       "title": "NBC News",
+       "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+      }
+     ]
+    },
+    {
+     "headline": "Singapore charges Megaspeed over Nvidia chip servers",
+     "detail": "Announced on 28 December and not in our earlier recaps: police charged Megaspeed, a big Southeast Asian buyer of Nvidia AI chips, under a criminal-proceeds law. It is suspected of conspiring to divert 576 servers worth 161.8 million dollars (Al Jazeera did not say which dollar). The charges are not proven.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Al Jazeera",
+       "url": "https://aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+      },
+      {
+       "title": "OPB (NPR)",
+       "url": "https://www.opb.org/article/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/"
+      }
+     ]
+    },
+    {
+     "headline": "Intel reportedly looks at buying CPU start-up RosaicLabs",
+     "detail": "The Information reported on 30 December that Intel may buy RosaicLabs, a young data-centre CPU company, and has discussed taking a stake. Neither company has confirmed it. Other sites rely on that one report.",
+     "status": "rumor",
+     "sources": [
+      {
+       "title": "Eurasia Business News, citing The Information",
+       "url": "https://eurasiabusinessnews.com/2026/12/31/intel-would-eye-acquiring-chip-startup-rosaiclabs-to-boost-cpu-sales/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "trends": [],
+ "alerts": [
+  {
+   "region": "US",
+   "item": "Ryzen 5 9600X",
+   "category": "CPU",
+   "currency": "USD",
+   "from": 209,
+   "to": 184.49,
+   "note": "Walmart; down about 12% from 30 December. It was lower earlier in December.",
+   "source": {
+    "title": "bytesizeddeals CPU price checker",
+    "url": "https://bytesizeddeals.com/cpu/price-checker"
+   }
+  },
+  {
+   "region": "US",
+   "item": "Core Ultra 5 245K",
+   "category": "CPU",
+   "currency": "USD",
+   "from": 169.99,
+   "to": 159.99,
+   "note": "Walmart; down about 6%, the lowest price in our recent recaps.",
+   "source": {
+    "title": "bytesizeddeals CPU price checker",
+    "url": "https://bytesizeddeals.com/cpu/price-checker"
+   }
+  }
+ ],
+ "prices": [
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 994,
+   "date": "2027-01-01",
+   "source": "pcbuild.bg (Inno3D Twin X2 OC, in store)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1449.99,
+   "date": "2026-12-31",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 7099.99,
+   "date": "2026-12-31",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1899.99,
+   "date": "2026-12-31",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 909.99,
+   "date": "2026-12-31",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 829.99,
+   "date": "2026-12-31",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1045,
+   "date": "2026-12-31",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 949.99,
+   "date": "2026-12-31",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 749.99,
+   "date": "2026-12-31",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1976,
+   "date": "2026-12-31",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 7699,
+   "date": "2026-12-31",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1499,
+   "date": "2026-12-31",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 921.9,
+   "date": "2026-12-31",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 869,
+   "date": "2026-12-31",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 544.99,
+   "date": "2026-12-31",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 536.9,
+   "date": "2026-12-31",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1029,
+   "date": "2026-12-31",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 946,
+   "date": "2026-12-31",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 720.9,
+   "date": "2026-12-31",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "Arc B580",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 435,
+   "date": "2026-12-31",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 1280000,
+   "date": "2026-12-31",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 319800,
+   "date": "2026-12-31",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 234800,
+   "date": "2026-12-31",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 144980,
+   "date": "2026-12-31",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 142800,
+   "date": "2026-12-31",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 89800,
+   "date": "2026-12-31",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 159800,
+   "date": "2026-12-31",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 157000,
+   "date": "2026-12-31",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 96800,
+   "date": "2026-12-31",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 7600",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 55500,
+   "date": "2026-12-31",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "DDR5-6000 2x16GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 459.99,
+   "date": "2026-12-30",
+   "source": "maxmybuild.com tracker (Patriot Viper Venom CL36, Newegg)"
+  },
+  {
+   "model": "DDR5 2x32GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 869.99,
+   "date": "2026-12-30",
+   "source": "maxmybuild.com tracker (Corsair Vengeance DDR5-4800, Corsair)"
+  },
+  {
+   "model": "DDR5-5600 2x16GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 474.99,
+   "date": "2026-12-30",
+   "source": "maxmybuild.com tracker (Patriot Viper Venom RGB)"
+  },
+  {
+   "model": "DDR5-5600 2x32GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 999.99,
+   "date": "2026-12-30",
+   "source": "maxmybuild.com tracker (Patriot Viper Venom, Newegg)"
+  },
+  {
+   "model": "Ryzen 9 9950X3D2",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 899.99,
+   "date": "2026-12-31",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 622.99,
+   "date": "2026-12-31",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9850X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 454,
+   "date": "2026-12-31",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 437.99,
+   "date": "2026-12-31",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 499,
+   "date": "2026-12-31",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9900X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 389.99,
+   "date": "2026-12-31",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9700X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 339.99,
+   "date": "2026-12-31",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 5 9600X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 184.49,
+   "date": "2026-12-31",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 7800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 348,
+   "date": "2026-12-31",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 9 285K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 489.99,
+   "date": "2026-12-31",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 7 270K Plus",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 249.98,
+   "date": "2026-12-31",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 5 245K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 159.99,
+   "date": "2026-12-31",
+   "source": "bytesizeddeals.com price checker"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Guru3D",
+   "url": "https://www.guru3d.com/story/intel-reportedly-plans-to-skip-xe4-druid-arc-consumer-gaming-graphics-cards/"
+  },
+  {
+   "title": "ComputerBase (German)",
+   "url": "https://computerbase.de/news/prozessoren/medusa-point-amds-44-thread-monster-kommt-zur-ces.101042"
+  },
+  {
+   "title": "inews24 (Korean)",
+   "url": "https://m.inews24.com/view/9994181"
+  },
+  {
+   "title": "XenoSpectrum",
+   "url": "https://xenospectrum.com/en/samsung-sk-hynix-china-fab-license/"
+  },
+  {
+   "title": "TechTimes",
+   "url": "https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm"
+  },
+  {
+   "title": "NBC News",
+   "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+  },
+  {
+   "title": "Al Jazeera",
+   "url": "https://aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+  },
+  {
+   "title": "OPB (NPR)",
+   "url": "https://www.opb.org/article/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/"
+  },
+  {
+   "title": "Eurasia Business News, citing The Information",
+   "url": "https://eurasiabusinessnews.com/2026/12/31/intel-would-eye-acquiring-chip-startup-rosaiclabs-to-boost-cpu-sales/"
+  },
+  {
+   "title": "pcbuild.bg RTX 5070",
+   "url": "https://pcbuild.bg/c-video-karti/rtx-5070"
+  },
+  {
+   "title": "techfuelhq GPU price index",
+   "url": "https://techfuelhq.com/data/gpu-price-index/"
+  },
+  {
+   "title": "hoteudeals.com GPU prices",
+   "url": "https://hoteudeals.com/hardware/gpu"
+  },
+  {
+   "title": "kakaku.com video card ranking",
+   "url": "https://kakaku.com/pc/videocard/ranking_0550/"
+  },
+  {
+   "title": "maxmybuild.com RAM prices",
+   "url": "https://maxmybuild.com/ram/prices"
+  },
+  {
+   "title": "bytesizeddeals CPU price checker",
+   "url": "https://bytesizeddeals.com/cpu/price-checker"
+  }
+ ]
+}

@@ -165,13 +165,18 @@
         {
           "headline": "US desktop CPU prices jump after the holiday deals",
           "detail": "On 27 December the bytesizeddeals price checker showed the Ryzen 7 9800X3D at $444 ($399 on the 22nd), the 9950X3D at $624 ($579), the 9950X3D2 at $899.99 ($769) and the Core Ultra 9 285K at $499.99 ($399.99). One tracker only, so it may be a short-lived swing.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "bytesizeddeals.com CPU price checker",
               "url": "https://bytesizeddeals.com/cpu/price-checker"
             }
-          ]
+          ],
+          "update": {
+            "date": "2027-01-01",
+            "from": "rumor",
+            "note": "Five days on, we still have only the one price tracker for this jump. Several of these CPUs have since come down on it (the 9800X3D to $437.99). We stop following it."
+          }
         }
       ]
     },
@@ -237,7 +242,7 @@
         {
           "headline": "Samsung and SK hynix reportedly stretch memory supply contracts to seven years",
           "detail": "Reports of 23 December say the maximum term of long-term supply deals rose from five to seven years, locking much capacity into the 2030s. The companies' confirmation was not found.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "TechPowerUp",
@@ -247,12 +252,17 @@
               "title": "VLSI.kr weekly digest",
               "url": "https://www.vlsi.kr/en/weekly-silicon-2026-12-27-en/"
             }
-          ]
+          ],
+          "update": {
+            "date": "2027-01-01",
+            "from": "rumor",
+            "note": "Five days on, we found only reports repeating the Korean claim and no confirmation from Samsung or SK hynix. We stop following it."
+          }
         },
         {
           "headline": "Chinese tech giants reportedly ask Samsung and SK hynix for smaller, cheaper memory deals",
           "detail": "The Information, citing unnamed people, reported earlier this week that Alibaba, ByteDance and Tencent want lower volumes, and in some cases lower prices, in multiyear memory contracts. TrendForce repeated it on 25 December. All reports trace back to the one story, and it concerns server memory, not shop prices.",
-          "status": "rumor",
+          "status": "unverified",
           "sources": [
             {
               "title": "TrendForce",
@@ -262,7 +272,12 @@
               "title": "TechTimes",
               "url": "https://www.techtimes.com/articles/332816/20261221/memory-chip-contracts-under-strain-alibaba-bytedance-tencent-reportedly-seek-cuts.htm"
             }
-          ]
+          ],
+          "update": {
+            "date": "2027-01-01",
+            "from": "rumor",
+            "note": "Five days on, every report still goes back to the one story by The Information. We stop following it."
+          }
         }
       ]
     },
