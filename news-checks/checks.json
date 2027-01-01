@@ -13320,11 +13320,31 @@
       "sources": []
     },
     "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of this 9.8% contract price fall. TrendForce reports found cover falling DDR5 spot prices, which are not contract prices.",
+      "verdict": "confirmed",
+      "note": "TrendForce's own December figures, also reported by Yonhap: the average contract price of a 16Gb DDR5 chip fell from $51 to $46 (9.8%). Finished 16GB modules for PC makers stayed at $280, so RAM kits aren't cheaper yet.",
       "checked": "2027-01-01",
       "first": "2027-01-01",
-      "sources": []
+      "sources": [
+        {
+          "title": "TrendForce: December contract prices",
+          "url": "https://www.trendforce.com/research/download/RP261231CP"
+        },
+        {
+          "title": "Yonhap (Korean)",
+          "url": "https://www.yna.co.kr/view/AKR20261231150300003"
+        },
+        {
+          "title": "HWBusters",
+          "url": "https://hwbusters.com/news/ddr5-and-nand-price-drops-december-2026/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report of this 9.8% contract price fall. TrendForce reports found cover falling DDR5 spot prices, which are not contract prices."
+        }
+      ]
     },
     "https://wccftech.com/xiaomi-lu-weibing-2026-review-2027-dram-memory-prices/": {
       "verdict": "rumor",
