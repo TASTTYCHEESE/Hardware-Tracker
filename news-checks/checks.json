@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:12:52Z",
+  "updated": "2027-01-01T12:12:34Z",
   "items": {
     "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits": {
       "verdict": "unverified",
@@ -11867,8 +11867,8 @@
     },
     "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo": {
       "verdict": "rumor",
-      "note": "An allegation from one report; a search found other Nvidia smuggling cases but no second report of this one. Searched again 2026-12-31: other outlets, including CNA, only repeat the same British report. Searched again 2026-12-31 midday: still no independent second source.",
-      "checked": "2026-12-31",
+      "note": "An allegation from one report; a search found other Nvidia smuggling cases but no second report of this one. Searched again 2026-12-31: other outlets, including CNA, only repeat the same British report. Searched again 2026-12-31 midday: still no independent second source. Searched again 2027-01-01: other outlets only repeat the same British report.",
+      "checked": "2027-01-01",
       "first": "2026-12-29",
       "sources": [
         {
@@ -12122,8 +12122,8 @@
     },
     "https://wccftech.com/nvidia-2t-parameter-nemotron-model-2027-launch/": {
       "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked. Searched again 2026-12-31: other sites repeat one researcher remark; no Nvidia announcement.",
-      "checked": "2026-12-31",
+      "note": "Only one source so far; no independent second report checked. Searched again 2026-12-31: other sites repeat one researcher remark; no Nvidia announcement. Searched again 2027-01-01: no independent second report of a 2T model.",
+      "checked": "2027-01-01",
       "first": "2026-12-29",
       "sources": [
         {
@@ -12182,8 +12182,8 @@
     },
     "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers": {
       "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of a new Korean smuggling route; Tom's Hardware itself earlier reported Korean retail RTX 5090s on sale in China. Searched again 2026-12-31 midday: still no independent second source.",
-      "checked": "2026-12-31",
+      "note": "Only one source so far: a search found no second report of a new Korean smuggling route; Tom's Hardware itself earlier reported Korean retail RTX 5090s on sale in China. Searched again 2026-12-31 midday: still no independent second source. Searched again 2027-01-01: Korean and other reports of price spikes and cash offers surfaced, but none was read to confirm the warranty-sticker finding.",
+      "checked": "2027-01-01",
       "first": "2026-12-29",
       "sources": [
         {
@@ -12459,8 +12459,8 @@
     },
     "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed": {
       "verdict": "rumor",
-      "note": "Only one source so far for these cases: a search found an aggregator's note on a Korea JoongAng Daily report and an earlier Korean RAM theft covered by TechRadar, but no second reliable report of these thefts. Searched again 2026-12-31: memory thefts are reported elsewhere, mostly repeating Korean media; the full set of cases was not independently verified.",
-      "checked": "2026-12-31",
+      "note": "Only one source so far for these cases: a search found an aggregator's note on a Korea JoongAng Daily report and an earlier Korean RAM theft covered by TechRadar, but no second reliable report of these thefts. Searched again 2026-12-31: memory thefts are reported elsewhere, mostly repeating Korean media; the full set of cases was not independently verified. Searched again 2027-01-01: TechSpot and others cover the theft wave; no independent check of the same cases.",
+      "checked": "2027-01-01",
       "first": "2026-12-30",
       "sources": [],
       "history": []
@@ -12949,8 +12949,8 @@
     },
     "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/": {
       "verdict": "rumor",
-      "note": "A search found no second report of SLI being unlocked on RTX 50 cards. Searched again 2026-12-31 midday: still no independent second source.",
-      "checked": "2026-12-31",
+      "note": "A search found no second report of SLI being unlocked on RTX 50 cards. Searched again 2026-12-31 midday: still no independent second source. Searched again 2027-01-01: other sites repeat the same modder's result.",
+      "checked": "2027-01-01",
       "first": "2026-12-31",
       "sources": []
     },
@@ -12963,8 +12963,8 @@
     },
     "https://wccftech.com/razer-viper-pro-v2-usb-c-melting-fire-hazard/": {
       "verdict": "rumor",
-      "note": "A user's report. Only one source so far; no independent second report checked.",
-      "checked": "2026-12-31",
+      "note": "A user's report. Only one source so far; no independent second report checked. Searched again 2027-01-01: no second reliable report.",
+      "checked": "2027-01-01",
       "first": "2026-12-31",
       "sources": []
     },
@@ -12991,15 +12991,15 @@
     },
     "https://wccftech.com/leaked-cpu-z-screenshot-confirms-16324-core-configuration-for-flagship-ultra-9-4990x-bfc/": {
       "verdict": "rumor",
-      "note": "A leaked screenshot. The 4990X BFC name and 52 cores were reported as leaks earlier; Intel has not confirmed them. ComputerBase and PC Games Hardware consider the CPU-Z screenshot/result likely fake (not proven).",
-      "checked": "2026-12-31",
+      "note": "A leaked screenshot. The 4990X BFC name and 52 cores were reported as leaks earlier; Intel has not confirmed them. ComputerBase and PC Games Hardware consider the CPU-Z screenshot/result likely fake (not proven). Searched again 2027-01-01: ComputerBase still calls the CPU-Z screenshot a likely fake.",
+      "checked": "2027-01-01",
       "first": "2026-12-31",
       "sources": []
     },
     "https://wccftech.com/intel-flagship-nova-lake-core-ultra-9-4990x-bfc-dismantles-ryzen-9-9950x3d2/": {
       "verdict": "rumor",
-      "note": "Based on one leaked CPU-Z screenshot; no independent benchmarks exist and Intel has not announced the chip. ComputerBase and PC Games Hardware consider the CPU-Z screenshot/result likely fake (not proven).",
-      "checked": "2026-12-31",
+      "note": "Based on one leaked CPU-Z screenshot; no independent benchmarks exist and Intel has not announced the chip. ComputerBase and PC Games Hardware consider the CPU-Z screenshot/result likely fake (not proven). Searched again 2027-01-01: ComputerBase still calls the CPU-Z screenshot and scores likely fake.",
+      "checked": "2027-01-01",
       "first": "2026-12-31",
       "sources": []
     },
@@ -13301,6 +13301,141 @@
     "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu": {
       "verdict": "rumor",
       "note": "Only one source so far: a search found no second report of this project.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://wccftech.com/sapphire-rx-9070-xt-12v-2x6-cable-warranty/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of Sapphire's warranty warning; earlier reports cover melted 12V-2x6 connectors on the RX 9070 XT Nitro+.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of this 9.8% contract price fall. TrendForce reports found cover falling DDR5 spot prices, which are not contract prices.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://wccftech.com/xiaomi-lu-weibing-2026-review-2027-dram-memory-prices/": {
+      "verdict": "rumor",
+      "note": "Only one source so far: a search found no second report of this new outlook; Xiaomi's president warned of higher memory costs on earlier occasions.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://wccftech.com/starfield-seamless-flight-3d-planets-mod-no-loading-screens/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://wccftech.com/new-open-source-blender-render-engine-tambora-uses-gaming-optimized-ray-tracing-slashes-animation-rendering-times-from-hours-to-minutes/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://wccftech.com/iphone-3g-2009-turned-into-web-server-reddit/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://wccftech.com/epic-games-tim-sweeney-ai-devs-10x-productivity-ai-slop/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://wccftech.com/square-enix-final-fantasy-vi-remastered-true-widescreen-support-gba-exclusive-content/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://wccftech.com/are-frontier-ai-models-getting-dumber-gpt-6-3-astra-gemini-neon-claude-users-report-sharp-quality-drops-with-some-evidence-to-back-them-up/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://wccftech.com/review/acemagic-f5a-amd-ryzen-ai-9-hx-470-mini-pc-review/": {
+      "verdict": "rumor",
+      "note": "Wccftech's own review; not checked elsewhere.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/wirtschaft/speicherpreise-2027-trendforce-bekraeftigt-prognose-fuer-guenstigeren-flash.101050/": {
+      "verdict": "confirmed",
+      "note": "TrendForce's own forecast says NAND flash prices are set to fall in 2027; TechPowerUp and KitGuru report it. It is a forecast, not a measured price.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": [
+        {
+          "title": "TrendForce press release",
+          "url": "https://www.trendforce.com/presscenter/news/20261119-13314.html"
+        },
+        {
+          "title": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355022/nand-flash-prices-set-to-decline-in-2027-as-chinese-csp-order-cuts-outweigh-north-american-demand-growth"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/gaming/warhammer-40k-dark-heresy-ketzerei-muss-ein-paar-wochen-laenger-warten.101048/": {
+      "verdict": "confirmed",
+      "note": "Official press release: Dark Heresy is delayed to February 25, 2027; Gematsu reports the same.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": [
+        {
+          "title": "Games Press release",
+          "url": "https://www.gamespress.com/Warhammer-40000-Dark-Heresy-Launch-Delayed-to-February-25th"
+        },
+        {
+          "title": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/grafikkarten/sli-comeback-zwei-geforce-rtx-5090-brechen-den-3dmark-grafikrekord.101051/": {
+      "verdict": "rumor",
+      "note": "Several sites report it (TechPowerUp, Club386), but all go back to one modder's result, so it counts as one source.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": [
+        {
+          "title": "TechPowerUp",
+          "url": "https://www.techpowerup.com/356261/nvidia-sli-makes-unofficial-return-with-dual-geforce-rtx-5090-configuration"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/gaming/linux-gaming-2026-meistgespielt-auf-dem-steam-deck.101052/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2027-01-01",
+      "first": "2027-01-01",
+      "sources": []
+    },
+    "https://www.computerbase.de/news/betriebssysteme/endeavouros-triton-setzt-auf-wayland-und-wirft-desktops-raus.101049/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
       "checked": "2027-01-01",
       "first": "2027-01-01",
       "sources": []
