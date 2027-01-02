@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:12:28Z",
+  "updated": "2027-01-02T12:30:18Z",
   "items": {
     "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits": {
       "verdict": "unverified",
@@ -12733,8 +12733,8 @@
     },
     "https://wccftech.com/intel-nova-lake-npu-overclocking-50-mhz-clock-adjustments-delivering-up-to-77-int8-tops/": {
       "verdict": "rumor",
-      "note": "A leak; Intel has not announced Nova Lake NPU overclocking, and a search found no second report of the 50 MHz steps.",
-      "checked": "2026-12-30",
+      "note": "A leak; Intel has not announced Nova Lake NPU overclocking, and a search found no second report of the 50 MHz steps. Searched again 2027-01-02.",
+      "checked": "2027-01-02",
       "first": "2026-12-30",
       "sources": [],
       "history": []
@@ -12757,8 +12757,8 @@
     },
     "https://wccftech.com/intel-xe5-gpu-architecture-next-gen-explorer-island-family-18a-p-process/": {
       "verdict": "rumor",
-      "note": "A leak; a search found nothing from Intel or a second source on Xe5 \"Explorer Island\".",
-      "checked": "2026-12-30",
+      "note": "A leak; a search found nothing from Intel or a second source on Xe5 \"Explorer Island\". Searched again 2027-01-02.",
+      "checked": "2027-01-02",
       "first": "2026-12-30",
       "sources": [],
       "history": []
@@ -13028,15 +13028,15 @@
     },
     "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test": {
       "verdict": "rumor",
-      "note": "An early benchmark score; a search found no independent test of the S180.",
-      "checked": "2026-12-31",
+      "note": "An early benchmark score; a search found no independent test of the S180. Searched again 2027-01-02.",
+      "checked": "2027-01-02",
       "first": "2026-12-31",
       "sources": []
     },
     "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips": {
       "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-31",
+      "note": "Only one source so far; no independent second report checked. Searched again 2027-01-02.",
+      "checked": "2027-01-02",
       "first": "2026-12-31",
       "sources": []
     },
@@ -13070,8 +13070,8 @@
     },
     "https://wccftech.com/intel-16-core-ultra-9-4950h-cpu-surfaces-on-geekbench/": {
       "verdict": "rumor",
-      "note": "A benchmark-database leak; Intel has not announced this chip. Only one source so far; no independent second report checked.",
-      "checked": "2026-12-31",
+      "note": "A benchmark-database leak; Intel has not announced this chip. Only one source so far; no independent second report checked. Searched again 2027-01-02.",
+      "checked": "2027-01-02",
       "first": "2026-12-31",
       "sources": []
     },
@@ -13124,8 +13124,8 @@
     },
     "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/": {
       "verdict": "rumor",
-      "note": "A search found no second report of SLI being unlocked on RTX 50 cards. Searched again 2026-12-31 midday: still no independent second source. Searched again 2027-01-01: other sites repeat the same modder's result.",
-      "checked": "2027-01-01",
+      "note": "A search found no second report of SLI being unlocked on RTX 50 cards. Searched again 2027-01-02.",
+      "checked": "2027-01-02",
       "first": "2026-12-31",
       "sources": []
     },
@@ -13194,8 +13194,8 @@
     },
     "https://wccftech.com/moore-threads-mtt-s180-3dmark-speed-way-rtx-4060-ti/": {
       "verdict": "rumor",
-      "note": "An early benchmark score; a search found no independent test of the S180.",
-      "checked": "2026-12-31",
+      "note": "An early benchmark score; a search found no independent test of the S180. Searched again 2027-01-02.",
+      "checked": "2027-01-02",
       "first": "2026-12-31",
       "sources": []
     },
@@ -13351,8 +13351,8 @@
     },
     "https://www.computerbase.de/news/prozessoren/medusa-point-amds-44-thread-monster-kommt-zur-ces.101042/": {
       "verdict": "rumor",
-      "note": "The 22-core Medusa Point rests on leaks; AMD has not announced that this chip comes at CES.",
-      "checked": "2026-12-31",
+      "note": "The 22-core Medusa Point rests on leaks; AMD has not announced that this chip comes at CES. Searched again 2027-01-02.",
+      "checked": "2027-01-02",
       "first": "2026-12-31",
       "sources": []
     },
@@ -13627,8 +13627,8 @@
     },
     "https://www.computerbase.de/news/grafikkarten/sli-comeback-zwei-geforce-rtx-5090-brechen-den-3dmark-grafikrekord.101051/": {
       "verdict": "rumor",
-      "note": "Several sites report it (TechPowerUp, Club386), but all go back to one modder's result, so it counts as one source.",
-      "checked": "2027-01-01",
+      "note": "Several sites report it (TechPowerUp, Club386), but all go back to one modder's result, so it counts as one source. Searched again 2027-01-02.",
+      "checked": "2027-01-02",
       "first": "2027-01-01",
       "sources": [
         {
@@ -13697,6 +13697,210 @@
       "checked": "2027-01-02",
       "first": "2027-01-02",
       "sources": []
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times": {
+      "verdict": "rumor",
+      "note": "Other sites covered the earlier announcement of the model; a search found no second report of the release.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support"
+        }
+      ]
+    },
+    "https://wccftech.com/samsung-is-phasing-out-its-p-die-ddr5-memory-in-favor-of-newer-q-die-modules-with-final-shipments-set-for-march-2027-per-apacer-memo/": {
+      "verdict": "rumor",
+      "note": "Advantech has notices about moving from Samsung DDR5 P-die to Q-die (seen as search titles only, the page did not open); the March 2027 date rests on the Apacer memo alone.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/samsung-is-phasing-out-its-p-die-ddr5-memory-in-favor-of-newer-q-die-modules-with-final-shipments-set-for-march-2027-per-apacer-memo/"
+        }
+      ]
+    },
+    "https://wccftech.com/amd-pledges-to-continue-its-support-for-am4-in-2027-as-it-aims-to-launch-more/": {
+      "verdict": "rumor",
+      "note": "Wccftech takes the statement from one Japanese outlet, Akiba PC Hotline; a search found no other report or AMD announcement for 2027.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/amd-pledges-to-continue-its-support-for-am4-in-2027-as-it-aims-to-launch-more/"
+        }
+      ]
+    },
+    "https://wccftech.com/huawei-ascend-960-chip-three-quarters-ahead-of-schedule/": {
+      "verdict": "confirmed",
+      "note": "Huawei announced in September 2026 that the Ascend 960 comes three quarters early; SCMP and Tom's Hardware report it. Performance figures are Huawei's own.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/huawei-ascend-960-chip-three-quarters-ahead-of-schedule/"
+        },
+        {
+          "title": "SCMP",
+          "url": "https://scmp.com/tech/big-tech/article/3367832/huawei-quickens-ai-chip-pace-promises-next-entrant-3-quarters-early"
+        },
+        {
+          "title": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huawei-details-ai-accelerator-roadmap-pulls-in-next-generation-ascend-npus-by-quarters-fp4-performance-of-the-ascend-960pr-doubles-expectations"
+        }
+      ]
+    },
+    "https://wccftech.com/msi-launches-pro-max-oled-271upjw12-at-599/": {
+      "verdict": "confirmed",
+      "note": "MSI's own pages list this monitor as the first 27-inch 4K 120 Hz inkjet-printed OLED. The $599 price is from news sites, not from the MSI pages seen.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/msi-launches-pro-max-oled-271upjw12-at-599/"
+        },
+        {
+          "title": "MSI",
+          "url": "https://www.msi.com/news/detail/MSI-Unveils-the-PRO-MAX-OLED-271UPJW12--The-World-s-First-27-Inch-4K-120Hz-IJP-OLED-Monitor-149512"
+        }
+      ]
+    },
+    "https://wccftech.com/ray-ban-meta-wayfarer-284-amazon-deal/": {
+      "verdict": "rumor",
+      "note": "Wccftech's own deal post; the price is not checked elsewhere.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/ray-ban-meta-wayfarer-284-amazon-deal/"
+        }
+      ]
+    },
+    "https://wccftech.com/amazon-ca-rtx-5070-dummy-card-rtx-5090/": {
+      "verdict": "rumor",
+      "note": "One buyer's report; only one source so far; no independent second report checked.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/amazon-ca-rtx-5070-dummy-card-rtx-5090/"
+        }
+      ]
+    },
+    "https://wccftech.com/spacex-says-grok-5-0-saturated-its-rocket-guidance-test-suite-after-training-on-220000-nvidia-gpus-in-just-11-days/": {
+      "verdict": "rumor",
+      "note": "A company's claim as reported by one site; no independent second report checked.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/spacex-says-grok-5-0-saturated-its-rocket-guidance-test-suite-after-training-on-220000-nvidia-gpus-in-just-11-days/"
+        }
+      ]
+    },
+    "https://wccftech.com/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-at-up-to-284-tokens-per-second-without-cuda-support-10-5-million-token-context/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-at-up-to-284-tokens-per-second-without-cuda-support-10-5-million-token-context/"
+        }
+      ]
+    },
+    "https://wccftech.com/massive-95b-482b-ai-models-can-now-run-on-a-single-rtx-5090-but-theres-a-big-difference-in-how-they-use-your-pcs-memory/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/massive-95b-482b-ai-models-can-now-run-on-a-single-rtx-5090-but-theres-a-big-difference-in-how-they-use-your-pcs-memory/"
+        }
+      ]
+    },
+    "https://wccftech.com/wccftech-best-dlc-expansion-2026/": {
+      "verdict": "rumor",
+      "note": "Wccftech's own opinion list.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/wccftech-best-dlc-expansion-2026/"
+        }
+      ]
+    },
+    "https://wccftech.com/windows-11-cryptominer-windowless-cmd-fake-service/": {
+      "verdict": "rumor",
+      "note": "One user's report; no independent second report checked.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/windows-11-cryptominer-windowless-cmd-fake-service/"
+        }
+      ]
+    },
+    "https://wccftech.com/bloodbornes-unofficial-pc-port-gets-a-new-engine-nearly-doubles-performance-hits-467-fps-without-frame-generation/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "Wccftech",
+          "url": "https://wccftech.com/bloodbornes-unofficial-pc-port-gets-a-new-engine-nearly-doubles-performance-hits-467-fps-without-frame-generation/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/betriebssysteme/design-ki-kontenzwang-wo-microsoft-windows-11-verbessert-hat-und-wo-es-hakt.101057/": {
+      "verdict": "rumor",
+      "note": "ComputerBase's own assessment of Windows 11.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "ComputerBase",
+          "url": "https://www.computerbase.de/news/betriebssysteme/design-ki-kontenzwang-wo-microsoft-windows-11-verbessert-hat-und-wo-es-hakt.101057/"
+        }
+      ]
+    },
+    "https://www.computerbase.de/news/gaming/rageware-edition-gta-iii-erwacht-in-der-engine-von-gta-v-zu-neuem-leben.101054/": {
+      "verdict": "rumor",
+      "note": "Only one source so far; no independent second report checked.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "ComputerBase",
+          "url": "https://www.computerbase.de/news/gaming/rageware-edition-gta-iii-erwacht-in-der-engine-von-gta-v-zu-neuem-leben.101054/"
+        }
+      ]
     }
   }
 }
