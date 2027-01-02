@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:12:34Z",
+  "updated": "2027-01-02T00:12:28Z",
   "items": {
     "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits": {
       "verdict": "unverified",
@@ -11155,186 +11155,298 @@
       ]
     },
     "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k": {
-      "verdict": "rumor",
-      "note": "Tom's Hardware's own deal post; the price is not checked elsewhere.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "Tom's Hardware",
           "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Tom's Hardware's own deal post; the price is not checked elsewhere."
+        }
       ]
     },
     "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card": {
-      "verdict": "rumor",
-      "note": "Only one source read so far: another listing of the bracket turned up in search but could not be opened.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "Tom's Hardware",
           "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Only one source read so far: another listing of the bracket turned up in search but could not be opened."
+        }
       ]
     },
     "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review": {
-      "verdict": "rumor",
-      "note": "Tom's Hardware's own review; its test results are not checked elsewhere.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "Tom's Hardware",
           "url": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Tom's Hardware's own review; its test results are not checked elsewhere."
+        }
       ]
     },
     "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount": {
-      "verdict": "rumor",
-      "note": "Tom's Hardware's own deal post; the price is not checked elsewhere.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "Tom's Hardware",
           "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Tom's Hardware's own deal post; the price is not checked elsewhere."
+        }
       ]
     },
     "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75/": {
-      "verdict": "rumor",
-      "note": "An estimate by one site, Boiling Steam, from Steam sales rankings (not Valve figures); other coverage repeats it. The article's body says 79%. Searched again 2027-01-01: estimates trace to third-party guesses from Steam rankings, no Valve figures.",
-      "checked": "2027-01-01",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "Wccftech",
           "url": "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75/"
         }
+      ],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "verdict": "rumor",
+          "note": "An estimate by one site, Boiling Steam, from Steam sales rankings (not Valve figures); other coverage repeats it. The article's body says 79%. Searched again 2027-01-01: estimates trace to third-party guesses from Steam rankings, no Valve figures."
+        }
       ]
     },
     "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "Wccftech",
           "url": "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p/"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report."
+        }
       ]
     },
     "https://wccftech.com/claude-ai-16-combat-shortcuts-final-fantasy-vii-rebirth-shader-injector-3-0-remasters/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "Wccftech",
           "url": "https://wccftech.com/claude-ai-16-combat-shortcuts-final-fantasy-vii-rebirth-shader-injector-3-0-remasters/"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
       ]
     },
     "https://wccftech.com/overclocker-pushes-ryzen-5-3500x-to-4825-mhz-on-asrock-b450-pro4/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "Wccftech",
           "url": "https://wccftech.com/overclocker-pushes-ryzen-5-3500x-to-4825-mhz-on-asrock-b450-pro4/"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report."
+        }
       ]
     },
     "https://wccftech.com/skyrim-path-tracing-mod-rtx-5080-dlss-performance/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "Wccftech",
           "url": "https://wccftech.com/skyrim-path-tracing-mod-rtx-5080-dlss-performance/"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
       ]
     },
     "https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "Wccftech",
           "url": "https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report."
+        }
       ]
     },
     "https://wccftech.com/razer-blade-18-cooling-mod-custom-waterloop-drops-gpu-temps-30c/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "Wccftech",
           "url": "https://wccftech.com/razer-blade-18-cooling-mod-custom-waterloop-drops-gpu-temps-30c/"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
       ]
     },
     "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "Wccftech",
           "url": "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing/"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
       ]
     },
     "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-26-win-a-huge-be-quiet-hardware-bundle/": {
-      "verdict": "rumor",
-      "note": "KitGuru's own giveaway; no second source expected.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "KitGuru",
           "url": "https://www.kitguru.net/tech-news/competitions/matthew-wilson/kitguru-advent-calendar-day-26-win-a-huge-be-quiet-hardware-bundle/"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "KitGuru's own giveaway; no second source expected."
+        }
       ]
     },
     "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of this developer's project.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report of this developer's project."
+        }
+      ]
     },
     "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks": {
-      "verdict": "rumor",
-      "note": "The developer's own claim; Wccftech and others repeat it, but nobody has tested the 60 FPS figure independently.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
       "sources": [
         {
           "title": "Wccftech: Indie dev showcases real-time neural path tracing at 60 FPS",
           "url": "https://wccftech.com/indie-dev-showcases-real-time-neural-path-tracing-at-60-fps-on-an-rtx-4070-using-tiny-neural-networks/"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "The developer's own claim; Wccftech and others repeat it, but nobody has tested the 60 FPS figure independently."
+        }
       ]
     },
     "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of DOS95.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report of DOS95."
+        }
+      ]
     },
     "https://www.computerbase.de/news/gaming/anyway-steckmodul-macht-den-game-boy-zum-mobilen-mp3-player.100986/": {
       "verdict": "confirmed",
@@ -11369,11 +11481,18 @@
       ]
     },
     "https://www.computerbase.de/news/gaming/skyrim-nanite-mod-verbessert-die-fernsicht-bei-the-elder-scrolls-v-skyrim.100985/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of this mod.",
-      "checked": "2026-12-27",
+      "verdict": "unverified",
+      "note": "No independent second source within 5 days.",
+      "checked": "2027-01-02",
       "first": "2026-12-27",
-      "sources": []
+      "sources": [],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report of this mod."
+        }
+      ]
     },
     "https://www.computerbase.de/news/betriebssysteme/windows-11-nativer-nvme-treiber-soll-ssds-um-bis-zu-34-prozent-beschleunigen.100984/": {
       "verdict": "confirmed",
@@ -12281,14 +12400,25 @@
       ]
     },
     "https://www.kitguru.net/peripherals/monitors/matthew-wilson/asrock-unveils-480hz-oled-and-520hz-ips-gaming-monitors-ahead-of-ces-2027/": {
-      "verdict": "rumor",
-      "note": "Only one source so far: a search found no second report of these new models (only coverage of earlier ASRock monitors).",
-      "checked": "2026-12-29",
+      "verdict": "confirmed",
+      "note": "TFTCentral and Tom's Hardware also report ASRock's 480Hz OLED and 520Hz IPS monitors.",
+      "checked": "2027-01-02",
       "first": "2026-12-29",
       "sources": [
         {
-          "title": "Original article",
-          "url": "https://www.kitguru.net/peripherals/monitors/matthew-wilson/asrock-unveils-480hz-oled-and-520hz-ips-gaming-monitors-ahead-of-ces-2027/"
+          "title": "TFTCentral: ASRock Announce Two New Displays Ahead of CES 2027",
+          "url": "https://tftcentral.co.uk/news/asrock-announce-two-new-displays-ahead-of-ces-2027"
+        },
+        {
+          "title": "Tom's Hardware: ASRock's 32-inch, 480 Hz OLED monitor",
+          "url": "https://www.tomshardware.com/monitors/gaming-monitors/asrocks-32-inch-480-hz-oled-monitor-is-a-feast-for-the-eyes-and-your-router"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "verdict": "rumor",
+          "note": "Only one source so far: a search found no second report of these new models (only coverage of earlier ASRock monitors)."
         }
       ]
     },
@@ -12490,12 +12620,27 @@
       "history": []
     },
     "https://wccftech.com/gigabyte-announces-seven-new-gaming-monitors-ahead-of-ces/": {
-      "verdict": "rumor",
-      "note": "A search found only Gigabyte's CES 2025 and 2026 announcements, not this one.",
-      "checked": "2026-12-30",
+      "verdict": "confirmed",
+      "note": "Notebookcheck also reports Gigabyte's seven new gaming monitors with up to 750Hz.",
+      "checked": "2027-01-02",
       "first": "2026-12-30",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "Notebookcheck: Gigabyte unveils seven new gaming monitors",
+          "url": "https://notebookcheck.net/Gigabyte-unveils-seven-new-gaming-monitors-with-refresh-rates-of-up-to-750Hz.1491767.0.html"
+        },
+        {
+          "title": "ifeng Tech: Gigabyte shows seven CES 2027 gaming monitors (Chinese)",
+          "url": "https://tech.ifeng.com/c/8zH1IA8jEZ8"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "verdict": "rumor",
+          "note": "A search found only Gigabyte's CES 2025 and 2026 announcements, not this one."
+        }
+      ]
     },
     "https://wccftech.com/gears-of-war-judgment-native-pc-port-path-tracing-frame-generation/": {
       "verdict": "rumor",
@@ -12821,20 +12966,50 @@
       "history": []
     },
     "https://www.kitguru.net/gaming/matthew-wilson/kingdom-hearts-4-director-says-game-will-release-in-2027/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-30",
+      "verdict": "confirmed",
+      "note": "Video Games Chronicle and Kotaku also report the directors saying Kingdom Hearts 4 releases in 2027.",
+      "checked": "2027-01-02",
       "first": "2026-12-30",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "VGC: Tetsuya Nomura promises Kingdom Hearts 4 will not be delayed",
+          "url": "https://www.videogameschronicle.com/news/that-is-not-happening-tetsuya-nomura-promises-players-kingdom-hearts-4-will-not-be-delayed/"
+        },
+        {
+          "title": "Kotaku: Kingdom Hearts 4 late 2027",
+          "url": "https://kotaku.com/kingdom-hearts-4-release-date-late-2027-confirmed-tetsuya-nomura-2000724969"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://www.kitguru.net/gaming/matthew-wilson/brotatos-steam-workshop-suspended-following-surge-in-malicious-mods/": {
-      "verdict": "rumor",
-      "note": "Only one source so far; no independent second report checked.",
-      "checked": "2026-12-30",
+      "verdict": "confirmed",
+      "note": "PC Gamer and GamingOnLinux also report that Brotato's Steam Workshop was suspended over malicious mods.",
+      "checked": "2027-01-02",
       "first": "2026-12-30",
-      "sources": [],
-      "history": []
+      "sources": [
+        {
+          "title": "PC Gamer: Brotato suspends Steam Workshop support",
+          "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/"
+        },
+        {
+          "title": "GamingOnLinux: Brotato Workshop disabled",
+          "url": "https://www.gamingonlinux.com/2026/12/brotato-workshop-gets-disabled-due-to-the-rise-of-malicious-mods/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "verdict": "rumor",
+          "note": "Only one source so far; no independent second report checked."
+        }
+      ]
     },
     "https://www.kitguru.net/gaming/joao-silva/rgg-studios-stranger-than-heaven-surpasses-1-5-million-wishlists-ahead-of-launch/": {
       "verdict": "rumor",
@@ -12963,8 +13138,8 @@
     },
     "https://wccftech.com/razer-viper-pro-v2-usb-c-melting-fire-hazard/": {
       "verdict": "rumor",
-      "note": "A user's report. Only one source so far; no independent second report checked. Searched again 2027-01-01: no second reliable report.",
-      "checked": "2027-01-01",
+      "note": "Other sites repeat the same single user report; no second case found. Searched again 2027-01-02.",
+      "checked": "2027-01-02",
       "first": "2026-12-31",
       "sources": []
     },
@@ -13075,8 +13250,8 @@
     },
     "https://www.kitguru.net/peripherals/keyboards/joao-silva/wooting-announces-full-size-100he-gaming-keyboard-for-q4-2027/": {
       "verdict": "rumor",
-      "note": "A search found no Wooting page or second reliable report of the 100HE.",
-      "checked": "2026-12-31",
+      "note": "Wooting's 100HE is reported elsewhere too, but several sites (one citing The Verge) say Q3 2027, not Q4; no official Wooting page was found. Searched again 2027-01-02.",
+      "checked": "2027-01-02",
       "first": "2026-12-31",
       "sources": []
     },
@@ -13145,11 +13320,27 @@
       ]
     },
     "https://www.computerbase.de/news/apps/ladybird-alternativer-browser-mit-eigener-engine-erreicht-windows.101047/": {
-      "verdict": "rumor",
-      "note": "A search found only an earlier teaser of a Windows version, no second report that it has arrived.",
-      "checked": "2026-12-31",
+      "verdict": "confirmed",
+      "note": "SiliconANGLE and AlternativeTo also report the first Windows alpha of Ladybird.",
+      "checked": "2027-01-02",
       "first": "2026-12-31",
-      "sources": []
+      "sources": [
+        {
+          "title": "SiliconANGLE: Ladybird brings its browser engine to Windows in first alpha",
+          "url": "https://siliconangle.com/2026/12/30/ladybird-brings-its-from-scratch-browser-engine-to-windows-in-first-alpha/"
+        },
+        {
+          "title": "AlternativeTo: Ladybird browser arrives on Windows",
+          "url": "https://alternativeto.net/news/2026/12/ladybird-browser-arrives-on-windows-with-native-x64-build/"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "verdict": "rumor",
+          "note": "A search found only an earlier teaser of a Windows version, no second report that it has arrived."
+        }
+      ]
     },
     "https://www.computerbase.de/news/apps/claude-desktop-hinweise-auf-zwei-weitere-fingerprinting-verfahren-bei-anthropic.101045/": {
       "verdict": "rumor",
@@ -13223,8 +13414,8 @@
     },
     "https://www.computerbase.de/news/apps/libreoffice-dokumentvorschau-ermoeglicht-code-ausfuehrung.101037/": {
       "verdict": "rumor",
-      "note": "The count of 13 vulnerabilities and the preview attack were not confirmed by a second source (libreoffice.org's page was read only in part).",
-      "checked": "2026-12-31",
+      "note": "The count of 13 vulnerabilities and the preview attack were not confirmed: the part of libreoffice.org's security page that was read lists two December advisories, neither about previews. Searched again 2027-01-02.",
+      "checked": "2027-01-02",
       "first": "2026-12-31",
       "sources": []
     },
@@ -13458,6 +13649,53 @@
       "note": "Only one source so far; no independent second report checked.",
       "checked": "2027-01-01",
       "first": "2027-01-01",
+      "sources": []
+    },
+    "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware's own deal post; the price is not checked elsewhere.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": []
+    },
+    "https://www.tomshardware.com/pc-components/amds-ryzen-7-7800x3d-drops-to-usd329-at-amazon-hitting-the-lowest-price-since-november-get-usd120-off-one-of-the-best-gaming-cpus-on-am5": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware's own deal post; the price is not checked elsewhere.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": []
+    },
+    "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192": {
+      "verdict": "rumor",
+      "note": "A reading of driver code, not announced by AMD; a search found no second report of room for 192 compute units.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": []
+    },
+    "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers": {
+      "verdict": "rumor",
+      "note": "China Daily and others confirm a draft AI law went to lawmakers in late December, but no second source was found for the full text being released or for the retaliation rules.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": [
+        {
+          "title": "China Daily: draft AI law",
+          "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b327c70e4b03ebf851a4d8f.html"
+        }
+      ]
+    },
+    "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg27ucmg-27-inch-4k-triple-mode-gaming-monitor-review": {
+      "verdict": "rumor",
+      "note": "Tom's Hardware's own review; its test results are not checked elsewhere.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
+      "sources": []
+    },
+    "https://www.kitguru.net/tech-news/featured-tech-reviews/carlosribeiro/sihoo-doro-c300-pro-v2/": {
+      "verdict": "rumor",
+      "note": "KitGuru's own review; not checked elsewhere.",
+      "checked": "2027-01-02",
+      "first": "2027-01-02",
       "sources": []
     }
   }
