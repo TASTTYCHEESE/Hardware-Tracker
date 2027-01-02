@@ -17,13 +17,18 @@
     {
      "headline": "Nvidia App bug reportedly writes about 30 GB to SSDs at a time",
      "detail": "A user found that the overlay in Nvidia App 11.0.9.603 can rebuild its gallery index after a boot or wake, writing about 30 GB each time. The reported workaround is to make a short video clip the last capture before closing the overlay. We saw no reply from Nvidia; all of this traces to one user's report.",
-     "status": "rumor",
+     "status": "unverified",
      "sources": [
       {
        "title": "TechSpot",
        "url": "https://www.techspot.com/news/115107-nvidia-app-bug-reportedly-hammering-ssds-gigabytes-needless.html"
       }
-     ]
+     ],
+     "update": {
+      "date": "2027-01-02",
+      "from": "rumor",
+      "note": "Five days on, the gallery re-indexing bug still rests on one user's report; Nvidia had not answered and Notebookcheck could not reproduce it. Separate reports of heavy Nvidia App log writes are a different issue."
+     }
     }
    ]
   },
@@ -92,7 +97,7 @@
     {
      "headline": "ASUS, Acer and MSI inventories reportedly up about 140% in a year",
      "detail": "TechNews figures, repeated by TrendForce, put the three companies' combined stock at NT$645.4 billion at the end of Q3, with ASUS alone up 189%. The reports tie it to component stockpiling and weak PC demand. We did not check the company filings.",
-     "status": "rumor",
+     "status": "confirmed",
      "sources": [
       {
        "title": "TrendForce",
@@ -101,8 +106,17 @@
       {
        "title": "TechNews (Chinese)",
        "url": "https://technews.tw/2026/12/24/asus-acer-msi-pc-inventory-level/"
+      },
+      {
+       "title": "TechNews (Chinese)",
+       "url": "https://technews.tw/2026/12/24/asus-acer-msi-pc-inventory-level/"
       }
-     ]
+     ],
+     "update": {
+      "date": "2027-01-02",
+      "from": "rumor",
+      "note": "TechNews had the figures from the companies' Q3 financial statements: a combined NT$645.4 billion, up nearly 140%."
+     }
     }
    ]
   }

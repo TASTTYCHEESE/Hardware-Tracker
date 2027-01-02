@@ -54,8 +54,8 @@
     },
     {
      "headline": "Leaked CPU-Z screenshots show the 52-core Core Ultra 9 4990X BFC",
-     "detail": "The screenshots suggest a 16+32+4 core layout, over 1,000 points single-core in CPU-Z and high power draw. Intel has not announced the chip, and screenshots can be faked or taken from engineering samples.",
-     "status": "rumor",
+     "detail": "Screenshots shared from China claimed to show a 52-core Core Ultra 9 4990X BFC in CPU-Z. ComputerBase and PC Games Hardware consider them likely fake. The 4990X BFC name and core count had been reported as leaks before; Intel has not confirmed them.",
+     "status": "corrected",
      "sources": [
       {
        "title": "Wccftech: core layout",
@@ -64,8 +64,21 @@
       {
        "title": "Wccftech: CPU-Z scores",
        "url": "https://wccftech.com/intel-flagship-nova-lake-core-ultra-9-4990x-bfc-dismantles-ryzen-9-9950x3d2/"
+      },
+      {
+       "title": "ComputerBase (German)",
+       "url": "https://www.computerbase.de/news/prozessoren/core-ultra-9-4990-k-x-bfc-fake-screenshots-aber-vorserienmodelle-unterwegs.101034/"
+      },
+      {
+       "title": "PC Games Hardware (German)",
+       "url": "https://www.pcgameshardware.de/Nova-Lake-S-Codename-285922/News/Intel-Core-Ultra-9-4990X-BFC-CPU-Z-Benchmark-Fake-1563583/"
       }
-     ]
+     ],
+     "update": {
+      "date": "2027-01-02",
+      "from": "rumor",
+      "note": "ComputerBase and PC Games Hardware judge the CPU-Z screenshot and its scores likely fake (not proven). It should not be taken as confirming the chip or its 52 cores."
+     }
     }
    ]
   },
@@ -95,13 +108,22 @@
     {
      "headline": "Investor lawsuit against Supermicro reportedly alleges an Nvidia employee was paid to pass server inspections",
      "detail": "CBS News reports that the shareholder complaint in San Francisco federal court says the payment helped restricted AI servers reach China. The claim rests on anonymous former employees and is unproven; Nvidia declined to comment. The defendants are Supermicro and current and former executives.",
-     "status": "rumor",
+     "status": "confirmed",
      "sources": [
       {
        "title": "Dukagjini, citing CBS News",
        "url": "https://dukagjini.com/en/2026/12/lawsuit-alleges-nvidia-inspector-was-paid-off-prosecutors-cite-2-5-billion"
+      },
+      {
+       "title": "CBS News",
+       "url": "https://cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit"
       }
-     ]
+     ],
+     "update": {
+      "date": "2027-01-02",
+      "from": "rumor",
+      "note": "CBS News also reports that an amended complaint alleges an Nvidia employee was paid off during data centre inspections. What is confirmed is that the lawsuit says this; the allegation itself is unproven."
+     }
     }
    ]
   },
@@ -111,13 +133,22 @@
     {
      "headline": "Samsung and SK hynix reportedly favour NAND upgrades over new capacity in 2027",
      "detail": "Korean reports say both will mainly upgrade existing flash lines to newer layer counts as oversupply risk grows. TrendForce separately forecasts NAND contract prices down 3-8% in Q1 2027.",
-     "status": "rumor",
+     "status": "confirmed",
      "sources": [
       {
        "title": "TrendForce, citing Korean reports",
        "url": "https://www.trendforce.com/news/2026/12/31/news-samsung-sk-hynix-reportedly-favor-nand-upgrades-over-new-capacity-in-2027-amid-oversupply-risks/"
+      },
+      {
+       "title": "TrendForce, 14 December",
+       "url": "https://www.trendforce.com/news/2026/12/14/news-korean-giants-turn-cautious-on-nand-capex-samsung-reportedly-sees-limited-wafer-expansion-for-18-24-months/"
       }
-     ]
+     ],
+     "update": {
+      "date": "2027-01-02",
+      "from": "rumor",
+      "note": "Earlier, separate Korean reporting (Economy Tribune, 14 December) also said both firms put process upgrades ahead of new NAND capacity."
+     }
     }
    ]
   }

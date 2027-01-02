@@ -1,0 +1,563 @@
+{
+ "id": "daily-2027-01-02",
+ "type": "daily",
+ "date": "2027-01-02",
+ "title": "DDR5 chip contracts dip, but RAM kits haven't followed",
+ "summary": "A quiet Saturday before CES. TrendForce's December figures show DDR5 chip contract prices down 9.8%, while finished modules held flat. SK hynix ordered about $6.9 billion of ASML equipment, and AMD and Intel both present on 5 January.",
+ "takeaways": [
+  "AMD and Intel both hold CES events on 5 January; wait if a new laptop or CPU is on your list.",
+  "Cheaper DDR5 chips have not reached RAM kits yet: the cheapest 32GB DDR5-6000 kit on the US tracker is $455.99.",
+  "Several graphics cards got slightly dearer: the cheapest RTX 5070 in Germany went from €921.90 to €959.",
+  "The $159.99 Core Ultra 5 245K is gone from the US tracker; it now shows $189.99."
+ ],
+ "sections": [
+  {
+   "category": "CPU",
+   "items": [
+    {
+     "headline": "AMD's CES keynote is set for 5 January at 10:00 PT",
+     "detail": "AMD's CES 2027 show is on Tuesday 5 January at 10:00 Las Vegas time (20:00 in Sofia), at Mandalay Bay. Intel's event follows at 15:00 the same day. AMD is widely expected to show Zen 6 laptop chips, but has not listed products.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Club386",
+       "url": "https://www.club386.com/amd-ces-2027-tease/"
+      },
+      {
+       "title": "Guru3D",
+       "url": "https://www.guru3d.com/story/amd-to-unveil-zen-6-consumer-notebook-chips-at-ces-2027-on-jan-5-medusa-point/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "RAM",
+   "items": [
+    {
+     "headline": "DDR5 chip contract price fell 9.8% in December",
+     "detail": "TrendForce's December figures show the average contract price of a 16Gb DDR5 chip down from $51 to $46. Finished 16GB modules for PC makers stayed at $280, so RAM kits are not cheaper yet.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Yonhap (Korean)",
+       "url": "https://www.yna.co.kr/view/AKR20261231150300003"
+      },
+      {
+       "title": "TrendForce",
+       "url": "https://www.trendforce.com/research/download/RP261231CP"
+      }
+     ]
+    },
+    {
+     "headline": "SK hynix orders about $6.9 billion of ASML scanners",
+     "detail": "A 30 December regulatory filing, not in our earlier recaps: SK hynix will spend about 9.31 trillion won (about €6.5 billion) on ASML DUV lithography systems, with delivery due by the end of 2028. It adds memory capacity over years, not now.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/technology/articles/sk-hynix-buy-6-9-091107732.html"
+      },
+      {
+       "title": "ComputerBase (German)",
+       "url": "https://www.computerbase.de/news/wirtschaft/fuer-mehr-ram-sk-hynix-kauft-fuer-6-53-mrd-euro-duv-system-bei-asml-ein.101031/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "category": "Other",
+   "items": [
+    {
+     "headline": "Samsung shows its 2027 Odyssey gaming monitors",
+     "detail": "The range includes a 57-inch dual-mode Neo G9, a 49-inch OLED G9 reaching 720Hz at 2560×720 and a 32-inch OLED G8 with 4K at 360Hz. Samsung gave no prices or launch dates.",
+     "status": "confirmed",
+     "sources": [
+      {
+       "title": "Asiae",
+       "url": "https://view.asiae.co.kr/en/article/2026123008194327616"
+      },
+      {
+       "title": "KitGuru",
+       "url": "https://www.kitguru.net/peripherals/monitors/joao-silva/samsung-unveils-2027-odyssey-gaming-monitors-with-refresh-rates-up-to-720hz/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "category": "GPU",
+   "region": "DE",
+   "direction": "up",
+   "change": "RTX 5070 +4% since 31 Dec",
+   "note": "€921.90 to €959 on hoteudeals; RTX 5080 slipped from €1,976 to €1,929."
+  },
+  {
+   "category": "GPU",
+   "region": "US",
+   "direction": "up",
+   "change": "RTX 5080 +5%, RX 9070 +7% since 31 Dec",
+   "note": "Cheapest Newegg listings on one price index."
+  }
+ ],
+ "alerts": [],
+ "prices": [
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "BG",
+   "currency": "EUR",
+   "price": 994,
+   "date": "2027-01-02",
+   "source": "pcbuild.bg (Inno3D Twin X2 OC, in store)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1449.99,
+   "date": "2027-01-01",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 7099.99,
+   "date": "2027-01-01",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1999.99,
+   "date": "2027-01-01",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 909.99,
+   "date": "2027-01-01",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 829.99,
+   "date": "2027-01-01",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1045,
+   "date": "2027-01-01",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 1019.99,
+   "date": "2027-01-01",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 749.99,
+   "date": "2027-01-01",
+   "source": "techfuelhq.com GPU price index (cheapest Newegg listing)"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1929,
+   "date": "2027-01-02",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 7699,
+   "date": "2027-01-02",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1499,
+   "date": "2027-01-02",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 959,
+   "date": "2027-01-02",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 869,
+   "date": "2027-01-02",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 569,
+   "date": "2027-01-02",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5060",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 554,
+   "date": "2027-01-02",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 1039,
+   "date": "2027-01-02",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 970,
+   "date": "2027-01-02",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 723,
+   "date": "2027-01-02",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "Arc B580",
+   "category": "GPU",
+   "region": "DE",
+   "currency": "EUR",
+   "price": 435,
+   "date": "2027-01-02",
+   "source": "hoteudeals.com (cheapest German shop)"
+  },
+  {
+   "model": "RTX 5090",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 1280000,
+   "date": "2027-01-01",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5080",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 319800,
+   "date": "2027-01-01",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070 Ti",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 244800,
+   "date": "2027-01-01",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 144980,
+   "date": "2027-01-01",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 142800,
+   "date": "2027-01-01",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RTX 5060 Ti 8GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 89800,
+   "date": "2027-01-01",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070 XT",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 159800,
+   "date": "2027-01-01",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9070",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 157000,
+   "date": "2027-01-01",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "RX 9060 XT 16GB",
+   "category": "GPU",
+   "region": "JP",
+   "currency": "JPY",
+   "price": 96800,
+   "date": "2027-01-01",
+   "source": "kakaku.com ranking, cheapest listed"
+  },
+  {
+   "model": "DDR5-6000 2x16GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 455.99,
+   "date": "2026-12-31",
+   "source": "maxmybuild.com tracker (V-Color Manta XSky CL36, Newegg)"
+  },
+  {
+   "model": "DDR5 2x32GB (cheapest)",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 869.99,
+   "date": "2026-12-31",
+   "source": "maxmybuild.com tracker (Corsair Vengeance DDR5-4800, Corsair)"
+  },
+  {
+   "model": "DDR5-5600 2x16GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 479.99,
+   "date": "2026-12-31",
+   "source": "maxmybuild.com tracker (Timetec CL46, Newegg)"
+  },
+  {
+   "model": "DDR5-5600 2x32GB",
+   "category": "RAM",
+   "region": "US",
+   "currency": "USD",
+   "price": 999.99,
+   "date": "2026-12-31",
+   "source": "maxmybuild.com tracker (Patriot Viper Venom, Newegg)"
+  },
+  {
+   "model": "Ryzen 9 9950X3D2",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 899.99,
+   "date": "2027-01-01",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 624,
+   "date": "2027-01-01",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9850X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 454,
+   "date": "2027-01-01",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 437.99,
+   "date": "2027-01-01",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9950X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 499,
+   "date": "2027-01-01",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 9 9900X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 389.99,
+   "date": "2027-01-01",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 9700X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 339.99,
+   "date": "2027-01-01",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 5 9600X",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 184.49,
+   "date": "2027-01-01",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Ryzen 7 7800X3D",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 348,
+   "date": "2027-01-01",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 7 270K Plus",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 249.98,
+   "date": "2027-01-01",
+   "source": "bytesizeddeals.com price checker"
+  },
+  {
+   "model": "Core Ultra 5 245K",
+   "category": "CPU",
+   "region": "US",
+   "currency": "USD",
+   "price": 189.99,
+   "date": "2027-01-01",
+   "source": "bytesizeddeals.com price checker"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Club386",
+   "url": "https://www.club386.com/amd-ces-2027-tease/"
+  },
+  {
+   "title": "Guru3D",
+   "url": "https://www.guru3d.com/story/amd-to-unveil-zen-6-consumer-notebook-chips-at-ces-2027-on-jan-5-medusa-point/"
+  },
+  {
+   "title": "Yonhap (Korean)",
+   "url": "https://www.yna.co.kr/view/AKR20261231150300003"
+  },
+  {
+   "title": "TrendForce",
+   "url": "https://www.trendforce.com/research/download/RP261231CP"
+  },
+  {
+   "title": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/sk-hynix-buy-6-9-091107732.html"
+  },
+  {
+   "title": "ComputerBase (German)",
+   "url": "https://www.computerbase.de/news/wirtschaft/fuer-mehr-ram-sk-hynix-kauft-fuer-6-53-mrd-euro-duv-system-bei-asml-ein.101031/"
+  },
+  {
+   "title": "Asiae",
+   "url": "https://view.asiae.co.kr/en/article/2026123008194327616"
+  },
+  {
+   "title": "KitGuru",
+   "url": "https://www.kitguru.net/peripherals/monitors/joao-silva/samsung-unveils-2027-odyssey-gaming-monitors-with-refresh-rates-up-to-720hz/"
+  },
+  {
+   "title": "pcbuild.bg RTX 5070",
+   "url": "https://pcbuild.bg/c-video-karti/rtx-5070"
+  },
+  {
+   "title": "techfuelhq GPU price index",
+   "url": "https://techfuelhq.com/data/gpu-price-index/"
+  },
+  {
+   "title": "hoteudeals.com GPU prices",
+   "url": "https://hoteudeals.com/hardware/gpu"
+  },
+  {
+   "title": "kakaku.com video card ranking",
+   "url": "https://kakaku.com/pc/videocard/ranking_0550/"
+  },
+  {
+   "title": "maxmybuild.com RAM prices",
+   "url": "https://maxmybuild.com/ram/prices"
+  },
+  {
+   "title": "bytesizeddeals CPU price checker",
+   "url": "https://bytesizeddeals.com/cpu/price-checker"
+  }
+ ]
+}

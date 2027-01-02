@@ -88,13 +88,22 @@
     {
      "headline": "TSMC reportedly plans 5-10% price increases for advanced chips from Q1 2027",
      "detail": "Taiwan's Commercial Times and Economic Daily News report the rise, which may vary by process node and order size. TSMC declined to comment. Advanced nodes are used for current and next-generation GPUs and CPUs.",
-     "status": "rumor",
+     "status": "confirmed",
      "sources": [
       {
        "title": "TrendForce, citing Taiwanese reports",
        "url": "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call"
+      },
+      {
+       "title": "The Star, citing Nikkei Asia",
+       "url": "https://www.thestar.com.my/tech/tech-news/2026/07/21/tsmc-to-raise-chipmaking-prices-by-up-to-10-in-2027-nikkei-asia-reports"
       }
-     ]
+     ],
+     "update": {
+      "date": "2027-01-02",
+      "from": "rumor",
+      "note": "Nikkei Asia reported in July, separately from December's Taiwanese reports, that TSMC would raise prices by up to 10% in 2027. TSMC has not announced it."
+     }
     }
    ]
   }

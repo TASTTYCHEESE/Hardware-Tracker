@@ -76,6 +76,80 @@
       "panel_type": "Tandem OLED",
       "peak_brightness": "1700 nits",
       "sources": "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant"
+    },
+    {
+      "id": "samsung-odyssey-g95nj",
+      "name": "Samsung Odyssey Neo G9 (G95NJ)",
+      "maker": "Samsung",
+      "year": 2026,
+      "date": "2026-12-30",
+      "screen_size": 57,
+      "resolution": "7680 × 2160",
+      "refresh_rate": 240,
+      "resolution_class": "4K",
+      "sources": "https://www.kitguru.net/peripherals/monitors/joao-silva/samsung-unveils-2027-odyssey-gaming-monitors-with-refresh-rates-up-to-720hz/"
+    },
+    {
+      "id": "samsung-odyssey-g95sj-49",
+      "name": "Samsung Odyssey OLED G9 (G95SJ 49)",
+      "maker": "Samsung",
+      "year": 2026,
+      "date": "2026-12-30",
+      "screen_size": 49,
+      "resolution": "5120 × 1440",
+      "refresh_rate": 360,
+      "panel_type": "QD-OLED",
+      "response_time": 0.03,
+      "aspect_ratio": "32:9",
+      "sources": "https://www.kitguru.net/peripherals/monitors/joao-silva/samsung-unveils-2027-odyssey-gaming-monitors-with-refresh-rates-up-to-720hz/"
+    },
+    {
+      "id": "samsung-odyssey-g95sj-45",
+      "name": "Samsung Odyssey OLED G9 (G95SJ 45)",
+      "maker": "Samsung",
+      "year": 2026,
+      "date": "2026-12-30",
+      "screen_size": 45,
+      "resolution": "5120 × 2160",
+      "panel_type": "OLED",
+      "sources": "https://www.kitguru.net/peripherals/monitors/joao-silva/samsung-unveils-2027-odyssey-gaming-monitors-with-refresh-rates-up-to-720hz/"
+    },
+    {
+      "id": "samsung-odyssey-g93sj",
+      "name": "Samsung Odyssey OLED G9 (G93SJ)",
+      "maker": "Samsung",
+      "year": 2026,
+      "date": "2026-12-30",
+      "screen_size": 45,
+      "resolution": "3440 × 1440",
+      "panel_type": "OLED",
+      "sources": "https://www.kitguru.net/peripherals/monitors/joao-silva/samsung-unveils-2027-odyssey-gaming-monitors-with-refresh-rates-up-to-720hz/"
+    },
+    {
+      "id": "samsung-odyssey-g80sj",
+      "name": "Samsung Odyssey OLED G8 (G80SJ)",
+      "maker": "Samsung",
+      "year": 2026,
+      "date": "2026-12-30",
+      "screen_size": 32,
+      "resolution": "3840 × 2160",
+      "refresh_rate": 360,
+      "panel_type": "QD-OLED",
+      "resolution_class": "4K",
+      "sources": "https://www.kitguru.net/peripherals/monitors/joao-silva/samsung-unveils-2027-odyssey-gaming-monitors-with-refresh-rates-up-to-720hz/"
+    },
+    {
+      "id": "samsung-odyssey-g75sj",
+      "name": "Samsung Odyssey OLED G7 (G75SJ)",
+      "maker": "Samsung",
+      "year": 2026,
+      "date": "2026-12-30",
+      "screen_size": 42,
+      "resolution": "3840 × 2160",
+      "refresh_rate": 165,
+      "response_time": 0.03,
+      "resolution_class": "4K",
+      "sources": "https://www.kitguru.net/peripherals/monitors/joao-silva/samsung-unveils-2027-odyssey-gaming-monitors-with-refresh-rates-up-to-720hz/"
     }
   ]
 }

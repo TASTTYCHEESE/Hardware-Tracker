@@ -1,6 +1,6 @@
 {
   "about": "Upcoming launches and events for the Launch calendar. The daily recap adds, moves and removes entries. date is YYYY-MM-DD, or YYYY-MM when only the month is known. status: event, confirmed, rumor, delayed or cancelled.",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "entries": [
     {
       "date": "2027",
@@ -19,12 +19,12 @@
       "source": "https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/"
     },
     {
-      "date": "2027-01",
+      "date": "2027-01-05",
       "title": "AMD CES 2027 announcement",
       "category": "Industry",
       "maker": "AMD",
       "status": "event",
-      "note": "Jack Huynh teased 'More devices. More gaming. More possibilities.' on 16 Dec; likely Zen 6 laptop/handheld chips, desktop Zen 6 and RDNA 5 are speculation. Laptop maker Mechrevo has teased a 44-thread chip, likely Medusa Point (unconfirmed).",
+      "note": "10:00 am PT, Mandalay Bay, Las Vegas. Zen 6 laptop chips are widely expected; desktop Zen 6 and RDNA 5 are speculation. Laptop maker Mechrevo has teased a 44-thread chip, likely Medusa Point (unconfirmed).",
       "source": "https://www.club386.com/amd-more-gaming-ces-2027-tease/"
     },
     {
@@ -157,14 +157,6 @@
       "status": "confirmed",
       "note": "AMD says platforms ship in the first half of 2027.",
       "source": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html"
-    },
-    {
-      "date": "2027-01-01",
-      "title": "China AI chip export law takes effect",
-      "category": "Industry",
-      "status": "event",
-      "note": "Trump said on 27 December he will let the bill become law without his signature.",
-      "source": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
     },
     {
       "date": "2027-01-05",
